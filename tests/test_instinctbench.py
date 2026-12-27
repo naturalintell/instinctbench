@@ -1,8 +1,8 @@
-"""python -m unittest  -- no network, no model calls. The release checks need data/release (python -m firstpass.build, then finalize)."""
+"""python -m unittest  -- no network, no model calls. The release checks need data/release (python -m instinctbench.build, then finalize)."""
 import json, os, random, unittest
-from firstpass import families  # noqa: F401
-from firstpass.core import DEMANDS, FAMILIES, NUM, ORIGINS, VAL, clean, split_of, swap_number
-from firstpass import score as S
+from instinctbench import families  # noqa: F401
+from instinctbench.core import DEMANDS, FAMILIES, NUM, ORIGINS, VAL, clean, split_of, swap_number
+from instinctbench import score as S
 def rec(c, ok, k="yes"): return {"conf": c, "ok": ok, "label": k, "answer": k if ok else "no", "probs": {k: c if ok else 1 - c, "no": 1 - c if ok else c}}
 class Core(unittest.TestCase):
     def test_families(self):
@@ -24,10 +24,10 @@ class Release(unittest.TestCase):
         s = json.load(open("data/release_stats.json")); self.assertGreater(s["items"], 1_000_000); self.assertFalse(any(s["checks"].values()))
     def test_sources_have_licences(self):
         import duckdb
-        L = json.load(open("firstpass/licences.json")); self.assertEqual([], [x for (s,) in duckdb.execute("select distinct source from read_parquet(['data/release/items/*/*.parquet','data/release/real_errors/test/*.parquet'])").fetchall() for x in s.split(",") if x not in L])
+        L = json.load(open("instinctbench/licences.json")); self.assertEqual([], [x for (s,) in duckdb.execute("select distinct source from read_parquet(['data/release/items/*/*.parquet','data/release/real_errors/test/*.parquet'])").fetchall() for x in s.split(",") if x not in L])
     def test_prompt_never_shows_evidence_or_label_field(self):
-        from firstpass.models import prompt
-        from firstpass.run import load
+        from instinctbench.models import prompt
+        from instinctbench.run import load
         for x in random.Random(0).sample(load(), 200): p = prompt(x); self.assertNotIn("label_origin", p); self.assertNotIn(x["evidence"], p) if len(x["evidence"]) > 12 else None
     def test_injected_errors_change_the_value(self):
         import duckdb

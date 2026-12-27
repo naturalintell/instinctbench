@@ -1,14 +1,14 @@
-"""firstpass: a benchmark for fast decision models in finance and regulated work.
+"""instinctbench: a benchmark for fast decision models in finance and regulated work.
 
-  python -m firstpass families [--vertical V]                   what is measured, and where each label comes from
-  python -m firstpass show <item-id>                            one item with its evidence and every model's answer
-  python -m firstpass export > items.jsonl                      the evaluation items without answers, for a model of your own
-  python -m firstpass card <model | answers.jsonl> [--name N]   report card (HTML, Markdown, JSON, failed items)
-  python -m firstpass threshold <model> <family> [--max-error E]  when may code act on the answer, and how often will it be wrong
-  python -m firstpass route [--max-error E]                     per family: the cheapest model that is good enough
-  python -m firstpass cascade <fast> <slow>                     fast model first, unsure answers to the slow one: accuracy and cost
-  python -m firstpass compare <old> <new>                       which families got better or worse between two models
-  python -m firstpass leaderboard                               all models, plus the fast-against-slow gap per family
+  python -m instinctbench families [--vertical V]                   what is measured, and where each label comes from
+  python -m instinctbench show <item-id>                            one item with its evidence and every model's answer
+  python -m instinctbench export > items.jsonl                      the evaluation items without answers, for a model of your own
+  python -m instinctbench card <model | answers.jsonl> [--name N]   report card (HTML, Markdown, JSON, failed items)
+  python -m instinctbench threshold <model> <family> [--max-error E]  when may code act on the answer, and how often will it be wrong
+  python -m instinctbench route [--max-error E]                     per family: the cheapest model that is good enough
+  python -m instinctbench cascade <fast> <slow>                     fast model first, unsure answers to the slow one: accuracy and cost
+  python -m instinctbench compare <old> <new>                       which families got better or worse between two models
+  python -m instinctbench leaderboard                               all models, plus the fast-against-slow gap per family
 
 Every command takes --json. An answers file has one line per item: {"id": "...", "probs": {"option": probability, ...}, "ms": optional}.
 """

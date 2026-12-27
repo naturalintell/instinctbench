@@ -1,5 +1,5 @@
 """Anthropic models through the Message Batches API (half price, no live latency).
-python -m firstpass.batch submit "<model>" [N] | collect "<model>" [N]   (N items per family, into results/wide)     Latency comes from the live answers of firstpass.run."""
+python -m instinctbench.batch submit "<model>" [N] | collect "<model>" [N]   (N items per family, into results/wide)     Latency comes from the live answers of instinctbench.run."""
 import json, os, sys, time
 import httpx
 from .models import M, prompt, schema, spread, key, Fail

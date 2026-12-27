@@ -1,4 +1,4 @@
-# First Pass
+# InstinctBench
 
 A benchmark for System One models: fast, single-step models that return a typed answer with a probability. It asks which decisions in finance and regulated work a fast model can take, and which need a model that reasons.
 
@@ -8,16 +8,16 @@ A benchmark for System One models: fast, single-step models that return a typed 
 
 ```bash
 pip install -e .
-python -m firstpass leaderboard
-python -m firstpass threshold jev-1.16.0 claim_vs_sec_complaint
-python -m firstpass card jev-1.16.0
+python -m instinctbench leaderboard
+python -m instinctbench threshold jev-1.16.0 claim_vs_sec_complaint
+python -m instinctbench card jev-1.16.0
 ```
 
 Agents should start with [AGENTS.md](AGENTS.md). To score your own model, export the items, answer them, and ask for a card:
 
 ```bash
-python -m firstpass export > items.jsonl
-python -m firstpass card answers.jsonl --name my-model
+python -m instinctbench export > items.jsonl
+python -m instinctbench card answers.jsonl --name my-model
 ```
 
 ## Rebuild it
@@ -26,8 +26,8 @@ The full data is not in git; only the evaluation set is. `scripts/build_all.sh` 
 
 | Path | Holds |
 |---|---|
-| `firstpass/families/` | one generator per task family |
-| `firstpass/score.py` | every metric, and the rules for the fast-against-slow verdicts |
+| `instinctbench/families/` | one generator per task family |
+| `instinctbench/score.py` | every metric, and the rules for the fast-against-slow verdicts |
 | `core/` | the source files of the two real-error sets that were collected separately |
 | `results/runs/` | every answer of every leaderboard model |
 | `results/wide/` | the same for more items per family, used for the fast-against-slow comparison |

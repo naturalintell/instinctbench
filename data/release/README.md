@@ -1,5 +1,5 @@
 ---
-pretty_name: First Pass
+pretty_name: InstinctBench
 language: [en]
 license: other
 license_name: mixed-public-sources
@@ -22,15 +22,15 @@ configs:
   - {split: test, path: eval/test.parquet}
 ---
 
-# First Pass
+# InstinctBench
 
 A benchmark for System One models: fast, single-step models that return a typed answer with a probability. It asks which decisions in finance and regulated work a fast model can take, and which need a model that reasons.
 
 ```python
 from datasets import load_dataset
-items = load_dataset("naturalinc/first-pass")                 # train, validation, test
-errors = load_dataset("naturalinc/first-pass", "real_errors")   # errors that were in the published record
-fixed = load_dataset("naturalinc/first-pass", "eval")          # the set every leaderboard model answers
+items = load_dataset("naturalinc/instinctbench")                 # train, validation, test
+errors = load_dataset("naturalinc/instinctbench", "real_errors")   # errors that were in the published record
+fixed = load_dataset("naturalinc/instinctbench", "eval")          # the set every leaderboard model answers
 ```
 
 1,440,972 generated items and 5,577 items built on real errors, in 92 task families across 24 verticals, from 848,720 source documents. **No model wrote or chose any answer.** Each comes from a field the publisher filled in, from arithmetic, from an error put in by code, or from a later record.
@@ -215,7 +215,7 @@ A hash of the source document or entity decides the split, so no document sits i
 | [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 items | general |
 | [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | general, 122 languages |
 | [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 items | general, multimodal |
-| First Pass | 1.4 million items | finance and regulated work, with the origin of every label |
+| InstinctBench | 1.4 million items | finance and regulated work, with the origin of every label |
 
 Those benchmarks cover languages and media this one does not.
 

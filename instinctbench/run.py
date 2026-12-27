@@ -1,4 +1,4 @@
-"""python -m firstpass.run "<model>" [--n PER_FAMILY] [--workers W] [--max-usd X] [--wide]
+"""python -m instinctbench.run "<model>" [--n PER_FAMILY] [--workers W] [--max-usd X] [--wide]
 Runs one model over the evaluation set. Answers go to results/runs/<model>.jsonl as they arrive; a second run continues.
 --wide uses more test items per family than the fixed evaluation set (for cheap models)."""
 import argparse, json, os, re, threading, time

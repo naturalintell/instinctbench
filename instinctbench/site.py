@@ -1,4 +1,4 @@
-"""python -m firstpass.site -> site/data: everything the leaderboard and explorer page shows, read from the runs."""
+"""python -m instinctbench.site -> site/data: everything the leaderboard and explorer page shows, read from the runs."""
 import glob, json, os, re, shutil
 import duckdb
 from . import families  # noqa: F401

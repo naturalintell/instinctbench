@@ -1,8 +1,8 @@
 #!/bin/bash
 # Source rows -> items -> release -> baselines -> dataset card.
 set -e
-python -m firstpass.fetch
-python -m firstpass.build
-python -m firstpass.finalize
-python -m firstpass.baselines
-python -m firstpass.datacard
+python -m instinctbench.fetch
+python -m instinctbench.build
+python -m instinctbench.finalize
+python -m instinctbench.baselines
+python -m instinctbench.datacard

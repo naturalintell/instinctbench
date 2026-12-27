@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>First Pass</title>
+    <title>InstinctBench</title>
     <meta name="claude:search" content="A benchmark page for fast decision models in finance and regulated work. It plots each task family by how a model does with and without reasoning, ranks models on accuracy, calibration, speed and cost, and lets a reader pick a threshold and open any test item with its evidence. White page, serif type, one interactive scatter plot. Also called a leaderboard and explorer." />
     <meta name="description" content="Which decisions in finance and regulated work can a fast model take, and which need one that reasons? A leaderboard and explorer with answers no model wrote." />
     <link rel="icon" href="assets/favicon.png" type="image/png" sizes="96x96" />
@@ -11,13 +11,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="first-pass.css" />
+    <link rel="stylesheet" href="instinctbench.css" />
   </head>
   <body>
     <a class="home" href="https://natural.inc/" title="Natural Intelligence"><img src="assets/favicon.png" alt="" width="32" height="32" /><span>Natural Intelligence</span></a>
     <header class="top"><a class="top-link" href="https://natural.inc/work/">Our work</a></header>
     <main class="fp">
-      <h1>First Pass: which decisions need a model that reasons?</h1>
+      <h1>InstinctBench: which financial decisions need a model that reasons?</h1>
       <p class="intro">A fast model answers in one step, with a probability. <span id="lead"></span></p>
       <nav class="jump" aria-label="On this page"><a href="#gap">Fast against slow</a><a href="#models">Leaderboard</a><a href="#threshold">Set a threshold</a><a href="#items">Read the items</a><a href="#labels">Where answers come from</a><a href="#use">Use it</a></nav>
 
@@ -103,10 +103,10 @@
         <h2>Use it</h2>
         <p>The dataset loads in one line once it is on Hugging Face:</p>
         <pre class="code">from datasets import load_dataset
-items = load_dataset("naturalinc/first-pass")</pre>
+items = load_dataset("naturalinc/instinctbench")</pre>
         <p>To score your own model, export the items, answer them, and ask for a report card. Agents can start from AGENTS.md in the repository.</p>
-        <pre class="code">python -m firstpass export > items.jsonl
-python -m firstpass card answers.jsonl --name my-model</pre>
+        <pre class="code">python -m instinctbench export > items.jsonl
+python -m instinctbench card answers.jsonl --name my-model</pre>
       </section>
     </main>
     <div id="tip" hidden></div>

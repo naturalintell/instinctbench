@@ -1,11 +1,11 @@
-"""python -m firstpass.datacard -> data/release/README.md, the Hugging Face dataset card. Every number in it is read from the build and the runs."""
+"""python -m instinctbench.datacard -> data/release/README.md, the Hugging Face dataset card. Every number in it is read from the build and the runs."""
 import json, os
 from . import families  # noqa: F401
 from .core import DEMANDS, FAMILIES, ORIGINS
 from . import score as S
 from .models import M
 HEAD = """---
-pretty_name: First Pass
+pretty_name: InstinctBench
 language: [en]
 license: other
 license_name: mixed-public-sources
@@ -35,8 +35,8 @@ def main():
     src = [x for (s,) in duckdb.execute("select distinct source from read_parquet(['data/release/items/*/*.parquet','data/release/real_errors/test/*.parquet'])").fetchall() for x in s.split(",")]
     v = lambda k: sorted((f for f in G if G[f]["verdict"] == k), key=lambda f: -G[f]["gap"]); o = [HEAD]
     a = o.append
-    a("# First Pass\n\nA benchmark for System One models: fast, single-step models that return a typed answer with a probability. It asks which decisions in finance and regulated work a fast model can take, and which need a model that reasons.\n")
-    a("```python\nfrom datasets import load_dataset\nitems = load_dataset(\"naturalinc/first-pass\")                 # train, validation, test\nerrors = load_dataset(\"naturalinc/first-pass\", \"real_errors\")   # errors that were in the published record\nfixed = load_dataset(\"naturalinc/first-pass\", \"eval\")          # the set every leaderboard model answers\n```\n")
+    a("# InstinctBench\n\nA benchmark for System One models: fast, single-step models that return a typed answer with a probability. It asks which decisions in finance and regulated work a fast model can take, and which need a model that reasons.\n")
+    a("```python\nfrom datasets import load_dataset\nitems = load_dataset(\"naturalinc/instinctbench\")                 # train, validation, test\nerrors = load_dataset(\"naturalinc/instinctbench\", \"real_errors\")   # errors that were in the published record\nfixed = load_dataset(\"naturalinc/instinctbench\", \"eval\")          # the set every leaderboard model answers\n```\n")
     a("%s generated items and %s items built on real errors, in %d task families across %d verticals, from %s source documents. **No model wrote or chose any answer.** Each comes from a field the publisher filled in, from arithmetic, from an error put in by code, or from a later record.\n" % (n(st["items"]), n(st["real_errors"]), st["families"], st["verticals"], n(st["source_documents"])))
     a("## Leaderboard\n\n%s test items, up to 40 per family, chosen by hash. A failed call counts as wrong. \"Actionable\" is the share of decisions code can take on the model's own probability while keeping the error at 5%%, with the threshold chosen on these same items. Response times were measured from one machine and include the network.\n" % n(st["eval_items"]))
     a("| Model | Mode | Accuracy (95% interval) | Calibration error | Brier | Actionable at 5% error | Median ms | $ per 1,000 |\n|---|---|---|---|---|---|---|---|")
@@ -75,7 +75,7 @@ A hash of the source document or entity decides the split, so no document sits i
 | [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 items | general |
 | [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | general, 122 languages |
 | [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 items | general, multimodal |
-| First Pass | 1.4 million items | finance and regulated work, with the origin of every label |
+| InstinctBench | 1.4 million items | finance and regulated work, with the origin of every label |
 
 Those benchmarks cover languages and media this one does not.
 

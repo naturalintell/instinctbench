@@ -1,5 +1,5 @@
 [project]
-name = "firstpass"
+name = "instinctbench"
 version = "0.1.0"
 description = "A benchmark for fast decision models in finance and regulated work"
 requires-python = ">=3.10"
@@ -12,6 +12,6 @@ load = ["datasets"]
 requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 [tool.setuptools]
-packages = ["firstpass", "firstpass.families"]
+packages = ["instinctbench", "instinctbench.families"]
 [tool.setuptools.package-data]
-firstpass = ["REVISION", "licences.json"]
+instinctbench = ["REVISION", "licences.json"]
