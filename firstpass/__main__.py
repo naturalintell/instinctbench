@@ -52,7 +52,7 @@ def main():
         from .card import write
         r, n, _ = get(a.args[0]); d, c = write(a.name or n, r); return out(c) if a.json else print("wrote %s/card.html, card.md, card.json and failed.jsonl\naccuracy %s, calibration error %.3f, %s of decisions actionable at 5%% error" % (d, P(c["overall"]["accuracy"]).strip(), c["overall"]["ece"], P(c["overall"]["cover_5"]).strip()))
     if a.cmd == "threshold":
-        r, n, w = get(a.args[0]); x = [v for v in (S.read(w) if w and os.path.exists(w) else r).values() if v["family"] == a.args[1]]
+        r, n, w = get(a.args[0]); now = S.current(wide=True); pool = S.read(w) if w and os.path.exists(w) else r; x = [v for i, v in pool.items() if i in now and v["family"] == a.args[1]]   # answers to items since rebuilt do not count
         if not x: sys.exit("no answers for family %r" % a.args[1])
         t = S.threshold(x, a.max_error); u = S.threshold(x, a.max_error, upper=True); r = {"model": n, "family": a.args[1], "items": len(x), "accuracy": sum(v["ok"] for v in x) / len(x), "max_error": a.max_error, "observed": t, "with_95pct_certainty": u, "note": "Measured on class-balanced test items. Check the threshold on your own data before relying on it."}
         if a.json: return out(r)
