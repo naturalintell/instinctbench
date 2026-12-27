@@ -235,7 +235,7 @@ Press releases, court complaints, sanctions entries and registers name people, a
 
 ## Sources and licences
 
-The rows come from [naturalinc/open-financial-data](https://huggingface.co/datasets/naturalinc/open-financial-data) at one pinned revision. The rights in each record stay with its publisher. The generated questions and labels are CC BY 4.0. Values were changed only where `label_origin` is `injected_error`, and numbers may be reprinted in another format.
+The rows come from [naturalinc/open-financial-data](https://huggingface.co/datasets/naturalinc/open-financial-data) at one pinned revision. The rights in each record stay with its publisher. The generated questions and labels are CC BY 4.0. Values were changed only where `label_origin` is `injected_error`, and numbers may be reprinted in another format. One family, `pension_funding_status`, may be used for non-commercial purposes only, with credit to Public Plans Data: leave it out of any commercial use. Corrections to any licence are welcome: open a discussion on this dataset.
 
 | Source | Publisher | Terms |
 |---|---|---|
@@ -276,7 +276,7 @@ The rows come from [naturalinc/open-financial-data](https://huggingface.co/datas
 | `openfda-device-bulk` | US Food and Drug Administration | [CC0 1.0](https://open.fda.gov/license/) |
 | `openfda-drug-bulk` | US Food and Drug Administration | [CC0 1.0](https://open.fda.gov/license/) |
 | `openfema-public-assistance-projects` | FEMA, OpenFEMA | [OpenFEMA terms (notice below)](https://www.fema.gov/about/openfema/terms-conditions) |
-| `public-plans-database` | Center for Retirement Research at Boston College, MissionSquare, NASRA, GFOA | [Citation required; no open licence stated](https://publicplansdata.org/terms-of-use) |
+| `public-plans-database` | Center for Retirement Research at Boston College, MissionSquare, NASRA, GFOA | [Non-commercial use only, with full credit](https://publicplansdata.org/terms-of-use) |
 | `retraction-watch-database` | Crossref, Retraction Watch | [CC0 1.0](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/) |
 | `sba-7a-504-loans` | US Small Business Administration | [US government work](https://data.sba.gov/dataset/7a-504-foia) |
 | `sbir-sttr-awards` | US Small Business Administration | [US government data](https://www.sbir.gov/data-resources) |
@@ -300,5 +300,5 @@ The rows come from [naturalinc/open-financial-data](https://huggingface.co/datas
 
 - Contains public sector information licensed under the Open Government Licence v3.0, and Parliamentary information licensed under the Open Parliament Licence v3.0.
 - This product uses the Federal Emergency Management Agency's OpenFEMA API, but is not endorsed by FEMA.
-- Public Plans Data: Center for Retirement Research at Boston College, MissionSquare Research Institute, National Association of State Retirement Administrators, and the Government Finance Officers Association.
+- Public Plans Data, non-commercial use only: © 2026 Trustees of Boston College, Center for Retirement Research; MissionSquare Research Institute, National Association of State Retirement Administrators, and the Government Finance Officers Association.
 - No agency listed here endorses this dataset.

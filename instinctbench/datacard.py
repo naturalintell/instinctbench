@@ -93,12 +93,12 @@ Those benchmarks cover languages and media this one does not.
 
 Press releases, court complaints, sanctions entries and registers name people, as published by the authority. Some notices keep the office telephone number the agency printed. A person named in a charge or complaint is presumed innocent until proven guilty. Do not use this dataset to make decisions about any person.
 """)
-    a("## Sources and licences\n\nThe rows come from [naturalinc/open-financial-data](https://huggingface.co/datasets/naturalinc/open-financial-data) at one pinned revision. The rights in each record stay with its publisher. The generated questions and labels are CC BY 4.0. Values were changed only where `label_origin` is `injected_error`, and numbers may be reprinted in another format.\n\n| Source | Publisher | Terms |\n|---|---|---|")
+    a("## Sources and licences\n\nThe rows come from [naturalinc/open-financial-data](https://huggingface.co/datasets/naturalinc/open-financial-data) at one pinned revision. The rights in each record stay with its publisher. The generated questions and labels are CC BY 4.0. Values were changed only where `label_origin` is `injected_error`, and numbers may be reprinted in another format. One family, `pension_funding_status`, may be used for non-commercial purposes only, with credit to Public Plans Data: leave it out of any commercial use. Corrections to any licence are welcome: open a discussion on this dataset.\n\n| Source | Publisher | Terms |\n|---|---|---|")
     for s in sorted(set(src)): p, t, u = L[s]; a("| `%s` | %s | [%s](%s) |" % (s, p, t, u))
     a("""
 - Contains public sector information licensed under the Open Government Licence v3.0, and Parliamentary information licensed under the Open Parliament Licence v3.0.
 - This product uses the Federal Emergency Management Agency's OpenFEMA API, but is not endorsed by FEMA.
-- Public Plans Data: Center for Retirement Research at Boston College, MissionSquare Research Institute, National Association of State Retirement Administrators, and the Government Finance Officers Association.
+- Public Plans Data, non-commercial use only: © 2026 Trustees of Boston College, Center for Retirement Research; MissionSquare Research Institute, National Association of State Retirement Administrators, and the Government Finance Officers Association.
 - No agency listed here endorses this dataset.
 """)
     open("data/release/README.md", "w").write("\n".join(o)); print("data/release/README.md", len("\n".join(o)))
