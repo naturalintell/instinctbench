@@ -32,17 +32,14 @@
       <section id="gap">
         <h2>Which decisions need a model that reasons?</h2>
         <p>A System One model answers in one step, with a probability. <span id="lead"></span></p>
-        <div class="two">
+        <h3 class="sub">The same models, with reasoning off and on</h3>
+        <p id="gapnote"></p>
+        <div class="pick" id="verdicts" role="group" aria-label="Show"></div>
+        <div class="two plot">
           <div>
-            <h3>The same models, with reasoning off and on</h3>
-            <p id="gapnote"></p>
-            <div><span class="key"><span class="dot slow"></span>Reasoning pays</span><span class="key"><span class="dot fast"></span>Fast is enough</span><span class="key"><span class="dot"></span>Neither</span></div>
             <svg id="scatter" role="img" aria-label="Each task family by accuracy without and with reasoning. The list beside it holds the same numbers."></svg>
           </div>
-          <div>
-            <div class="pick" id="verdicts" role="group" aria-label="Show"></div>
-            <ul class="fams" id="fams"></ul>
-          </div>
+          <ul class="fams" id="fams"></ul>
         </div>
       </section>
 

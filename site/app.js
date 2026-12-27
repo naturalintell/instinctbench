@@ -1,6 +1,6 @@
 {
 const $ = (i) => document.getElementById(i), esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
-const pct = (x, d = 0) => (100 * x).toFixed(d) + '%', usd = (x) => '$' + (x < 0.1 ? x.toFixed(3) : x.toFixed(2)), nice = (s) => s.replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase());
+const pct = (x, d = 0) => (100 * x).toFixed(d) + '%', usd = (x) => '$' + (x < 0.1 ? x.toFixed(3) : x.toFixed(2)), nice = (s) => s.replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase()).replace(/\b(cot|lei|sec|cfr|xbrl|doj|fcm|bdc|sba|mp)\b/gi, (c) => c.toUpperCase()).replace(/\bfed\b/g, 'Fed');
 const wilsonHigh = (w, n) => { const z = 1.96, p = w / n, d = 1 + z * z / n; return Math.min(1, (p + z * z / (2 * n) + z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))) / d); };
 const tip = (el, text) => {   // the tooltip holds nothing that is not also in a list or table
   const show = (x, y) => { const t = $('tip'); t.innerHTML = text; t.hidden = false; t.style.left = Math.max(12, Math.min(x + 14, innerWidth - t.offsetWidth - 12)) + 'px'; t.style.top = Math.max(8, y - t.offsetHeight - 14) + 'px'; };
@@ -18,18 +18,19 @@ fetch('data/main.json').then((r) => r.json()).then((D) => {
   // ---- scatter and list
   let show = V[0], picked = null;
   const cls = (f) => (f.verdict === 'reasoning pays' ? 'var(--slow)' : f.verdict === 'fast is enough' ? 'var(--fast)' : 'var(--quiet)');
+  const more = () => { const e = $('fams'); e.classList.toggle('more', e.scrollTop + e.clientHeight < e.scrollHeight - 4); }; $('fams').onscroll = more;
   const scatter = () => {
-    const el = $('scatter'), w = el.clientWidth, h = Math.min(w * 0.9, 580), l = 44, b = 48, t = 36, r = 12, lo = 0.2, x = (v) => l + ((v - lo) / (1 - lo)) * (w - l - r), y = (v) => h - b - ((v - lo) / (1 - lo)) * (h - b - t);
-    el.setAttribute('viewBox', `0 0 ${w} ${h}`); el.style.height = h + 'px';
+    const el = $('scatter'), w = el.clientWidth, l = 44, b = 48, t = 36, r = 12, lo = 0.2, low = 0.4, h = b + t + ((w - l - r) * (1 - low)) / (1 - lo), x = (v) => l + ((v - lo) / (1 - lo)) * (w - l - r), y = (v) => h - b - ((v - low) / (1 - low)) * (h - b - t);   // the same scale both ways
+    el.setAttribute('viewBox', `0 0 ${w} ${h}`); el.style.height = h + 'px'; $('fams').style.height = innerWidth > 860 ? h + 'px' : ''; more();
     const tk = [0.2, 0.4, 0.6, 0.8, 1];
-    el.innerHTML = tk.map((v) => `<line class="grid" x1="${l}" x2="${w - r}" y1="${y(v)}" y2="${y(v)}"/><text x="${l - 8}" y="${y(v) + 5}" text-anchor="end">${pct(v)}</text><text x="${x(v)}" y="${h - b + 20}" text-anchor="${v === 1 ? 'end' : 'middle'}">${pct(v)}</text>`).join('') +
-      `<line x1="${x(lo)}" y1="${y(lo)}" x2="${x(1)}" y2="${y(1)}" stroke="var(--ink)" stroke-dasharray="4 5"/><text x="${w - r}" y="${h - 6}" text-anchor="end">Right without reasoning</text><text x="0" y="14">Right with reasoning</text>` +
-      [...D.families].sort((a, c) => (a.verdict === show) - (c.verdict === show)).map((f) => `<circle class="pt${f.id === picked ? ' on' : ''}" data-f="${f.id}" cx="${x(Math.max(lo, f.fast))}" cy="${y(Math.max(lo, f.slow))}" r="${f.verdict === show ? 7.5 : 5.5}" fill="${cls(f)}" opacity="${f.verdict === show ? 1 : 0.45}"/>`).join('');
+    el.innerHTML = tk.map((v) => (v < low ? '' : `<line class="grid" x1="${l}" x2="${w - r}" y1="${y(v)}" y2="${y(v)}"/><text x="${l - 8}" y="${y(v) + 5}" text-anchor="end">${pct(v)}</text>`) + `<text x="${x(v)}" y="${h - b + 20}" text-anchor="${v === 1 ? 'end' : 'middle'}">${pct(v)}</text>`).join('') +
+      `<line x1="${x(low)}" y1="${y(low)}" x2="${x(1)}" y2="${y(1)}" stroke="var(--ink)" stroke-dasharray="4 5"/><text x="${w - r}" y="${h - 6}" text-anchor="end">Right without reasoning</text><text x="0" y="14">Right with reasoning</text>` +
+      [...D.families].sort((a, c) => (a.verdict === show) - (c.verdict === show)).map((f) => `<circle class="pt${f.id === picked ? ' on' : ''}" data-f="${f.id}" cx="${x(Math.max(lo, f.fast))}" cy="${y(Math.max(low, f.slow))}" r="${f.verdict === show ? 7.5 : 5.5}" fill="${cls(f)}" opacity="${f.verdict === show ? 1 : 0.45}"/>`).join('');
     el.querySelectorAll('.pt').forEach((c) => { const f = F[c.dataset.f]; tip(c, `<b>${esc(nice(f.id))}</b><br>${pct(f.fast)} without reasoning, ${pct(f.slow)} with`); c.onclick = () => open(f.id); });
   };
   const list = () => {
-    $('verdicts').innerHTML = V.map((v) => `<button type="button" aria-pressed="${v === show}" data-v="${v}">${nice(v)} ${count(v)}</button>`).join('');
-    $('verdicts').querySelectorAll('button').forEach((b) => (b.onclick = () => { show = b.dataset.v; list(); scatter(); }));
+    $('verdicts').innerHTML = V.map((v) => `<button type="button" aria-pressed="${v === show}" data-v="${v}"><span class="dot ${v === 'reasoning pays' ? 'slow' : v === 'fast is enough' ? 'fast' : ''}"></span>${nice(v)} ${count(v)}</button>`).join('');
+    $('verdicts').querySelectorAll('button').forEach((b) => (b.onclick = () => { show = b.dataset.v; list(); $('fams').scrollTop = 0; scatter(); }));
     $('fams').innerHTML = D.families.filter((f) => f.verdict === show).sort((a, b) => b.gap - a.gap).map((f) => `<li><button type="button" data-f="${f.id}"><span>${esc(nice(f.id))}</span><span>${pct(f.fast)} to ${pct(f.slow)}</span><small>${esc(f.decision)}</small></button></li>`).join('');
     $('fams').querySelectorAll('button').forEach((b) => (b.onclick = () => open(b.dataset.f)));
   };

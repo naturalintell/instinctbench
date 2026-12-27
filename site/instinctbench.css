@@ -31,14 +31,18 @@
 .fp button:hover { border-color: var(--ink); }
 .fp button[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .fp :is(button, select, input, summary, a, [tabindex]):focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-.pick { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.pick { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 24px; }
+.pick button { display: inline-flex; align-items: center; gap: 9px; }
+.fp .sub { margin-top: 30px; }
 .fp svg { display: block; width: 100%; overflow: visible; }
 .fp svg text { fill: var(--ink); font-family: var(--serif); font-size: 16px; font-weight: 600; }
 .fp svg .grid { stroke: var(--line); }
 .fp svg .pt { cursor: pointer; stroke: var(--paper); stroke-width: 1.5; }
 .fp svg .pt.on { stroke: var(--ink); stroke-width: 2.5; }
 .fams { height: 440px; margin: 0; padding: 0; overflow-y: auto; border-block: 1px solid var(--line); list-style: none; }
-.fams button { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 14px; width: 100%; padding: 8px 4px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; text-align: left; }
+.fams.more { border-bottom-color: transparent; mask-image: linear-gradient(#000 calc(100% - 64px), transparent); }
+.fams button { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 14px; width: 100%; padding: 8px 16px 8px 4px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; text-align: left; }
+.fams li:last-child button { border-bottom: 0; }
 .fams button:hover { background: var(--soft); }
 .fams small { grid-column: 1 / -1; font-size: 1rem; font-weight: 500; }
 .scroll { overflow-x: auto; }
