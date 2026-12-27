@@ -102,7 +102,8 @@ def gaps(R=None):
 
 def current(wide=False):
     import duckdb
-    q = "read_parquet(['data/release/items/test/*.parquet','data/release/real_errors/test/*.parquet'])" if wide else "'data/release/eval/test.parquet'"
+    from .core import test_files
+    q = test_files() if wide else "'data/release/eval/test.parquet'"
     return {i for (i,) in duckdb.execute("select id from " + q).fetchall()}
 
 def runs(d="results/runs"):

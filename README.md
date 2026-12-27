@@ -4,7 +4,7 @@
 
 System One models are fast, single-step models that return a typed answer with a probability. InstinctBench shows which decisions they can take, and which need a model that reasons.
 
-Each answer comes from a field the publisher filled in, from arithmetic, from an error put in by code, or from a later record. The [dataset card](data/release/README.md) says where the label of every family came from, and carries the leaderboard and the known limits.
+Each answer comes from a field the publisher filled in, from arithmetic, from an error put in by code, or from a later record. The [dataset card](https://huggingface.co/datasets/naturalinc/instinctbench) says where the label of every family came from, and carries the leaderboard and the known limits.
 
 ## Use it
 

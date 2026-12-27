@@ -6,8 +6,9 @@ from .models import M
 from .run import slug
 from .score import summary, by_family, bins, threshold, wilson
 
+from .core import test_files
 def items(ids):
-    c = duckdb.connect(); c.execute("create table t(id varchar)"); c.executemany("insert into t values (?)", [[i] for i in ids]); q = c.execute("select a.* from read_parquet(['data/release/items/test/*.parquet','data/release/real_errors/test/*.parquet']) a join t using(id)"); n = [d[0] for d in q.description]
+    c = duckdb.connect(); c.execute("create table t(id varchar)"); c.executemany("insert into t values (?)", [[i] for i in ids]); q = c.execute("select a.* from " + test_files() + " a join t using(id)"); n = [d[0] for d in q.description]
     return {r[0]: dict(zip(n, r)) for r in q.fetchall()}
 
 def curve(rs):

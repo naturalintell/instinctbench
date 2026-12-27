@@ -7,6 +7,17 @@ near-duplicates across splits, balances classes and writes Parquet.
 import hashlib, html, random, re
 from dataclasses import dataclass, field
 
+HUB = "https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/"
+def test_files():
+    """The full test items, as SQL. A fresh clone holds only the evaluation set, so the first use downloads them (about 25 MB)."""
+    import os, sys, urllib.request
+    P = ("items/test/part-0.parquet", "real_errors/test/part-0.parquet")
+    for p in P:
+        d = "data/release/" + p
+        if os.path.exists(d): continue
+        print("downloading %s from Hugging Face" % p, file=sys.stderr); os.makedirs(os.path.dirname(d), exist_ok=True); urllib.request.urlretrieve(HUB + p, d + ".part"); os.replace(d + ".part", d)
+    return "read_parquet([%s])" % ",".join("'data/release/%s'" % p for p in P)
+
 ORIGINS = {
     "publisher_field": "A structured field the publisher filled in (an XBRL tag, a statutory code, a form field).",
     "arithmetic": "Computed by code from the content shown, under a rule stated in the question.",

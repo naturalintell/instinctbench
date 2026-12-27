@@ -4,11 +4,11 @@ Runs one model over the evaluation set. Answers go to results/runs/<model>.jsonl
 import argparse, json, os, re, threading, time
 from concurrent.futures import ThreadPoolExecutor
 import duckdb, httpx
-from .core import h
+from .core import h, test_files
 from .models import M, Fail, call, key
 slug = lambda n: re.sub(r"[^a-z0-9.]+", "-", n.lower()).strip("-")
 def load(n=None, wide=False):
-    if wide: q = "select * from read_parquet(['data/release/items/test/*.parquet','data/release/real_errors/test/*.parquet'])"
+    if wide: q = "select * from " + test_files()
     else: q = "select * from 'data/release/eval/test.parquet'"
     c = duckdb.connect().execute(q); names = [d[0] for d in c.description]; by = {}
     for r in c.fetchall(): x = dict(zip(names, r)); by.setdefault(x["family"], []).append(x)
