@@ -1,0 +1,3456 @@
+{
+ "model": "jev-1.13.0",
+ "mode": "fast",
+ "overall": {
+  "n": 3663,
+  "failed": 0,
+  "accuracy": 0.7878787878787878,
+  "ci": [
+   0.7743415616673103,
+   0.8008128164219968
+  ],
+  "brier": 0.2864673218673219,
+  "ece": 0.05839202839202834,
+  "auroc": 0.8353084299030245,
+  "p50_ms": 67.7,
+  "p95_ms": 103.7,
+  "timed": 3663,
+  "usd_per_1000": 0.022211120393120395,
+  "tokens_out": 0.0,
+  "cover_1": 0.0,
+  "cover_5": 0.5476385476385477,
+  "cover_10": 0.7054327054327054
+ },
+ "calibration": [
+  {
+   "lo": 0.2,
+   "n": 6,
+   "conf": 0.265,
+   "acc": 0.0
+  },
+  {
+   "lo": 0.3,
+   "n": 37,
+   "conf": 0.3443243243243243,
+   "acc": 0.35135135135135137
+  },
+  {
+   "lo": 0.4,
+   "n": 108,
+   "conf": 0.452037037037037,
+   "acc": 0.28703703703703703
+  },
+  {
+   "lo": 0.5,
+   "n": 358,
+   "conf": 0.5429050279329609,
+   "acc": 0.48324022346368717
+  },
+  {
+   "lo": 0.6,
+   "n": 345,
+   "conf": 0.648231884057971,
+   "acc": 0.5739130434782609
+  },
+  {
+   "lo": 0.7,
+   "n": 357,
+   "conf": 0.7445098039215687,
+   "acc": 0.6442577030812325
+  },
+  {
+   "lo": 0.8,
+   "n": 354,
+   "conf": 0.8463276836158192,
+   "acc": 0.7175141242937854
+  },
+  {
+   "lo": 0.9,
+   "n": 2098,
+   "conf": 0.9784699714013345,
+   "acc": 0.9470924690181125
+  }
+ ],
+ "error_by_coverage": [
+  [
+   0.2222,
+   0.0184,
+   1.0
+  ],
+  [
+   0.3017,
+   0.0181,
+   0.99
+  ],
+  [
+   0.3912,
+   0.0202,
+   0.98
+  ],
+  [
+   0.4412,
+   0.026,
+   0.97
+  ],
+  [
+   0.4788,
+   0.0314,
+   0.96
+  ],
+  [
+   0.5031,
+   0.0391,
+   0.95
+  ],
+  [
+   0.5176,
+   0.0432,
+   0.94
+  ],
+  [
+   0.534,
+   0.0481,
+   0.93
+  ],
+  [
+   0.5476,
+   0.0494,
+   0.92
+  ],
+  [
+   0.5569,
+   0.0505,
+   0.91
+  ],
+  [
+   0.5728,
+   0.0529,
+   0.9
+  ],
+  [
+   0.585,
+   0.0588,
+   0.89
+  ],
+  [
+   0.5951,
+   0.0606,
+   0.88
+  ],
+  [
+   0.6047,
+   0.0637,
+   0.87
+  ],
+  [
+   0.6148,
+   0.0662,
+   0.86
+  ],
+  [
+   0.6233,
+   0.0696,
+   0.85
+  ],
+  [
+   0.6312,
+   0.0709,
+   0.84
+  ],
+  [
+   0.6399,
+   0.0742,
+   0.83
+  ],
+  [
+   0.6497,
+   0.0786,
+   0.82
+  ],
+  [
+   0.6587,
+   0.0825,
+   0.81
+  ],
+  [
+   0.6694,
+   0.0861,
+   0.8
+  ],
+  [
+   0.679,
+   0.0893,
+   0.79
+  ],
+  [
+   0.6885,
+   0.094,
+   0.78
+  ],
+  [
+   0.6983,
+   0.0973,
+   0.77
+  ],
+  [
+   0.7054,
+   0.0991,
+   0.76
+  ],
+  [
+   0.7158,
+   0.1014,
+   0.75
+  ],
+  [
+   0.7267,
+   0.1048,
+   0.74
+  ],
+  [
+   0.7393,
+   0.1067,
+   0.73
+  ],
+  [
+   0.7486,
+   0.1112,
+   0.72
+  ],
+  [
+   0.7568,
+   0.1158,
+   0.71
+  ],
+  [
+   0.7669,
+   0.1203,
+   0.7
+  ],
+  [
+   0.7783,
+   0.1245,
+   0.69
+  ],
+  [
+   0.7912,
+   0.1284,
+   0.68
+  ],
+  [
+   0.7999,
+   0.1317,
+   0.67
+  ],
+  [
+   0.8092,
+   0.135,
+   0.66
+  ],
+  [
+   0.8182,
+   0.1385,
+   0.65
+  ],
+  [
+   0.8261,
+   0.1401,
+   0.64
+  ],
+  [
+   0.8337,
+   0.1421,
+   0.63
+  ],
+  [
+   0.8449,
+   0.147,
+   0.62
+  ],
+  [
+   0.8545,
+   0.1518,
+   0.61
+  ],
+  [
+   0.861,
+   0.1538,
+   0.6
+  ],
+  [
+   0.8673,
+   0.1549,
+   0.59
+  ],
+  [
+   0.8761,
+   0.1586,
+   0.58
+  ],
+  [
+   0.8851,
+   0.1629,
+   0.57
+  ],
+  [
+   0.8957,
+   0.167,
+   0.56
+  ],
+  [
+   0.9055,
+   0.1715,
+   0.55
+  ],
+  [
+   0.9181,
+   0.1778,
+   0.54
+  ],
+  [
+   0.9277,
+   0.1807,
+   0.53
+  ],
+  [
+   0.9399,
+   0.1847,
+   0.52
+  ],
+  [
+   0.9533,
+   0.1884,
+   0.51
+  ],
+  [
+   0.9588,
+   0.1908,
+   0.5
+  ],
+  [
+   0.9637,
+   0.1938,
+   0.49
+  ],
+  [
+   0.9675,
+   0.1964,
+   0.48
+  ],
+  [
+   0.9711,
+   0.1988,
+   0.47
+  ],
+  [
+   0.9741,
+   0.2001,
+   0.46
+  ],
+  [
+   0.9765,
+   0.2013,
+   0.45
+  ],
+  [
+   0.9798,
+   0.2026,
+   0.44
+  ],
+  [
+   0.9806,
+   0.203,
+   0.43
+  ],
+  [
+   0.9836,
+   0.2037,
+   0.42
+  ],
+  [
+   0.9855,
+   0.205,
+   0.41
+  ],
+  [
+   0.9883,
+   0.2064,
+   0.4
+  ],
+  [
+   0.9885,
+   0.2063,
+   0.39
+  ],
+  [
+   0.9891,
+   0.2065,
+   0.38
+  ],
+  [
+   0.9907,
+   0.2072,
+   0.37
+  ],
+  [
+   0.9921,
+   0.2075,
+   0.36
+  ],
+  [
+   0.9932,
+   0.2081,
+   0.35
+  ],
+  [
+   0.9951,
+   0.2091,
+   0.34
+  ],
+  [
+   0.9959,
+   0.2097,
+   0.33
+  ],
+  [
+   0.9973,
+   0.2102,
+   0.32
+  ],
+  [
+   0.9984,
+   0.2108,
+   0.3
+  ],
+  [
+   0.9986,
+   0.211,
+   0.29
+  ],
+  [
+   0.9989,
+   0.2113,
+   0.28
+  ],
+  [
+   0.9995,
+   0.2117,
+   0.26
+  ],
+  [
+   1.0,
+   0.2121,
+   0.25
+  ],
+  [
+   1.0,
+   0.2121,
+   0.25
+  ]
+ ],
+ "by_demand": {
+  "read": {
+   "n": 240,
+   "failed": 0,
+   "accuracy": 0.9458333333333333,
+   "ci": [
+    0.9095437953410447,
+    0.9680751179206791
+   ],
+   "brier": 0.06552916666666667,
+   "ece": 0.049291666666666685,
+   "auroc": 0.9756014910199933,
+   "p50_ms": 67.4,
+   "p95_ms": 97.6,
+   "timed": 240,
+   "usd_per_1000": 0.018149075,
+   "tokens_out": 0.0,
+   "cover_1": 0.9083333333333333,
+   "cover_5": 0.9833333333333333,
+   "cover_10": 1.0
+  },
+  "classify": {
+   "n": 1463,
+   "failed": 0,
+   "accuracy": 0.7744360902255639,
+   "ci": [
+    0.7523162026851,
+    0.7951185032845154
+   ],
+   "brier": 0.3147306903622693,
+   "ece": 0.07853041695146956,
+   "auroc": 0.8297132846559149,
+   "p50_ms": 67.9,
+   "p95_ms": 97.6,
+   "timed": 1463,
+   "usd_per_1000": 0.02229755023923445,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.5365686944634313,
+   "cover_10": 0.67053998632946
+  },
+  "match": {
+   "n": 360,
+   "failed": 0,
+   "accuracy": 0.8638888888888889,
+   "ci": [
+    0.8246028241415979,
+    0.8954907550423108
+   ],
+   "brier": 0.19252222222222223,
+   "ece": 0.024499999999999942,
+   "auroc": 0.8767635671631997,
+   "p50_ms": 67.4,
+   "p95_ms": 118.2,
+   "timed": 360,
+   "usd_per_1000": 0.020601116666666665,
+   "tokens_out": 0.0,
+   "cover_1": 0.5972222222222222,
+   "cover_5": 0.7277777777777777,
+   "cover_10": 0.9166666666666666
+  },
+  "verify": {
+   "n": 320,
+   "failed": 0,
+   "accuracy": 0.959375,
+   "ci": [
+    0.9317437495068543,
+    0.9761074962873857
+   ],
+   "brier": 0.071118125,
+   "ece": 0.05303125000000001,
+   "auroc": 0.9348534201954397,
+   "p50_ms": 71.5,
+   "p95_ms": 123.2,
+   "timed": 320,
+   "usd_per_1000": 0.040665056250000005,
+   "tokens_out": 0.0,
+   "cover_1": 0.84375,
+   "cover_5": 1.0,
+   "cover_10": 1.0
+  },
+  "compute": {
+   "n": 1080,
+   "failed": 0,
+   "accuracy": 0.7148148148148148,
+   "ci": [
+    0.687162380614227,
+    0.7409444571377102
+   ],
+   "brier": 0.3608383333333333,
+   "ece": 0.10375000000000002,
+   "auroc": 0.8276844593230603,
+   "p50_ms": 67.1,
+   "p95_ms": 102.9,
+   "timed": 1080,
+   "usd_per_1000": 0.018975055555555554,
+   "tokens_out": 0.0,
+   "cover_1": 0.30833333333333335,
+   "cover_5": 0.40925925925925927,
+   "cover_10": 0.5685185185185185
+  },
+  "forecast": {
+   "n": 200,
+   "failed": 0,
+   "accuracy": 0.68,
+   "ci": [
+    0.612479733946457,
+    0.7407357039229476
+   ],
+   "brier": 0.456903,
+   "ece": 0.06595000000000001,
+   "auroc": 0.5860523897058824,
+   "p50_ms": 66.3,
+   "p95_ms": 111.6,
+   "timed": 200,
+   "usd_per_1000": 0.0172998,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.0,
+   "cover_10": 0.06
+  }
+ },
+ "families": {
+  "amendment_applied": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.85,
+   "ci": [
+    0.7092737396097997,
+    0.9293890829149257
+   ],
+   "brier": 0.240095,
+   "ece": 0.10275000000000005,
+   "auroc": 0.8137254901960784,
+   "p50_ms": 73.0,
+   "p95_ms": 124.2,
+   "timed": 40,
+   "usd_per_1000": 0.03464055,
+   "tokens_out": 0.0,
+   "cover_1": 0.525,
+   "cover_5": 0.6,
+   "cover_10": 0.8,
+   "vertical": "regulation",
+   "demand": "verify",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.72,
+    "coverage": 0.6,
+    "error": 0.041666666666666664,
+    "error_high": 0.2024222624884223,
+    "accepted": 24,
+    "of": 40
+   },
+   "decision": "Check a consolidated legal text"
+  },
+  "assessment_ratio_check": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.8,
+   "ci": [
+    0.6524239261814334,
+    0.8950013502683313
+   ],
+   "brier": 0.25694,
+   "ece": 0.07499999999999993,
+   "auroc": 0.77734375,
+   "p50_ms": 66.6,
+   "p95_ms": 109.9,
+   "timed": 40,
+   "usd_per_1000": 0.015272250000000001,
+   "tokens_out": 0.0,
+   "cover_1": 0.5,
+   "cover_5": 0.525,
+   "cover_10": 0.55,
+   "vertical": "real-estate",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.71,
+    "coverage": 0.525,
+    "error": 0.047619047619047616,
+    "error_high": 0.22669816586235464,
+    "accepted": 21,
+    "of": 40
+   },
+   "decision": "Check a derived figure"
+  },
+  "auction_bid_to_cover": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.95,
+   "ci": [
+    0.834958291820748,
+    0.9861796228538989
+   ],
+   "brier": 0.09235499999999999,
+   "ece": 0.031999999999999945,
+   "auroc": 0.8355263157894737,
+   "p50_ms": 68.4,
+   "p95_ms": 101.4,
+   "timed": 40,
+   "usd_per_1000": 0.01750035,
+   "tokens_out": 0.0,
+   "cover_1": 0.625,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "fixed-income",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.56,
+    "coverage": 1.0,
+    "error": 0.05,
+    "error_high": 0.165041708179252,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Compute a figure the record leaves out"
+  },
+  "audit_finding_requirement": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.85,
+   "ci": [
+    0.7092737396097997,
+    0.9293890829149257
+   ],
+   "brier": 0.27834499999999995,
+   "ece": 0.1482499999999999,
+   "auroc": 0.8602941176470589,
+   "p50_ms": 71.6,
+   "p95_ms": 93.9,
+   "timed": 40,
+   "usd_per_1000": 0.0315504,
+   "tokens_out": 0.0,
+   "cover_1": 0.65,
+   "cover_5": 0.65,
+   "cover_10": 0.825,
+   "vertical": "public-finance",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.99,
+    "coverage": 0.65,
+    "error": 0.0,
+    "error_high": 0.12873304380462175,
+    "accepted": 26,
+    "of": 40
+   },
+   "decision": "Route an audit finding"
+  },
+  "audit_material_weakness": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.45,
+   "ci": [
+    0.30705075280944705,
+    0.6017117011155924
+   ],
+   "brier": 0.66014,
+   "ece": 0.32599999999999996,
+   "auroc": 0.6439393939393939,
+   "p50_ms": 68.1,
+   "p95_ms": 88.9,
+   "timed": 40,
+   "usd_per_1000": 0.024629850000000002,
+   "tokens_out": 0.0,
+   "cover_1": 0.05,
+   "cover_5": 0.05,
+   "cover_10": 0.05,
+   "vertical": "public-finance",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.89,
+    "coverage": 0.05,
+    "error": 0.0,
+    "error_high": 0.6576280471103807,
+    "accepted": 2,
+    "of": 40
+   },
+   "decision": "Grade the severity of a finding"
+  },
+  "audit_questioned_costs": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.9,
+   "ci": [
+    0.7694792561952611,
+    0.9604211124044252
+   ],
+   "brier": 0.14740999999999999,
+   "ece": 0.07699999999999999,
+   "auroc": 0.9201388888888888,
+   "p50_ms": 68.3,
+   "p95_ms": 83.2,
+   "timed": 40,
+   "usd_per_1000": 0.028230300000000003,
+   "tokens_out": 0.0,
+   "cover_1": 0.7,
+   "cover_5": 0.875,
+   "cover_10": 1.0,
+   "vertical": "public-finance",
+   "demand": "read",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.82,
+    "coverage": 0.875,
+    "error": 0.02857142857142857,
+    "error_high": 0.14533409093271313,
+    "accepted": 35,
+    "of": 40
+   },
+   "decision": "Find money at risk"
+  },
+  "bank_balance_sheet_check": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.875,
+   "ci": [
+    0.7388757932976185,
+    0.9454058022645871
+   ],
+   "brier": 0.27079,
+   "ece": 0.13649999999999995,
+   "auroc": 0.6142857142857143,
+   "p50_ms": 67.4,
+   "p95_ms": 91.0,
+   "timed": 40,
+   "usd_per_1000": 0.01633905,
+   "tokens_out": 0.0,
+   "cover_1": 0.5,
+   "cover_5": 0.525,
+   "cover_10": 0.525,
+   "vertical": "banking",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.96,
+    "coverage": 0.525,
+    "error": 0.047619047619047616,
+    "error_high": 0.22669816586235464,
+    "accepted": 21,
+    "of": 40
+   },
+   "decision": "Accept or reject an extracted balance sheet"
+  },
+  "bank_enforcement_type": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.95,
+   "ci": [
+    0.834958291820748,
+    0.9861796228538989
+   ],
+   "brier": 0.068665,
+   "ece": 0.038000000000000055,
+   "auroc": 0.8355263157894737,
+   "p50_ms": 68.7,
+   "p95_ms": 93.3,
+   "timed": 40,
+   "usd_per_1000": 0.026781300000000008,
+   "tokens_out": 0.0,
+   "cover_1": 0.575,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "enforcement-legal",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.5,
+    "coverage": 1.0,
+    "error": 0.05,
+    "error_high": 0.165041708179252,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Classify a regulator's document"
+  },
+  "bank_fails_within_two_years": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.875,
+   "ci": [
+    0.7388757932976185,
+    0.9454058022645871
+   ],
+   "brier": 0.261745,
+   "ece": 0.19124999999999995,
+   "auroc": 0.8028571428571428,
+   "p50_ms": 70.1,
+   "p95_ms": 98.9,
+   "timed": 40,
+   "usd_per_1000": 0.018079950000000004,
+   "tokens_out": 0.0,
+   "cover_1": 0.175,
+   "cover_5": 0.775,
+   "cover_10": 0.925,
+   "vertical": "banking",
+   "demand": "forecast",
+   "label_origin": "later_record",
+   "act_at_5pct_error": {
+    "threshold": 0.62,
+    "coverage": 0.775,
+    "error": 0.03225806451612903,
+    "error_high": 0.16194457176169624,
+    "accepted": 31,
+    "of": 40
+   },
+   "decision": "Flag counterparties for credit review"
+  },
+  "bank_highest_capital_ratio": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.575,
+   "ci": [
+    0.4219480043605999,
+    0.7149083147518411
+   ],
+   "brier": 0.49430499999999994,
+   "ece": 0.09024999999999997,
+   "auroc": 0.8069053708439897,
+   "p50_ms": 69.7,
+   "p95_ms": 104.6,
+   "timed": 40,
+   "usd_per_1000": 0.0187362,
+   "tokens_out": 0.0,
+   "cover_1": 0.2,
+   "cover_5": 0.2,
+   "cover_10": 0.375,
+   "vertical": "banking",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.88,
+    "coverage": 0.2,
+    "error": 0.0,
+    "error_high": 0.3244156195108769,
+    "accepted": 8,
+    "of": 40
+   },
+   "decision": "Rank institutions on a ratio not in the data"
+  },
+  "bank_item_for_definition": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.85,
+   "ci": [
+    0.7092737396097997,
+    0.9293890829149257
+   ],
+   "brier": 0.21912500000000001,
+   "ece": 0.053250000000000054,
+   "auroc": 0.9068627450980392,
+   "p50_ms": 67.6,
+   "p95_ms": 131.9,
+   "timed": 40,
+   "usd_per_1000": 0.026241599999999997,
+   "tokens_out": 0.0,
+   "cover_1": 0.7,
+   "cover_5": 0.775,
+   "cover_10": 0.875,
+   "vertical": "banking",
+   "demand": "match",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.87,
+    "coverage": 0.775,
+    "error": 0.03225806451612903,
+    "error_high": 0.16194457176169624,
+    "accepted": 31,
+    "of": 40
+   },
+   "decision": "Map a bank's data field to the regulatory report item"
+  },
+  "bdc_loan_marked_below_90": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.001955000000000001,
+   "ece": 0.02475000000000005,
+   "auroc": null,
+   "p50_ms": 65.8,
+   "p95_ms": 88.0,
+   "timed": 40,
+   "usd_per_1000": 0.0171717,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "private-markets",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.9,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Build a watch list"
+  },
+  "bill_policy_area": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.8,
+   "ci": [
+    0.6524239261814334,
+    0.8950013502683313
+   ],
+   "brier": 0.243005,
+   "ece": 0.10849999999999997,
+   "auroc": 0.91796875,
+   "p50_ms": 72.6,
+   "p95_ms": 140.7,
+   "timed": 40,
+   "usd_per_1000": 0.030624300000000004,
+   "tokens_out": 0.0,
+   "cover_1": 0.675,
+   "cover_5": 0.7,
+   "cover_10": 0.775,
+   "vertical": "politics-influence",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.87,
+    "coverage": 0.7,
+    "error": 0.03571428571428571,
+    "error_high": 0.17712576118498663,
+    "accepted": 28,
+    "of": 40
+   },
+   "decision": "Route a bill to a policy desk"
+  },
+  "chain_proposal_outcome": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.775,
+   "ci": [
+    0.6249660359590695,
+    0.8768404674532148
+   ],
+   "brier": 0.38364,
+   "ece": 0.15549999999999994,
+   "auroc": 0.6146953405017921,
+   "p50_ms": 64.6,
+   "p95_ms": 110.2,
+   "timed": 40,
+   "usd_per_1000": 0.021071400000000004,
+   "tokens_out": 0.0,
+   "cover_1": 0.125,
+   "cover_5": 0.125,
+   "cover_10": 0.5,
+   "vertical": "crypto",
+   "demand": "forecast",
+   "label_origin": "later_record",
+   "act_at_5pct_error": {
+    "threshold": 0.77,
+    "coverage": 0.125,
+    "error": 0.0,
+    "error_high": 0.43449149475208104,
+    "accepted": 5,
+    "of": 40
+   },
+   "decision": "Anticipate a governance outcome"
+  },
+  "chain_proposal_type": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.925,
+   "ci": [
+    0.8013546984090248,
+    0.9741644432281419
+   ],
+   "brier": 0.17401,
+   "ece": 0.11350000000000005,
+   "auroc": 0.6396396396396397,
+   "p50_ms": 68.4,
+   "p95_ms": 117.2,
+   "timed": 40,
+   "usd_per_1000": 0.023818200000000005,
+   "tokens_out": 0.0,
+   "cover_1": 0.45,
+   "cover_5": 0.65,
+   "cover_10": 1.0,
+   "vertical": "crypto",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.96,
+    "coverage": 0.65,
+    "error": 0.038461538461538464,
+    "error_high": 0.18893176991958402,
+    "accepted": 26,
+    "of": 40
+   },
+   "decision": "Decide which proposals need a security review"
+  },
+  "chain_vote_tally": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.003915000000000002,
+   "ece": 0.03975000000000006,
+   "auroc": null,
+   "p50_ms": 67.3,
+   "p95_ms": 113.1,
+   "timed": 40,
+   "usd_per_1000": 0.01650285,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "crypto",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.89,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Compute an outcome from a tally"
+  },
+  "charity_purpose": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.825,
+   "ci": [
+    0.6804970794560756,
+    0.9125469700311694
+   ],
+   "brier": 0.257,
+   "ece": 0.11524999999999999,
+   "auroc": 0.8636363636363636,
+   "p50_ms": 66.2,
+   "p95_ms": 91.3,
+   "timed": 40,
+   "usd_per_1000": 0.0242466,
+   "tokens_out": 0.0,
+   "cover_1": 0.625,
+   "cover_5": 0.675,
+   "cover_10": 0.675,
+   "vertical": "public-finance",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.82,
+    "coverage": 0.675,
+    "error": 0.037037037037037035,
+    "error_high": 0.1828385393415652,
+    "accepted": 27,
+    "of": 40
+   },
+   "decision": "Classify a donee"
+  },
+  "claim_vs_doj_release": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.01055,
+   "ece": 0.03850000000000008,
+   "auroc": null,
+   "p50_ms": 72.1,
+   "p95_ms": 136.0,
+   "timed": 40,
+   "usd_per_1000": 0.032551050000000005,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "enforcement-legal",
+   "demand": "verify",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.62,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Check a generated sentence against its source before it is used"
+  },
+  "claim_vs_fed_document": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.023105,
+   "ece": 0.06675000000000005,
+   "auroc": null,
+   "p50_ms": 71.1,
+   "p95_ms": 133.0,
+   "timed": 40,
+   "usd_per_1000": 0.03711015000000001,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "central-banks",
+   "demand": "verify",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.62,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Check a generated sentence against its source before it is used"
+  },
+  "claim_vs_fed_paper": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.017715,
+   "ece": 0.06224999999999999,
+   "auroc": null,
+   "p50_ms": 71.9,
+   "p95_ms": 102.5,
+   "timed": 40,
+   "usd_per_1000": 0.035795549999999995,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "research-text",
+   "demand": "verify",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.68,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Check a generated sentence against its source before it is used"
+  },
+  "claim_vs_prospectus": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.015125000000000003,
+   "ece": 0.047250000000000056,
+   "auroc": null,
+   "p50_ms": 61.6,
+   "p95_ms": 123.2,
+   "timed": 40,
+   "usd_per_1000": 0.02756985,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "funds",
+   "demand": "verify",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.64,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Check a generated sentence against its source before it is used"
+  },
+  "claim_vs_regulation": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.010550000000000002,
+   "ece": 0.04899999999999997,
+   "auroc": null,
+   "p50_ms": 72.9,
+   "p95_ms": 175.3,
+   "timed": 40,
+   "usd_per_1000": 0.03597615,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "regulation",
+   "demand": "verify",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.73,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Check a generated sentence against its source before it is used"
+  },
+  "claim_vs_sec_complaint": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.018830000000000003,
+   "ece": 0.06399999999999992,
+   "auroc": null,
+   "p50_ms": 72.2,
+   "p95_ms": 119.8,
+   "timed": 40,
+   "usd_per_1000": 0.03808665000000001,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "enforcement-legal",
+   "demand": "verify",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.7,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Check a generated sentence against its source before it is used"
+  },
+  "company_sector_from_name": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.625,
+   "ci": [
+    0.4703216005453191,
+    0.7577722646420829
+   ],
+   "brier": 0.50196,
+   "ece": 0.14650000000000002,
+   "auroc": 0.8533333333333334,
+   "p50_ms": 69.6,
+   "p95_ms": 89.2,
+   "timed": 40,
+   "usd_per_1000": 0.01951845,
+   "tokens_out": 0.0,
+   "cover_1": 0.325,
+   "cover_5": 0.325,
+   "cover_10": 0.375,
+   "vertical": "entities-ownership",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.99,
+    "coverage": 0.325,
+    "error": 0.0,
+    "error_high": 0.22810184305529166,
+    "accepted": 13,
+    "of": 40
+   },
+   "decision": "Enrich a customer record"
+  },
+  "complaint_product": {
+   "n": 23,
+   "failed": 0,
+   "accuracy": 0.782608695652174,
+   "ci": [
+    0.5809611981726509,
+    0.9033616439828095
+   ],
+   "brier": 0.40218260869565214,
+   "ece": 0.21739130434782605,
+   "auroc": 0.65,
+   "p50_ms": 68.7,
+   "p95_ms": 147.6,
+   "timed": 23,
+   "usd_per_1000": 0.02006686956521739,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.0,
+   "cover_10": 0.0,
+   "vertical": "credit",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": null,
+   "decision": "Route a complaint"
+  },
+  "contract_goods_works_services": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.95,
+   "ci": [
+    0.834958291820748,
+    0.9861796228538989
+   ],
+   "brier": 0.08435,
+   "ece": 0.042,
+   "auroc": 0.8881578947368421,
+   "p50_ms": 64.1,
+   "p95_ms": 103.1,
+   "timed": 40,
+   "usd_per_1000": 0.019465950000000003,
+   "tokens_out": 0.0,
+   "cover_1": 0.725,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "public-finance",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.64,
+    "coverage": 1.0,
+    "error": 0.05,
+    "error_high": 0.165041708179252,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Apply the right procurement threshold"
+  },
+  "cot_open_interest_check": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.625,
+   "ci": [
+    0.4703216005453191,
+    0.7577722646420829
+   ],
+   "brier": 0.44776000000000005,
+   "ece": 0.15449999999999997,
+   "auroc": 0.752,
+   "p50_ms": 67.4,
+   "p95_ms": 112.9,
+   "timed": 40,
+   "usd_per_1000": 0.017152800000000003,
+   "tokens_out": 0.0,
+   "cover_1": 0.3,
+   "cover_5": 0.3,
+   "cover_10": 0.375,
+   "vertical": "derivatives-commodities",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.82,
+    "coverage": 0.3,
+    "error": 0.0,
+    "error_high": 0.2425007574992425,
+    "accepted": 12,
+    "of": 40
+   },
+   "decision": "Validate a market data load"
+  },
+  "cot_speculators_net_long": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.0017350000000000017,
+   "ece": 0.02825000000000011,
+   "auroc": null,
+   "p50_ms": 69.2,
+   "p95_ms": 185.2,
+   "timed": 40,
+   "usd_per_1000": 0.0170961,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "derivatives-commodities",
+   "demand": "read",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.96,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Read a position off a table"
+  },
+  "country_income_group": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.6,
+   "ci": [
+    0.44595619827393507,
+    0.7365188938759865
+   ],
+   "brier": 0.378975,
+   "ece": 0.25349999999999995,
+   "auroc": 1.0,
+   "p50_ms": 68.3,
+   "p95_ms": 118.8,
+   "timed": 40,
+   "usd_per_1000": 0.0172032,
+   "tokens_out": 0.0,
+   "cover_1": 0.6,
+   "cover_5": 0.625,
+   "cover_10": 0.65,
+   "vertical": "macro",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.73,
+    "coverage": 0.625,
+    "error": 0.04,
+    "error_high": 0.19544472405022525,
+    "accepted": 25,
+    "of": 40
+   },
+   "decision": "Band a country"
+  },
+  "device_recall_severity": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.65,
+   "ci": [
+    0.4950559699353738,
+    0.7786566682895085
+   ],
+   "brier": 0.46902,
+   "ece": 0.08499999999999998,
+   "auroc": 0.5934065934065934,
+   "p50_ms": 68.8,
+   "p95_ms": 122.6,
+   "timed": 40,
+   "usd_per_1000": 0.0191037,
+   "tokens_out": 0.0,
+   "cover_1": 0.1,
+   "cover_5": 0.1,
+   "cover_10": 0.1,
+   "vertical": "venture-innovation",
+   "demand": "classify",
+   "label_origin": "later_record",
+   "act_at_5pct_error": {
+    "threshold": 0.8,
+    "coverage": 0.1,
+    "error": 0.0,
+    "error_high": 0.48990002040399916,
+    "accepted": 4,
+    "of": 40
+   },
+   "decision": "Triage a product event before the regulator rules"
+  },
+  "disaster_damage_category": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.825,
+   "ci": [
+    0.6804970794560756,
+    0.9125469700311694
+   ],
+   "brier": 0.23599,
+   "ece": 0.08624999999999997,
+   "auroc": 0.8593073593073594,
+   "p50_ms": 67.7,
+   "p95_ms": 79.0,
+   "timed": 40,
+   "usd_per_1000": 0.0186186,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.775,
+   "cover_10": 0.85,
+   "vertical": "insurance",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.77,
+    "coverage": 0.775,
+    "error": 0.03225806451612903,
+    "error_high": 0.16194457176169624,
+    "accepted": 31,
+    "of": 40
+   },
+   "decision": "Assign a claim category"
+  },
+  "disaster_federal_share": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.0,
+   "ece": 0.0,
+   "auroc": null,
+   "p50_ms": 67.9,
+   "p95_ms": 121.0,
+   "timed": 40,
+   "usd_per_1000": 0.0158067,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "insurance",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 1.0,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Recover a rate from two amounts"
+  },
+  "discount_window_record_check": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.925,
+   "ci": [
+    0.8013546984090248,
+    0.9741644432281419
+   ],
+   "brier": 0.17199,
+   "ece": 0.13000000000000003,
+   "auroc": 0.7477477477477478,
+   "p50_ms": 64.8,
+   "p95_ms": 124.5,
+   "timed": 40,
+   "usd_per_1000": 0.016185750000000002,
+   "tokens_out": 0.0,
+   "cover_1": 0.5,
+   "cover_5": 0.8,
+   "cover_10": 1.0,
+   "vertical": "central-banks",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.69,
+    "coverage": 0.8,
+    "error": 0.03125,
+    "error_high": 0.15744607800372734,
+    "accepted": 32,
+    "of": 40
+   },
+   "decision": "Validate a loan tape"
+  },
+  "doj_case_topic": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.925,
+   "ci": [
+    0.8013546984090248,
+    0.9741644432281419
+   ],
+   "brier": 0.087865,
+   "ece": 0.06500000000000006,
+   "auroc": 0.972972972972973,
+   "p50_ms": 65.3,
+   "p95_ms": 85.5,
+   "timed": 40,
+   "usd_per_1000": 0.03031875,
+   "tokens_out": 0.0,
+   "cover_1": 0.85,
+   "cover_5": 0.95,
+   "cover_10": 1.0,
+   "vertical": "enforcement-legal",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.78,
+    "coverage": 0.95,
+    "error": 0.02631578947368421,
+    "error_high": 0.13495178436800256,
+    "accepted": 38,
+    "of": 40
+   },
+   "decision": "Classify adverse news"
+  },
+  "drug_recall_severity": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.375,
+   "ci": [
+    0.24222773535791722,
+    0.529678399454681
+   ],
+   "brier": 0.698535,
+   "ece": 0.23500000000000001,
+   "auroc": 0.5746666666666667,
+   "p50_ms": 71.4,
+   "p95_ms": 114.2,
+   "timed": 40,
+   "usd_per_1000": 0.01918665,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.0,
+   "cover_10": 0.0,
+   "vertical": "venture-innovation",
+   "demand": "classify",
+   "label_origin": "later_record",
+   "act_at_5pct_error": null,
+   "decision": "Triage a product event before the regulator rules"
+  },
+  "emissions_allowances_surrendered": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.004015000000000002,
+   "ece": 0.038749999999999916,
+   "auroc": null,
+   "p50_ms": 66.5,
+   "p95_ms": 84.6,
+   "timed": 40,
+   "usd_per_1000": 0.015616650000000001,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "esg-climate",
+   "demand": "read",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.89,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Check a compliance obligation"
+  },
+  "entity_other_name_match": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.75,
+   "ci": [
+    0.5980574093302989,
+    0.8581303210445049
+   ],
+   "brier": 0.30974,
+   "ece": 0.15650000000000003,
+   "auroc": 0.8516666666666667,
+   "p50_ms": 67.7,
+   "p95_ms": 111.0,
+   "timed": 40,
+   "usd_per_1000": 0.014718900000000004,
+   "tokens_out": 0.0,
+   "cover_1": 0.525,
+   "cover_5": 0.575,
+   "cover_10": 0.625,
+   "vertical": "entities-ownership",
+   "demand": "match",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.72,
+    "coverage": 0.575,
+    "error": 0.043478260869565216,
+    "error_high": 0.20991586494059142,
+    "accepted": 23,
+    "of": 40
+   },
+   "decision": "Resolve two records to one entity"
+  },
+  "fails_to_deliver_value": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.02596,
+   "ece": 0.08300000000000007,
+   "auroc": null,
+   "p50_ms": 67.4,
+   "p95_ms": 119.9,
+   "timed": 40,
+   "usd_per_1000": 0.0158823,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "public-markets",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.64,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Apply a value threshold"
+  },
+  "fcm_net_capital_check": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.6,
+   "ci": [
+    0.44595619827393507,
+    0.7365188938759865
+   ],
+   "brier": 0.49380499999999994,
+   "ece": 0.26475,
+   "auroc": 0.9153645833333334,
+   "p50_ms": 70.9,
+   "p95_ms": 175.6,
+   "timed": 40,
+   "usd_per_1000": 0.01958985,
+   "tokens_out": 0.0,
+   "cover_1": 0.5,
+   "cover_5": 0.5,
+   "cover_10": 0.55,
+   "vertical": "derivatives-commodities",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.98,
+    "coverage": 0.5,
+    "error": 0.0,
+    "error_high": 0.1611301254949332,
+    "accepted": 20,
+    "of": 40
+   },
+   "decision": "Validate a regulatory return"
+  },
+  "fed_document_type": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.8,
+   "ci": [
+    0.6524239261814334,
+    0.8950013502683313
+   ],
+   "brier": 0.410365,
+   "ece": 0.15725,
+   "auroc": 0.58984375,
+   "p50_ms": 71.3,
+   "p95_ms": 108.8,
+   "timed": 40,
+   "usd_per_1000": 0.028608299999999996,
+   "tokens_out": 0.0,
+   "cover_1": 0.25,
+   "cover_5": 0.25,
+   "cover_10": 0.3,
+   "vertical": "central-banks",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.96,
+    "coverage": 0.25,
+    "error": 0.0,
+    "error_high": 0.2775401687666165,
+    "accepted": 10,
+    "of": 40
+   },
+   "decision": "Route an archive page to the right collection"
+  },
+  "fed_release_topic": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.975,
+   "ci": [
+    0.8711834051199223,
+    0.9955732825922052
+   ],
+   "brier": 0.056530000000000004,
+   "ece": 0.02850000000000008,
+   "auroc": 0.6538461538461539,
+   "p50_ms": 68.6,
+   "p95_ms": 91.5,
+   "timed": 40,
+   "usd_per_1000": 0.0226149,
+   "tokens_out": 0.0,
+   "cover_1": 0.55,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "central-banks",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.62,
+    "coverage": 1.0,
+    "error": 0.025,
+    "error_high": 0.1288165948800778,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Route a regulator's release to a desk"
+  },
+  "filing_totals_check": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.5,
+   "ci": [
+    0.35199278797099753,
+    0.6480072120290025
+   ],
+   "brier": 0.5663,
+   "ece": 0.215,
+   "auroc": 0.62875,
+   "p50_ms": 65.5,
+   "p95_ms": 103.6,
+   "timed": 40,
+   "usd_per_1000": 0.01827315,
+   "tokens_out": 0.0,
+   "cover_1": 0.075,
+   "cover_5": 0.075,
+   "cover_10": 0.075,
+   "vertical": "company-filings",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.88,
+    "coverage": 0.075,
+    "error": 0.0,
+    "error_high": 0.5615060804490177,
+    "accepted": 3,
+    "of": 40
+   },
+   "decision": "Accept or reject figures extracted from a filing"
+  },
+  "filing_which_figure_is_wrong": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.425,
+   "ci": [
+    0.2850916852481588,
+    0.5780519956394001
+   ],
+   "brier": 0.669085,
+   "ece": 0.27375000000000005,
+   "auroc": 0.7480818414322251,
+   "p50_ms": 69.2,
+   "p95_ms": 145.7,
+   "timed": 40,
+   "usd_per_1000": 0.01954995,
+   "tokens_out": 0.0,
+   "cover_1": 0.125,
+   "cover_5": 0.125,
+   "cover_10": 0.275,
+   "vertical": "company-filings",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.9,
+    "coverage": 0.125,
+    "error": 0.0,
+    "error_high": 0.43449149475208104,
+    "accepted": 5,
+    "of": 40
+   },
+   "decision": "Send the right cell back for re-keying"
+  },
+  "form_d_amounts_check": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.825,
+   "ci": [
+    0.6804970794560756,
+    0.9125469700311694
+   ],
+   "brier": 0.186085,
+   "ece": 0.09625000000000003,
+   "auroc": 0.9653679653679653,
+   "p50_ms": 67.1,
+   "p95_ms": 86.4,
+   "timed": 40,
+   "usd_per_1000": 0.016549050000000003,
+   "tokens_out": 0.0,
+   "cover_1": 0.7,
+   "cover_5": 0.825,
+   "cover_10": 0.85,
+   "vertical": "private-markets",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.74,
+    "coverage": 0.825,
+    "error": 0.030303030303030304,
+    "error_high": 0.1531906167316807,
+    "accepted": 33,
+    "of": 40
+   },
+   "decision": "Validate a filing before it goes in"
+  },
+  "fund_fee_table_check": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.625,
+   "ci": [
+    0.4703216005453191,
+    0.7577722646420829
+   ],
+   "brier": 0.463535,
+   "ece": 0.25575000000000003,
+   "auroc": 0.824,
+   "p50_ms": 64.9,
+   "p95_ms": 85.4,
+   "timed": 40,
+   "usd_per_1000": 0.01571955,
+   "tokens_out": 0.0,
+   "cover_1": 0.475,
+   "cover_5": 0.5,
+   "cover_10": 0.525,
+   "vertical": "funds",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.9,
+    "coverage": 0.5,
+    "error": 0.05,
+    "error_high": 0.23613589351256678,
+    "accepted": 20,
+    "of": 40
+   },
+   "decision": "Check a fee table before publication"
+  },
+  "fund_holding_asset_class": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.625,
+   "ci": [
+    0.4703216005453191,
+    0.7577722646420829
+   ],
+   "brier": 0.50883,
+   "ece": 0.17450000000000007,
+   "auroc": 0.944,
+   "p50_ms": 67.5,
+   "p95_ms": 87.5,
+   "timed": 40,
+   "usd_per_1000": 0.020491799999999998,
+   "tokens_out": 0.0,
+   "cover_1": 0.475,
+   "cover_5": 0.55,
+   "cover_10": 0.6,
+   "vertical": "funds",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.88,
+    "coverage": 0.55,
+    "error": 0.045454545454545456,
+    "error_high": 0.21798489499518056,
+    "accepted": 22,
+    "of": 40
+   },
+   "decision": "Classify a holding from its name"
+  },
+  "grant_activity_category": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.775,
+   "ci": [
+    0.6249660359590695,
+    0.8768404674532148
+   ],
+   "brier": 0.361175,
+   "ece": 0.15175000000000002,
+   "auroc": 0.7544802867383512,
+   "p50_ms": 69.7,
+   "p95_ms": 114.7,
+   "timed": 40,
+   "usd_per_1000": 0.0269052,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.525,
+   "cover_10": 0.6,
+   "vertical": "public-finance",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.94,
+    "coverage": 0.525,
+    "error": 0.047619047619047616,
+    "error_high": 0.22669816586235464,
+    "accepted": 21,
+    "of": 40
+   },
+   "decision": "Match an opportunity to a programme"
+  },
+  "import_code_industry": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.9,
+   "ci": [
+    0.7694792561952611,
+    0.9604211124044252
+   ],
+   "brier": 0.16630499999999998,
+   "ece": 0.07249999999999998,
+   "auroc": 0.7916666666666666,
+   "p50_ms": 69.9,
+   "p95_ms": 122.4,
+   "timed": 40,
+   "usd_per_1000": 0.017790149999999998,
+   "tokens_out": 0.0,
+   "cover_1": 0.575,
+   "cover_5": 0.625,
+   "cover_10": 1.0,
+   "vertical": "trade-supply-chain",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.97,
+    "coverage": 0.625,
+    "error": 0.04,
+    "error_high": 0.19544472405022525,
+    "accepted": 25,
+    "of": 40
+   },
+   "decision": "Map trade lines to industries"
+  },
+  "indicator_for_definition": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.975,
+   "ci": [
+    0.8711834051199223,
+    0.9955732825922052
+   ],
+   "brier": 0.014605000000000002,
+   "ece": 0.017249999999999942,
+   "auroc": 1.0,
+   "p50_ms": 70.4,
+   "p95_ms": 290.0,
+   "timed": 40,
+   "usd_per_1000": 0.0216762,
+   "tokens_out": 0.0,
+   "cover_1": 0.975,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "macro",
+   "demand": "match",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.53,
+    "coverage": 1.0,
+    "error": 0.025,
+    "error_high": 0.1288165948800778,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Find the right series"
+  },
+  "insider_transaction_code": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.8,
+   "ci": [
+    0.6524239261814334,
+    0.8950013502683313
+   ],
+   "brier": 0.339115,
+   "ece": 0.12799999999999997,
+   "auroc": 0.765625,
+   "p50_ms": 66.1,
+   "p95_ms": 156.9,
+   "timed": 40,
+   "usd_per_1000": 0.025194750000000005,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.65,
+   "cover_10": 0.675,
+   "vertical": "company-filings",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.64,
+    "coverage": 0.65,
+    "error": 0.038461538461538464,
+    "error_high": 0.18893176991958402,
+    "accepted": 26,
+    "of": 40
+   },
+   "decision": "Separate signal trades from tax withholding"
+  },
+  "largest_change_in_series": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.825,
+   "ci": [
+    0.6804970794560756,
+    0.9125469700311694
+   ],
+   "brier": 0.23588,
+   "ece": 0.09299999999999999,
+   "auroc": 0.9242424242424242,
+   "p50_ms": 70.4,
+   "p95_ms": 117.1,
+   "timed": 40,
+   "usd_per_1000": 0.0217056,
+   "tokens_out": 0.0,
+   "cover_1": 0.7,
+   "cover_5": 0.75,
+   "cover_10": 0.825,
+   "vertical": "macro",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.81,
+    "coverage": 0.75,
+    "error": 0.03333333333333333,
+    "error_high": 0.16670751396958874,
+    "accepted": 30,
+    "of": 40
+   },
+   "decision": "Find an event in a series"
+  },
+  "lei_checksum": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.425,
+   "ci": [
+    0.2850916852481588,
+    0.5780519956394001
+   ],
+   "brier": 0.51913,
+   "ece": 0.10800000000000005,
+   "auroc": 0.4117647058823529,
+   "p50_ms": 68.8,
+   "p95_ms": 95.3,
+   "timed": 40,
+   "usd_per_1000": 0.0155925,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.0,
+   "cover_10": 0.0,
+   "vertical": "entities-ownership",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": null,
+   "decision": "Validate an identifier"
+  },
+  "line_item_statement": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.75,
+   "ci": [
+    0.5980574093302989,
+    0.8581303210445049
+   ],
+   "brier": 0.43625499999999995,
+   "ece": 0.15725000000000003,
+   "auroc": 0.6666666666666666,
+   "p50_ms": 72.0,
+   "p95_ms": 97.3,
+   "timed": 40,
+   "usd_per_1000": 0.01561035,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.0,
+   "cover_10": 0.5,
+   "vertical": "company-filings",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": null,
+   "decision": "Place an extracted line item"
+  },
+  "line_item_tag": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.925,
+   "ci": [
+    0.8013546984090248,
+    0.9741644432281419
+   ],
+   "brier": 0.10808,
+   "ece": 0.06650000000000002,
+   "auroc": 0.9099099099099099,
+   "p50_ms": 68.2,
+   "p95_ms": 100.4,
+   "timed": 40,
+   "usd_per_1000": 0.0189987,
+   "tokens_out": 0.0,
+   "cover_1": 0.7,
+   "cover_5": 0.925,
+   "cover_10": 1.0,
+   "vertical": "company-filings",
+   "demand": "match",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.65,
+    "coverage": 0.925,
+    "error": 0.02702702702702703,
+    "error_high": 0.13824378437563367,
+    "accepted": 37,
+    "of": 40
+   },
+   "decision": "Tag a reported figure"
+  },
+  "loan_within_conforming_limit": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.8,
+   "ci": [
+    0.6524239261814334,
+    0.8950013502683313
+   ],
+   "brier": 0.20316,
+   "ece": 0.11699999999999999,
+   "auroc": 0.943359375,
+   "p50_ms": 64.9,
+   "p95_ms": 87.8,
+   "timed": 40,
+   "usd_per_1000": 0.016734900000000004,
+   "tokens_out": 0.0,
+   "cover_1": 0.675,
+   "cover_5": 0.75,
+   "cover_10": 0.825,
+   "vertical": "real-estate",
+   "demand": "read",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.74,
+    "coverage": 0.75,
+    "error": 0.03333333333333333,
+    "error_high": 0.16670751396958874,
+    "accepted": 30,
+    "of": 40
+   },
+   "decision": "Apply an eligibility rule from a table"
+  },
+  "mine_accident_class": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.575,
+   "ci": [
+    0.4219480043605999,
+    0.7149083147518411
+   ],
+   "brier": 0.645695,
+   "ece": 0.26849999999999996,
+   "auroc": 0.7007672634271099,
+   "p50_ms": 65.9,
+   "p95_ms": 138.6,
+   "timed": 40,
+   "usd_per_1000": 0.021118650000000003,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.0,
+   "cover_10": 0.0,
+   "vertical": "esg-climate",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": null,
+   "decision": "Code a safety incident"
+  },
+  "mine_injury_severity": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.6,
+   "ci": [
+    0.44595619827393507,
+    0.7365188938759865
+   ],
+   "brier": 0.58258,
+   "ece": 0.22750000000000004,
+   "auroc": 0.8098958333333334,
+   "p50_ms": 65.8,
+   "p95_ms": 136.0,
+   "timed": 40,
+   "usd_per_1000": 0.01636005,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.0,
+   "cover_10": 0.3,
+   "vertical": "esg-climate",
+   "demand": "forecast",
+   "label_origin": "later_record",
+   "act_at_5pct_error": null,
+   "decision": "Set a reserve from a first report"
+  },
+  "money_fund_holding_category": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.525,
+   "ci": [
+    0.37497106853929735,
+    0.6706477044981831
+   ],
+   "brier": 0.7927649999999999,
+   "ece": 0.36375,
+   "auroc": 0.6140350877192983,
+   "p50_ms": 68.5,
+   "p95_ms": 123.4,
+   "timed": 40,
+   "usd_per_1000": 0.0234024,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.0,
+   "cover_10": 0.0,
+   "vertical": "funds",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": null,
+   "decision": "Classify a holding from its name"
+  },
+  "mp_interest_category": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.55,
+   "ci": [
+    0.3982882988844078,
+    0.6929492471905531
+   ],
+   "brier": 0.489785,
+   "ece": 0.20200000000000004,
+   "auroc": 0.9154040404040404,
+   "p50_ms": 68.0,
+   "p95_ms": 96.3,
+   "timed": 40,
+   "usd_per_1000": 0.018742500000000002,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.0,
+   "cover_10": 0.5,
+   "vertical": "politics-influence",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": null,
+   "decision": "Classify a conflict-of-interest disclosure"
+  },
+  "nonprofit_return_check": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.525,
+   "ci": [
+    0.37497106853929735,
+    0.6706477044981831
+   ],
+   "brier": 0.636825,
+   "ece": 0.34975,
+   "auroc": 0.9047619047619048,
+   "p50_ms": 65.1,
+   "p95_ms": 93.7,
+   "timed": 40,
+   "usd_per_1000": 0.0179193,
+   "tokens_out": 0.0,
+   "cover_1": 0.05,
+   "cover_5": 0.05,
+   "cover_10": 0.525,
+   "vertical": "public-finance",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.99,
+    "coverage": 0.05,
+    "error": 0.0,
+    "error_high": 0.6576280471103807,
+    "accepted": 2,
+    "of": 40
+   },
+   "decision": "Accept or reject an extracted return"
+  },
+  "notice_issuing_agency": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.027390000000000005,
+   "ece": 0.044499999999999915,
+   "auroc": null,
+   "p50_ms": 68.6,
+   "p95_ms": 93.2,
+   "timed": 40,
+   "usd_per_1000": 0.028405649999999998,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "regulation",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.42,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Route a notice to an owner"
+  },
+  "occupation_for_duties": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.004805,
+   "ece": 0.0105,
+   "auroc": null,
+   "p50_ms": 71.2,
+   "p95_ms": 122.6,
+   "timed": 40,
+   "usd_per_1000": 0.018780300000000003,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "households-labor",
+   "demand": "match",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.7,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Assign an occupation code"
+  },
+  "pension_funding_status": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.975,
+   "ci": [
+    0.8711834051199223,
+    0.9955732825922052
+   ],
+   "brier": 0.022170000000000002,
+   "ece": 0.03074999999999996,
+   "auroc": 1.0,
+   "p50_ms": 64.3,
+   "p95_ms": 147.5,
+   "timed": 40,
+   "usd_per_1000": 0.0167811,
+   "tokens_out": 0.0,
+   "cover_1": 0.975,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "pensions",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.62,
+    "coverage": 1.0,
+    "error": 0.025,
+    "error_high": 0.1288165948800778,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Band plans by funding"
+  },
+  "pension_plan_accounts_check": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.675,
+   "ci": [
+    0.52017458088898,
+    0.7991568303733828
+   ],
+   "brier": 0.489455,
+   "ece": 0.24324999999999997,
+   "auroc": 0.811965811965812,
+   "p50_ms": 68.1,
+   "p95_ms": 102.2,
+   "timed": 40,
+   "usd_per_1000": 0.018079950000000004,
+   "tokens_out": 0.0,
+   "cover_1": 0.45,
+   "cover_5": 0.45,
+   "cover_10": 0.525,
+   "vertical": "pensions",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.98,
+    "coverage": 0.45,
+    "error": 0.0,
+    "error_high": 0.1758845505823749,
+    "accepted": 18,
+    "of": 40
+   },
+   "decision": "Validate a filing before it goes in"
+  },
+  "prevailing_wage_level": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.55,
+   "ci": [
+    0.3982882988844078,
+    0.6929492471905531
+   ],
+   "brier": 0.5652250000000001,
+   "ece": 0.266,
+   "auroc": 0.8244949494949495,
+   "p50_ms": 66.6,
+   "p95_ms": 97.6,
+   "timed": 40,
+   "usd_per_1000": 0.0179508,
+   "tokens_out": 0.0,
+   "cover_1": 0.4,
+   "cover_5": 0.4,
+   "cover_10": 0.5,
+   "vertical": "households-labor",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.92,
+    "coverage": 0.4,
+    "error": 0.0,
+    "error_high": 0.19361341827271994,
+    "accepted": 16,
+    "of": 40
+   },
+   "decision": "Check an offer against a wage floor"
+  },
+  "private_issuer_industry": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.8,
+   "ci": [
+    0.6524239261814334,
+    0.8950013502683313
+   ],
+   "brier": 0.28036,
+   "ece": 0.05850000000000004,
+   "auroc": 0.826171875,
+   "p50_ms": 68.7,
+   "p95_ms": 122.4,
+   "timed": 40,
+   "usd_per_1000": 0.0180768,
+   "tokens_out": 0.0,
+   "cover_1": 0.1,
+   "cover_5": 0.625,
+   "cover_10": 0.8,
+   "vertical": "private-markets",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.9,
+    "coverage": 0.625,
+    "error": 0.04,
+    "error_high": 0.19544472405022525,
+    "accepted": 25,
+    "of": 40
+   },
+   "decision": "Classify a private company from its name"
+  },
+  "prospectus_section": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.0018250000000000007,
+   "ece": 0.012500000000000034,
+   "auroc": null,
+   "p50_ms": 65.7,
+   "p95_ms": 132.6,
+   "timed": 40,
+   "usd_per_1000": 0.0216384,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "funds",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.86,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Segment a long document"
+  },
+  "proxy_proposal_sponsor": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.75,
+   "ci": [
+    0.5980574093302989,
+    0.8581303210445049
+   ],
+   "brier": 0.33475,
+   "ece": 0.199,
+   "auroc": 0.8316666666666667,
+   "p50_ms": 59.8,
+   "p95_ms": 94.7,
+   "timed": 40,
+   "usd_per_1000": 0.0131061,
+   "tokens_out": 0.0,
+   "cover_1": 0.55,
+   "cover_5": 0.575,
+   "cover_10": 0.575,
+   "vertical": "pensions",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.59,
+    "coverage": 0.575,
+    "error": 0.043478260869565216,
+    "error_high": 0.20991586494059142,
+    "accepted": 23,
+    "of": 40
+   },
+   "decision": "Route a ballot item"
+  },
+  "proxy_vote_cast": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.6,
+   "ci": [
+    0.44595619827393507,
+    0.7365188938759865
+   ],
+   "brier": 0.522845,
+   "ece": 0.15575,
+   "auroc": 0.4791666666666667,
+   "p50_ms": 67.6,
+   "p95_ms": 111.6,
+   "timed": 40,
+   "usd_per_1000": 0.014709449999999999,
+   "tokens_out": 0.0,
+   "cover_1": 0.025,
+   "cover_5": 0.025,
+   "cover_10": 0.025,
+   "vertical": "pensions",
+   "demand": "forecast",
+   "label_origin": "later_record",
+   "act_at_5pct_error": {
+    "threshold": 0.95,
+    "coverage": 0.025,
+    "error": 0.0,
+    "error_high": 0.7934567085261071,
+    "accepted": 1,
+    "of": 40
+   },
+   "decision": "Predict a policy decision"
+  },
+  "real_balance_sheet_mismatch": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 1.0,
+   "ci": [
+    0.9123754607496077,
+    1.0
+   ],
+   "brier": 0.0048000000000000004,
+   "ece": 0.031000000000000083,
+   "auroc": null,
+   "p50_ms": 68.7,
+   "p95_ms": 91.0,
+   "timed": 40,
+   "usd_per_1000": 0.015451799999999998,
+   "tokens_out": 0.0,
+   "cover_1": 1.0,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "company-filings",
+   "demand": "read",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.8,
+    "coverage": 1.0,
+    "error": 0.0,
+    "error_high": 0.08762453925039232,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Accept or reject a filed statement"
+  },
+  "real_cfr_amendment_error": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.825,
+   "ci": [
+    0.6804970794560756,
+    0.9125469700311694
+   ],
+   "brier": 0.232975,
+   "ece": 0.05475000000000002,
+   "auroc": 0.8246753246753247,
+   "p50_ms": 76.0,
+   "p95_ms": 110.1,
+   "timed": 40,
+   "usd_per_1000": 0.08359050000000001,
+   "tokens_out": 0.0,
+   "cover_1": 0.525,
+   "cover_5": 0.55,
+   "cover_10": 0.75,
+   "vertical": "regulation",
+   "demand": "verify",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.85,
+    "coverage": 0.55,
+    "error": 0.045454545454545456,
+    "error_high": 0.21798489499518056,
+    "accepted": 22,
+    "of": 40
+   },
+   "decision": "Check a consolidated legal text"
+  },
+  "real_filing_error_term": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.325,
+   "ci": [
+    0.20084316962661727,
+    0.4798254191110202
+   ],
+   "brier": 0.8075749999999999,
+   "ece": 0.25850000000000006,
+   "auroc": 0.5042735042735043,
+   "p50_ms": 70.5,
+   "p95_ms": 117.0,
+   "timed": 40,
+   "usd_per_1000": 0.059459399999999996,
+   "tokens_out": 0.0,
+   "cover_1": 0.025,
+   "cover_5": 0.025,
+   "cover_10": 0.025,
+   "vertical": "company-filings",
+   "demand": "compute",
+   "label_origin": "later_record",
+   "act_at_5pct_error": {
+    "threshold": 0.95,
+    "coverage": 0.025,
+    "error": 0.0,
+    "error_high": 0.7934567085261071,
+    "accepted": 1,
+    "of": 40
+   },
+   "decision": "Send the right cell back for re-keying"
+  },
+  "real_nonprofit_return_error": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.55,
+   "ci": [
+    0.3982882988844078,
+    0.6929492471905531
+   ],
+   "brier": 0.7780050000000001,
+   "ece": 0.3887499999999999,
+   "auroc": 0.8636363636363636,
+   "p50_ms": 67.2,
+   "p95_ms": 108.7,
+   "timed": 40,
+   "usd_per_1000": 0.017712449999999998,
+   "tokens_out": 0.0,
+   "cover_1": 0.075,
+   "cover_5": 0.5,
+   "cover_10": 0.5,
+   "vertical": "public-finance",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.98,
+    "coverage": 0.5,
+    "error": 0.05,
+    "error_high": 0.23613589351256678,
+    "accepted": 20,
+    "of": 40
+   },
+   "decision": "Accept or reject a filed return"
+  },
+  "regulation_heading_match": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.975,
+   "ci": [
+    0.8711834051199223,
+    0.9955732825922052
+   ],
+   "brier": 0.03968,
+   "ece": 0.02950000000000006,
+   "auroc": 0.9487179487179487,
+   "p50_ms": 67.8,
+   "p95_ms": 127.4,
+   "timed": 40,
+   "usd_per_1000": 0.02657865,
+   "tokens_out": 0.0,
+   "cover_1": 0.925,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "regulation",
+   "demand": "match",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.51,
+    "coverage": 1.0,
+    "error": 0.025,
+    "error_high": 0.1288165948800778,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Find the governing section"
+  },
+  "research_award_directorate": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.7,
+   "ci": [
+    0.545696893456796,
+    0.819253290843047
+   ],
+   "brier": 0.38554,
+   "ece": 0.15675000000000008,
+   "auroc": 0.8660714285714286,
+   "p50_ms": 66.6,
+   "p95_ms": 92.6,
+   "timed": 40,
+   "usd_per_1000": 0.027271649999999998,
+   "tokens_out": 0.0,
+   "cover_1": 0.45,
+   "cover_5": 0.525,
+   "cover_10": 0.575,
+   "vertical": "venture-innovation",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.91,
+    "coverage": 0.525,
+    "error": 0.047619047619047616,
+    "error_high": 0.22669816586235464,
+    "accepted": 21,
+    "of": 40
+   },
+   "decision": "Classify funded research"
+  },
+  "retracted_paper_field": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.825,
+   "ci": [
+    0.6804970794560756,
+    0.9125469700311694
+   ],
+   "brier": 0.222545,
+   "ece": 0.07874999999999999,
+   "auroc": 0.8939393939393939,
+   "p50_ms": 67.5,
+   "p95_ms": 176.2,
+   "timed": 40,
+   "usd_per_1000": 0.0180831,
+   "tokens_out": 0.0,
+   "cover_1": 0.55,
+   "cover_5": 0.7,
+   "cover_10": 0.85,
+   "vertical": "research-text",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.92,
+    "coverage": 0.7,
+    "error": 0.03571428571428571,
+    "error_high": 0.17712576118498663,
+    "accepted": 28,
+    "of": 40
+   },
+   "decision": "Route a document by subject"
+  },
+  "roll_call_result": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.825,
+   "ci": [
+    0.6804970794560756,
+    0.9125469700311694
+   ],
+   "brier": 0.23988,
+   "ece": 0.05399999999999996,
+   "auroc": 0.8095238095238095,
+   "p50_ms": 65.4,
+   "p95_ms": 187.9,
+   "timed": 40,
+   "usd_per_1000": 0.01708245,
+   "tokens_out": 0.0,
+   "cover_1": 0.375,
+   "cover_5": 0.575,
+   "cover_10": 0.825,
+   "vertical": "politics-influence",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.8,
+    "coverage": 0.575,
+    "error": 0.043478260869565216,
+    "error_high": 0.20991586494059142,
+    "accepted": 23,
+    "of": 40
+   },
+   "decision": "Compute an outcome from a tally"
+  },
+  "rule_action_type": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.925,
+   "ci": [
+    0.8013546984090248,
+    0.9741644432281419
+   ],
+   "brier": 0.071845,
+   "ece": 0.055499999999999924,
+   "auroc": 0.990990990990991,
+   "p50_ms": 71.0,
+   "p95_ms": 126.7,
+   "timed": 40,
+   "usd_per_1000": 0.023134650000000003,
+   "tokens_out": 0.0,
+   "cover_1": 0.9,
+   "cover_5": 0.95,
+   "cover_10": 1.0,
+   "vertical": "regulation",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.7,
+    "coverage": 0.95,
+    "error": 0.02631578947368421,
+    "error_high": 0.13495178436800256,
+    "accepted": 38,
+    "of": 40
+   },
+   "decision": "Decide whether a rule already binds"
+  },
+  "sanctions_alias_match": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.6,
+   "ci": [
+    0.44595619827393507,
+    0.7365188938759865
+   ],
+   "brier": 0.57006,
+   "ece": 0.24849999999999994,
+   "auroc": 0.4934895833333333,
+   "p50_ms": 67.7,
+   "p95_ms": 130.1,
+   "timed": 40,
+   "usd_per_1000": 0.0143199,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.0,
+   "cover_10": 0.0,
+   "vertical": "enforcement-legal",
+   "demand": "match",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": null,
+   "decision": "Clear or escalate a screening hit"
+  },
+  "sba_guarantee_within_cap": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.5,
+   "ci": [
+    0.35199278797099753,
+    0.6480072120290025
+   ],
+   "brier": 0.553035,
+   "ece": 0.19675,
+   "auroc": 0.5775,
+   "p50_ms": 66.0,
+   "p95_ms": 121.4,
+   "timed": 40,
+   "usd_per_1000": 0.015845550000000003,
+   "tokens_out": 0.0,
+   "cover_1": 0.05,
+   "cover_5": 0.05,
+   "cover_10": 0.05,
+   "vertical": "credit",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.93,
+    "coverage": 0.05,
+    "error": 0.0,
+    "error_high": 0.6576280471103807,
+    "accepted": 2,
+    "of": 40
+   },
+   "decision": "Apply a policy limit"
+  },
+  "sba_loan_charged_off": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.55,
+   "ci": [
+    0.3982882988844078,
+    0.6929492471905531
+   ],
+   "brier": 0.533705,
+   "ece": 0.13824999999999998,
+   "auroc": 0.4166666666666667,
+   "p50_ms": 65.7,
+   "p95_ms": 111.8,
+   "timed": 40,
+   "usd_per_1000": 0.016278149999999998,
+   "tokens_out": 0.0,
+   "cover_1": 0.075,
+   "cover_5": 0.075,
+   "cover_10": 0.075,
+   "vertical": "credit",
+   "demand": "forecast",
+   "label_origin": "later_record",
+   "act_at_5pct_error": {
+    "threshold": 0.72,
+    "coverage": 0.075,
+    "error": 0.0,
+    "error_high": 0.5615060804490177,
+    "accepted": 3,
+    "of": 40
+   },
+   "decision": "Triage applications for manual underwriting"
+  },
+  "short_interest_percent_check": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.7,
+   "ci": [
+    0.545696893456796,
+    0.819253290843047
+   ],
+   "brier": 0.421725,
+   "ece": 0.15325000000000003,
+   "auroc": 0.6175595238095238,
+   "p50_ms": 69.6,
+   "p95_ms": 94.7,
+   "timed": 40,
+   "usd_per_1000": 0.0162729,
+   "tokens_out": 0.0,
+   "cover_1": 0.175,
+   "cover_5": 0.175,
+   "cover_10": 0.175,
+   "vertical": "public-markets",
+   "demand": "compute",
+   "label_origin": "injected_error",
+   "act_at_5pct_error": {
+    "threshold": 0.9,
+    "coverage": 0.175,
+    "error": 0.0,
+    "error_high": 0.35433884297520657,
+    "accepted": 7,
+    "of": 40
+   },
+   "decision": "Check a derived figure"
+  },
+  "small_business_award_agency": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.825,
+   "ci": [
+    0.6804970794560756,
+    0.9125469700311694
+   ],
+   "brier": 0.29730500000000004,
+   "ece": 0.10924999999999996,
+   "auroc": 0.7943722943722944,
+   "p50_ms": 70.1,
+   "p95_ms": 118.9,
+   "timed": 40,
+   "usd_per_1000": 0.026350800000000008,
+   "tokens_out": 0.0,
+   "cover_1": 0.225,
+   "cover_5": 0.55,
+   "cover_10": 0.825,
+   "vertical": "venture-innovation",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.75,
+    "coverage": 0.55,
+    "error": 0.045454545454545456,
+    "error_high": 0.21798489499518056,
+    "accepted": 22,
+    "of": 40
+   },
+   "decision": "Match a technology to a buyer"
+  },
+  "storm_casualties_reported": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.975,
+   "ci": [
+    0.8711834051199223,
+    0.9955732825922052
+   ],
+   "brier": 0.032055,
+   "ece": 0.07974999999999996,
+   "auroc": 1.0,
+   "p50_ms": 67.4,
+   "p95_ms": 173.2,
+   "timed": 40,
+   "usd_per_1000": 0.015764700000000003,
+   "tokens_out": 0.0,
+   "cover_1": 0.975,
+   "cover_5": 1.0,
+   "cover_10": 1.0,
+   "vertical": "insurance",
+   "demand": "read",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.54,
+    "coverage": 1.0,
+    "error": 0.025,
+    "error_high": 0.1288165948800778,
+    "accepted": 40,
+    "of": 40
+   },
+   "decision": "Flag a claim for special handling"
+  },
+  "storm_event_type": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.725,
+   "ci": [
+    0.5716474916687543,
+    0.8389214656685691
+   ],
+   "brier": 0.312655,
+   "ece": 0.19,
+   "auroc": 0.9749216300940439,
+   "p50_ms": 66.0,
+   "p95_ms": 154.0,
+   "timed": 40,
+   "usd_per_1000": 0.0214746,
+   "tokens_out": 0.0,
+   "cover_1": 0.675,
+   "cover_5": 0.675,
+   "cover_10": 0.75,
+   "vertical": "insurance",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.97,
+    "coverage": 0.675,
+    "error": 0.0,
+    "error_high": 0.1245590371446358,
+    "accepted": 27,
+    "of": 40
+   },
+   "decision": "Assign a cause of loss"
+  },
+  "tariff_heading": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.8,
+   "ci": [
+    0.6524239261814334,
+    0.8950013502683313
+   ],
+   "brier": 0.31937,
+   "ece": 0.13325,
+   "auroc": 0.837890625,
+   "p50_ms": 65.9,
+   "p95_ms": 116.1,
+   "timed": 40,
+   "usd_per_1000": 0.024589950000000003,
+   "tokens_out": 0.0,
+   "cover_1": 0.55,
+   "cover_5": 0.625,
+   "cover_10": 0.7,
+   "vertical": "trade-supply-chain",
+   "demand": "match",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.95,
+    "coverage": 0.625,
+    "error": 0.04,
+    "error_high": 0.19544472405022525,
+    "accepted": 25,
+    "of": 40
+   },
+   "decision": "Classify goods for customs"
+  },
+  "treasury_security_type": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.9,
+   "ci": [
+    0.7694792561952611,
+    0.9604211124044252
+   ],
+   "brier": 0.23175500000000002,
+   "ece": 0.16750000000000004,
+   "auroc": 0.6527777777777778,
+   "p50_ms": 69.6,
+   "p95_ms": 87.4,
+   "timed": 40,
+   "usd_per_1000": 0.016834650000000003,
+   "tokens_out": 0.0,
+   "cover_1": 0.2,
+   "cover_5": 0.675,
+   "cover_10": 1.0,
+   "vertical": "fixed-income",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.68,
+    "coverage": 0.675,
+    "error": 0.037037037037037035,
+    "error_high": 0.1828385393415652,
+    "accepted": 27,
+    "of": 40
+   },
+   "decision": "Classify a holding"
+  },
+  "vehicle_complaint_component": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.875,
+   "ci": [
+    0.7388757932976185,
+    0.9454058022645871
+   ],
+   "brier": 0.195355,
+   "ece": 0.07725000000000007,
+   "auroc": 0.7771428571428571,
+   "p50_ms": 67.0,
+   "p95_ms": 114.5,
+   "timed": 40,
+   "usd_per_1000": 0.02582475,
+   "tokens_out": 0.0,
+   "cover_1": 0.0,
+   "cover_5": 0.675,
+   "cover_10": 0.875,
+   "vertical": "esg-climate",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.95,
+    "coverage": 0.675,
+    "error": 0.037037037037037035,
+    "error_high": 0.1828385393415652,
+    "accepted": 27,
+    "of": 40
+   },
+   "decision": "Route a product complaint"
+  },
+  "vehicle_recall_component": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.825,
+   "ci": [
+    0.6804970794560756,
+    0.9125469700311694
+   ],
+   "brier": 0.21849500000000002,
+   "ece": 0.11250000000000004,
+   "auroc": 0.9826839826839827,
+   "p50_ms": 66.1,
+   "p95_ms": 83.1,
+   "timed": 40,
+   "usd_per_1000": 0.022943550000000004,
+   "tokens_out": 0.0,
+   "cover_1": 0.775,
+   "cover_5": 0.775,
+   "cover_10": 0.85,
+   "vertical": "esg-climate",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.96,
+    "coverage": 0.775,
+    "error": 0.0,
+    "error_high": 0.11025900073475385,
+    "accepted": 31,
+    "of": 40
+   },
+   "decision": "Match a defect to a supplier"
+  },
+  "xbrl_debit_or_credit": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.7,
+   "ci": [
+    0.545696893456796,
+    0.819253290843047
+   ],
+   "brier": 0.35552,
+   "ece": 0.14449999999999996,
+   "auroc": 0.8467261904761905,
+   "p50_ms": 69.1,
+   "p95_ms": 97.6,
+   "timed": 40,
+   "usd_per_1000": 0.015304799999999999,
+   "tokens_out": 0.0,
+   "cover_1": 0.4,
+   "cover_5": 0.5,
+   "cover_10": 0.525,
+   "vertical": "company-filings",
+   "demand": "classify",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.95,
+    "coverage": 0.5,
+    "error": 0.05,
+    "error_high": 0.23613589351256678,
+    "accepted": 20,
+    "of": 40
+   },
+   "decision": "Set the sign of an extracted figure"
+  },
+  "xbrl_tag_for_definition": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.9,
+   "ci": [
+    0.7694792561952611,
+    0.9604211124044252
+   ],
+   "brier": 0.147235,
+   "ece": 0.08725000000000002,
+   "auroc": 0.9097222222222222,
+   "p50_ms": 65.8,
+   "p95_ms": 118.2,
+   "timed": 40,
+   "usd_per_1000": 0.019505849999999998,
+   "tokens_out": 0.0,
+   "cover_1": 0.675,
+   "cover_5": 0.875,
+   "cover_10": 1.0,
+   "vertical": "company-filings",
+   "demand": "match",
+   "label_origin": "publisher_field",
+   "act_at_5pct_error": {
+    "threshold": 0.57,
+    "coverage": 0.875,
+    "error": 0.02857142857142857,
+    "error_high": 0.14533409093271313,
+    "accepted": 35,
+    "of": 40
+   },
+   "decision": "Tag a reported figure"
+  },
+  "yield_curve_inverted": {
+   "n": 40,
+   "failed": 0,
+   "accuracy": 0.7,
+   "ci": [
+    0.545696893456796,
+    0.819253290843047
+   ],
+   "brier": 0.32894999999999996,
+   "ece": 0.1505,
+   "auroc": 0.9508928571428571,
+   "p50_ms": 68.1,
+   "p95_ms": 91.5,
+   "timed": 40,
+   "usd_per_1000": 0.021693,
+   "tokens_out": 0.0,
+   "cover_1": 0.575,
+   "cover_5": 0.675,
+   "cover_10": 0.7,
+   "vertical": "fixed-income",
+   "demand": "compute",
+   "label_origin": "arithmetic",
+   "act_at_5pct_error": {
+    "threshold": 0.7,
+    "coverage": 0.675,
+    "error": 0.037037037037037035,
+    "error_high": 0.1828385393415652,
+    "accepted": 27,
+    "of": 40
+   },
+   "decision": "Trigger a market rule"
+  }
+ }
+}

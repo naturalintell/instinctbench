@@ -1,0 +1,17 @@
+[project]
+name = "firstpass"
+version = "0.1.0"
+description = "A benchmark for fast decision models in finance and regulated work"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = ["duckdb", "httpx"]
+[project.optional-dependencies]
+build = ["pyarrow", "huggingface_hub", "numpy", "scikit-learn"]
+load = ["datasets"]
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["firstpass", "firstpass.families"]
+[tool.setuptools.package-data]
+firstpass = ["REVISION", "licences.json"]

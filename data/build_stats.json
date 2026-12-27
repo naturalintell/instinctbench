@@ -1,0 +1,2394 @@
+{
+ "bank_item_for_definition": {
+  "family": "bank_item_for_definition",
+  "candidates": 32011,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 18923,
+   "test": 2660,
+   "validation": 2417
+  },
+  "labels": {
+   "A": 4121,
+   "D": 4107,
+   "F": 4045,
+   "C": 3960,
+   "B": 3895,
+   "E": 3872
+  },
+  "natural_labels": {
+   "A": 4582,
+   "D": 4537,
+   "F": 4477,
+   "C": 4370,
+   "B": 4369,
+   "E": 4302
+  },
+  "seconds": 14.8
+ },
+ "bank_balance_sheet_check": {
+  "family": "bank_balance_sheet_check",
+  "candidates": 88196,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19214,
+   "validation": 2458,
+   "test": 2328
+  },
+  "labels": {
+   "no": 12050,
+   "yes": 11950
+  },
+  "natural_labels": {
+   "no": 44155,
+   "yes": 44041
+  },
+  "seconds": 2.2
+ },
+ "bank_fails_within_two_years": {
+  "family": "bank_fails_within_two_years",
+  "candidates": 11774,
+  "conflicts_dropped": 0,
+  "items": 3440,
+  "splits": {
+   "validation": 312,
+   "train": 2798,
+   "test": 330
+  },
+  "labels": {
+   "no": 2064,
+   "yes": 1376
+  },
+  "natural_labels": {
+   "no": 10398,
+   "yes": 1376
+  },
+  "seconds": 1.4
+ },
+ "bank_highest_capital_ratio": {
+  "family": "bank_highest_capital_ratio",
+  "candidates": 17215,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "train": 12820,
+   "validation": 1627,
+   "test": 1553
+  },
+  "labels": {
+   "A": 4068,
+   "B": 4045,
+   "C": 3951,
+   "D": 3936
+  },
+  "natural_labels": {
+   "A": 4367,
+   "B": 4365,
+   "C": 4251,
+   "D": 4232
+  },
+  "seconds": 1.2
+ },
+ "fed_document_type": {
+  "family": "fed_document_type",
+  "candidates": 25671,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19141,
+   "test": 2520,
+   "validation": 2339
+  },
+  "labels": {
+   "minutes": 7890,
+   "greenbook": 6873,
+   "transcript": 3622,
+   "beige-book": 2497,
+   "bluebook": 2199,
+   "memorandum": 919
+  },
+  "natural_labels": {
+   "minutes": 8517,
+   "greenbook": 7266,
+   "transcript": 3822,
+   "beige-book": 2630,
+   "bluebook": 2329,
+   "memorandum": 984
+  },
+  "seconds": 5.6
+ },
+ "fed_release_topic": {
+  "family": "fed_release_topic",
+  "candidates": 4413,
+  "conflicts_dropped": 0,
+  "items": 4332,
+  "splits": {
+   "train": 3488,
+   "test": 444,
+   "validation": 400
+  },
+  "labels": {
+   "enforcement": 1340,
+   "banking-regulation": 1096,
+   "monetary-policy": 782,
+   "other": 658,
+   "orders": 456
+  },
+  "natural_labels": {
+   "enforcement": 1340,
+   "banking-regulation": 1096,
+   "monetary-policy": 782,
+   "other": 658,
+   "orders": 456
+  },
+  "seconds": 1.2
+ },
+ "discount_window_record_check": {
+  "family": "discount_window_record_check",
+  "candidates": 26016,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "test": 2138,
+   "train": 18487,
+   "validation": 3375
+  },
+  "labels": {
+   "yes": 12015,
+   "no": 11985
+  },
+  "natural_labels": {
+   "yes": 13023,
+   "no": 12973
+  },
+  "seconds": 1.5
+ },
+ "claim_vs_fed_document": {
+  "family": "claim_vs_fed_document",
+  "candidates": 15130,
+  "conflicts_dropped": 0,
+  "items": 15104,
+  "splits": {
+   "train": 11976,
+   "validation": 1517,
+   "test": 1611
+  },
+  "labels": {
+   "yes": 7652,
+   "no": 7452
+  },
+  "natural_labels": {
+   "yes": 7652,
+   "no": 7452
+  },
+  "seconds": 7.7
+ },
+ "claim_vs_sec_complaint": {
+  "family": "claim_vs_sec_complaint",
+  "candidates": 11859,
+  "conflicts_dropped": 0,
+  "items": 11836,
+  "splits": {
+   "train": 9466,
+   "test": 1182,
+   "validation": 1188
+  },
+  "labels": {
+   "no": 5952,
+   "yes": 5884
+  },
+  "natural_labels": {
+   "no": 5952,
+   "yes": 5884
+  },
+  "seconds": 4.7
+ },
+ "claim_vs_doj_release": {
+  "family": "claim_vs_doj_release",
+  "candidates": 69803,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19126,
+   "validation": 2478,
+   "test": 2396
+  },
+  "labels": {
+   "no": 12082,
+   "yes": 11918
+  },
+  "natural_labels": {
+   "no": 35098,
+   "yes": 34646
+  },
+  "seconds": 21.9
+ },
+ "claim_vs_regulation": {
+  "family": "claim_vs_regulation",
+  "candidates": 16221,
+  "conflicts_dropped": 0,
+  "items": 15898,
+  "splits": {
+   "train": 12788,
+   "test": 1582,
+   "validation": 1528
+  },
+  "labels": {
+   "no": 8038,
+   "yes": 7860
+  },
+  "natural_labels": {
+   "no": 8038,
+   "yes": 7860
+  },
+  "seconds": 7.4
+ },
+ "claim_vs_prospectus": {
+  "family": "claim_vs_prospectus",
+  "candidates": 47642,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 18673,
+   "validation": 2461,
+   "test": 2866
+  },
+  "labels": {
+   "no": 12156,
+   "yes": 11844
+  },
+  "natural_labels": {
+   "no": 17274,
+   "yes": 16869
+  },
+  "seconds": 17.1
+ },
+ "claim_vs_fed_paper": {
+  "family": "claim_vs_fed_paper",
+  "candidates": 6066,
+  "conflicts_dropped": 0,
+  "items": 6066,
+  "splits": {
+   "train": 4879,
+   "validation": 600,
+   "test": 587
+  },
+  "labels": {
+   "no": 3077,
+   "yes": 2989
+  },
+  "natural_labels": {
+   "no": 3077,
+   "yes": 2989
+  },
+  "seconds": 2.8
+ },
+ "xbrl_tag_for_definition": {
+  "family": "xbrl_tag_for_definition",
+  "candidates": 4584,
+  "conflicts_dropped": 0,
+  "items": 4584,
+  "splits": {
+   "validation": 463,
+   "test": 521,
+   "train": 3600
+  },
+  "labels": {
+   "A": 787,
+   "F": 774,
+   "C": 773,
+   "E": 765,
+   "B": 758,
+   "D": 727
+  },
+  "natural_labels": {
+   "A": 787,
+   "F": 774,
+   "C": 773,
+   "E": 765,
+   "B": 758,
+   "D": 727
+  },
+  "seconds": 0.9
+ },
+ "xbrl_debit_or_credit": {
+  "family": "xbrl_debit_or_credit",
+  "candidates": 4188,
+  "conflicts_dropped": 0,
+  "items": 4188,
+  "splits": {
+   "train": 3272,
+   "validation": 422,
+   "test": 494
+  },
+  "labels": {
+   "debit": 2117,
+   "credit": 2071
+  },
+  "natural_labels": {
+   "debit": 2117,
+   "credit": 2071
+  },
+  "seconds": 0.1
+ },
+ "line_item_statement": {
+  "family": "line_item_statement",
+  "candidates": 165455,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "train": 15939,
+   "validation": 1883,
+   "test": 2178
+  },
+  "labels": {
+   "CF": 7222,
+   "BS": 4984,
+   "IS": 3487,
+   "EQ": 3179,
+   "CI": 1128
+  },
+  "natural_labels": {
+   "CF": 55001,
+   "BS": 38238,
+   "IS": 27260,
+   "EQ": 24818,
+   "CI": 8818
+  },
+  "seconds": 2.2
+ },
+ "line_item_tag": {
+  "family": "line_item_tag",
+  "candidates": 82366,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 16308,
+   "test": 5560,
+   "validation": 2132
+  },
+  "labels": {
+   "B": 4077,
+   "C": 4046,
+   "A": 4030,
+   "F": 3964,
+   "D": 3950,
+   "E": 3933
+  },
+  "natural_labels": {
+   "B": 6230,
+   "A": 6193,
+   "E": 6172,
+   "F": 6163,
+   "C": 6152,
+   "D": 6026
+  },
+  "seconds": 4.1
+ },
+ "filing_totals_check": {
+  "family": "filing_totals_check",
+  "candidates": 161866,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19198,
+   "test": 2417,
+   "validation": 2385
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 11760
+  },
+  "natural_labels": {
+   "no": 80644,
+   "yes": 75978
+  },
+  "seconds": 11.0
+ },
+ "filing_which_figure_is_wrong": {
+  "family": "filing_which_figure_is_wrong",
+  "candidates": 16314,
+  "conflicts_dropped": 0,
+  "items": 16289,
+  "splits": {
+   "train": 12943,
+   "test": 1713,
+   "validation": 1633
+  },
+  "labels": {
+   "A": 8262,
+   "C": 4040,
+   "B": 3987
+  },
+  "natural_labels": {
+   "A": 8262,
+   "C": 4040,
+   "B": 3987
+  },
+  "seconds": 8.1
+ },
+ "insider_transaction_code": {
+  "family": "insider_transaction_code",
+  "candidates": 78686,
+  "conflicts_dropped": 2,
+  "items": 24000,
+  "splits": {
+   "train": 18677,
+   "validation": 2566,
+   "test": 2757
+  },
+  "labels": {
+   "A": 5333,
+   "S": 5333,
+   "P": 3706,
+   "F": 3669,
+   "M": 2079,
+   "J": 1770,
+   "D": 949,
+   "G": 917,
+   "C": 244
+  },
+  "natural_labels": {
+   "A": 25964,
+   "S": 13923,
+   "F": 7522,
+   "P": 7494,
+   "M": 4251,
+   "J": 3581,
+   "D": 1911,
+   "G": 1880,
+   "C": 468
+  },
+  "seconds": 3.8
+ },
+ "complaint_product": {
+  "family": "complaint_product",
+  "candidates": 193,
+  "conflicts_dropped": 0,
+  "items": 193,
+  "splits": {
+   "train": 151,
+   "test": 23,
+   "validation": 19
+  },
+  "labels": {
+   "credit_card": 31,
+   "vehicle_loan": 30,
+   "debt_collection": 30,
+   "mortgage": 27,
+   "deposit_account": 26,
+   "student_loan": 20,
+   "prepaid_card": 16,
+   "credit_reporting": 13
+  },
+  "natural_labels": {
+   "credit_card": 31,
+   "vehicle_loan": 30,
+   "debt_collection": 30,
+   "mortgage": 27,
+   "deposit_account": 26,
+   "student_loan": 20,
+   "prepaid_card": 16,
+   "credit_reporting": 13
+  },
+  "seconds": 0.0
+ },
+ "sba_loan_charged_off": {
+  "family": "sba_loan_charged_off",
+  "candidates": 90000,
+  "conflicts_dropped": 21,
+  "items": 14120,
+  "splits": {
+   "train": 11308,
+   "test": 1442,
+   "validation": 1370
+  },
+  "labels": {
+   "no": 7060,
+   "yes": 7060
+  },
+  "natural_labels": {
+   "no": 82731,
+   "yes": 7060
+  },
+  "seconds": 1.4
+ },
+ "sba_guarantee_within_cap": {
+  "family": "sba_guarantee_within_cap",
+  "candidates": 75383,
+  "conflicts_dropped": 0,
+  "items": 21089,
+  "splits": {
+   "train": 16878,
+   "validation": 2050,
+   "test": 2161
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 8849
+  },
+  "natural_labels": {
+   "no": 15324,
+   "yes": 8849
+  },
+  "seconds": 1.0
+ },
+ "chain_proposal_type": {
+  "family": "chain_proposal_type",
+  "candidates": 6599,
+  "conflicts_dropped": 2,
+  "items": 5700,
+  "splits": {
+   "train": 4539,
+   "test": 562,
+   "validation": 599
+  },
+  "labels": {
+   "text": 1663,
+   "parameter_change": 1023,
+   "software_upgrade": 952,
+   "community_spend": 906,
+   "contract": 892,
+   "ibc_client": 264
+  },
+  "natural_labels": {
+   "text": 1663,
+   "parameter_change": 1023,
+   "software_upgrade": 952,
+   "community_spend": 906,
+   "contract": 892,
+   "ibc_client": 264
+  },
+  "seconds": 1.3
+ },
+ "chain_vote_tally": {
+  "family": "chain_vote_tally",
+  "candidates": 8144,
+  "conflicts_dropped": 0,
+  "items": 3726,
+  "splits": {
+   "test": 360,
+   "train": 2971,
+   "validation": 395
+  },
+  "labels": {
+   "yes": 2484,
+   "no": 1242
+  },
+  "natural_labels": {
+   "yes": 6902,
+   "no": 1242
+  },
+  "seconds": 0.1
+ },
+ "chain_proposal_outcome": {
+  "family": "chain_proposal_outcome",
+  "candidates": 7798,
+  "conflicts_dropped": 54,
+  "items": 2850,
+  "splits": {
+   "train": 2288,
+   "validation": 279,
+   "test": 283
+  },
+  "labels": {
+   "no": 1425,
+   "yes": 1425
+  },
+  "natural_labels": {
+   "yes": 5421,
+   "no": 1425
+  },
+  "seconds": 0.4
+ },
+ "cot_open_interest_check": {
+  "family": "cot_open_interest_check",
+  "candidates": 69568,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19342,
+   "test": 2299,
+   "validation": 2359
+  },
+  "labels": {
+   "no": 12086,
+   "yes": 11914
+  },
+  "natural_labels": {
+   "yes": 34850,
+   "no": 34718
+  },
+  "seconds": 1.4
+ },
+ "cot_speculators_net_long": {
+  "family": "cot_speculators_net_long",
+  "candidates": 67698,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19391,
+   "test": 2290,
+   "validation": 2319
+  },
+  "labels": {
+   "yes": 12240,
+   "no": 11760
+  },
+  "natural_labels": {
+   "yes": 37539,
+   "no": 30159
+  },
+  "seconds": 0.8
+ },
+ "fcm_net_capital_check": {
+  "family": "fcm_net_capital_check",
+  "candidates": 10318,
+  "conflicts_dropped": 0,
+  "items": 10318,
+  "splits": {
+   "train": 8077,
+   "validation": 1302,
+   "test": 939
+  },
+  "labels": {
+   "no": 5191,
+   "yes": 5127
+  },
+  "natural_labels": {
+   "no": 5191,
+   "yes": 5127
+  },
+  "seconds": 0.3
+ },
+ "auction_bid_to_cover": {
+  "family": "auction_bid_to_cover",
+  "candidates": 11143,
+  "conflicts_dropped": 0,
+  "items": 11143,
+  "splits": {
+   "train": 8879,
+   "validation": 1125,
+   "test": 1139
+  },
+  "labels": {
+   "C": 2811,
+   "A": 2808,
+   "B": 2780,
+   "D": 2744
+  },
+  "natural_labels": {
+   "C": 2811,
+   "A": 2808,
+   "B": 2780,
+   "D": 2744
+  },
+  "seconds": 0.3
+ },
+ "treasury_security_type": {
+  "family": "treasury_security_type",
+  "candidates": 11154,
+  "conflicts_dropped": 0,
+  "items": 11154,
+  "splits": {
+   "train": 8887,
+   "test": 1141,
+   "validation": 1126
+  },
+  "labels": {
+   "Bill": 8361,
+   "Note": 2338,
+   "Bond": 455
+  },
+  "natural_labels": {
+   "Bill": 8361,
+   "Note": 2338,
+   "Bond": 455
+  },
+  "seconds": 0.1
+ },
+ "yield_curve_inverted": {
+  "family": "yield_curve_inverted",
+  "candidates": 9202,
+  "conflicts_dropped": 0,
+  "items": 1998,
+  "splits": {
+   "validation": 271,
+   "train": 1540,
+   "test": 187
+  },
+  "labels": {
+   "none": 686,
+   "both": 686,
+   "short": 343,
+   "long": 283
+  },
+  "natural_labels": {
+   "none": 7812,
+   "both": 764,
+   "short": 343,
+   "long": 283
+  },
+  "seconds": 0.1
+ },
+ "fund_holding_asset_class": {
+  "family": "fund_holding_asset_class",
+  "candidates": 63726,
+  "conflicts_dropped": 568,
+  "items": 20546,
+  "splits": {
+   "train": 15869,
+   "validation": 2482,
+   "test": 2195
+  },
+  "labels": {
+   "debt": 3744,
+   "loan": 3744,
+   "mbs": 3744,
+   "equity": 3744,
+   "other_abs": 1522,
+   "equity_derivative": 1291,
+   "clo_cdo": 1248,
+   "fx_derivative": 722,
+   "rate_derivative": 526,
+   "short_term_vehicle": 261
+  },
+  "natural_labels": {
+   "equity": 20276,
+   "debt": 17040,
+   "loan": 7397,
+   "mbs": 4737,
+   "other_abs": 1522,
+   "equity_derivative": 1291,
+   "clo_cdo": 1248,
+   "fx_derivative": 722,
+   "rate_derivative": 526,
+   "short_term_vehicle": 261
+  },
+  "seconds": 0.7
+ },
+ "money_fund_holding_category": {
+  "family": "money_fund_holding_category",
+  "candidates": 80816,
+  "conflicts_dropped": 143,
+  "items": 24000,
+  "splits": {
+   "train": 18744,
+   "test": 2935,
+   "validation": 2321
+  },
+  "labels": {
+   "vrdn": 4800,
+   "tender_option_bond": 4800,
+   "agency_debt": 4504,
+   "financial_cp": 1792,
+   "certificate_of_deposit": 1677,
+   "treasury_debt": 1517,
+   "other_municipal": 1515,
+   "nonfinancial_cp": 1299,
+   "asset_backed_cp": 932,
+   "treasury_repo": 567,
+   "agency_repo": 481,
+   "time_deposit": 116
+  },
+  "natural_labels": {
+   "vrdn": 23813,
+   "tender_option_bond": 17901,
+   "agency_debt": 11016,
+   "financial_cp": 4368,
+   "certificate_of_deposit": 4080,
+   "other_municipal": 3690,
+   "treasury_debt": 3600,
+   "nonfinancial_cp": 3224,
+   "asset_backed_cp": 2232,
+   "treasury_repo": 1413,
+   "agency_repo": 1134,
+   "time_deposit": 274
+  },
+  "seconds": 1.1
+ },
+ "prospectus_section": {
+  "family": "prospectus_section",
+  "candidates": 126965,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "test": 2524,
+   "train": 18986,
+   "validation": 2490
+  },
+  "labels": {
+   "strategy": 8657,
+   "performance": 6302,
+   "risk": 5476,
+   "expenses": 1946,
+   "objective": 1619
+  },
+  "natural_labels": {
+   "strategy": 24300,
+   "performance": 17737,
+   "risk": 15438,
+   "expenses": 5350,
+   "objective": 4595
+  },
+  "seconds": 11.6
+ },
+ "fund_fee_table_check": {
+  "family": "fund_fee_table_check",
+  "candidates": 76925,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 18809,
+   "validation": 2388,
+   "test": 2803
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 11760
+  },
+  "natural_labels": {
+   "no": 34200,
+   "yes": 22444
+  },
+  "seconds": 1.6
+ },
+ "form_d_amounts_check": {
+  "family": "form_d_amounts_check",
+  "candidates": 31861,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19253,
+   "validation": 2372,
+   "test": 2375
+  },
+  "labels": {
+   "no": 12083,
+   "yes": 11917
+  },
+  "natural_labels": {
+   "no": 15950,
+   "yes": 15822
+  },
+  "seconds": 0.6
+ },
+ "private_issuer_industry": {
+  "family": "private_issuer_industry",
+  "candidates": 89411,
+  "conflicts_dropped": 6,
+  "items": 24000,
+  "splits": {
+   "train": 19106,
+   "test": 2477,
+   "validation": 2417
+  },
+  "labels": {
+   "fund": 6717,
+   "real_estate": 6360,
+   "technology": 5630,
+   "health": 2872,
+   "energy": 1211,
+   "consumer": 780,
+   "banking_insurance": 430
+  },
+  "natural_labels": {
+   "fund": 53483,
+   "real_estate": 12059,
+   "technology": 10609,
+   "health": 5503,
+   "energy": 2239,
+   "consumer": 1491,
+   "banking_insurance": 775
+  },
+  "seconds": 1.0
+ },
+ "bdc_loan_marked_below_90": {
+  "family": "bdc_loan_marked_below_90",
+  "candidates": 81498,
+  "conflicts_dropped": 0,
+  "items": 17129,
+  "splits": {
+   "train": 13677,
+   "validation": 1553,
+   "test": 1899
+  },
+  "labels": {
+   "no": 9343,
+   "yes": 7786
+  },
+  "natural_labels": {
+   "no": 73698,
+   "yes": 7786
+  },
+  "seconds": 1.0
+ },
+ "short_interest_percent_check": {
+  "family": "short_interest_percent_check",
+  "candidates": 30418,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19012,
+   "validation": 2149,
+   "test": 2839
+  },
+  "labels": {
+   "no": 12071,
+   "yes": 11929
+  },
+  "natural_labels": {
+   "no": 15304,
+   "yes": 15114
+  },
+  "seconds": 0.6
+ },
+ "fails_to_deliver_value": {
+  "family": "fails_to_deliver_value",
+  "candidates": 27448,
+  "conflicts_dropped": 0,
+  "items": 23164,
+  "splits": {
+   "train": 18609,
+   "test": 2275,
+   "validation": 2280
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 10924
+  },
+  "natural_labels": {
+   "no": 16524,
+   "yes": 10924
+  },
+  "seconds": 0.3
+ },
+ "pension_plan_accounts_check": {
+  "family": "pension_plan_accounts_check",
+  "candidates": 36981,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19197,
+   "test": 2398,
+   "validation": 2405
+  },
+  "labels": {
+   "yes": 12161,
+   "no": 11839
+  },
+  "natural_labels": {
+   "yes": 18640,
+   "no": 18331
+  },
+  "seconds": 0.7
+ },
+ "pension_funding_status": {
+  "family": "pension_funding_status",
+  "candidates": 5989,
+  "conflicts_dropped": 0,
+  "items": 5989,
+  "splits": {
+   "validation": 564,
+   "train": 4810,
+   "test": 615
+  },
+  "labels": {
+   "1": 2225,
+   "2": 2142,
+   "0": 1021,
+   "3": 601
+  },
+  "natural_labels": {
+   "1": 2225,
+   "2": 2142,
+   "0": 1021,
+   "3": 601
+  },
+  "seconds": 0.1
+ },
+ "proxy_proposal_sponsor": {
+  "family": "proxy_proposal_sponsor",
+  "candidates": 30856,
+  "conflicts_dropped": 0,
+  "items": 2120,
+  "splits": {
+   "train": 1705,
+   "test": 220,
+   "validation": 195
+  },
+  "labels": {
+   "no": 1272,
+   "yes": 848
+  },
+  "natural_labels": {
+   "no": 29276,
+   "yes": 848
+  },
+  "seconds": 0.4
+ },
+ "proxy_vote_cast": {
+  "family": "proxy_vote_cast",
+  "candidates": 50237,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "validation": 2392,
+   "train": 19211,
+   "test": 2397
+  },
+  "labels": {
+   "yes": 12240,
+   "no": 11760
+  },
+  "natural_labels": {
+   "yes": 35710,
+   "no": 13685
+  },
+  "seconds": 0.9
+ },
+ "rule_action_type": {
+  "family": "rule_action_type",
+  "candidates": 8943,
+  "conflicts_dropped": 7,
+  "items": 5093,
+  "splits": {
+   "train": 4108,
+   "test": 501,
+   "validation": 484
+  },
+  "labels": {
+   "proposed": 1527,
+   "final": 1527,
+   "correction": 1168,
+   "interim": 509,
+   "comment_extension": 362
+  },
+  "natural_labels": {
+   "proposed": 3354,
+   "final": 3146,
+   "correction": 1168,
+   "interim": 509,
+   "comment_extension": 362
+  },
+  "seconds": 1.5
+ },
+ "notice_issuing_agency": {
+  "family": "notice_issuing_agency",
+  "candidates": 59976,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19037,
+   "test": 2621,
+   "validation": 2342
+  },
+  "labels": {
+   "C": 4264,
+   "E": 4114,
+   "D": 4077,
+   "B": 4074,
+   "A": 4001,
+   "F": 3470
+  },
+  "natural_labels": {
+   "C": 9743,
+   "D": 9544,
+   "B": 9532,
+   "A": 9504,
+   "E": 9483,
+   "F": 8053
+  },
+  "seconds": 24.3
+ },
+ "regulation_heading_match": {
+  "family": "regulation_heading_match",
+  "candidates": 16115,
+  "conflicts_dropped": 0,
+  "items": 15344,
+  "splits": {
+   "train": 12319,
+   "test": 1561,
+   "validation": 1464
+  },
+  "labels": {
+   "B": 2636,
+   "F": 2584,
+   "E": 2559,
+   "C": 2536,
+   "D": 2523,
+   "A": 2506
+  },
+  "natural_labels": {
+   "B": 2636,
+   "F": 2584,
+   "E": 2559,
+   "C": 2536,
+   "D": 2523,
+   "A": 2506
+  },
+  "seconds": 4.7
+ },
+ "amendment_applied": {
+  "family": "amendment_applied",
+  "candidates": 13492,
+  "conflicts_dropped": 0,
+  "items": 13492,
+  "splits": {
+   "train": 10872,
+   "test": 1294,
+   "validation": 1326
+  },
+  "labels": {
+   "no": 6855,
+   "yes": 6637
+  },
+  "natural_labels": {
+   "no": 6855,
+   "yes": 6637
+  },
+  "seconds": 3.7
+ },
+ "bill_policy_area": {
+  "family": "bill_policy_area",
+  "candidates": 139371,
+  "conflicts_dropped": 416,
+  "items": 24000,
+  "splits": {
+   "validation": 2461,
+   "train": 19153,
+   "test": 2386
+  },
+  "labels": {
+   "health": 3313,
+   "armed_forces_and_national_security": 2287,
+   "taxation": 2246,
+   "international_affairs": 2149,
+   "government_operations_and_politics": 1891,
+   "crime_and_law_enforcement": 1473,
+   "public_lands_and_natural_resources": 1462,
+   "foreign_trade_and_international_finance": 1295,
+   "education": 1276,
+   "transportation_and_public_works": 1087,
+   "finance_and_financial_sector": 937,
+   "immigration": 764,
+   "energy": 754,
+   "commerce": 751,
+   "agriculture_and_food": 679,
+   "environmental_protection": 668,
+   "labor_and_employment": 593,
+   "housing_and_community_development": 375
+  },
+  "natural_labels": {
+   "health": 16219,
+   "armed_forces_and_national_security": 11610,
+   "taxation": 11069,
+   "international_affairs": 10638,
+   "government_operations_and_politics": 9286,
+   "crime_and_law_enforcement": 7317,
+   "public_lands_and_natural_resources": 7045,
+   "foreign_trade_and_international_finance": 6646,
+   "education": 6208,
+   "transportation_and_public_works": 5392,
+   "finance_and_financial_sector": 4909,
+   "energy": 4000,
+   "commerce": 3982,
+   "immigration": 3935,
+   "environmental_protection": 3557,
+   "agriculture_and_food": 3487,
+   "labor_and_employment": 3206,
+   "housing_and_community_development": 1907
+  },
+  "seconds": 6.2
+ },
+ "roll_call_result": {
+  "family": "roll_call_result",
+  "candidates": 22169,
+  "conflicts_dropped": 0,
+  "items": 17480,
+  "splits": {
+   "train": 14030,
+   "validation": 1724,
+   "test": 1726
+  },
+  "labels": {
+   "yes": 10488,
+   "no": 6992
+  },
+  "natural_labels": {
+   "yes": 15177,
+   "no": 6992
+  },
+  "seconds": 0.2
+ },
+ "mp_interest_category": {
+  "family": "mp_interest_category",
+  "candidates": 11415,
+  "conflicts_dropped": 7,
+  "items": 6621,
+  "splits": {
+   "train": 5063,
+   "test": 986,
+   "validation": 572
+  },
+  "labels": {
+   "donation": 1818,
+   "misc": 1700,
+   "uk_hospitality": 1141,
+   "earnings": 1017,
+   "visit": 606,
+   "shareholding": 276,
+   "land": 63
+  },
+  "natural_labels": {
+   "donation": 2015,
+   "misc": 1700,
+   "uk_hospitality": 1141,
+   "earnings": 1017,
+   "visit": 606,
+   "shareholding": 276,
+   "land": 63
+  },
+  "seconds": 0.2
+ },
+ "bank_enforcement_type": {
+  "family": "bank_enforcement_type",
+  "candidates": 2446,
+  "conflicts_dropped": 0,
+  "items": 2432,
+  "splits": {
+   "train": 2015,
+   "validation": 221,
+   "test": 196
+  },
+  "labels": {
+   "termination": 936,
+   "formal_agreement": 756,
+   "cease_and_desist": 503,
+   "civil_money_penalty": 237
+  },
+  "natural_labels": {
+   "termination": 936,
+   "formal_agreement": 756,
+   "cease_and_desist": 503,
+   "civil_money_penalty": 237
+  },
+  "seconds": 0.7
+ },
+ "doj_case_topic": {
+  "family": "doj_case_topic",
+  "candidates": 23085,
+  "conflicts_dropped": 4,
+  "items": 15791,
+  "splits": {
+   "train": 12592,
+   "validation": 1625,
+   "test": 1574
+  },
+  "labels": {
+   "health_care_fraud": 2637,
+   "tax": 2637,
+   "covid_fraud": 2637,
+   "public_corruption": 2637,
+   "false_claims": 2020,
+   "securities_fraud": 1260,
+   "antitrust": 879,
+   "export_control": 481,
+   "mortgage_fraud": 352,
+   "foreign_corruption": 251
+  },
+  "natural_labels": {
+   "tax": 5964,
+   "health_care_fraud": 4230,
+   "public_corruption": 3941,
+   "covid_fraud": 3671,
+   "false_claims": 2020,
+   "securities_fraud": 1260,
+   "antitrust": 879,
+   "export_control": 481,
+   "mortgage_fraud": 352,
+   "foreign_corruption": 251
+  },
+  "seconds": 4.1
+ },
+ "sanctions_alias_match": {
+  "family": "sanctions_alias_match",
+  "candidates": 24890,
+  "conflicts_dropped": 0,
+  "items": 22573,
+  "splits": {
+   "test": 2335,
+   "train": 18078,
+   "validation": 2160
+  },
+  "labels": {
+   "yes": 12240,
+   "no": 10333
+  },
+  "natural_labels": {
+   "yes": 12859,
+   "no": 10333
+  },
+  "seconds": 1.9
+ },
+ "lei_checksum": {
+  "family": "lei_checksum",
+  "candidates": 29942,
+  "conflicts_dropped": 0,
+  "items": 12000,
+  "splits": {
+   "train": 9604,
+   "validation": 1256,
+   "test": 1140
+  },
+  "labels": {
+   "no": 6079,
+   "yes": 5921
+  },
+  "natural_labels": {
+   "no": 15037,
+   "yes": 14905
+  },
+  "seconds": 0.5
+ },
+ "entity_other_name_match": {
+  "family": "entity_other_name_match",
+  "candidates": 21499,
+  "conflicts_dropped": 0,
+  "items": 21407,
+  "splits": {
+   "train": 17238,
+   "test": 2058,
+   "validation": 2111
+  },
+  "labels": {
+   "yes": 12240,
+   "no": 9167
+  },
+  "natural_labels": {
+   "yes": 12312,
+   "no": 9167
+  },
+  "seconds": 0.9
+ },
+ "company_sector_from_name": {
+  "family": "company_sector_from_name",
+  "candidates": 81159,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19142,
+   "test": 2402,
+   "validation": 2456
+  },
+  "labels": {
+   "trade": 4800,
+   "real_estate": 4123,
+   "construction": 3700,
+   "information": 3128,
+   "hospitality": 1976,
+   "manufacturing": 1567,
+   "finance": 1483,
+   "health": 1470,
+   "transport": 1047,
+   "education": 706
+  },
+  "natural_labels": {
+   "trade": 16187,
+   "real_estate": 13797,
+   "construction": 12486,
+   "information": 10649,
+   "hospitality": 6577,
+   "manufacturing": 5165,
+   "health": 5134,
+   "finance": 4987,
+   "transport": 3442,
+   "education": 2523
+  },
+  "seconds": 1.1
+ },
+ "occupation_for_duties": {
+  "family": "occupation_for_duties",
+  "candidates": 5121,
+  "conflicts_dropped": 0,
+  "items": 5118,
+  "splits": {
+   "train": 4128,
+   "validation": 471,
+   "test": 519
+  },
+  "labels": {
+   "D": 895,
+   "B": 885,
+   "F": 860,
+   "C": 829,
+   "E": 827,
+   "A": 822
+  },
+  "natural_labels": {
+   "D": 895,
+   "B": 885,
+   "F": 860,
+   "C": 829,
+   "E": 827,
+   "A": 822
+  },
+  "seconds": 0.2
+ },
+ "prevailing_wage_level": {
+  "family": "prevailing_wage_level",
+  "candidates": 53822,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "test": 1592,
+   "train": 12811,
+   "validation": 1597
+  },
+  "labels": {
+   "4": 3821,
+   "0": 3145,
+   "1": 3036,
+   "2": 3018,
+   "3": 2980
+  },
+  "natural_labels": {
+   "4": 12807,
+   "0": 10722,
+   "2": 10163,
+   "1": 10090,
+   "3": 10040
+  },
+  "seconds": 0.8
+ },
+ "storm_event_type": {
+  "family": "storm_event_type",
+  "candidates": 106970,
+  "conflicts_dropped": 80,
+  "items": 24000,
+  "splits": {
+   "train": 19351,
+   "validation": 2296,
+   "test": 2353
+  },
+  "labels": {
+   "thunderstorm_wind": 4800,
+   "flash_flood": 4118,
+   "flood": 2306,
+   "hail": 2285,
+   "tornado": 2270,
+   "high_wind": 2050,
+   "winter_storm": 1920,
+   "drought": 1698,
+   "heavy_snow": 1391,
+   "lightning": 675,
+   "wildfire": 288,
+   "coastal_flood": 199
+  },
+  "natural_labels": {
+   "thunderstorm_wind": 36433,
+   "flash_flood": 14318,
+   "flood": 8183,
+   "hail": 7885,
+   "tornado": 7850,
+   "high_wind": 7275,
+   "winter_storm": 6749,
+   "drought": 6179,
+   "heavy_snow": 4745,
+   "lightning": 2209,
+   "wildfire": 1103,
+   "coastal_flood": 642
+  },
+  "seconds": 2.7
+ },
+ "storm_casualties_reported": {
+  "family": "storm_casualties_reported",
+  "candidates": 12594,
+  "conflicts_dropped": 13,
+  "items": 6498,
+  "splits": {
+   "train": 5230,
+   "test": 608,
+   "validation": 660
+  },
+  "labels": {
+   "no": 3249,
+   "yes": 3249
+  },
+  "natural_labels": {
+   "no": 8938,
+   "yes": 3249
+  },
+  "seconds": 0.6
+ },
+ "disaster_damage_category": {
+  "family": "disaster_damage_category",
+  "candidates": 99694,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19183,
+   "test": 2042,
+   "validation": 2775
+  },
+  "labels": {
+   "protective": 6000,
+   "roads": 6000,
+   "buildings": 4324,
+   "debris": 2732,
+   "parks": 2025,
+   "utilities": 1852,
+   "management": 536,
+   "water_control": 531
+  },
+  "natural_labels": {
+   "roads": 26078,
+   "protective": 21778,
+   "buildings": 12444,
+   "debris": 7935,
+   "parks": 5864,
+   "utilities": 5460,
+   "management": 1606,
+   "water_control": 1554
+  },
+  "seconds": 1.1
+ },
+ "disaster_federal_share": {
+  "family": "disaster_federal_share",
+  "candidates": 74282,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "validation": 1952,
+   "train": 12758,
+   "test": 1290
+  },
+  "labels": {
+   "75": 10352,
+   "90": 3231,
+   "100": 2417
+  },
+  "natural_labels": {
+   "75": 47913,
+   "90": 14972,
+   "100": 11137
+  },
+  "seconds": 0.5
+ },
+ "indicator_for_definition": {
+  "family": "indicator_for_definition",
+  "candidates": 4452,
+  "conflicts_dropped": 0,
+  "items": 3744,
+  "splits": {
+   "train": 2883,
+   "validation": 420,
+   "test": 441
+  },
+  "labels": {
+   "A": 667,
+   "E": 640,
+   "F": 634,
+   "B": 614,
+   "D": 604,
+   "C": 585
+  },
+  "natural_labels": {
+   "A": 667,
+   "E": 640,
+   "F": 634,
+   "B": 614,
+   "D": 604,
+   "C": 585
+  },
+  "seconds": 1.5
+ },
+ "largest_change_in_series": {
+  "family": "largest_change_in_series",
+  "candidates": 21996,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "test": 2247,
+   "train": 15696,
+   "validation": 2057
+  },
+  "labels": {
+   "Y2011": 1714,
+   "Y2017": 1639,
+   "Y2015": 1480,
+   "Y2014": 1430,
+   "Y2010": 1419,
+   "Y2012": 1419,
+   "Y2021": 1408,
+   "Y2013": 1399,
+   "Y2018": 1275,
+   "Y2016": 1270,
+   "Y2020": 1214,
+   "Y2019": 1001,
+   "Y2009": 962,
+   "Y2008": 765,
+   "Y2022": 643,
+   "Y2007": 465,
+   "Y2023": 254,
+   "Y2006": 243
+  },
+  "natural_labels": {
+   "Y2011": 1898,
+   "Y2017": 1794,
+   "Y2015": 1644,
+   "Y2010": 1573,
+   "Y2013": 1550,
+   "Y2012": 1547,
+   "Y2014": 1546,
+   "Y2021": 1545,
+   "Y2016": 1419,
+   "Y2018": 1415,
+   "Y2020": 1320,
+   "Y2019": 1100,
+   "Y2009": 1063,
+   "Y2008": 834,
+   "Y2022": 698,
+   "Y2007": 508,
+   "Y2023": 280,
+   "Y2006": 262
+  },
+  "seconds": 1.3
+ },
+ "country_income_group": {
+  "family": "country_income_group",
+  "candidates": 1677,
+  "conflicts_dropped": 0,
+  "items": 1677,
+  "splits": {
+   "validation": 145,
+   "train": 1420,
+   "test": 112
+  },
+  "labels": {
+   "3": 629,
+   "2": 472,
+   "1": 376,
+   "0": 200
+  },
+  "natural_labels": {
+   "3": 629,
+   "2": 472,
+   "1": 376,
+   "0": 200
+  },
+  "seconds": 0.1
+ },
+ "audit_finding_requirement": {
+  "family": "audit_finding_requirement",
+  "candidates": 72491,
+  "conflicts_dropped": 32,
+  "items": 24000,
+  "splits": {
+   "train": 19207,
+   "test": 2417,
+   "validation": 2376
+  },
+  "labels": {
+   "special_tests": 4800,
+   "reporting": 4800,
+   "procurement": 3603,
+   "eligibility": 3279,
+   "allowable_costs": 2898,
+   "cash_management": 1547,
+   "subrecipient": 1337,
+   "equipment": 623,
+   "matching": 605,
+   "period": 508
+  },
+  "natural_labels": {
+   "reporting": 18603,
+   "special_tests": 18381,
+   "procurement": 8177,
+   "eligibility": 7547,
+   "allowable_costs": 6804,
+   "cash_management": 3522,
+   "subrecipient": 3146,
+   "equipment": 1466,
+   "matching": 1373,
+   "period": 1112
+  },
+  "seconds": 19.2
+ },
+ "audit_material_weakness": {
+  "family": "audit_material_weakness",
+  "candidates": 83588,
+  "conflicts_dropped": 56,
+  "items": 24000,
+  "splits": {
+   "train": 19301,
+   "test": 2372,
+   "validation": 2327
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 11760
+  },
+  "natural_labels": {
+   "no": 47014,
+   "yes": 33456
+  },
+  "seconds": 24.2
+ },
+ "audit_questioned_costs": {
+  "family": "audit_questioned_costs",
+  "candidates": 97404,
+  "conflicts_dropped": 40,
+  "items": 24000,
+  "splits": {
+   "train": 19279,
+   "test": 2349,
+   "validation": 2372
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 11760
+  },
+  "natural_labels": {
+   "no": 77957,
+   "yes": 15702
+  },
+  "seconds": 23.8
+ },
+ "grant_activity_category": {
+  "family": "grant_activity_category",
+  "candidates": 50649,
+  "conflicts_dropped": 12,
+  "items": 24000,
+  "splits": {
+   "train": 19089,
+   "validation": 2441,
+   "test": 2470
+  },
+  "labels": {
+   "science": 3645,
+   "health": 3645,
+   "natural_resources": 3645,
+   "education": 2938,
+   "environment": 2291,
+   "social_services": 2009,
+   "law": 1801,
+   "agriculture": 894,
+   "energy": 870,
+   "transportation": 803,
+   "humanities": 738,
+   "employment": 721
+  },
+  "natural_labels": {
+   "health": 12889,
+   "science": 10265,
+   "natural_resources": 7511,
+   "education": 3904,
+   "environment": 3111,
+   "social_services": 2715,
+   "law": 2482,
+   "agriculture": 1215,
+   "energy": 1201,
+   "transportation": 1083,
+   "employment": 981,
+   "humanities": 964
+  },
+  "seconds": 5.8
+ },
+ "contract_goods_works_services": {
+  "family": "contract_goods_works_services",
+  "candidates": 74695,
+  "conflicts_dropped": 2,
+  "items": 24000,
+  "splits": {
+   "train": 19092,
+   "test": 2411,
+   "validation": 2497
+  },
+  "labels": {
+   "services": 15891,
+   "works": 4144,
+   "goods": 3965
+  },
+  "natural_labels": {
+   "services": 48741,
+   "works": 12703,
+   "goods": 12364
+  },
+  "seconds": 4.1
+ },
+ "charity_purpose": {
+  "family": "charity_purpose",
+  "candidates": 73512,
+  "conflicts_dropped": 107,
+  "items": 24000,
+  "splits": {
+   "test": 2393,
+   "train": 19153,
+   "validation": 2454
+  },
+  "labels": {
+   "religion": 4800,
+   "education": 4800,
+   "health": 3301,
+   "arts": 2696,
+   "poverty": 2603,
+   "sport": 1932,
+   "environment": 1735,
+   "housing": 1165,
+   "animals": 858,
+   "overseas": 110
+  },
+  "natural_labels": {
+   "education": 20190,
+   "religion": 10147,
+   "health": 6087,
+   "arts": 4873,
+   "poverty": 4778,
+   "sport": 3566,
+   "environment": 3148,
+   "housing": 2087,
+   "animals": 1536,
+   "overseas": 199
+  },
+  "seconds": 2.7
+ },
+ "nonprofit_return_check": {
+  "family": "nonprofit_return_check",
+  "candidates": 65254,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19223,
+   "test": 2401,
+   "validation": 2376
+  },
+  "labels": {
+   "no": 12023,
+   "yes": 11977
+  },
+  "natural_labels": {
+   "no": 32669,
+   "yes": 32583
+  },
+  "seconds": 1.2
+ },
+ "loan_within_conforming_limit": {
+  "family": "loan_within_conforming_limit",
+  "candidates": 22515,
+  "conflicts_dropped": 0,
+  "items": 22515,
+  "splits": {
+   "test": 2346,
+   "train": 18014,
+   "validation": 2155
+  },
+  "labels": {
+   "no": 11266,
+   "yes": 11249
+  },
+  "natural_labels": {
+   "no": 11266,
+   "yes": 11249
+  },
+  "seconds": 0.8
+ },
+ "assessment_ratio_check": {
+  "family": "assessment_ratio_check",
+  "candidates": 86959,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19134,
+   "test": 2408,
+   "validation": 2458
+  },
+  "labels": {
+   "yes": 12033,
+   "no": 11967
+  },
+  "natural_labels": {
+   "no": 43606,
+   "yes": 43335
+  },
+  "seconds": 1.3
+ },
+ "retracted_paper_field": {
+  "family": "retracted_paper_field",
+  "candidates": 39923,
+  "conflicts_dropped": 2,
+  "items": 24000,
+  "splits": {
+   "train": 19288,
+   "test": 2392,
+   "validation": 2320
+  },
+  "labels": {
+   "life_sciences": 5982,
+   "business_technology": 5645,
+   "health_sciences": 5553,
+   "physical_sciences": 4813,
+   "social_sciences": 1291,
+   "environment": 455,
+   "humanities": 261
+  },
+  "natural_labels": {
+   "life_sciences": 10456,
+   "business_technology": 8705,
+   "health_sciences": 8529,
+   "physical_sciences": 7404,
+   "social_sciences": 1994,
+   "environment": 682,
+   "humanities": 414
+  },
+  "seconds": 1.2
+ },
+ "tariff_heading": {
+  "family": "tariff_heading",
+  "candidates": 19336,
+  "conflicts_dropped": 0,
+  "items": 18806,
+  "splits": {
+   "train": 14989,
+   "test": 1892,
+   "validation": 1925
+  },
+  "labels": {
+   "B": 3246,
+   "F": 3180,
+   "C": 3133,
+   "E": 3125,
+   "D": 3070,
+   "A": 3052
+  },
+  "natural_labels": {
+   "B": 3246,
+   "F": 3180,
+   "C": 3133,
+   "E": 3125,
+   "D": 3070,
+   "A": 3052
+  },
+  "seconds": 1.3
+ },
+ "import_code_industry": {
+  "family": "import_code_industry",
+  "candidates": 20022,
+  "conflicts_dropped": 1,
+  "items": 16661,
+  "splits": {
+   "train": 13416,
+   "test": 1638,
+   "validation": 1607
+  },
+  "labels": {
+   "n33": 5148,
+   "n31": 5148,
+   "n32": 4479,
+   "n11": 1716,
+   "n21": 170
+  },
+  "natural_labels": {
+   "n31": 6894,
+   "n33": 6636,
+   "n32": 4479,
+   "n11": 1716,
+   "n21": 170
+  },
+  "seconds": 0.5
+ },
+ "research_award_directorate": {
+  "family": "research_award_directorate",
+  "candidates": 68163,
+  "conflicts_dropped": 4,
+  "items": 24000,
+  "splits": {
+   "train": 19074,
+   "test": 2457,
+   "validation": 2469
+  },
+  "labels": {
+   "MPS": 5320,
+   "CISE": 3787,
+   "ENG": 3474,
+   "GEO": 3063,
+   "BIO": 2672,
+   "SBE": 2124,
+   "EDU": 2104,
+   "TIP": 1456
+  },
+  "natural_labels": {
+   "MPS": 14137,
+   "CISE": 9856,
+   "ENG": 9421,
+   "GEO": 8242,
+   "BIO": 7081,
+   "SBE": 5644,
+   "EDU": 5544,
+   "TIP": 4000
+  },
+  "seconds": 7.5
+ },
+ "small_business_award_agency": {
+  "family": "small_business_award_agency",
+  "candidates": 53418,
+  "conflicts_dropped": 0,
+  "items": 19434,
+  "splits": {
+   "train": 15581,
+   "validation": 1935,
+   "test": 1918
+  },
+  "labels": {
+   "defense": 3450,
+   "health": 3450,
+   "nsf": 3450,
+   "energy": 3450,
+   "nasa": 3450,
+   "agriculture": 1150,
+   "epa": 552,
+   "commerce": 482
+  },
+  "natural_labels": {
+   "defense": 25759,
+   "health": 12379,
+   "energy": 4492,
+   "nasa": 4485,
+   "nsf": 4105,
+   "agriculture": 1150,
+   "epa": 552,
+   "commerce": 482
+  },
+  "seconds": 7.5
+ },
+ "device_recall_severity": {
+  "family": "device_recall_severity",
+  "candidates": 15601,
+  "conflicts_dropped": 0,
+  "items": 4278,
+  "splits": {
+   "train": 3429,
+   "validation": 416,
+   "test": 433
+  },
+  "labels": {
+   "1": 2627,
+   "2": 1051,
+   "0": 600
+  },
+  "natural_labels": {
+   "1": 13941,
+   "2": 1051,
+   "0": 600
+  },
+  "seconds": 0.6
+ },
+ "drug_recall_severity": {
+  "family": "drug_recall_severity",
+  "candidates": 5167,
+  "conflicts_dropped": 0,
+  "items": 4519,
+  "splits": {
+   "train": 3740,
+   "test": 406,
+   "validation": 373
+  },
+  "labels": {
+   "1": 2732,
+   "0": 1093,
+   "2": 694
+  },
+  "natural_labels": {
+   "1": 3367,
+   "0": 1093,
+   "2": 694
+  },
+  "seconds": 0.2
+ },
+ "mine_accident_class": {
+  "family": "mine_accident_class",
+  "candidates": 106119,
+  "conflicts_dropped": 2,
+  "items": 20000,
+  "splits": {
+   "train": 15992,
+   "test": 2024,
+   "validation": 1984
+  },
+  "labels": {
+   "slip_fall": 4000,
+   "handling": 4000,
+   "hand_tools": 3053,
+   "machinery": 2952,
+   "roof_fall": 2797,
+   "powered_haulage": 2106,
+   "hoisting": 541,
+   "fire": 264,
+   "electrical": 165,
+   "gas_ignition": 122
+  },
+  "natural_labels": {
+   "handling": 34379,
+   "slip_fall": 20288,
+   "hand_tools": 12907,
+   "machinery": 12542,
+   "roof_fall": 12295,
+   "powered_haulage": 8954,
+   "hoisting": 2316,
+   "fire": 1067,
+   "electrical": 695,
+   "gas_ignition": 582
+  },
+  "seconds": 4.2
+ },
+ "mine_injury_severity": {
+  "family": "mine_injury_severity",
+  "candidates": 113993,
+  "conflicts_dropped": 13,
+  "items": 20000,
+  "splits": {
+   "train": 15997,
+   "test": 1993,
+   "validation": 2010
+  },
+  "labels": {
+   "3": 6666,
+   "1": 6282,
+   "2": 3921,
+   "0": 2776,
+   "4": 234,
+   "5": 121
+  },
+  "natural_labels": {
+   "3": 48176,
+   "1": 31421,
+   "2": 19039,
+   "0": 13631,
+   "4": 1082,
+   "5": 530
+  },
+  "seconds": 4.2
+ },
+ "vehicle_complaint_component": {
+  "family": "vehicle_complaint_component",
+  "candidates": 6673,
+  "conflicts_dropped": 0,
+  "items": 5387,
+  "splits": {
+   "train": 4333,
+   "test": 544,
+   "validation": 510
+  },
+  "labels": {
+   "engine": 1005,
+   "electrical": 1005,
+   "power_train": 1005,
+   "steering": 588,
+   "visibility": 489,
+   "brakes": 341,
+   "fuel": 335,
+   "air_bags": 271,
+   "suspension": 220,
+   "collision_avoidance": 128
+  },
+  "natural_labels": {
+   "engine": 1989,
+   "power_train": 1247,
+   "electrical": 1023,
+   "steering": 588,
+   "visibility": 489,
+   "brakes": 341,
+   "fuel": 335,
+   "air_bags": 271,
+   "suspension": 220,
+   "collision_avoidance": 128
+  },
+  "seconds": 0.7
+ },
+ "vehicle_recall_component": {
+  "family": "vehicle_recall_component",
+  "candidates": 15825,
+  "conflicts_dropped": 4,
+  "items": 15376,
+  "splits": {
+   "train": 12312,
+   "test": 1520,
+   "validation": 1544
+  },
+  "labels": {
+   "electrical": 2201,
+   "steering": 1576,
+   "suspension": 1395,
+   "brakes": 1338,
+   "structure": 1303,
+   "fuel": 1299,
+   "power_train": 1257,
+   "lighting": 1123,
+   "engine": 1059,
+   "air_bags": 990,
+   "tires": 935,
+   "seat_belts": 900
+  },
+  "natural_labels": {
+   "electrical": 2201,
+   "steering": 1576,
+   "suspension": 1395,
+   "brakes": 1338,
+   "structure": 1303,
+   "fuel": 1299,
+   "power_train": 1257,
+   "lighting": 1123,
+   "engine": 1059,
+   "air_bags": 990,
+   "tires": 935,
+   "seat_belts": 900
+  },
+  "seconds": 0.5
+ },
+ "emissions_allowances_surrendered": {
+  "family": "emissions_allowances_surrendered",
+  "candidates": 23017,
+  "conflicts_dropped": 0,
+  "items": 8444,
+  "splits": {
+   "test": 899,
+   "train": 6773,
+   "validation": 772
+  },
+  "labels": {
+   "yes": 4222,
+   "no": 4222
+  },
+  "natural_labels": {
+   "yes": 18795,
+   "no": 4222
+  },
+  "seconds": 1.9
+ },
+ "real_nonprofit_return_error": {
+  "family": "real_nonprofit_return_error",
+  "candidates": 2136,
+  "conflicts_dropped": 0,
+  "items": 366,
+  "splits": {
+   "train": 290,
+   "validation": 34,
+   "test": 42
+  },
+  "labels": {
+   "yes": 183,
+   "no": 183
+  },
+  "natural_labels": {
+   "yes": 1953,
+   "no": 183
+  },
+  "seconds": 0.6
+ },
+ "real_balance_sheet_mismatch": {
+  "family": "real_balance_sheet_mismatch",
+  "candidates": 2148,
+  "conflicts_dropped": 0,
+  "items": 306,
+  "splits": {
+   "test": 24,
+   "validation": 29,
+   "train": 253
+  },
+  "labels": {
+   "yes": 153,
+   "no": 153
+  },
+  "natural_labels": {
+   "yes": 1978,
+   "no": 153
+  },
+  "seconds": 1.7
+ },
+ "real_filing_error_term": {
+  "family": "real_filing_error_term",
+  "candidates": 4572,
+  "conflicts_dropped": 0,
+  "items": 4525,
+  "splits": {
+   "train": 3639,
+   "test": 444,
+   "validation": 442
+  },
+  "labels": {
+   "nci": 1057,
+   "income_tax": 794,
+   "equity": 454,
+   "investing": 343,
+   "change_in_cash": 313,
+   "operating": 253,
+   "net_income_parent": 197,
+   "financing": 187,
+   "after_tax": 168,
+   "liabilities": 158,
+   "pretax": 150,
+   "cash_end": 93,
+   "cash_begin": 85,
+   "fx": 57,
+   "parent": 54,
+   "profit_loss": 53,
+   "liabilities_and_equity": 37,
+   "total": 19,
+   "parent_equity": 17,
+   "total_equity": 14,
+   "change_excl_fx": 12,
+   "temporary_equity": 5,
+   "discontinued_operations": 3,
+   "equity_method_income": 2
+  },
+  "natural_labels": {
+   "nci": 1057,
+   "income_tax": 794,
+   "equity": 454,
+   "investing": 343,
+   "change_in_cash": 313,
+   "operating": 253,
+   "net_income_parent": 197,
+   "financing": 187,
+   "after_tax": 168,
+   "liabilities": 158,
+   "pretax": 150,
+   "cash_end": 93,
+   "cash_begin": 85,
+   "fx": 57,
+   "parent": 54,
+   "profit_loss": 53,
+   "liabilities_and_equity": 37,
+   "total": 19,
+   "parent_equity": 17,
+   "total_equity": 14,
+   "change_excl_fx": 12,
+   "temporary_equity": 5,
+   "discontinued_operations": 3,
+   "equity_method_income": 2
+  },
+  "seconds": 0.9
+ },
+ "real_cfr_amendment_error": {
+  "family": "real_cfr_amendment_error",
+  "candidates": 382,
+  "conflicts_dropped": 1,
+  "items": 380,
+  "splits": {
+   "test": 32,
+   "train": 326,
+   "validation": 22
+  },
+  "labels": {
+   "no": 190,
+   "yes": 190
+  },
+  "natural_labels": {
+   "no": 190,
+   "yes": 190
+  },
+  "seconds": 0.8
+ }
+}

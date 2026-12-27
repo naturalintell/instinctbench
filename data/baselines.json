@@ -1,0 +1,485 @@
+{
+ "bank_item_for_definition": {
+  "test_n": 1500,
+  "majority": 0.186,
+  "overlap": 0.7213
+ },
+ "bank_balance_sheet_check": {
+  "test_n": 1500,
+  "majority": 0.5027,
+  "words": 0.5073,
+  "numbers": 0.764
+ },
+ "bank_fails_within_two_years": {
+  "test_n": 330,
+  "majority": 0.5606,
+  "words": 0.8,
+  "numbers": 0.9152
+ },
+ "bank_highest_capital_ratio": {
+  "test_n": 1500,
+  "majority": 0.266,
+  "overlap": 0.266
+ },
+ "fed_document_type": {
+  "test_n": 1500,
+  "majority": 0.316,
+  "words": 0.9307
+ },
+ "fed_release_topic": {
+  "test_n": 444,
+  "majority": 0.3041,
+  "words": 0.9842
+ },
+ "discount_window_record_check": {
+  "test_n": 1500,
+  "majority": 0.524,
+  "words": 0.5393,
+  "numbers": 0.8653
+ },
+ "claim_vs_fed_document": {
+  "test_n": 1500,
+  "majority": 0.5147,
+  "words": 0.5167
+ },
+ "claim_vs_sec_complaint": {
+  "test_n": 1182,
+  "majority": 0.5025,
+  "words": 0.5102
+ },
+ "claim_vs_doj_release": {
+  "test_n": 1500,
+  "majority": 0.506,
+  "words": 0.5227
+ },
+ "claim_vs_regulation": {
+  "test_n": 1500,
+  "majority": 0.512,
+  "words": 0.4887
+ },
+ "claim_vs_prospectus": {
+  "test_n": 1500,
+  "majority": 0.518,
+  "words": 0.6253
+ },
+ "claim_vs_fed_paper": {
+  "test_n": 587,
+  "majority": 0.5043,
+  "words": 0.494
+ },
+ "xbrl_tag_for_definition": {
+  "test_n": 521,
+  "majority": 0.1843,
+  "overlap": 0.499
+ },
+ "xbrl_debit_or_credit": {
+  "test_n": 494,
+  "majority": 0.5121,
+  "words": 0.8462
+ },
+ "line_item_statement": {
+  "test_n": 1500,
+  "majority": 0.344,
+  "words": 0.8013
+ },
+ "line_item_tag": {
+  "test_n": 1500,
+  "majority": 0.1713,
+  "overlap": 0.6607
+ },
+ "filing_totals_check": {
+  "test_n": 1500,
+  "majority": 0.5027,
+  "words": 0.528,
+  "numbers": 0.574
+ },
+ "filing_which_figure_is_wrong": {
+  "test_n": 1500,
+  "majority": 0.5307,
+  "overlap": 0.5307
+ },
+ "insider_transaction_code": {
+  "test_n": 1500,
+  "majority": 0.2247,
+  "words": 0.808
+ },
+ "complaint_product": {
+  "test_n": 23,
+  "majority": 0.2174,
+  "words": 0.913
+ },
+ "sba_loan_charged_off": {
+  "test_n": 1442,
+  "majority": 0.5146,
+  "words": 0.57,
+  "numbers": 0.5693
+ },
+ "sba_guarantee_within_cap": {
+  "test_n": 1500,
+  "majority": 0.5773,
+  "words": 0.812,
+  "numbers": 0.94
+ },
+ "chain_proposal_type": {
+  "test_n": 562,
+  "majority": 0.29,
+  "words": 0.9306
+ },
+ "chain_vote_tally": {
+  "test_n": 360,
+  "majority": 0.6861,
+  "words": 0.8111,
+  "numbers": 0.9917
+ },
+ "chain_proposal_outcome": {
+  "test_n": 283,
+  "majority": 0.5336,
+  "words": 0.8198
+ },
+ "cot_open_interest_check": {
+  "test_n": 1500,
+  "majority": 0.5047,
+  "words": 0.4867,
+  "numbers": 0.61
+ },
+ "cot_speculators_net_long": {
+  "test_n": 1500,
+  "majority": 0.536,
+  "words": 0.6273,
+  "numbers": 0.974
+ },
+ "fcm_net_capital_check": {
+  "test_n": 939,
+  "majority": 0.5027,
+  "words": 0.4835,
+  "numbers": 0.6848
+ },
+ "auction_bid_to_cover": {
+  "test_n": 1139,
+  "majority": 0.2634,
+  "overlap": 0.2432
+ },
+ "treasury_security_type": {
+  "test_n": 1141,
+  "majority": 0.759,
+  "words": 0.9833,
+  "numbers": 0.9991
+ },
+ "yield_curve_inverted": {
+  "test_n": 187,
+  "majority": 0.4171,
+  "words": 0.7273,
+  "numbers": 0.9037
+ },
+ "fund_holding_asset_class": {
+  "test_n": 1500,
+  "majority": 0.2727,
+  "words": 0.676
+ },
+ "money_fund_holding_category": {
+  "test_n": 1500,
+  "majority": 0.2547,
+  "words": 0.8727
+ },
+ "prospectus_section": {
+  "test_n": 1500,
+  "majority": 0.348,
+  "words": 0.9967
+ },
+ "fund_fee_table_check": {
+  "test_n": 1500,
+  "majority": 0.51,
+  "words": 0.528,
+  "numbers": 0.5993
+ },
+ "form_d_amounts_check": {
+  "test_n": 1500,
+  "majority": 0.5127,
+  "words": 0.5373,
+  "numbers": 0.6827
+ },
+ "private_issuer_industry": {
+  "test_n": 1500,
+  "majority": 0.2787,
+  "words": 0.702
+ },
+ "bdc_loan_marked_below_90": {
+  "test_n": 1500,
+  "majority": 0.5587,
+  "words": 0.7387,
+  "numbers": 0.836
+ },
+ "short_interest_percent_check": {
+  "test_n": 1500,
+  "majority": 0.5053,
+  "words": 0.5027,
+  "numbers": 0.736
+ },
+ "fails_to_deliver_value": {
+  "test_n": 1500,
+  "majority": 0.546,
+  "words": 0.562,
+  "numbers": 0.9873
+ },
+ "pension_plan_accounts_check": {
+  "test_n": 1500,
+  "majority": 0.5233,
+  "words": 0.494,
+  "numbers": 0.6453
+ },
+ "pension_funding_status": {
+  "test_n": 615,
+  "majority": 0.4244,
+  "words": 0.3854,
+  "numbers": 0.865
+ },
+ "proxy_proposal_sponsor": {
+  "test_n": 220,
+  "majority": 0.6273,
+  "words": 0.7955
+ },
+ "proxy_vote_cast": {
+  "test_n": 1500,
+  "majority": 0.5207,
+  "words": 0.7253
+ },
+ "rule_action_type": {
+  "test_n": 501,
+  "majority": 0.3453,
+  "words": 0.9281
+ },
+ "notice_issuing_agency": {
+  "test_n": 1500,
+  "majority": 0.192,
+  "overlap": 0.6593
+ },
+ "regulation_heading_match": {
+  "test_n": 1500,
+  "majority": 0.1813,
+  "overlap": 0.6447
+ },
+ "amendment_applied": {
+  "test_n": 1294,
+  "majority": 0.5093,
+  "words": 0.4985
+ },
+ "bill_policy_area": {
+  "test_n": 1500,
+  "majority": 0.1367,
+  "words": 0.7853
+ },
+ "roll_call_result": {
+  "test_n": 1500,
+  "majority": 0.6067,
+  "words": 0.9493,
+  "numbers": 0.9907
+ },
+ "mp_interest_category": {
+  "test_n": 986,
+  "majority": 0.2556,
+  "words": 0.7982
+ },
+ "bank_enforcement_type": {
+  "test_n": 196,
+  "majority": 0.3929,
+  "words": 0.9796
+ },
+ "doj_case_topic": {
+  "test_n": 1500,
+  "majority": 0.174,
+  "words": 0.9167
+ },
+ "sanctions_alias_match": {
+  "test_n": 1500,
+  "majority": 0.5587,
+  "words": 0.602
+ },
+ "lei_checksum": {
+  "test_n": 1140,
+  "majority": 0.5246,
+  "words": 0.4754,
+  "numbers": 0.5307
+ },
+ "entity_other_name_match": {
+  "test_n": 1500,
+  "majority": 0.5573,
+  "words": 0.6007
+ },
+ "company_sector_from_name": {
+  "test_n": 1500,
+  "majority": 0.2047,
+  "words": 0.414
+ },
+ "occupation_for_duties": {
+  "test_n": 519,
+  "majority": 0.2062,
+  "overlap": 0.6397
+ },
+ "prevailing_wage_level": {
+  "test_n": 1500,
+  "majority": 0.2313,
+  "words": 0.27,
+  "numbers": 0.9127
+ },
+ "storm_event_type": {
+  "test_n": 1500,
+  "majority": 0.19,
+  "words": 0.8587
+ },
+ "storm_casualties_reported": {
+  "test_n": 608,
+  "majority": 0.5082,
+  "words": 0.9276
+ },
+ "disaster_damage_category": {
+  "test_n": 1500,
+  "majority": 0.2527,
+  "words": 0.824
+ },
+ "disaster_federal_share": {
+  "test_n": 1290,
+  "majority": 0.7659,
+  "words": 0.7791,
+  "numbers": 0.9837
+ },
+ "indicator_for_definition": {
+  "test_n": 441,
+  "majority": 0.1859,
+  "overlap": 0.7596
+ },
+ "largest_change_in_series": {
+  "test_n": 1500,
+  "majority": 0.094
+ },
+ "country_income_group": {
+  "test_n": 112,
+  "majority": 0.5,
+  "words": 0.6518,
+  "numbers": 0.7589
+ },
+ "audit_finding_requirement": {
+  "test_n": 1500,
+  "majority": 0.206,
+  "words": 0.9087
+ },
+ "audit_material_weakness": {
+  "test_n": 1500,
+  "majority": 0.52,
+  "words": 0.7067
+ },
+ "audit_questioned_costs": {
+  "test_n": 1500,
+  "majority": 0.546,
+  "words": 0.8353
+ },
+ "grant_activity_category": {
+  "test_n": 1500,
+  "majority": 0.1587,
+  "words": 0.8713
+ },
+ "contract_goods_works_services": {
+  "test_n": 1500,
+  "majority": 0.6567,
+  "words": 0.8427
+ },
+ "charity_purpose": {
+  "test_n": 1500,
+  "majority": 0.2073,
+  "words": 0.8607
+ },
+ "nonprofit_return_check": {
+  "test_n": 1500,
+  "majority": 0.5107,
+  "words": 0.5333,
+  "numbers": 0.62
+ },
+ "loan_within_conforming_limit": {
+  "test_n": 1500,
+  "majority": 0.512,
+  "words": 0.4973,
+  "numbers": 0.992
+ },
+ "assessment_ratio_check": {
+  "test_n": 1500,
+  "majority": 0.5,
+  "words": 0.5347,
+  "numbers": 0.7267
+ },
+ "retracted_paper_field": {
+  "test_n": 1500,
+  "majority": 0.258,
+  "words": 0.866
+ },
+ "tariff_heading": {
+  "test_n": 1500,
+  "majority": 0.1713,
+  "overlap": 0.5013
+ },
+ "import_code_industry": {
+  "test_n": 1500,
+  "majority": 0.284,
+  "words": 0.9067
+ },
+ "research_award_directorate": {
+  "test_n": 1500,
+  "majority": 0.2353,
+  "words": 0.848
+ },
+ "small_business_award_agency": {
+  "test_n": 1500,
+  "majority": 0.1893,
+  "words": 0.7673
+ },
+ "device_recall_severity": {
+  "test_n": 433,
+  "majority": 0.6028,
+  "words": 0.7021
+ },
+ "drug_recall_severity": {
+  "test_n": 406,
+  "majority": 0.5542,
+  "words": 0.734
+ },
+ "mine_accident_class": {
+  "test_n": 1500,
+  "majority": 0.2167,
+  "words": 0.79
+ },
+ "mine_injury_severity": {
+  "test_n": 1500,
+  "majority": 0.3293,
+  "words": 0.6207
+ },
+ "vehicle_complaint_component": {
+  "test_n": 544,
+  "majority": 0.2004,
+  "words": 0.8511
+ },
+ "vehicle_recall_component": {
+  "test_n": 1500,
+  "majority": 0.1447,
+  "words": 0.8927
+ },
+ "emissions_allowances_surrendered": {
+  "test_n": 899,
+  "majority": 0.5072,
+  "words": 0.6218,
+  "numbers": 0.7308
+ },
+ "real_nonprofit_return_error": {
+  "test_n": 366,
+  "majority": 0.5
+ },
+ "real_balance_sheet_mismatch": {
+  "test_n": 306,
+  "majority": 0.5
+ },
+ "real_filing_error_term": {
+  "test_n": 4525,
+  "majority": 0.2336
+ },
+ "real_cfr_amendment_error": {
+  "test_n": 380,
+  "majority": 0.5
+ }
+}

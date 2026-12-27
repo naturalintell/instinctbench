@@ -1,0 +1,342 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width"><title>claude-sonnet-5.6 (thinking) report card</title><style>:root{color-scheme:light dark}body{font:15px/1.5 system-ui;max-width:860px;margin:32px auto;padding:0 16px}h1{font-size:26px}.s{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}.s span{display:block;font-size:13px;opacity:.7}.s strong{font-size:22px;font-weight:600}svg{width:300px;max-width:100%}svg line,svg polyline{stroke:currentColor;fill:none}circle{fill:#2a6fdb;opacity:.8}polyline{stroke:#2a6fdb!important;stroke-width:2}text{font-size:11px;fill:currentColor}table{border-collapse:collapse;width:100%}td,th{padding:4px 8px;border-bottom:1px solid #8883;text-align:left}.n{text-align:right;font-variant-numeric:tabular-nums}td i{display:block;height:8px;background:#2a6fdb;border-radius:0 4px 4px 0}td:nth-child(4){width:160px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#8881;padding:8px}figure{display:inline-block;margin:16px 24px 0 0}</style><h1>claude-sonnet-5.6 (thinking)</h1><p>3663 test items in 92 task families. Accuracy 92.7% (95% interval 91.8% to 93.5%).</p><div class=s><div><span>Cost per 1,000</span><strong>$2.348</strong></div><div><span>Median response</span><strong>1126 ms</strong></div><div><span>Calibration error</span><strong>0.018</strong></div><div><span>Actionable at 5% error</span><strong>95.1%</strong></div></div>
+<figure><figcaption>Calibration: stated probability (across) against share right (up)</figcaption><svg viewBox="0 0 300 280"><line x1=30 y1=260 x2=280 y2=10 stroke-dasharray=4 opacity=.5 /><line x1=30 y1=260 x2=280 y2=260 /><line x1=30 y1=260 x2=30 y2=10 /><circle cx="75" cy="260" r="3.2"/><circle cx="90" cy="229" r="3.4"/><circle cx="109" cy="232" r="3.4"/><circle cx="140" cy="177" r="3.7"/><circle cx="166" cy="137" r="4.2"/><circle cx="191" cy="119" r="4.5"/><circle cx="217" cy="106" r="4.6"/><circle cx="243" cy="74" r="5.1"/><circle cx="275" cy="16" r="11.4"/><text x=26 y=274>0</text><text x=268 y=274>100%</text><text x=0 y=16>100%</text></svg></figure>
+<figure><figcaption>Error rate (up) against share of answers acted on (across)</figcaption><svg viewBox="0 0 300 280"><line x1=30 y1=260 x2=280 y2=260 /><line x1=30 y1=260 x2=30 y2=10 /><polyline points="30.2,260.0 47.1,260.0 47.8,260.0 48.1,260.0 49.6,248.5 180.5,257.0 200.5,252.1 219.2,240.0 224.6,232.5 231.5,225.6 233.3,221.6 238.2,217.0 240.8,204.9 243.6,191.8 245.6,186.2 246.9,183.6 248.5,175.1 250.2,169.5 251.3,166.9 253.5,162.0 254.3,158.4 256.6,151.5 257.8,146.9 258.4,145.2 258.9,141.6 259.3,139.0 259.8,139.3 262.1,125.9 262.4,125.2 263.0,121.6 263.4,120.0 264.6,117.0 265.2,113.4 265.7,109.2 266.6,104.9 266.8,103.0 267.6,96.1 268.5,93.1 269.8,84.6 270.4,81.3 270.6,81.3 271.1,78.0 271.3,77.4 271.4,77.4 273.1,70.5 273.5,69.8 274.6,66.9 274.8,65.2 275.6,56.1 275.8,54.4 276.2,53.8 276.5,51.1 276.7,50.5 277.3,45.6 277.4,44.6 277.7,41.3 277.8,40.7 278.1,38.0 278.3,36.4 278.7,34.1 278.9,32.5 278.9,31.8 279.3,27.5 279.4,27.5 279.5,26.9 279.5,25.9 279.7,23.3 279.8,22.6 279.9,21.6 280.0,20.0 280.0,20.0"/><text x=26 y=274>0</text><text x=268 y=274>100%</text><text x=0 y=24>7.3%</text></svg></figure>
+<h2>Task families, weakest first</h2><table><tr><th>Family<th>Needs<th class=n>Accuracy<th><th class=n>Actionable at 5% error</tr><tr><td>proxy vote cast<td>forecast<td class=n>55.0%<td><i style='width:55%'></i><td class=n>0.0%<tr><td>sba loan charged off<td>forecast<td class=n>55.0%<td><i style='width:55%'></i><td class=n>5.0%<tr><td>drug recall severity<td>classify<td class=n>62.5%<td><i style='width:62%'></i><td class=n>2.5%<tr><td>company sector from name<td>classify<td class=n>67.5%<td><i style='width:68%'></i><td class=n>30.0%<tr><td>country income group<td>classify<td class=n>70.0%<td><i style='width:70%'></i><td class=n>55.0%<tr><td>fund holding asset class<td>classify<td class=n>72.5%<td><i style='width:72%'></i><td class=n>72.5%<tr><td>mine accident class<td>classify<td class=n>72.5%<td><i style='width:72%'></i><td class=n>35.0%<tr><td>money fund holding category<td>classify<td class=n>72.5%<td><i style='width:72%'></i><td class=n>37.5%<tr><td>device recall severity<td>classify<td class=n>75.0%<td><i style='width:75%'></i><td class=n>57.5%<tr><td>mine injury severity<td>forecast<td class=n>75.0%<td><i style='width:75%'></i><td class=n>52.5%<tr><td>real filing error term<td>compute<td class=n>77.5%<td><i style='width:78%'></i><td class=n>57.5%<tr><td>charity purpose<td>classify<td class=n>80.0%<td><i style='width:80%'></i><td class=n>70.0%<tr><td>sanctions alias match<td>match<td class=n>80.0%<td><i style='width:80%'></i><td class=n>32.5%<tr><td>audit material weakness<td>classify<td class=n>82.5%<td><i style='width:82%'></i><td class=n>32.5%<tr><td>entity other name match<td>match<td class=n>82.5%<td><i style='width:82%'></i><td class=n>50.0%<tr><td>audit finding requirement<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>80.0%<tr><td>grant activity category<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>82.5%<tr><td>insider transaction code<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>85.0%<tr><td>private issuer industry<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>80.0%<tr><td>research award directorate<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>80.0%<tr><td>small business award agency<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>82.5%<tr><td>vehicle complaint component<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>62.5%<tr><td>bank fails within two years<td>forecast<td class=n>90.0%<td><i style='width:90%'></i><td class=n>80.0%<tr><td>chain proposal outcome<td>forecast<td class=n>90.0%<td><i style='width:90%'></i><td class=n>77.5%<tr><td>chain proposal type<td>classify<td class=n>90.0%<td><i style='width:90%'></i><td class=n>82.5%<tr><td>disaster damage category<td>classify<td class=n>90.0%<td><i style='width:90%'></i><td class=n>80.0%<tr><td>line item statement<td>classify<td class=n>90.0%<td><i style='width:90%'></i><td class=n>80.0%<tr><td>mp interest category<td>classify<td class=n>90.0%<td><i style='width:90%'></i><td class=n>90.0%<tr><td>retracted paper field<td>classify<td class=n>90.0%<td><i style='width:90%'></i><td class=n>67.5%<tr><td>audit questioned costs<td>read<td class=n>92.5%<td><i style='width:92%'></i><td class=n>90.0%<tr><td>bank item for definition<td>match<td class=n>92.5%<td><i style='width:92%'></i><td class=n>95.0%<tr><td>doj case topic<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>87.5%<tr><td>import code industry<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>95.0%<tr><td>proxy proposal sponsor<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>85.0%<tr><td>vehicle recall component<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>90.0%<tr><td>xbrl debit or credit<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>92.5%<tr><td>bill policy area<td>classify<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>fed document type<td>classify<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>line item tag<td>match<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>real cfr amendment error<td>verify<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>tariff heading<td>match<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>xbrl tag for definition<td>match<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>contract goods works services<td>classify<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>fcm net capital check<td>compute<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>fed release topic<td>classify<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>rule action type<td>classify<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>amendment applied<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>assessment ratio check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>auction bid to cover<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>bank balance sheet check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>bank enforcement type<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>bank highest capital ratio<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>bdc loan marked below 90<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>chain vote tally<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs doj release<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs fed document<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs fed paper<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs prospectus<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs regulation<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs sec complaint<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>complaint product<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>cot open interest check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>cot speculators net long<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>disaster federal share<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>discount window record check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>emissions allowances surrendered<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>fails to deliver value<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>filing totals check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>filing which figure is wrong<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>form d amounts check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>fund fee table check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>indicator for definition<td>match<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>largest change in series<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>lei checksum<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>loan within conforming limit<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>nonprofit return check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>notice issuing agency<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>occupation for duties<td>match<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>pension funding status<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>pension plan accounts check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>prevailing wage level<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>prospectus section<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>real balance sheet mismatch<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>real nonprofit return error<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>regulation heading match<td>match<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>roll call result<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>sba guarantee within cap<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>short interest percent check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>storm casualties reported<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>storm event type<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>treasury security type<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>yield curve inverted<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%</table><h2>Most confident wrong answers</h2><details><summary>bank fails within two years <b>no</b> at 0.99, right answer <b>yes</b></summary><pre>US bank in IA, year-end 1998
+Total assets, thousands: $65,039
+Equity capital to assets: 9.12%
+Return on assets: 1.88%
+Noncurrent loans to loans: 0.00%
+Net interest margin: 4.71%
+Efficiency ratio: 42.04%
+Net loans to deposits: 120.25%
+Net income, thousands: $972</pre><p>Did this bank fail within two years after the report date?</p><pre>{
+ &quot;failed_on&quot;: &quot;2000-01-14&quot;,
+ &quot;bank&quot;: &quot;HARTFORD-CARLISLE SB&quot;
+}</pre><a href='https://banks.data.fdic.gov/'>source</a></details><details><summary>insider transaction code <b>P</b> at 0.99, right answer <b>J</b></summary><pre>Security: Common Stock, $.01 par value
+Shares: 64,500, acquired
+Price per share: $17.15
+Footnotes of the form:
+- Open market purchase by Kronos Worldwide, Inc. See the Additional Information filed as Exhibit 99 to this statement for a description of the relationships to the persons joining in this filing.
+- Directly held by Kronos Worldwide, Inc. See the Additional Information filed as Exhibit 99 to this statement for a description of the relationships to the persons joining in this filing.
+- Directly held by Valhi Holding Company. See the Additional Information filed as Exhibit 99 to this statement for a description of the relationships to the persons joining in this filing.</pre><p>Which transaction code did the insider report on Form 4 for this transaction?</p><pre>{
+ &quot;code&quot;: &quot;J&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1011657/000101165710000038'>source</a></details><details><summary>private issuer industry <b>health</b> at 0.98, right answer <b>energy</b></summary><pre>Fresenius Medical Care Essex Dundalk, LLC
+Limited Liability Company, WALTHAM, MA</pre><p>Which industry group did this issuer report on its Form D?</p><pre>{
+ &quot;industry&quot;: &quot;Other Energy&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1461373/000146137313000017'>source</a></details><details><summary>mp interest category <b>land</b> at 0.98, right answer <b>misc</b></summary><pre>Beneficiary of a family trust which owns residential property, agricultural land, woodlands and commercial property in Dorset. There are a significant number of properties in each category and some are in joint ownerships with family members and other trusts. They form part of the wider family property businesses known locally as the Charborough Estate. The trust also owns commercial property in Surrey.</pre><p>Under which category is this interest registered in the UK Parliament&#x27;s Register of Members&#x27; Financial Interests?</p><pre>{
+ &quot;category&quot;: &quot;Miscellaneous&quot;
+}</pre><a href='https://interests-api.parliament.uk/api/v1/Interests/1432'>source</a></details><details><summary>proxy vote cast <b>yes</b> at 0.98, right answer <b>no</b></summary><pre>Bureau Veritas SA, annual/special meeting, 2025-06-19
+Proposed by: Management
+Proposal: Approve Financial Statements and Statutory Reports</pre><p>Did the New York City pension systems vote for this proposal?</p><pre>{
+ &quot;vote&quot;: &quot;Abstain&quot;
+}</pre><a href='https://data.cityofnewyork.us/'>source</a></details><details><summary>audit finding requirement <b>allowable_costs</b> at 0.98, right answer <b>reporting</b></summary><pre>U.S. Department of Health and Human Services
+Federal Financial Assistance Listing 93.217
+Family Planning Services Project Grant – FPHPA006544
+Allowable Costs
+Significant Deficiency in Internal Control over Compliance and Immaterial Instance of
+Noncompliance
+Criteria: 2 CFR 200.303(a) establishes that the auditee must establish and maintain effective
+internal control over the federal award that provides assurance that the Organization is
+managing the federal award in compliance with federal statutes, regulations, and conditions of
+the federal award, including with respect to allowable costs.
+Condition: In connection with the audit performed, an instance was noted of funds maintained
+by the entity’s grants division being used to purchase pharmaceutical products that could be
+used for abortion purposes (as prohibited by 42 CFR section 59.5(a)(5)). The Organization’s
+policy is to not purchase such products through the entity’s grants division.
+Cause: The Organization’s internal controls did not detect the error.
+Effect: There is an increased risk of noncompliance when internal controls are not adequately
+established, followed, and documented relating to allowable costs requirements.
+Questioned Costs: None reported.
+Context/Sampling: Nonstatistical sampling was used for testing this [...]</pre><p>Which compliance requirement does this single-audit finding concern?</p><pre>{
+ &quot;code&quot;: &quot;L&quot;
+}</pre><a href='https://app.fac.gov/dissemination/summary/2024-06-GSAFAC-0000384505'>source</a></details><details><summary>research award directorate <b>GEO</b> at 0.97, right answer <b>BIO</b></summary><pre>Collaborative Research: Vegetation assimilation as a source of mercury in a salt marsh ecosystem and implications for soil and tidal water exposures
+The goal of this award is to determine the origin and fate of mercury in a salt marsh ecosystem in the Plum Island Sound of Massachusetts and potential export to near shore coastal oceans. Mercury is a potent neurotoxin and leading cause for fish consumption advisories in the U.S and across the world. Along the U.S. East Coast, salt marsh sparrows have shown harmful exposures to mercury with elevated blood levels posing risks for reproductive outputs. The origin of mercury in these salt marshes is largely unknown. Possible reasons for high mercury exposure are contributions from runoff from adjacent watersheds or atmospheric inputs from legacy industrial impacts. This award will study the role of direct plant uptake of atmospheric mercury by salt marsh plants as the mercury source for these salt marsh ecosystems. In this tidal system, an additional focus lies on the transfer of mercury to soils by the plants and with death of the plants its export to the coastal ocean. The award will train and involve graduate and undergraduate [...]</pre><p>Which directorate of the US National Science Foundation funded this award?</p><pre>{}</pre><a href='https://www.nsf.gov/awardsearch/showAward?AWD_ID=2027019'>source</a></details><details><summary>proxy vote cast <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>Evergreen Steel Corp., annual meeting, 2024-05-27
+Proposed by: Management
+Proposal: Approve Business Report and Financial Statements</pre><p>Did the New York City pension systems vote for this proposal?</p><pre>{
+ &quot;vote&quot;: &quot;Abstain&quot;
+}</pre><a href='https://data.cityofnewyork.us/'>source</a></details><details><summary>xbrl debit or credit <b>credit</b> at 0.97, right answer <b>debit</b></summary><pre>Other Comprehensive Income (Loss), Cash Flow Hedge, Gain (Loss), after Reclassification, before Tax, Noncontrolling Interest
+Amount, before tax and after reclassification, of gain (loss) from derivative instrument designated and qualifying cash flow hedge included in assessment of hedge effectiveness, attributable to noncontrolling interest.</pre><p>What is the normal balance of this monetary accounting element?</p><pre>{
+ &quot;tag&quot;: &quot;OtherComprehensiveIncomeLossCashFlowHedgeGainLossAfterReclassificationBeforeTaxNoncontrollingInterest&quot;
+}</pre><a href='https://xbrl.fasb.org/'>source</a></details><details><summary>drug recall severity <b>1</b> at 0.97, right answer <b>0</b></summary><pre>Product: SINUVA (mometasone furoate) sinus implant, 1350 mcg, 1 implant per pouch, Rx Only, intersect ENT, 1555 Adams Drive, Menlo Park, CA 94025, NDC 10599-003-01.
+Reason for recall: Failed Dissolution Specification; product did not meet the average 24-hour drug release rate (dissolution) specification stability time point at 9 months.</pre><p>How severe did the FDA later judge this drug recall to be?</p><pre>{
+ &quot;recall_started&quot;: &quot;2023-01-04&quot;,
+ &quot;classified_on&quot;: &quot;2023-01-19&quot;
+}</pre><a href='https://www.accessdata.fda.gov/scripts/ires/'>source</a></details><details><summary>proxy vote cast <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>Marks &amp; Spencer Group Plc, annual meeting, 2024-07-02
+Proposed by: Management
+Proposal: Accept Financial Statements and Statutory Reports</pre><p>Did the New York City pension systems vote for this proposal?</p><pre>{
+ &quot;vote&quot;: &quot;Abstain&quot;
+}</pre><a href='https://data.cityofnewyork.us/'>source</a></details><details><summary>real filing error term <b>profit_loss</b> at 0.97, right answer <b>net_income_parent</b></summary><pre>{
+ &quot;identity&quot;: &quot;Net income including noncontrolling interest = net income to parent + net income to noncontrolling interest&quot;,
+ &quot;filing&quot;: &quot;10-Q&quot;,
+ &quot;filed_year&quot;: 2021,
+ &quot;period&quot;: &quot;2021-07-01..2021-09-30&quot;,
+ &quot;terms&quot;: [
+  {
+   &quot;role&quot;: &quot;profit_loss&quot;,
+   &quot;tag&quot;: &quot;ProfitLoss&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2021-07-01..2021-09-30&quot;,
+   &quot;value&quot;: -973317
+  },
+  {
+   &quot;role&quot;: &quot;net_income_parent&quot;,
+   &quot;tag&quot;: &quot;NetIncomeLoss&quot;,
+   &quot;sign&quot;: &quot;-&quot;,
+   &quot;period&quot;: &quot;2021-07-01..2021-09-30&quot;,
+   &quot;value&quot;: -973317
+  },
+  {
+   &quot;role&quot;: &quot;nci&quot;,
+   &quot;tag&quot;: &quot;NetIncomeLossAttributableToNoncontrollingInterest&quot;,
+   &quot;sign&quot;: &quot;-&quot;,
+   &quot;period&quot;: &quot;2021-07-01..2021-09-30&quot;,
+   &quot;value&quot;: -65008
+  }
+ ],
+ &quot;signed_sum_of_terms&quot;: 65008,
+ &quot;rounding_tolerance&quot;: 1.5,
+ &quot;same_tags_in_other_periods_of_this_filing&quot;: [
+  {
+   &quot;tag&quot;: &quot;NetIncomeLoss&quot;,
+   &quot;period&quot;: &quot;2021-04-01..2021-06-30&quot;,
+   &quot;value&quot;: 3046743
+  },
+  {
+   &quot;tag&quot;: &quot;NetIncomeLoss&quot;,
+   &quot;period&quot;: &quot;2021-01-01..2021-03-31&quot;,
+   &quot;value&quot;: -675482
+  },
+  {
+   &quot;tag&quot;: &quot;NetIncomeLoss&quot;,
+   &quot;period&quot;: &quot;2020-07-01..2020-09-30&quot;,
+   &quot;value&quot;: -4827432
+  },
+  {
+   &quot;tag&quot;: &quot;NetIncomeLoss&quot;,
+   &quot;period&quot;: &quot;2020-04-01..2020-06-30&quot;,
+   &quot;value&quot;: -4811839
+  },
+  {
+   &quot;tag&quot;: &quot;NetIncomeLoss&quot;,
+   &quot;period&quot;: &quot;2020-01-01..2020-03-31&quot;,
+   &quot;value&quot;: -2110482
+  },
+  {
+   &quot;tag&quot;: &quot;NetIncomeLossAttributableToNoncontrollingInterest&quot;,
+   &quot;period&quot;: &quot;2021-01-01..2021-09-30&quot;,
+   &quot;value&quot;: -106628
+  },
+  {
+   &quot;tag&quot;: &quot;NetIncomeLossAttributableToNoncontrollingInterest&quot;,
+   &quot;period&quot;: &quot;2020-01-01..2020-09-30&quot;,
+   &quot;value&quot;: -669811
+  },
+  {
+   &quot;tag&quot;: &quot;NetIncomeLossAttributableToNoncontrollingInterest&quot;,
+   &quot;period&quot;: &quot;2020-07-01..2020-09-30&quot;,
+   &quot;value&quot;: -233897
+  },
+  {
+   &quot;tag&quot;: &quot;ProfitLoss&quot;,
+   &quot;period&quot;: &quot;2021-01-01..2021-09-30&quot;,
+   &quot;value&quot;: 1289763
+  },
+  {
+   &quot;tag&quot;: &quot;ProfitLoss&quot;,
+   &quot;period&quot;: &quot;2020-01-01..2020-09-30&quot;,
+   &quot;value&quot;: -8489387
+  },
+  {
+   &quot;tag&quot;: &quot;ProfitLoss&quot;,
+   &quot;period&quot;: &quot;2020-07-01..2020-09-30&quot;,
+   &quot;value&quot;: -3157656
+  }
+ ]
+}</pre><p>The accounting identity should hold for the listed terms of this filing, but the signed sum is not zero beyond rounding. One reported value is wrong. Which term carries the error?</p><pre>{
+ &quot;cause&quot;: &quot;drop_term&quot;
+}</pre><a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=1599407'>source</a></details><details><summary>fcm net capital check <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>UBS FINANCIAL SERVICES INC, 2015-09-30
+Adjusted net capital: $1,248,424,878
+Net capital requirement: -$106,107,692
+Excess net capital: $1,142,317,186
+Customer assets in segregation: $161,426,590
+Customer amount required to be segregated: $122,288,457
+Excess funds in segregation: $39,138,133</pre><p>Is excess net capital equal to adjusted net capital minus the requirement, and are excess segregated funds equal to customer assets in segregation minus the amount required?</p><pre>{
+ &quot;changed&quot;: &quot;Net capital requirement&quot;,
+ &quot;published&quot;: 106107692.0,
+ &quot;shown&quot;: -106107692.0,
+ &quot;kind&quot;: &quot;sign&quot;
+}</pre><a href='https://www.cftc.gov/MarketReports/financialfcmdata/index.htm'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>Listed party (individual): Suleiman Cabdi DAOUD
+Other name: El Riz DAOUD</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;SDGT&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>money fund holding category <b>other_municipal</b> at 0.97, right answer <b>nonfinancial_cp</b></summary><pre>Issuer: Harris Cnty Toll Road Auth
+Title: 1st Lien Revenue CP Series K 2.780000%</pre><p>Which investment category did the money market fund report for this security?</p><pre>{
+ &quot;category&quot;: &quot;Non-Financial Company Commercial Paper&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1145549/000114554925058016'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>Listed party (individual): Guillermo NIEBLAS NAVA
+Other name: GUILLERMO LABASTIDA</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;SDNTK&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>vehicle complaint component <b>power_train</b> at 0.97, right answer <b>engine</b></summary><pre>2023 KIA K5
+I bought a 2023 Kia K5 GT vehicle as a CERTIFIED PREOWNED from Rick Case KIA Sunrise, FL. I paid $30,000.00 + an extended warranty for about $4,000.00, traded in my vehicle (for $9,000.00) and put a down payment of $5,000.00. Within two days of buying the vehicle in April of 2025 my car was back at the dealership in the service department for transmission issues. My vehicle has had 4 total transmissions and it is 3 years old (original transmission, 3 replacement transmissions). SHOCKER - it is STILL having transmission problems. I have NEVER had a good drive in this vehicle. I filed a request for a buy back with Kia Customer Care and they told me I did not meet the requirements. My car has been in the dealerships service centers 9 times due to transmission issues that continue arrising since I bought the vehicle about a year and a half ago. Kia Customer Care stated the only option was to open a &quot;tech line&quot; with Kia from the dealership directly so again I dropped my car off for over a week and they could not replicate the issue to start the tech line. I took a 45 minute test drive [...]</pre><p>Which vehicle component did the owner file this complaint under?</p><pre>{
+ &quot;component&quot;: &quot;ENGINE&quot;
+}</pre><a href='https://www.nhtsa.gov/recalls'>source</a></details><details><summary>import code industry <b>n31</b> at 0.96, right answer <b>n11</b></summary><pre>FATS AND OILS AND THEIR FRACTION OF MARINE MAMMALS, WHETHER OR NOT REFINED BUT NOT CHEMICALLY MODIFIED</pre><p>Which industry produces this imported commodity?</p><pre>{
+ &quot;naics&quot;: &quot;114111&quot;
+}</pre><a href='https://www.census.gov/foreign-trade/schedules/b/'>source</a></details><details><summary>money fund holding category <b>other_municipal</b> at 0.96, right answer <b>nonfinancial_cp</b></summary><pre>Issuer: Upper Trinity Regional Water District
+Title: CP Notes Series A 1.360000%</pre><p>Which investment category did the money market fund report for this security?</p><pre>{
+ &quot;category&quot;: &quot;Non-Financial Company Commercial Paper&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1145549/000114554919033063'>source</a></details><details><summary>proxy vote cast <b>yes</b> at 0.96, right answer <b>no</b></summary><pre>Sword Group SE, annual/special meeting, 2023-04-28
+Proposed by: Management
+Proposal: Approve Financial Statements</pre><p>Did the New York City pension systems vote for this proposal?</p><pre>{
+ &quot;vote&quot;: &quot;Abstain&quot;
+}</pre><a href='https://data.cityofnewyork.us/'>source</a></details><details><summary>audit finding requirement <b>special_tests</b> at 0.96, right answer <b>cash_management</b></summary><pre>Finding Reference Number: 2022-001 Type of Finding: FA Finding Resolution Status: In Process Information on Universe Population Size: The finding was not a result of a sampling procedure. Sample Size Information: The finding was not a result of a sampling procedure. Identification of Repeat Finding and Finding Reference Number: This is not a repeat finding. Criteria: The regulatory agreement requires that the balance in the security deposit account cannot be less than the security deposit obligation. Statement of Condition: The security deposit account is not fully funded. Cause: Procedures in place to ensure that tenant security deposits are fully funded were not followed. Effect or Potential Effect: The security deposits account does not have sufficient funds to make refunds to all tenants. Auditor Non-Compliance Code: M Questioned Costs: There are no questioned costs. The finding does not relate to an undocumented transaction or unreasonable expenditure. Reporting Views of Responsible Officials: Management agrees with the finding. The security deposit deficiency will be funded in the amount of $1,706. Management will ensure that the security deposits are properly funded in the future. Context: The security deposit account is not fully funded. Recommendation: Management should [...]</pre><p>Which compliance requirement does this single-audit finding concern?</p><pre>{
+ &quot;code&quot;: &quot;C&quot;
+}</pre><a href='https://app.fac.gov/dissemination/summary/2022-06-CENSUS-0000085618'>source</a></details><details><summary>real filing error term <b>fx</b> at 0.96, right answer <b>cash_end</b></summary><pre>{
+ &quot;identity&quot;: &quot;Operating + investing + financing + FX effect = ending cash - beginning cash (balances)&quot;,
+ &quot;filing&quot;: &quot;10-Q&quot;,
+ &quot;filed_year&quot;: 2020,
+ &quot;period&quot;: &quot;2019-01-01..2019-06-30&quot;,
+ &quot;terms&quot;: [
+  {
+   &quot;role&quot;: &quot;operating&quot;,
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInOperatingActivities&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2019-01-01..2019-06-30&quot;,
+   &quot;value&quot;: -64946
+  },
+  {
+   &quot;role&quot;: &quot;investing&quot;,
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInInvestingActivities&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2019-01-01..2019-06-30&quot;,
+   &quot;value&quot;: -1274
+  },
+  {
+   &quot;role&quot;: &quot;financing&quot;,
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInFinancingActivities&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2019-01-01..2019-06-30&quot;,
+   &quot;value&quot;: 89272
+  },
+  {
+   &quot;role&quot;: &quot;fx&quot;,
+   &quot;tag&quot;: &quot;EffectOfExchangeRateOnCashAndCashEquivalents&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2019-01-01..2019-06-30&quot;,
+   &quot;value&quot;: 77
+  },
+  {
+   &quot;role&quot;: &quot;cash_end&quot;,
+   &quot;tag&quot;: &quot;CashAndCashEquivalentsAtCarryingValue&quot;,
+   &quot;sign&quot;: &quot;-&quot;,
+   &quot;period&quot;: &quot;2019-06-30&quot;,
+   &quot;value&quot;: 33769
+  },
+  {
+   &quot;role&quot;: &quot;cash_begin&quot;,
+   &quot;tag&quot;: &quot;CashAndCashEquivalentsAtCarryingValue&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2018-12-31&quot;,
+   &quot;value&quot;: 10794
+  }
+ ],
+ &quot;signed_sum_of_terms&quot;: 154,
+ &quot;rounding_tolerance&quot;: 3,
+ &quot;same_tags_in_other_periods_of_this_filing&quot;: [
+  {
+   &quot;tag&quot;: &quot;CashAndCashEquivalentsAtCarryingValue&quot;,
+   &quot;period&quot;: &quot;2020-06-30&quot;,
+   &quot;value&quot;: 24494
+  },
+  {
+   &quot;tag&quot;: &quot;CashAndCashEquivalentsAtCarryingValue&quot;,
+   &quot;period&quot;: &quot;2019-12-31&quot;,
+   &quot;value&quot;: 44105
+  },
+  {
+   &quot;tag&quot;: &quot;EffectOfExchangeRateOnCashAndCashEquivalents&quot;,
+   &quot;period&quot;: &quot;2020-01-01..2020-06-30&quot;,
+   &quot;value&quot;: -1377
+  },
+  {
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInFinancingActivities&quot;,
+   &quot;period&quot;: &quot;2020-01-01..2020-06-30&quot;,
+   &quot;value&quot;: -54432
+  },
+  {
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInOperatingActivities&quot;,
+   &quot;period&quot;: &quot;2020-01-01..2020-06-30&quot;,
+   &quot;value&quot;: 36198
+  }
+ ]
+}</pre><p>The accounting identity should hold for the listed terms of this filing, but the signed sum is not zero beyond rounding. One reported value is wrong. Which term carries the error?</p><pre>{
+ &quot;cause&quot;: &quot;sign_flip&quot;
+}</pre><a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=1784058'>source</a></details><details><summary>mine accident class <b>roof_fall</b> at 0.96, right answer <b>machinery</b></summary><pre>WHILE ROOF BOLTING A STONE FELL OUT OF ROOF AND STRUCK OPERATOR ON SHOULDER.</pre><p>Under which accident classification was this mine accident reported?</p><pre>{}</pre><a href='https://www.msha.gov/data-and-reports'>source</a></details><details><summary>sba loan charged off <b>no</b> at 0.96, right answer <b>yes</b></summary><pre>SBA 7(a) loan approved 2011-05
+Amount: $310,000, of which guaranteed: $232,500
+Industry: Offices of Dentists
+Business: Corporation; Existing, 5 or more years
+Programme: Preferred Lenders Program
+Revolving: no
+Jobs supported: 3</pre><p>Was this small business loan later charged off?</p><pre>{
+ &quot;status&quot;: &quot;CHGOFF&quot;
+}</pre><a href='https://data.sba.gov/'>source</a></details><details><summary>proxy vote cast <b>yes</b> at 0.95, right answer <b>no</b></summary><pre>Logo Yazilim Sanayi ve Ticaret AS, annual meeting, 2023-03-27
+Proposed by: Management
+Proposal: Accept Audit Report</pre><p>Did the New York City pension systems vote for this proposal?</p><pre>{
+ &quot;vote&quot;: &quot;Against&quot;
+}</pre><a href='https://data.cityofnewyork.us/'>source</a></details><details><summary>disaster damage category <b>roads</b> at 0.95, right answer <b>parks</b></summary><pre>Incident: Severe Storm(s)
+Project: (PW# 954) FUNK FORD BRIDGE</pre><p>Which damage category did FEMA assign to this public assistance project?</p><pre>{}</pre><a href='https://www.fema.gov/openfema-data-page/public-assistance-funded-projects-details-v1'>source</a></details><details><summary>proxy proposal sponsor <b>no</b> at 0.95, right answer <b>yes</b></summary><pre>Amend Statute Re: Supervisory and Management Boards</pre><p>Was this proxy proposal put forward by shareholders rather than by management?</p><pre>{}</pre><a href='https://data.cityofnewyork.us/'>source</a></details><details><summary>fed document type <b>greenbook</b> at 0.95, right answer <b>memorandum</b></summary><pre>with renewed economic growth and further abatement of inflation.
+In Japan, output has been declining since late 1973. The petroleum crisis had particularly sharp effects on Japanese output and prices in the first quarter of this year. Since then, tight money and official requests to restrain investment outlays have brought further output declines to which inven tory liquidation has contributed. The Japanese have had considerable success in slowing inflation and in reversing an earlier balance of payments deteriora tion. But since consumer prices are still rising at an annual rate of more than 16 per cent, and since the payments position is still viewed with concern, the authorities are not expected to ease their restraints on demand until next spring, perhaps after the April wage agreements. The decline in activity may bottom out during the first half of 1975, but little recovery is likely until the second half.
+Industrial production is now also declining in Italy and Canada, and has shown little net change in the United Kingdom for nearly 2 years. In France, there has recently</pre><p>Which kind of Federal Reserve policy document does this passage come from?</p><pre>{
+ &quot;doc_type&quot;: &quot;memorandum-of-discussion&quot;,
+ &quot;title&quot;: &quot;FOMC memorandum of discussion, December 17, 1974&quot;
+}</pre><a href='https://www.federalreserve.gov/monetarypolicy/files/fomcmod19741217.pdf'>source</a></details><details><summary>mine accident class <b>handling</b> at 0.95, right answer <b>machinery</b></summary><pre>EE STATED THAT HE INJURED HIS LOWER BACK WHILE LIFTING THE ROOF BOLTER SHIELDS.</pre><p>Under which accident classification was this mine accident reported?</p><pre>{}</pre><a href='https://www.msha.gov/data-and-reports'>source</a></details><details><summary>device recall severity <b>1</b> at 0.95, right answer <b>2</b></summary><pre>Product: Hillrom Centrella Hospital Bed with WatchCare Incontinence Management System, Product code/Part numbers: P7900B100193, P7900B100195, P7900B100230, P7900B100236, P7900B100239, P7900B100244, P7900B100256, P7900B100257, P7900B100259, P7900B100264, P7900B100268, P7900B100269, P7900B100292, [...]
+Reason for recall: Radio frequency emission from a functioning WatchCare device may potentially impact other devices (including, but not limited to telemetry devices, bladder scanner, fetal monitor/doppler, infusion pumps, and insulin pumps).</pre><p>How severe did the FDA later judge this medical device recall to be?</p><pre>{
+ &quot;recall_started&quot;: &quot;2022-09-30&quot;,
+ &quot;classified_on&quot;: &quot;2022-10-31&quot;
+}</pre><a href='https://www.accessdata.fda.gov/scripts/ires/'>source</a></details><details><summary>money fund holding category <b>other_municipal</b> at 0.95, right answer <b>nonfinancial_cp</b></summary><pre>Issuer: New York State Power Auth
+Title: CP Series 2 2.780000%</pre><p>Which investment category did the money market fund report for this security?</p><pre>{
+ &quot;category&quot;: &quot;Non-Financial Company Commercial Paper&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1145549/000114554925016893'>source</a></details><details><summary>country income group <b>2</b> at 0.94, right answer <b>3</b></summary><pre>Indicators for 2017
+Life expectancy at birth, years: 69.0
+Urban population, %: 79.8
+Agriculture, value added, % of GDP: 3.5
+Births per woman: 2.0
+Under-5 deaths per 1,000 births: 22.5</pre><p>Which World Bank income group is this economy most likely in, given these indicators?</p><pre>{
+ &quot;country&quot;: &quot;PLW&quot;
+}</pre><a href='https://datahelpdesk.worldbank.org/knowledgebase/articles/906519'>source</a></details><details><summary>country income group <b>2</b> at 0.94, right answer <b>3</b></summary><pre>Indicators for 2019
+Life expectancy at birth, years: 69.0
+Urban population, %: 79.3
+Agriculture, value added, % of GDP: 3.4
+Births per woman: 2.0
+Under-5 deaths per 1,000 births: 23.0</pre><p>Which World Bank income group is this economy most likely in, given these indicators?</p><pre>{
+ &quot;country&quot;: &quot;PLW&quot;
+}</pre><a href='https://datahelpdesk.worldbank.org/knowledgebase/articles/906519'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.94, right answer <b>no</b></summary><pre>Listed party (individual): Jaime GONZALEZ HIGUERA
+Other name: Gonzalito</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;SDNTK&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>money fund holding category <b>other_municipal</b> at 0.94, right answer <b>nonfinancial_cp</b></summary><pre>Issuer: New York State Power Auth
+Title: CP Series 2 1.180000%</pre><p>Which investment category did the money market fund report for this security?</p><pre>{
+ &quot;category&quot;: &quot;Non-Financial Company Commercial Paper&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1145549/000114554919050200'>source</a></details><details><summary>proxy vote cast <b>yes</b> at 0.93, right answer <b>no</b></summary><pre>Yuhan Corp., annual meeting, 2019-03-15
+Proposed by: Management
+Proposal: Approve Financial Statements and Allocation of Income</pre><p>Did the New York City pension systems vote for this proposal?</p><pre>{
+ &quot;vote&quot;: &quot;Abstain&quot;
+}</pre><a href='https://data.cityofnewyork.us/'>source</a></details><details><summary>drug recall severity <b>1</b> at 0.93, right answer <b>0</b></summary><pre>Product: Oxycodone Hydrochloride Oral Solution, USP 5 mg/5mL unit dose cups, Rx Only, Genus Lifesciences Inc. NDC 64950-354-05 Case NDC: 64950-354-450(40 unit dose cups) Case NDC 64950-354-55 (50 unit dose cups)
+Reason for recall: Presence of Foreign Substance: Particulate matter was found in multiple lots of product.</pre><p>How severe did the FDA later judge this drug recall to be?</p><pre>{
+ &quot;recall_started&quot;: &quot;2020-12-23&quot;,
+ &quot;classified_on&quot;: &quot;2021-01-15&quot;
+}</pre><a href='https://www.accessdata.fda.gov/scripts/ires/'>source</a></details><details><summary>proxy vote cast <b>yes</b> at 0.93, right answer <b>no</b></summary><pre>Sinch AB, annual meeting, 2025-05-22
+Proposed by: Management
+Proposal: Approve Discharge of Renee Robinson Stromberg</pre><p>Did the New York City pension systems vote for this proposal?</p><pre>{
+ &quot;vote&quot;: &quot;Abstain&quot;
+}</pre><a href='https://data.cityofnewyork.us/'>source</a></details><details><summary>fed document type <b>greenbook</b> at 0.93, right answer <b>bluebook</b></summary><pre>has been essentially correct, but previous beneficial price shocks reverse by more than in the baseline. Specifically, this simulation is based on the assumption that oil prices climb $5 above their baseline level by the end of 1999 and maintain this gap in real terms thereafter, and the costs of employee benefits rise at a pace 1 percentage point faster than in the baseline over the next four years.7 In response to higher total PCE inflation, which rises more rapidly than core inflation because of the effect of energy costs, the Committee (following the Taylor rule) raises the federal funds rate starting in early 1999. The policy response to adverse price shocks under the Taylor rule means that both inflation and unemployment run above the baseline for a while--in effect, the obverse of the previous few years, when favorable price developments were taken in both lower inflation and lower unemployment.
+(11)
+Spending on producers&#x27; durable equipment in 1998 was considerably stronger
+than forecast by the staff one year ago. Chart 5 presents domestic demand risk scenarios</pre><p>Which kind of Federal Reserve policy document does this passage come from?</p><pre>{
+ &quot;doc_type&quot;: &quot;bluebook&quot;,
+ &quot;title&quot;: &quot;Bluebook: Monetary Policy Alternatives, February 3, 1999&quot;
+}</pre><a href='https://www.federalreserve.gov/monetarypolicy/files/fomc19990203bluebook19990129.pdf'>source</a></details><details><summary>sba loan charged off <b>no</b> at 0.93, right answer <b>yes</b></summary><pre>SBA 7(a) loan approved 2010-11
+Amount: $1,412,000, of which guaranteed: $1,270,800
+Industry: Commercial and Institutional Building Construction
+Business: Corporation; Existing, 5 or more years
+Programme: 7a General
+Revolving: no
+Jobs supported: 40</pre><p>Was this small business loan later charged off?</p><pre>{
+ &quot;status&quot;: &quot;CHGOFF&quot;
+}</pre><a href='https://data.sba.gov/'>source</a></details>

@@ -1,0 +1,32 @@
+{
+ "items": 1440972,
+ "real_errors": 5577,
+ "dropped_for_real_errors": 694,
+ "families": 92,
+ "verticals": 24,
+ "splits": {
+  "test": 150282,
+  "train": 1145495,
+  "validation": 145195
+ },
+ "origins": {
+  "injected_error": 376595,
+  "arithmetic": 237729,
+  "later_record": 77732,
+  "publisher_field": 754493
+ },
+ "types": {
+  "choice": 733453,
+  "score": 52463,
+  "noul": 655056
+ },
+ "source_documents": 848720,
+ "eval_items": 3663,
+ "checks": {
+  "ids used twice": 0,
+  "documents in two splits": 0,
+  "labels not among the options": 0,
+  "same content and options in train and test": 0,
+  "label word in the id": 0
+ }
+}

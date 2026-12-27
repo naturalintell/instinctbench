@@ -1,0 +1,11 @@
+.venv
+__pycache__/
+data/raw/
+data/items/
+data/release/items/
+data/release/real_errors/
+data/*.log
+results/wide/*.batch.json
+results/runs/*.batch.json
+.env
+.DS_Store

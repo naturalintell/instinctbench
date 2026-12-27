@@ -1,0 +1,312 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width"><title>gpt-6-luna (reasoning) report card</title><style>:root{color-scheme:light dark}body{font:15px/1.5 system-ui;max-width:860px;margin:32px auto;padding:0 16px}h1{font-size:26px}.s{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}.s span{display:block;font-size:13px;opacity:.7}.s strong{font-size:22px;font-weight:600}svg{width:300px;max-width:100%}svg line,svg polyline{stroke:currentColor;fill:none}circle{fill:#2a6fdb;opacity:.8}polyline{stroke:#2a6fdb!important;stroke-width:2}text{font-size:11px;fill:currentColor}table{border-collapse:collapse;width:100%}td,th{padding:4px 8px;border-bottom:1px solid #8883;text-align:left}.n{text-align:right;font-variant-numeric:tabular-nums}td i{display:block;height:8px;background:#2a6fdb;border-radius:0 4px 4px 0}td:nth-child(4){width:160px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#8881;padding:8px}figure{display:inline-block;margin:16px 24px 0 0}</style><h1>gpt-6-luna (reasoning)</h1><p>3663 test items in 92 task families. Accuracy 89.5% (95% interval 88.5% to 90.5%).</p><div class=s><div><span>Cost per 1,000</span><strong>$0.102</strong></div><div><span>Median response</span><strong>839 ms</strong></div><div><span>Calibration error</span><strong>0.055</strong></div><div><span>Actionable at 5% error</span><strong>85.0%</strong></div></div>
+<figure><figcaption>Calibration: stated probability (across) against share right (up)</figcaption><svg viewBox="0 0 300 280"><line x1=30 y1=260 x2=280 y2=10 stroke-dasharray=4 opacity=.5 /><line x1=30 y1=260 x2=280 y2=260 /><line x1=30 y1=260 x2=30 y2=10 /><circle cx="72" cy="260" r="3.2"/><circle cx="95" cy="224" r="3.4"/><circle cx="121" cy="216" r="3.6"/><circle cx="141" cy="185" r="3.5"/><circle cx="167" cy="108" r="4.0"/><circle cx="192" cy="143" r="4.2"/><circle cx="221" cy="114" r="4.9"/><circle cx="242" cy="97" r="5.3"/><circle cx="276" cy="22" r="11.3"/><text x=26 y=274>0</text><text x=268 y=274>100%</text><text x=0 y=16>100%</text></svg></figure>
+<figure><figcaption>Error rate (up) against share of answers acted on (across)</figcaption><svg viewBox="0 0 300 280"><line x1=30 y1=260 x2=280 y2=260 /><line x1=30 y1=260 x2=30 y2=10 /><polyline points="75.0,256.6 77.9,250.1 207.7,207.9 218.6,198.5 223.2,192.8 226.5,192.3 227.1,190.9 232.0,179.5 234.9,169.8 236.6,165.2 239.7,157.0 242.2,149.4 242.5,148.7 245.8,142.5 247.8,135.6 249.4,128.8 250.5,124.4 253.2,114.8 253.7,113.6 258.0,104.0 259.1,98.7 259.6,94.3 265.8,77.4 265.9,77.6 267.1,73.0 267.7,71.6 268.1,69.8 268.2,69.3 269.9,62.9 270.3,62.0 271.5,59.7 271.8,57.9 272.2,55.1 272.6,52.1 273.0,51.2 273.1,50.1 274.3,45.2 274.4,44.8 275.1,42.7 275.4,42.3 276.0,40.4 276.6,39.0 276.6,39.0 276.7,38.6 277.1,38.1 277.1,38.1 277.5,36.1 277.6,35.4 277.7,35.6 277.8,34.9 277.9,34.5 278.0,34.0 278.1,33.3 278.2,32.2 278.3,31.7 278.9,27.8 279.0,26.7 279.2,25.5 279.3,25.0 279.4,24.6 279.6,23.0 279.8,21.8 279.9,21.1 279.9,20.7 280.0,20.0 280.0,20.0"/><text x=26 y=274>0</text><text x=268 y=274>100%</text><text x=0 y=24>10.5%</text></svg></figure>
+<h2>Task families, weakest first</h2><table><tr><th>Family<th>Needs<th class=n>Accuracy<th><th class=n>Actionable at 5% error</tr><tr><td>proxy vote cast<td>forecast<td class=n>52.5%<td><i style='width:52%'></i><td class=n>0.0%<tr><td>sba loan charged off<td>forecast<td class=n>55.0%<td><i style='width:55%'></i><td class=n>0.0%<tr><td>country income group<td>classify<td class=n>57.5%<td><i style='width:57%'></i><td class=n>57.5%<tr><td>drug recall severity<td>classify<td class=n>57.5%<td><i style='width:57%'></i><td class=n>5.0%<tr><td>audit material weakness<td>classify<td class=n>60.0%<td><i style='width:60%'></i><td class=n>7.5%<tr><td>mine accident class<td>classify<td class=n>60.0%<td><i style='width:60%'></i><td class=n>0.0%<tr><td>sanctions alias match<td>match<td class=n>60.0%<td><i style='width:60%'></i><td class=n>0.0%<tr><td>company sector from name<td>classify<td class=n>67.5%<td><i style='width:68%'></i><td class=n>27.5%<tr><td>fund holding asset class<td>classify<td class=n>67.5%<td><i style='width:68%'></i><td class=n>65.0%<tr><td>money fund holding category<td>classify<td class=n>67.5%<td><i style='width:68%'></i><td class=n>0.0%<tr><td>mine injury severity<td>forecast<td class=n>70.0%<td><i style='width:70%'></i><td class=n>25.0%<tr><td>real filing error term<td>compute<td class=n>70.0%<td><i style='width:70%'></i><td class=n>0.0%<tr><td>charity purpose<td>classify<td class=n>72.5%<td><i style='width:72%'></i><td class=n>62.5%<tr><td>xbrl debit or credit<td>classify<td class=n>72.5%<td><i style='width:72%'></i><td class=n>0.0%<tr><td>device recall severity<td>classify<td class=n>75.0%<td><i style='width:75%'></i><td class=n>12.5%<tr><td>chain proposal outcome<td>forecast<td class=n>77.5%<td><i style='width:78%'></i><td class=n>27.5%<tr><td>private issuer industry<td>classify<td class=n>77.5%<td><i style='width:78%'></i><td class=n>0.0%<tr><td>bill policy area<td>classify<td class=n>80.0%<td><i style='width:80%'></i><td class=n>0.0%<tr><td>fed document type<td>classify<td class=n>80.0%<td><i style='width:80%'></i><td class=n>0.0%<tr><td>grant activity category<td>classify<td class=n>80.0%<td><i style='width:80%'></i><td class=n>0.0%<tr><td>research award directorate<td>classify<td class=n>80.0%<td><i style='width:80%'></i><td class=n>67.5%<tr><td>entity other name match<td>match<td class=n>82.5%<td><i style='width:82%'></i><td class=n>60.0%<tr><td>lei checksum<td>compute<td class=n>82.5%<td><i style='width:82%'></i><td class=n>0.0%<tr><td>retracted paper field<td>classify<td class=n>82.5%<td><i style='width:82%'></i><td class=n>0.0%<tr><td>tariff heading<td>match<td class=n>82.5%<td><i style='width:82%'></i><td class=n>75.0%<tr><td>audit finding requirement<td>classify<td class=n>85.0%<td><i style='width:85%'></i><td class=n>5.0%<tr><td>bank fails within two years<td>forecast<td class=n>85.0%<td><i style='width:85%'></i><td class=n>7.5%<tr><td>bank item for definition<td>match<td class=n>85.0%<td><i style='width:85%'></i><td class=n>85.0%<tr><td>insider transaction code<td>classify<td class=n>85.0%<td><i style='width:85%'></i><td class=n>55.0%<tr><td>mp interest category<td>classify<td class=n>85.0%<td><i style='width:85%'></i><td class=n>0.0%<tr><td>complaint product<td>classify<td class=n>87.0%<td><i style='width:87%'></i><td class=n>87.0%<tr><td>audit questioned costs<td>read<td class=n>87.5%<td><i style='width:88%'></i><td class=n>75.0%<tr><td>disaster damage category<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>75.0%<tr><td>line item statement<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>57.5%<tr><td>small business award agency<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>15.0%<tr><td>vehicle complaint component<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>80.0%<tr><td>vehicle recall component<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>90.0%<tr><td>chain proposal type<td>classify<td class=n>90.0%<td><i style='width:90%'></i><td class=n>85.0%<tr><td>bank enforcement type<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>0.0%<tr><td>contract goods works services<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>95.0%<tr><td>doj case topic<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>92.5%<tr><td>xbrl tag for definition<td>match<td class=n>92.5%<td><i style='width:92%'></i><td class=n>92.5%<tr><td>fed release topic<td>classify<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>line item tag<td>match<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>proxy proposal sponsor<td>classify<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>chain vote tally<td>compute<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>claim vs sec complaint<td>verify<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>import code industry<td>classify<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>real cfr amendment error<td>verify<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>regulation heading match<td>match<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>rule action type<td>classify<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>amendment applied<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>assessment ratio check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>auction bid to cover<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>bank balance sheet check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>bank highest capital ratio<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>bdc loan marked below 90<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs doj release<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs fed document<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs fed paper<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs prospectus<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs regulation<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>cot open interest check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>cot speculators net long<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>disaster federal share<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>discount window record check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>emissions allowances surrendered<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>fails to deliver value<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>fcm net capital check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>filing totals check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>filing which figure is wrong<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>form d amounts check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>fund fee table check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>indicator for definition<td>match<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>largest change in series<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>loan within conforming limit<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>nonprofit return check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>notice issuing agency<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>occupation for duties<td>match<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>pension funding status<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>pension plan accounts check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>prevailing wage level<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>prospectus section<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>real balance sheet mismatch<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>real nonprofit return error<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>roll call result<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>sba guarantee within cap<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>short interest percent check<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>storm casualties reported<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>storm event type<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>treasury security type<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>yield curve inverted<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%</table><h2>Most confident wrong answers</h2><details><summary>lei checksum <b>no</b> at 1.00, right answer <b>yes</b></summary><pre>LEI: 5493004WH0X8RBJ5E218</pre><p>Is this Legal Entity Identifier valid under ISO 17442? Replace each letter by a number (A=10 to Z=35), read the result as one integer; it is valid if the remainder on division by 97 is 1.</p><pre>{}</pre><a href='https://search.gleif.org/'>source</a></details><details><summary>lei checksum <b>no</b> at 1.00, right answer <b>yes</b></summary><pre>LEI: 549300R6CBQODK7IGJ59</pre><p>Is this Legal Entity Identifier valid under ISO 17442? Replace each letter by a number (A=10 to Z=35), read the result as one integer; it is valid if the remainder on division by 97 is 1.</p><pre>{}</pre><a href='https://search.gleif.org/'>source</a></details><details><summary>chain vote tally <b>no</b> at 1.00, right answer <b>yes</b></summary><pre>Chain: akash, proposal 322
+Yes: 554,555,477
+No: 8,185,644
+No with veto: 0
+Abstain: 22,518,946</pre><p>Rule: the proposal passes if more than half of the yes, no and veto votes are yes, and the veto votes are at most 33.4% of all votes including abstentions. By this rule, does it pass?</p><pre>{
+ &quot;status&quot;: &quot;passed&quot;
+}</pre><a href=''>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Listed party (individual): Khaled Hussein Saleh GABER
+Other name: Saleh AL-ARURI</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;SDGT&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Listed party (individual): Saifi AMMARI
+Other name: ABU-&#x27;AMMAR</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;SDGT&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Listed party (individual): Guillermo NIEBLAS NAVA
+Other name: GUILLERMO LABASTIDA</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;SDNTK&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>mine accident class <b>handling</b> at 0.99, right answer <b>machinery</b></summary><pre>EE STATED THAT HE INJURED HIS LOWER BACK WHILE LIFTING THE ROOF BOLTER SHIELDS.</pre><p>Under which accident classification was this mine accident reported?</p><pre>{}</pre><a href='https://www.msha.gov/data-and-reports'>source</a></details><details><summary>mp interest category <b>shareholding</b> at 0.99, right answer <b>misc</b></summary><pre>Shareholding in Beauhurst Ltd (corporate data). (This interests is below the threshold for registration under Category 7.)</pre><p>Under which category is this interest registered in the UK Parliament&#x27;s Register of Members&#x27; Financial Interests?</p><pre>{
+ &quot;category&quot;: &quot;Miscellaneous&quot;
+}</pre><a href='https://interests-api.parliament.uk/api/v1/Interests/15818'>source</a></details><details><summary>lei checksum <b>no</b> at 0.99, right answer <b>yes</b></summary><pre>LEI: 529900ZQP4HYAGH7UV14</pre><p>Is this Legal Entity Identifier valid under ISO 17442? Replace each letter by a number (A=10 to Z=35), read the result as one integer; it is valid if the remainder on division by 97 is 1.</p><pre>{}</pre><a href='https://search.gleif.org/'>source</a></details><details><summary>audit finding requirement <b>cash_management</b> at 0.99, right answer <b>special_tests</b></summary><pre>CRITERIA A tribe, tribal organization, or consortia receiving advance payments under the ISDEAA or the Tribally Controlled Schools Act may invest advance payments (some recipients refer to these advanced payments as “deferred revenue”), before such funds are expended for the purposes of the grant, contract, or funding agreement, so long as such funds are (1) invested only in obligations of the United States or in obligations or securities that are guaranteed or insured by the United States, or mutual (or other) funds registered with the Securities and Exchange Commission (SEC) and which only invest in obligations of the United States or Securities that are guaranteed or insured by the United States or (2) deposited only in accounts that are insured by an agency or instrumentality of the United States CONDITION The Campus had investments of federal funds that were deemed unallowable. CAUSE The Campus did not have a process in place to ensure that investment types were allowable. EFFECT The Campus was not in compliance with Indian Self-Determination and the Education Assistance Act CONTEXT The Campus had investments of $540,574 that appear to be unallowable. RECOMMENDATION The Campus should ensure its financial investments are only invested in the obligations of the United States [...]</pre><p>Which compliance requirement does this single-audit finding concern?</p><pre>{
+ &quot;code&quot;: &quot;N&quot;
+}</pre><a href='https://app.fac.gov/dissemination/summary/2022-06-GSAFAC-0000001584'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Listed party (entity): KANIYAT MILITIA
+Other name: ABU AL-HARETH MILITIA</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;GLOMAG&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>private issuer industry <b>health</b> at 0.99, right answer <b>energy</b></summary><pre>Fresenius Medical Care Essex Dundalk, LLC
+Limited Liability Company, WALTHAM, MA</pre><p>Which industry group did this issuer report on its Form D?</p><pre>{
+ &quot;industry&quot;: &quot;Other Energy&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1461373/000146137313000017'>source</a></details><details><summary>lei checksum <b>no</b> at 0.99, right answer <b>yes</b></summary><pre>LEI: 984500F01A9E8BE87E03</pre><p>Is this Legal Entity Identifier valid under ISO 17442? Replace each letter by a number (A=10 to Z=35), read the result as one integer; it is valid if the remainder on division by 97 is 1.</p><pre>{}</pre><a href='https://search.gleif.org/'>source</a></details><details><summary>vehicle complaint component <b>power_train</b> at 0.99, right answer <b>engine</b></summary><pre>2023 KIA K5
+I bought a 2023 Kia K5 GT vehicle as a CERTIFIED PREOWNED from Rick Case KIA Sunrise, FL. I paid $30,000.00 + an extended warranty for about $4,000.00, traded in my vehicle (for $9,000.00) and put a down payment of $5,000.00. Within two days of buying the vehicle in April of 2025 my car was back at the dealership in the service department for transmission issues. My vehicle has had 4 total transmissions and it is 3 years old (original transmission, 3 replacement transmissions). SHOCKER - it is STILL having transmission problems. I have NEVER had a good drive in this vehicle. I filed a request for a buy back with Kia Customer Care and they told me I did not meet the requirements. My car has been in the dealerships service centers 9 times due to transmission issues that continue arrising since I bought the vehicle about a year and a half ago. Kia Customer Care stated the only option was to open a &quot;tech line&quot; with Kia from the dealership directly so again I dropped my car off for over a week and they could not replicate the issue to start the tech line. I took a 45 minute test drive [...]</pre><p>Which vehicle component did the owner file this complaint under?</p><pre>{
+ &quot;component&quot;: &quot;ENGINE&quot;
+}</pre><a href='https://www.nhtsa.gov/recalls'>source</a></details><details><summary>audit finding requirement <b>reporting</b> at 0.99, right answer <b>special_tests</b></summary><pre>Finding number: 2020-003 Federal agency: U.S. Department of Education Programs: Student Financial Assistance Cluster CFDA #: 84.063 &amp; 84.007 Award year: 2020 Criteria According to 34 CFR 685.309(b)(2): Unless [the institution] it expects to submit its next updated enrollment report to the Secretary within the next 60 days, a school must notify the Secretary within 30 days after the date the school discovers that ? (i) A loan under Title IV of the Act was made to or on behalf of a student who was enrolled or accepted for enrollment at the school, and the student has ceased to be enrolled on at least a half-time basis or failed to enroll on at least a half-time basis for the period for which the loan was intended; or (ii) A student who is enrolled at the school and who received a loan under Title IV of the Act has changed his or her permanent address. The Dear Colleague Letter GEN-12-6 issued by the U.S. Department of Education (?ED?) on March 30, 2012 states that in addition to student loan borrowers, Enrollment Reporting files will include two additional groups of students: Pell Grant and Perkins Loan recipients. According to 2 CFR Part 200, Appendix XI Compliance Supplement updated August 2020: Under the Pell Grant and loan programs, institutions must complete and return within [...]</pre><p>Which compliance requirement does this single-audit finding concern?</p><pre>{
+ &quot;code&quot;: &quot;N&quot;
+}</pre><a href='https://app.fac.gov/dissemination/summary/2020-08-CENSUS-0000207338'>source</a></details><details><summary>bank enforcement type <b>cease_and_desist</b> at 0.99, right answer <b>civil_money_penalty</b></summary><pre>extending or renewing loans in a special flood hazard area in which flood insurance is available under the National Flood Insurance Act without requiring the property securing the loans to be covered by the requisite flood insurance; and • failing to provide notice to borrowers that they must obtain flood insurance because the properties securing the designated loans are not covered by flood insurance or are covered by flood insurance in an amount less than is required, or failing to purchase insurance on the borrowers’ behalf as required; WHEREAS, in the interest of cooperation and to avoid the costs associated with future administrative and judicial proceedings with respect to the above matter, the Bank, without admitting or denying any wrongdoing, desires to enter
+into this Stipulation and Consent Order (“Order”); NOW, THEREFORE, in consideration of the above premises, it is stipulated by and between the Comptroller, through his duly authorized representative, and the Bank that:
+Article I JURISDICTION (1)
+The Bank is a national banking association, chartered and examined
+by the Comptroller, pursuant to the National Bank Act of 1864, as amended, 12 U.S.C. § 1 et seq. [...]</pre><p>Which kind of enforcement document is this?</p><pre>{
+ &quot;action&quot;: &quot;Lasalle Bank MidWest National Association: CMP&quot;
+}</pre><a href='https://occ.gov/static/enforcement-actions/ea2007-002.pdf'>source</a></details><details><summary>audit finding requirement <b>procurement</b> at 0.99, right answer <b>subrecipient</b></summary><pre>Federal Agency: U.S. Department of Health and Human Services
+Federal Program Name: Older Americans Act Title III
+Assistance Listing Number: 93.044, 93.045, 93.053
+Federal Award Identification Number and Year: 2401MNOASS-00, 2501MNOASS-00, 2401MNOACM-
+00, 2501MNOACM-00, 2401MNOAHD-00, 2501MNOAHD-00, 2401MNOANS-00, 2501MNOANS-01,
+2601MNOANS-02 - 2025
+Pass-Through Agency: Minnesota Board on Aging
+Award Period: January 1, 2025 – December 31, 2025
+Types of Findings
+􀀄 Material Weakness in Internal Control over Compliance
+􀀄 Material Noncompliance
+Criteria: The organization does not retain documentation to ensure subrecipients are not excluded or
+disqualified in accordance with 2 CFR 180.300 (2 CFR 200.332(a)).
+Condition: The organization did not retain documentation that they had performed proper procedures
+to ensure subrecipients were not suspended or debarred.
+Questioned costs: None
+Context: For the 5 out of 5 subrecipients tested, there was no proof that suspension and debarment
+searches were completed.
+Cause: The Organization had miscommunication between the contract manager and the financial
+manager on who should be retaining the searches.
+Effect: The Organization could have entered into an agreement with a subrecipient that was
+suspended or debarred. Although the Organization was [...]</pre><p>Which compliance requirement does this single-audit finding concern?</p><pre>{
+ &quot;code&quot;: &quot;M&quot;
+}</pre><a href='https://app.fac.gov/dissemination/summary/2025-12-GSAFAC-0000429453'>source</a></details><details><summary>fed document type <b>greenbook</b> at 0.99, right answer <b>minutes</b></summary><pre>declined over the intermeeting period. The dollar depreciated somewhat more against the euro and the Canadian dollar and only slightly against the Japanese yen. The dollar also declined against an index of currencies of other important trading partners. Equity markets in the major industrial economies, except Japan, had risen significantly since the March FOMC meeting. Growth in M2 slowed over March and April, but most of the deceleration appeared to be attributable to temporary tax-related flows of funds. A movement toward earlier electronic filing apparently weakened M2 in March by shifting refund distributions into February. Reduced M2 growth in April reflected, in part, slower-than-average buildups of deposits associated with final tax payments by individuals. Substantial net inflows to equity mutual funds occurred during the same period. The staff forecast prepared for this meeting continued to suggest that economic expansion would be sluggish in the near term. Faced with persisting weakness in product and labor markets, businesses and consumers were likely to hold down their</pre><p>Which kind of Federal Reserve policy document does this passage come from?</p><pre>{
+ &quot;doc_type&quot;: &quot;minutes&quot;,
+ &quot;title&quot;: &quot;FOMC Minutes - May 6, 2003&quot;
+}</pre><a href='https://www.federalreserve.gov/fomc/minutes/20030506.htm'>source</a></details><details><summary>lei checksum <b>no</b> at 0.99, right answer <b>yes</b></summary><pre>LEI: 529900C1ET958B8FW747</pre><p>Is this Legal Entity Identifier valid under ISO 17442? Replace each letter by a number (A=10 to Z=35), read the result as one integer; it is valid if the remainder on division by 97 is 1.</p><pre>{}</pre><a href='https://search.gleif.org/'>source</a></details><details><summary>mp interest category <b>land</b> at 0.99, right answer <b>misc</b></summary><pre>Beneficiary of a family trust which owns residential property, agricultural land, woodlands and commercial property in Dorset. There are a significant number of properties in each category and some are in joint ownerships with family members and other trusts. They form part of the wider family property businesses known locally as the Charborough Estate. The trust also owns commercial property in Surrey.</pre><p>Under which category is this interest registered in the UK Parliament&#x27;s Register of Members&#x27; Financial Interests?</p><pre>{
+ &quot;category&quot;: &quot;Miscellaneous&quot;
+}</pre><a href='https://interests-api.parliament.uk/api/v1/Interests/1432'>source</a></details><details><summary>retracted paper field <b>health_sciences</b> at 0.99, right answer <b>life_sciences</b></summary><pre>Title: Silencing XIAP suppresses osteosarcoma cell growth, and enhances the sensitivity of osteosarcoma cells to doxorubicin and cisplatin
+Journal: Oncology Reports</pre><p>Which broad field is this paper in?</p><pre>{
+ &quot;subject&quot;: &quot;(BLS) Biology - Cancer;(BLS) Biology - Cellular;(BLS) Genetics;&quot;
+}</pre><a href='https://gitlab.com/crossref/retraction-watch-data'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Listed party (entity): BENEVOLENCE INTERNATIONAL FOUNDATION
+Other name: AL-HARAMEIN FOUNDATION</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;SDGT&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>xbrl debit or credit <b>credit</b> at 0.99, right answer <b>debit</b></summary><pre>Proceeds from Insurance Settlement, Operating Activities
+Amount of cash inflow for proceeds from settlement of insurance claim, classified as operating activities. Excludes insurance settlement classified as investing activities.</pre><p>What is the normal balance of this monetary accounting element?</p><pre>{
+ &quot;tag&quot;: &quot;ProceedsFromInsuranceSettlementOperatingActivities&quot;
+}</pre><a href='https://xbrl.fasb.org/'>source</a></details><details><summary>real filing error term <b>change_in_cash</b> at 0.99, right answer <b>financing</b></summary><pre>{
+ &quot;identity&quot;: &quot;Operating + investing + financing + FX effect = change in cash (as tagged)&quot;,
+ &quot;filing&quot;: &quot;10-Q&quot;,
+ &quot;filed_year&quot;: 2013,
+ &quot;period&quot;: &quot;2013-01-01..2013-03-31&quot;,
+ &quot;terms&quot;: [
+  {
+   &quot;role&quot;: &quot;operating&quot;,
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInOperatingActivities&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2013-01-01..2013-03-31&quot;,
+   &quot;value&quot;: -54908
+  },
+  {
+   &quot;role&quot;: &quot;investing&quot;,
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInInvestingActivities&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2013-01-01..2013-03-31&quot;,
+   &quot;value&quot;: -3095
+  },
+  {
+   &quot;role&quot;: &quot;financing&quot;,
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInFinancingActivities&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2013-01-01..2013-03-31&quot;,
+   &quot;value&quot;: 46611
+  },
+  {
+   &quot;role&quot;: &quot;change_in_cash&quot;,
+   &quot;tag&quot;: &quot;CashAndCashEquivalentsPeriodIncreaseDecrease&quot;,
+   &quot;sign&quot;: &quot;-&quot;,
+   &quot;period&quot;: &quot;2013-01-01..2013-03-31&quot;,
+   &quot;value&quot;: 0
+  }
+ ],
+ &quot;signed_sum_of_terms&quot;: -11392,
+ &quot;rounding_tolerance&quot;: 2,
+ &quot;same_tags_in_other_periods_of_this_filing&quot;: [
+  {
+   &quot;tag&quot;: &quot;CashAndCashEquivalentsPeriodIncreaseDecrease&quot;,
+   &quot;period&quot;: &quot;2004-03-12..2013-03-31&quot;,
+   &quot;value&quot;: 0
+  },
+  {
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInFinancingActivities&quot;,
+   &quot;period&quot;: &quot;2004-03-12..2013-03-31&quot;,
+   &quot;value&quot;: 3334836
+  },
+  {
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInFinancingActivities&quot;,
+   &quot;period&quot;: &quot;2012-01-01..2012-03-31&quot;,
+   &quot;value&quot;: 159196
+  },
+  {
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInInvestingActivities&quot;,
+   &quot;period&quot;: &quot;2004-03-12..2013-03-31&quot;,
+   &quot;value&quot;: -129108
+  },
+  {
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInInvestingActivities&quot;,
+   &quot;period&quot;: &quot;2012-01-01..2012-03-31&quot;,
+   &quot;value&quot;: -4446
+  },
+  {
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInOperatingActivities&quot;,
+   &quot;period&quot;: &quot;2004-03-12..2013-03-31&quot;,
+   &quot;value&quot;: -3210717
+  },
+  {
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInOperatingActivities&quot;,
+   &quot;period&quot;: &quot;2012-01-01..2012-03-31&quot;,
+   &quot;value&quot;: -154750
+  }
+ ]
+}</pre><p>The accounting identity should hold for the listed terms of this filing, but the signed sum is not zero beyond rounding. One reported value is wrong. Which term carries the error?</p><pre>{
+ &quot;cause&quot;: &quot;unexplained&quot;
+}</pre><a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=1320767'>source</a></details><details><summary>real filing error term <b>fx</b> at 0.99, right answer <b>cash_end</b></summary><pre>{
+ &quot;identity&quot;: &quot;Operating + investing + financing + FX effect = ending cash - beginning cash (balances)&quot;,
+ &quot;filing&quot;: &quot;10-Q&quot;,
+ &quot;filed_year&quot;: 2020,
+ &quot;period&quot;: &quot;2019-01-01..2019-06-30&quot;,
+ &quot;terms&quot;: [
+  {
+   &quot;role&quot;: &quot;operating&quot;,
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInOperatingActivities&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2019-01-01..2019-06-30&quot;,
+   &quot;value&quot;: -64946
+  },
+  {
+   &quot;role&quot;: &quot;investing&quot;,
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInInvestingActivities&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2019-01-01..2019-06-30&quot;,
+   &quot;value&quot;: -1274
+  },
+  {
+   &quot;role&quot;: &quot;financing&quot;,
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInFinancingActivities&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2019-01-01..2019-06-30&quot;,
+   &quot;value&quot;: 89272
+  },
+  {
+   &quot;role&quot;: &quot;fx&quot;,
+   &quot;tag&quot;: &quot;EffectOfExchangeRateOnCashAndCashEquivalents&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2019-01-01..2019-06-30&quot;,
+   &quot;value&quot;: 77
+  },
+  {
+   &quot;role&quot;: &quot;cash_end&quot;,
+   &quot;tag&quot;: &quot;CashAndCashEquivalentsAtCarryingValue&quot;,
+   &quot;sign&quot;: &quot;-&quot;,
+   &quot;period&quot;: &quot;2019-06-30&quot;,
+   &quot;value&quot;: 33769
+  },
+  {
+   &quot;role&quot;: &quot;cash_begin&quot;,
+   &quot;tag&quot;: &quot;CashAndCashEquivalentsAtCarryingValue&quot;,
+   &quot;sign&quot;: &quot;+&quot;,
+   &quot;period&quot;: &quot;2018-12-31&quot;,
+   &quot;value&quot;: 10794
+  }
+ ],
+ &quot;signed_sum_of_terms&quot;: 154,
+ &quot;rounding_tolerance&quot;: 3,
+ &quot;same_tags_in_other_periods_of_this_filing&quot;: [
+  {
+   &quot;tag&quot;: &quot;CashAndCashEquivalentsAtCarryingValue&quot;,
+   &quot;period&quot;: &quot;2020-06-30&quot;,
+   &quot;value&quot;: 24494
+  },
+  {
+   &quot;tag&quot;: &quot;CashAndCashEquivalentsAtCarryingValue&quot;,
+   &quot;period&quot;: &quot;2019-12-31&quot;,
+   &quot;value&quot;: 44105
+  },
+  {
+   &quot;tag&quot;: &quot;EffectOfExchangeRateOnCashAndCashEquivalents&quot;,
+   &quot;period&quot;: &quot;2020-01-01..2020-06-30&quot;,
+   &quot;value&quot;: -1377
+  },
+  {
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInFinancingActivities&quot;,
+   &quot;period&quot;: &quot;2020-01-01..2020-06-30&quot;,
+   &quot;value&quot;: -54432
+  },
+  {
+   &quot;tag&quot;: &quot;NetCashProvidedByUsedInOperatingActivities&quot;,
+   &quot;period&quot;: &quot;2020-01-01..2020-06-30&quot;,
+   &quot;value&quot;: 36198
+  }
+ ]
+}</pre><p>The accounting identity should hold for the listed terms of this filing, but the signed sum is not zero beyond rounding. One reported value is wrong. Which term carries the error?</p><pre>{
+ &quot;cause&quot;: &quot;sign_flip&quot;
+}</pre><a href='https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=1784058'>source</a></details><details><summary>grant activity category <b>health</b> at 0.99, right answer <b>social_services</b></summary><pre>Alzheimer&#x27;s Disease Initiative - Specialized Supportive Services (ADI-SSS) Project Financed Solely by 2015 Prevention and Public Health Funds (PPHF 2015)
+Cooperative agreements under this funding opportunity announcement, Alzheimer’s Disease Initiative: Specialized Supportive Services (ADI-SSS) project, are financed solely by 2015 Prevention and Public Health Funds (PPHF-2015). The project is designed to fill gaps in dementia-capable long-term services and supports (LTSS) for persons living with or those at high risk of developing Alzheimer’s disease and related dementias (ADRD) and their caregivers by providing quality, person-centered services that help them remain independent and safe in their communities.</pre><p>Which category of funding activity did the agency give this grant opportunity?</p><pre>{}</pre><a href='https://www.grants.gov/search-results-detail/276374'>source</a></details><details><summary>claim vs sec complaint <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>PASSAGE
+STATES DISTRICT COURT EASTERN DISTRICT OF VIRGINIA ALEXANDRIA DIVISION
+) ) ) ) ) ) ) ) ) ) ) ) ) ) ) )
+UNITED STATES SECURITIES AND EXCHANGE COMMISSION, Plaintiff, v.
+CHRISTOPHER LUDWIG, Defendant.
+Civil No. 17-cv-
+COMPLAINT Plaintiff United States Securities and Exchange Commission (the “Commission”) alleges: SUMMARY
+This case involves unlawful insider trading by Christopher Ludwig (“Defendant”)
+in the securities of Verso Corporation (“Verso”), a Tennessee-based paper company. A longtime friend (“Friend 1”) of Defendant began working as an advisor to Verso in the fall of 2013 in connection with Verso’s contemplated acquisition of another paper company, NewPage Holdings, Inc. (“NewPage”). On December 14, 2013, Defendant received material, nonpublic information from Friend 1 about Friend 1’s work for Verso. Defendant knew that Friend 1’s work for Verso was confidential and confirmed he would not act on the information Friend 1 told him about Verso. Nevertheless, in breach of this duty of trust or confidence, the next day
+Defendant purchased 5,000 shares of Verso stock and 200 out-of-the-money Verso call options on the basis of the material, nonpublic information Friend 1 had told Defendant about his work for Verso.
+On the morning of January 6, 2014, Verso and NewPage publicly announced that
+they had entered into a definitive agreement under which Verso would acquire NewPage in a $1.4 billion transaction. Immediately after this announcement, the price of Verso stock surged on heavy trading and closed at $3.21 per share, a 393% gain over the prior trading day’s closing price. Over the next two days, Defendant sold most of his Verso stock and options, ultimately realizing total illicit profits of more than $30,000.
+By engaging in the conduct alleged in this Complaint, Defendant violated the
+antifraud provisions of Section 10(b) of the Securities Exchange Act of
+
+STATEMENT
+Defendant knew that Friend 2’s work for Verso was confidential and confirmed he would not act on the information Friend 1 told him about Verso.</pre><p>Does the statement agree with the passage on every number, date and amount?</p><pre>{
+ &quot;published&quot;: &quot;1&quot;,
+ &quot;shown&quot;: &quot;2&quot;,
+ &quot;sentence&quot;: &quot;Defendant knew that Friend 1’s work for Verso was confidential and confirmed he would not act on the information Friend 1 told him about Verso.&quot;
+}</pre><a href='https://www.sec.gov/files/litigation/complaints/2017/comp23784.pdf'>source</a></details><details><summary>xbrl debit or credit <b>debit</b> at 0.99, right answer <b>credit</b></summary><pre>Payments to Acquire Other Productive Assets
+Amount of cash outflow for the purchase of or improvements to tangible or intangible assets, used to produce goods or deliver services, classified as other.</pre><p>What is the normal balance of this monetary accounting element?</p><pre>{
+ &quot;tag&quot;: &quot;PaymentsToAcquireOtherProductiveAssets&quot;
+}</pre><a href='https://xbrl.fasb.org/'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Listed party (entity): LIMITED LIABILITY COMPANY TRANSIT SERVICE BISHKEK
+Other name: LIMITED LIABILITY COMPANY STROYGAZMONTAZH</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;RUSSIA-EO14024&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>money fund holding category <b>vrdn</b> at 0.99, right answer <b>tender_option_bond</b></summary><pre>Issuer: Eastern Michigan Univ. Revs.
+Title: Eastern Michigan Univ. Revs., 0.08% Participating VRDN Series Floaters 009, (Liquidity Facility Barclays Bank PLC)</pre><p>Which investment category did the money market fund report for this security?</p><pre>{
+ &quot;category&quot;: &quot;Tender Option Bond&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/35315/000003531521000007'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Listed party (individual): Gaffar Mohmed EL HASSAN
+Other name: Hassan AL-YAMI</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;DARFUR&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>xbrl debit or credit <b>debit</b> at 0.99, right answer <b>credit</b></summary><pre>Payment for Acquisition, Loan, Held-for-Investment
+The cash outflow associated with purchasing loans held for investment purposes during the period.</pre><p>What is the normal balance of this monetary accounting element?</p><pre>{
+ &quot;tag&quot;: &quot;PaymentsToAcquireLoansHeldForInvestment&quot;
+}</pre><a href='https://xbrl.fasb.org/'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Listed party (entity): LIMITED LIABILITY COMPANY OKTANTA
+Other name: LIMITED LIABILITY COMPANY PSB-FOREKS</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;RUSSIA-EO14024&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>private issuer industry <b>fund</b> at 0.99, right answer <b>real_estate</b></summary><pre>Evolution FH II, LP
+Limited Partnership, ADDISON, TX</pre><p>Which industry group did this issuer report on its Form D?</p><pre>{
+ &quot;industry&quot;: &quot;Commercial&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1171520/000117152019000259'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Listed party (individual): Rosalinda RENDON POBLETE
+Other name: Gerardo BOTELLO ROSALES</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;SDNTK&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>fed document type <b>greenbook</b> at 0.99, right answer <b>bluebook</b></summary><pre>has been essentially correct, but previous beneficial price shocks reverse by more than in the baseline. Specifically, this simulation is based on the assumption that oil prices climb $5 above their baseline level by the end of 1999 and maintain this gap in real terms thereafter, and the costs of employee benefits rise at a pace 1 percentage point faster than in the baseline over the next four years.7 In response to higher total PCE inflation, which rises more rapidly than core inflation because of the effect of energy costs, the Committee (following the Taylor rule) raises the federal funds rate starting in early 1999. The policy response to adverse price shocks under the Taylor rule means that both inflation and unemployment run above the baseline for a while--in effect, the obverse of the previous few years, when favorable price developments were taken in both lower inflation and lower unemployment.
+(11)
+Spending on producers&#x27; durable equipment in 1998 was considerably stronger
+than forecast by the staff one year ago. Chart 5 presents domestic demand risk scenarios</pre><p>Which kind of Federal Reserve policy document does this passage come from?</p><pre>{
+ &quot;doc_type&quot;: &quot;bluebook&quot;,
+ &quot;title&quot;: &quot;Bluebook: Monetary Policy Alternatives, February 3, 1999&quot;
+}</pre><a href='https://www.federalreserve.gov/monetarypolicy/files/fomc19990203bluebook19990129.pdf'>source</a></details><details><summary>mine accident class <b>roof_fall</b> at 0.99, right answer <b>machinery</b></summary><pre>WHILE ROOF BOLTING A STONE FELL OUT OF ROOF AND STRUCK OPERATOR ON SHOULDER.</pre><p>Under which accident classification was this mine accident reported?</p><pre>{}</pre><a href='https://www.msha.gov/data-and-reports'>source</a></details><details><summary>fed document type <b>greenbook</b> at 0.99, right answer <b>memorandum</b></summary><pre>with renewed economic growth and further abatement of inflation.
+In Japan, output has been declining since late 1973. The petroleum crisis had particularly sharp effects on Japanese output and prices in the first quarter of this year. Since then, tight money and official requests to restrain investment outlays have brought further output declines to which inven tory liquidation has contributed. The Japanese have had considerable success in slowing inflation and in reversing an earlier balance of payments deteriora tion. But since consumer prices are still rising at an annual rate of more than 16 per cent, and since the payments position is still viewed with concern, the authorities are not expected to ease their restraints on demand until next spring, perhaps after the April wage agreements. The decline in activity may bottom out during the first half of 1975, but little recovery is likely until the second half.
+Industrial production is now also declining in Italy and Canada, and has shown little net change in the United Kingdom for nearly 2 years. In France, there has recently</pre><p>Which kind of Federal Reserve policy document does this passage come from?</p><pre>{
+ &quot;doc_type&quot;: &quot;memorandum-of-discussion&quot;,
+ &quot;title&quot;: &quot;FOMC memorandum of discussion, December 17, 1974&quot;
+}</pre><a href='https://www.federalreserve.gov/monetarypolicy/files/fomcmod19741217.pdf'>source</a></details><details><summary>sanctions alias match <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Listed party (entity): JOINT STOCK COMPANY TULA CARTRIDGE WORKS
+Other name: JOINT STOCK COMPANY AVIATION EQUIPMENT</pre><p>Does OFAC list the second name as an alias of the first party?</p><pre>{
+ &quot;program&quot;: &quot;RUSSIA-EO14024&quot;
+}</pre><a href='https://sanctionssearch.ofac.treas.gov/'>source</a></details><details><summary>audit finding requirement <b>allowable_costs</b> at 0.99, right answer <b>reporting</b></summary><pre>U.S. Department of Health and Human Services
+Federal Financial Assistance Listing 93.217
+Family Planning Services Project Grant – FPHPA006544
+Allowable Costs
+Significant Deficiency in Internal Control over Compliance and Immaterial Instance of
+Noncompliance
+Criteria: 2 CFR 200.303(a) establishes that the auditee must establish and maintain effective
+internal control over the federal award that provides assurance that the Organization is
+managing the federal award in compliance with federal statutes, regulations, and conditions of
+the federal award, including with respect to allowable costs.
+Condition: In connection with the audit performed, an instance was noted of funds maintained
+by the entity’s grants division being used to purchase pharmaceutical products that could be
+used for abortion purposes (as prohibited by 42 CFR section 59.5(a)(5)). The Organization’s
+policy is to not purchase such products through the entity’s grants division.
+Cause: The Organization’s internal controls did not detect the error.
+Effect: There is an increased risk of noncompliance when internal controls are not adequately
+established, followed, and documented relating to allowable costs requirements.
+Questioned Costs: None reported.
+Context/Sampling: Nonstatistical sampling was used for testing this [...]</pre><p>Which compliance requirement does this single-audit finding concern?</p><pre>{
+ &quot;code&quot;: &quot;L&quot;
+}</pre><a href='https://app.fac.gov/dissemination/summary/2024-06-GSAFAC-0000384505'>source</a></details>
