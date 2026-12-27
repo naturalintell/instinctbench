@@ -9,7 +9,7 @@ pretty_name: InstinctBench
 language: [en]
 license: other
 license_name: mixed-public-sources
-license_link: "#sources-and-licences"
+license_link: https://huggingface.co/datasets/naturalinc/instinctbench#sources-and-licences
 task_categories: [text-classification, zero-shot-classification, question-answering]
 tags: [finance, regulation, benchmark, calibration, decision-models, system-1, system-2]
 size_categories: ["1M<n<10M"]
@@ -96,7 +96,7 @@ Those benchmarks cover languages and media this one does not.
 
 ## People named in the records
 
-Press releases, court complaints, sanctions entries and registers name people, as published by the authority. Some notices keep the office telephone number the agency printed. A person named in a charge or complaint is presumed innocent until proven guilty. Do not use this dataset to make decisions about any person.
+Press releases, court complaints, sanctions entries and registers name people, as published by the authority. Some records keep a contact telephone number or email address that was printed in them. A person named in a charge or complaint is presumed innocent until proven guilty. Do not use this dataset to make decisions about any person.
 """)
     a("## Sources and licences\n\nThe rows come from [naturalinc/open-financial-data](https://huggingface.co/datasets/naturalinc/open-financial-data) at one pinned revision. InstinctBench is free and open source: the code is Apache 2.0, and the questions, labels and model results are CC BY 4.0. The rights in each source record stay with its publisher. Values were changed only where `label_origin` is `injected_error`, and numbers may be reprinted in another format. One family, `pension_funding_status`, may be used for non-commercial purposes only, with credit to Public Plans Data: leave it out of any commercial use. Corrections to any licence are welcome: open a discussion on this dataset.\n\n| Source | Publisher | Terms |\n|---|---|---|")
     for s in sorted(set(src)): p, t, u = L[s]; a("| `%s` | %s | [%s](%s) |" % (s, p, t, u))

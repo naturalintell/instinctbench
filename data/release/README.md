@@ -3,7 +3,7 @@ pretty_name: InstinctBench
 language: [en]
 license: other
 license_name: mixed-public-sources
-license_link: "#sources-and-licences"
+license_link: https://huggingface.co/datasets/naturalinc/instinctbench#sources-and-licences
 task_categories: [text-classification, zero-shot-classification, question-answering]
 tags: [finance, regulation, benchmark, calibration, decision-models, system-1, system-2]
 size_categories: ["1M<n<10M"]
@@ -238,7 +238,7 @@ Those benchmarks cover languages and media this one does not.
 
 ## People named in the records
 
-Press releases, court complaints, sanctions entries and registers name people, as published by the authority. Some notices keep the office telephone number the agency printed. A person named in a charge or complaint is presumed innocent until proven guilty. Do not use this dataset to make decisions about any person.
+Press releases, court complaints, sanctions entries and registers name people, as published by the authority. Some records keep a contact telephone number or email address that was printed in them. A person named in a charge or complaint is presumed innocent until proven guilty. Do not use this dataset to make decisions about any person.
 
 ## Sources and licences
 
