@@ -35,7 +35,7 @@ def main():
     src = [x for (s,) in duckdb.execute("select distinct source from read_parquet(['data/release/items/*/*.parquet','data/release/real_errors/test/*.parquet'])").fetchall() for x in s.split(",")]
     v = lambda k: sorted((f for f in G if G[f]["verdict"] == k), key=lambda f: -G[f]["gap"]); o = [HEAD]
     a = o.append
-    a("# InstinctBench\n\nA benchmark for System One models: fast, single-step models that return a typed answer with a probability. It asks which decisions in finance and regulated work a fast model can take, and which need a model that reasons.\n")
+    a("# InstinctBench\n\n**The largest open benchmark of System One models for finance.** 1.4 million decisions of 92 kinds, from filings, rules, markets and courts, each with an answer no model wrote. Free and open source.\n\nSystem One models are fast, single-step models that return a typed answer with a probability. InstinctBench shows which decisions they can take, and which need a model that reasons.\n")
     a("```python\nfrom datasets import load_dataset\nitems = load_dataset(\"naturalinc/instinctbench\")                 # train, validation, test\nerrors = load_dataset(\"naturalinc/instinctbench\", \"real_errors\")   # errors that were in the published record\nfixed = load_dataset(\"naturalinc/instinctbench\", \"eval\")          # the set every leaderboard model answers\n```\n")
     a("%s generated items and %s items built on real errors, in %d task families across %d verticals, from %s source documents. **No model wrote or chose any answer.** Each comes from a field the publisher filled in, from arithmetic, from an error put in by code, or from a later record.\n" % (n(st["items"]), n(st["real_errors"]), st["families"], st["verticals"], n(st["source_documents"])))
     a("## Leaderboard\n\n%s test items, up to 40 per family, chosen by hash. A failed call counts as wrong. \"Actionable\" is the share of decisions code can take on the model's own probability while keeping the error at 5%%, with the threshold chosen on these same items. Response times were measured from one machine and include the network.\n" % n(st["eval_items"]))
@@ -75,7 +75,12 @@ A hash of the source document or entity decides the split, so no document sits i
 | [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 items | general |
 | [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | general, 122 languages |
 | [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 items | general, multimodal |
-| InstinctBench | 1.4 million items | finance and regulated work, with the origin of every label |
+| [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark), and its harder version | 2,605 and 7,228 items | finance; scores 27 models |
+| [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test items | financial risk, 31 tasks |
+| [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance, the same questions in three languages |
+| InstinctBench | 1.4 million items | finance and regulated work, 92 kinds of decision, with the origin of every label |
+
+"Largest" means the released benchmarks of this kind we could find and count in December 2026. JevFinBench also describes a larger training pool that is not part of its release.
 
 Those benchmarks cover languages and media this one does not.
 

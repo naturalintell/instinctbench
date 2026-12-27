@@ -24,7 +24,9 @@ configs:
 
 # InstinctBench
 
-A benchmark for System One models: fast, single-step models that return a typed answer with a probability. It asks which decisions in finance and regulated work a fast model can take, and which need a model that reasons.
+**The largest open benchmark of System One models for finance.** 1.4 million decisions of 92 kinds, from filings, rules, markets and courts, each with an answer no model wrote. Free and open source.
+
+System One models are fast, single-step models that return a typed answer with a probability. InstinctBench shows which decisions they can take, and which need a model that reasons.
 
 ```python
 from datasets import load_dataset
@@ -215,7 +217,12 @@ A hash of the source document or entity decides the split, so no document sits i
 | [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 items | general |
 | [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | general, 122 languages |
 | [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 items | general, multimodal |
-| InstinctBench | 1.4 million items | finance and regulated work, with the origin of every label |
+| [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark), and its harder version | 2,605 and 7,228 items | finance; scores 27 models |
+| [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test items | financial risk, 31 tasks |
+| [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance, the same questions in three languages |
+| InstinctBench | 1.4 million items | finance and regulated work, 92 kinds of decision, with the origin of every label |
+
+"Largest" means the released benchmarks of this kind we could find and count in December 2026. JevFinBench also describes a larger training pool that is not part of its release.
 
 Those benchmarks cover languages and media this one does not.
 

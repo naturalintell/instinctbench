@@ -1,8 +1,10 @@
 # InstinctBench
 
-A benchmark for System One models: fast, single-step models that return a typed answer with a probability. It asks which decisions in finance and regulated work a fast model can take, and which need a model that reasons.
+**The largest open benchmark of System One models for finance.** 1.4 million decisions of 92 kinds, from filings, rules, markets and courts, each with an answer no model wrote. Free and open source.
 
-1.4 million items in 92 task families across 24 verticals. No model wrote or chose any answer: each comes from a field the publisher filled in, from arithmetic, from an error put in by code, or from a later record. The [dataset card](data/release/README.md) says where the label of every family came from, and carries the leaderboard and the known limits.
+System One models are fast, single-step models that return a typed answer with a probability. InstinctBench shows which decisions they can take, and which need a model that reasons.
+
+Each answer comes from a field the publisher filled in, from arithmetic, from an error put in by code, or from a later record. The [dataset card](data/release/README.md) says where the label of every family came from, and carries the leaderboard and the known limits.
 
 ## Use it
 

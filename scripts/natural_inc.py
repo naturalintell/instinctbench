@@ -4,8 +4,8 @@ out = os.path.join(sys.argv[1], "public", "instinctbench"); assert os.path.isdir
 for d in ("data", "cards"): shutil.copytree("site/" + d, os.path.join(out, d), dirs_exist_ok=True)
 for f in ("app.js", "instinctbench.css"): shutil.copy("site/" + f, out)
 h = open("site/index.html").read()
-D = re.search(r'<meta name="description" content="([^"]+)"', h).group(1); T = "InstinctBench · Natural Intelligence"; U = "https://natural.inc/instinctbench/"
-h = re.sub(r'\s*<meta name="claude:search"[^>]*>', "", h).replace("<title>InstinctBench</title>", "<title>%s</title>" % T)
+D = re.search(r'<meta name="description" content="([^"]+)"', h).group(1); T = re.search("<title>(.*?)</title>", h).group(1); U = "https://natural.inc/instinctbench/"
+h = re.sub(r'\s*<meta name="claude:search"[^>]*>', "", h)
 h = h.replace('    <link rel="icon" href="assets/favicon.png" type="image/png" sizes="96x96" />\n', f'''    <meta name="theme-color" content="#ffffff" />
     <link rel="canonical" href="{U}" />
     <link rel="icon" href="../assets/favicon.png" type="image/png" sizes="96x96" />

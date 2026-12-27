@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>InstinctBench</title>
+    <title>InstinctBench: the largest open benchmark of System One models for finance</title>
     <meta name="claude:search" content="A benchmark page for fast decision models in finance and regulated work. It plots each task family by how a model does with and without reasoning, ranks models on accuracy, calibration, speed and cost, and lets a reader pick a threshold and open any test item with its evidence. White page, serif type, one interactive scatter plot. Also called a leaderboard and explorer." />
-    <meta name="description" content="Which decisions in finance and regulated work can a fast model take, and which need one that reasons? A leaderboard and explorer with answers no model wrote." />
+    <meta name="description" content="The largest open benchmark of System One models for finance. 1.4 million decisions of 92 kinds, from filings, rules, markets and courts, each with an answer no model wrote. Free and open source." />
     <link rel="icon" href="assets/favicon.png" type="image/png" sizes="96x96" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,17 +14,27 @@
     <link rel="stylesheet" href="instinctbench.css" />
   </head>
   <body>
-    <a class="home" href="https://natural.inc/" title="Natural Intelligence"><img src="assets/favicon.png" alt="" width="32" height="32" /><span>Natural Intelligence</span></a>
+    <a class="home" href="https://natural.inc/" title="Natural Intelligence"><img src="assets/favicon.png" alt="Natural Intelligence" width="32" height="32" /><span>InstinctBench</span></a>
     <header class="top"><a class="top-link" href="https://natural.inc/work/">Our work</a></header>
     <main class="fp">
-      <h1>InstinctBench: which financial decisions need a model that reasons?</h1>
-      <p class="intro">A fast model answers in one step, with a probability. <span id="lead"></span></p>
+      <div class="hero">
+        <h1>The largest open benchmark of System One models for finance</h1>
+        <p class="intro">1.4 million decisions of 92 kinds, from filings, rules, markets and courts, each with an answer no model wrote. Free and open source.</p>
+        <p class="entry-links">
+          <a class="button filled" href="https://github.com/naturalintell/instinctbench" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>Star on GitHub</a>
+          <a class="button" href="https://huggingface.co/datasets/naturalinc/instinctbench" rel="noopener"><img src="assets/huggingface.svg" alt="" width="26" height="24" />Dataset on Hugging Face</a>
+          <a class="button" href="#items">Browse the 92 kinds</a>
+        </p>
+        <dl class="figures" id="figures"></dl>
+      </div>
       <nav class="jump" aria-label="On this page"><a href="#gap">Fast against slow</a><a href="#models">Leaderboard</a><a href="#threshold">Set a threshold</a><a href="#items">Read the items</a><a href="#labels">Where answers come from</a><a href="#use">Use it</a></nav>
 
       <section id="gap">
+        <h2>Which decisions need a model that reasons?</h2>
+        <p>A System One model answers in one step, with a probability. <span id="lead"></span></p>
         <div class="two">
           <div>
-            <h2>The same models, with reasoning off and on</h2>
+            <h3>The same models, with reasoning off and on</h3>
             <p id="gapnote"></p>
             <div><span class="key"><span class="dot slow"></span>Reasoning pays</span><span class="key"><span class="dot fast"></span>Fast is enough</span><span class="key"><span class="dot"></span>Neither</span></div>
             <svg id="scatter" role="img" aria-label="Each task family by accuracy without and with reasoning. The list beside it holds the same numbers."></svg>
@@ -107,7 +117,7 @@
 
       <section id="use">
         <h2>Use it</h2>
-        <p>The dataset loads in one line once it is on Hugging Face:</p>
+        <p>The dataset loads in one line:</p>
         <pre class="code">from datasets import load_dataset
 items = load_dataset("naturalinc/instinctbench")</pre>
         <p>To score your own model, export the items, answer them, and ask for a report card. Agents can start from AGENTS.md in the repository.</p>
