@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>First Pass</title>
+    <meta name="claude:search" content="A benchmark page for fast decision models in finance and regulated work. It plots each task family by how a model does with and without reasoning, ranks models on accuracy, calibration, speed and cost, and lets a reader pick a threshold and open any test item with its evidence. White page, serif type, one interactive scatter plot. Also called a leaderboard and explorer." />
+    <meta name="description" content="Which decisions in finance and regulated work can a fast model take, and which need one that reasons? A leaderboard and explorer with answers no model wrote." />
+    <link rel="icon" href="assets/favicon.png" type="image/png" sizes="96x96" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="first-pass.css" />
+  </head>
+  <body>
+    <a class="home" href="https://natural.inc/" title="Natural Intelligence"><img src="assets/favicon.png" alt="" width="32" height="32" /><span>Natural Intelligence</span></a>
+    <header class="top"><a class="top-link" href="https://natural.inc/work/">Our work</a></header>
+    <main class="fp">
+      <h1>First Pass: which decisions need a model that reasons?</h1>
+      <p class="intro">A fast model answers in one step, with a probability. <span id="lead"></span></p>
+      <nav class="jump" aria-label="On this page"><a href="#gap">Fast against slow</a><a href="#models">Leaderboard</a><a href="#threshold">Set a threshold</a><a href="#items">Read the items</a><a href="#labels">Where answers come from</a><a href="#use">Use it</a></nav>
+
+      <section id="gap">
+        <div class="two">
+          <div>
+            <h2>The same models, with reasoning off and on</h2>
+            <p id="gapnote"></p>
+            <div><span class="key"><span class="dot slow"></span>Reasoning pays</span><span class="key"><span class="dot fast"></span>Fast is enough</span><span class="key"><span class="dot"></span>Neither</span></div>
+            <svg id="scatter" role="img" aria-label="Each task family by accuracy without and with reasoning. The list beside it holds the same numbers."></svg>
+          </div>
+          <div>
+            <div class="pick" id="verdicts" role="group" aria-label="Show"></div>
+            <ul class="fams" id="fams"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="models">
+        <h2>Leaderboard</h2>
+        <p id="boardnote"></p>
+        <div class="scroll"><table><thead id="bh"></thead><tbody id="bb"></tbody></table></div>
+      </section>
+
+      <section id="threshold">
+        <h2>When can code act on the answer?</h2>
+        <p>Choose a decision and the share of wrong answers you can live with. Answers above the threshold can be used directly. The rest go to a person or a slower model.</p>
+        <div class="row">
+          <label class="wide">Decision <select id="tf"></select></label>
+          <label class="wide">Model <select id="tm"></select></label>
+          <label>Wrong answers allowed <select id="te"><option value="0.01">1%</option><option value="0.05" selected>5%</option><option value="0.1">10%</option></select></label>
+        </div>
+        <div aria-live="polite" id="tout"></div>
+      </section>
+
+      <section>
+        <div class="two">
+          <div>
+            <h2>Fast first, then slow</h2>
+            <p>Every answer starts with the fast model. The ones it is least sure of go on to the slow model.</p>
+            <div class="row"><label class="wide">Fast model <select id="cf"></select></label><label class="wide">Slow model <select id="cs"></select></label></div>
+            <label for="cr"><b id="crl"></b></label><input id="cr" type="range" min="0" max="100" value="30" />
+            <p class="big" id="cout" aria-live="polite"></p><p id="cnote"></p>
+          </div>
+          <div><h3>Accuracy by share sent on</h3><svg id="casc" role="img" aria-label="Accuracy against the share of answers sent to the slow model"></svg></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="two">
+          <div>
+            <h2>Can the probability be trusted?</h2>
+            <p>On the dashed line, answers given at 80% are right 80% of the time. Below it, the model is too sure of itself. Larger dots hold more answers.</p>
+            <div class="row"><label class="wide">Model <select id="pm"></select></label></div>
+            <p id="pout"></p>
+          </div>
+          <svg id="cal" role="img" aria-label="Stated probability against share right"></svg>
+        </div>
+      </section>
+
+      <section id="items">
+        <h2>Read the items</h2>
+        <p>Every item on the leaderboard, with what each model answered and the record that settles it.</p>
+        <div class="row"><label class="wide">Task family <select id="ef"></select></label><label class="wide">Show <select id="ew"></select></label><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button></div>
+        <div id="item" class="two"></div>
+      </section>
+
+      <section id="labels">
+        <h2>Where every answer comes from</h2>
+        <p>No model wrote, chose or corrected an answer.</p>
+        <div class="scroll"><table><tbody id="orig"></tbody></table></div>
+        <p style="margin-top:18px" id="real"></p>
+        <p>Classes are balanced, so error rates here will differ from a stream where one answer is rare. Check a threshold on your own data before relying on it.</p>
+      </section>
+
+      <section id="use">
+        <h2>Use it</h2>
+        <p>The dataset loads in one line once it is on Hugging Face:</p>
+        <pre class="code">from datasets import load_dataset
+items = load_dataset("naturalinc/first-pass")</pre>
+        <p>To score your own model, export the items, answer them, and ask for a report card. Agents can start from AGENTS.md in the repository.</p>
+        <pre class="code">python -m firstpass export > items.jsonl
+python -m firstpass card answers.jsonl --name my-model</pre>
+      </section>
+    </main>
+    <div id="tip" hidden></div>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -198,6 +198,18 @@ The `real_errors` config holds errors people or companies made in published reco
 
 A hash of the source document or entity decides the split, so no document sits in two splits. Generated items from documents in the real-error set are removed from train and validation. The build fails if a document is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
 
+## Next to earlier benchmarks
+
+| Benchmark | Size | Domain |
+|---|---|---|
+| [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | templated tasks |
+| [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 items | general |
+| [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | general, 122 languages |
+| [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 items | general, multimodal |
+| First Pass | 1.4 million items | finance and regulated work, with the origin of every label |
+
+Those benchmarks cover languages and media this one does not.
+
 ## Known limits
 
 - Classes are balanced. Error rates and thresholds measured here do not carry over to a stream where one answer is rare. Check a threshold on your own data.

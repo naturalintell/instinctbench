@@ -1,0 +1,310 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width"><title>claude-haiku-5.5 (no thinking) report card</title><style>:root{color-scheme:light dark}body{font:15px/1.5 system-ui;max-width:860px;margin:32px auto;padding:0 16px}h1{font-size:26px}.s{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}.s span{display:block;font-size:13px;opacity:.7}.s strong{font-size:22px;font-weight:600}svg{width:300px;max-width:100%}svg line,svg polyline{stroke:currentColor;fill:none}circle{fill:#2a6fdb;opacity:.8}polyline{stroke:#2a6fdb!important;stroke-width:2}text{font-size:11px;fill:currentColor}table{border-collapse:collapse;width:100%}td,th{padding:4px 8px;border-bottom:1px solid #8883;text-align:left}.n{text-align:right;font-variant-numeric:tabular-nums}td i{display:block;height:8px;background:#2a6fdb;border-radius:0 4px 4px 0}td:nth-child(4){width:160px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#8881;padding:8px}figure{display:inline-block;margin:16px 24px 0 0}</style><h1>claude-haiku-5.5 (no thinking)</h1><p>3663 test items in 92 task families. Accuracy 79.2% (95% interval 77.8% to 80.5%).</p><div class=s><div><span>Cost per 1,000</span><strong>$0.076</strong></div><div><span>Median response</span><strong>604 ms</strong></div><div><span>Calibration error</span><strong>0.068</strong></div><div><span>Actionable at 5% error</span><strong>0.0%</strong></div></div>
+<figure><figcaption>Calibration: stated probability (across) against share right (up)</figcaption><svg viewBox="0 0 300 280"><line x1=30 y1=260 x2=280 y2=10 stroke-dasharray=4 opacity=.5 /><line x1=30 y1=260 x2=280 y2=260 /><line x1=30 y1=260 x2=30 y2=10 /><circle cx="57" cy="177" r="3.3"/><circle cx="82" cy="143" r="3.6"/><circle cx="111" cy="159" r="4.1"/><circle cx="141" cy="153" r="4.2"/><circle cx="159" cy="130" r="4.7"/><circle cx="181" cy="132" r="5.7"/><circle cx="207" cy="118" r="4.4"/><circle cx="235" cy="65" r="6.7"/><circle cx="269" cy="40" r="10.2"/><text x=26 y=274>0</text><text x=268 y=274>100%</text><text x=0 y=16>100%</text></svg></figure>
+<figure><figcaption>Error rate (up) against share of answers acted on (across)</figcaption><svg viewBox="0 0 300 280"><line x1=30 y1=260 x2=280 y2=260 /><line x1=30 y1=260 x2=30 y2=10 /><polyline points="31.2,67.9 44.7,190.3 48.3,174.0 126.6,111.0 129.2,114.9 139.1,124.5 173.8,127.2 174.3,126.5 189.5,122.9 190.1,122.0 206.2,120.7 206.3,120.5 232.3,98.3 234.4,96.5 238.5,88.4 239.5,85.9 239.8,85.7 261.1,50.4 263.8,45.7 270.4,36.9 274.5,30.4 275.2,28.5 277.1,26.1 278.8,22.0 278.9,22.1 279.8,20.5 279.9,20.2 280.0,20.0 280.0,20.0"/><text x=26 y=274>0</text><text x=268 y=274>100%</text><text x=0 y=24>20.8%</text></svg></figure>
+<h2>Task families, weakest first</h2><table><tr><th>Family<th>Needs<th class=n>Accuracy<th><th class=n>Actionable at 5% error</tr><tr><td>real filing error term<td>compute<td class=n>20.0%<td><i style='width:20%'></i><td class=n>0.0%<tr><td>audit material weakness<td>classify<td class=n>42.5%<td><i style='width:42%'></i><td class=n>2.5%<tr><td>drug recall severity<td>classify<td class=n>45.0%<td><i style='width:45%'></i><td class=n>0.0%<tr><td>filing which figure is wrong<td>compute<td class=n>45.0%<td><i style='width:45%'></i><td class=n>2.5%<tr><td>proxy vote cast<td>forecast<td class=n>45.0%<td><i style='width:45%'></i><td class=n>0.0%<tr><td>fund fee table check<td>compute<td class=n>47.5%<td><i style='width:48%'></i><td class=n>0.0%<tr><td>cot open interest check<td>compute<td class=n>52.5%<td><i style='width:52%'></i><td class=n>0.0%<tr><td>sba loan charged off<td>forecast<td class=n>52.5%<td><i style='width:52%'></i><td class=n>0.0%<tr><td>short interest percent check<td>compute<td class=n>52.5%<td><i style='width:52%'></i><td class=n>2.5%<tr><td>amendment applied<td>verify<td class=n>55.0%<td><i style='width:55%'></i><td class=n>0.0%<tr><td>assessment ratio check<td>compute<td class=n>57.5%<td><i style='width:57%'></i><td class=n>7.5%<tr><td>company sector from name<td>classify<td class=n>57.5%<td><i style='width:57%'></i><td class=n>15.0%<tr><td>fails to deliver value<td>compute<td class=n>57.5%<td><i style='width:57%'></i><td class=n>0.0%<tr><td>lei checksum<td>compute<td class=n>57.5%<td><i style='width:57%'></i><td class=n>2.5%<tr><td>prevailing wage level<td>compute<td class=n>57.5%<td><i style='width:57%'></i><td class=n>12.5%<tr><td>chain proposal outcome<td>forecast<td class=n>60.0%<td><i style='width:60%'></i><td class=n>12.5%<tr><td>mine accident class<td>classify<td class=n>62.5%<td><i style='width:62%'></i><td class=n>7.5%<tr><td>mine injury severity<td>forecast<td class=n>62.5%<td><i style='width:62%'></i><td class=n>15.0%<tr><td>fed document type<td>classify<td class=n>65.0%<td><i style='width:65%'></i><td class=n>20.0%<tr><td>sanctions alias match<td>match<td class=n>65.0%<td><i style='width:65%'></i><td class=n>10.0%<tr><td>bank highest capital ratio<td>compute<td class=n>67.5%<td><i style='width:68%'></i><td class=n>2.5%<tr><td>country income group<td>classify<td class=n>67.5%<td><i style='width:68%'></i><td class=n>65.0%<tr><td>entity other name match<td>match<td class=n>67.5%<td><i style='width:68%'></i><td class=n>27.5%<tr><td>real nonprofit return error<td>compute<td class=n>67.5%<td><i style='width:68%'></i><td class=n>0.0%<tr><td>bank balance sheet check<td>compute<td class=n>70.0%<td><i style='width:70%'></i><td class=n>15.0%<tr><td>filing totals check<td>compute<td class=n>70.0%<td><i style='width:70%'></i><td class=n>0.0%<tr><td>fund holding asset class<td>classify<td class=n>70.0%<td><i style='width:70%'></i><td class=n>65.0%<tr><td>grant activity category<td>classify<td class=n>70.0%<td><i style='width:70%'></i><td class=n>30.0%<tr><td>money fund holding category<td>classify<td class=n>70.0%<td><i style='width:70%'></i><td class=n>7.5%<tr><td>pension plan accounts check<td>compute<td class=n>70.0%<td><i style='width:70%'></i><td class=n>5.0%<tr><td>research award directorate<td>classify<td class=n>70.0%<td><i style='width:70%'></i><td class=n>15.0%<tr><td>bill policy area<td>classify<td class=n>72.5%<td><i style='width:72%'></i><td class=n>37.5%<tr><td>insider transaction code<td>classify<td class=n>72.5%<td><i style='width:72%'></i><td class=n>52.5%<tr><td>xbrl debit or credit<td>classify<td class=n>72.5%<td><i style='width:72%'></i><td class=n>27.5%<tr><td>line item statement<td>classify<td class=n>75.0%<td><i style='width:75%'></i><td class=n>45.0%<tr><td>sba guarantee within cap<td>compute<td class=n>75.0%<td><i style='width:75%'></i><td class=n>0.0%<tr><td>real cfr amendment error<td>verify<td class=n>77.5%<td><i style='width:78%'></i><td class=n>25.0%<tr><td>tariff heading<td>match<td class=n>77.5%<td><i style='width:78%'></i><td class=n>50.0%<tr><td>complaint product<td>classify<td class=n>78.3%<td><i style='width:78%'></i><td class=n>30.4%<tr><td>device recall severity<td>classify<td class=n>80.0%<td><i style='width:80%'></i><td class=n>7.5%<tr><td>mp interest category<td>classify<td class=n>80.0%<td><i style='width:80%'></i><td class=n>25.0%<tr><td>audit finding requirement<td>classify<td class=n>82.5%<td><i style='width:82%'></i><td class=n>0.0%<tr><td>charity purpose<td>classify<td class=n>82.5%<td><i style='width:82%'></i><td class=n>62.5%<tr><td>disaster damage category<td>classify<td class=n>82.5%<td><i style='width:82%'></i><td class=n>57.5%<tr><td>form d amounts check<td>compute<td class=n>82.5%<td><i style='width:82%'></i><td class=n>2.5%<tr><td>private issuer industry<td>classify<td class=n>82.5%<td><i style='width:82%'></i><td class=n>50.0%<tr><td>proxy proposal sponsor<td>classify<td class=n>82.5%<td><i style='width:82%'></i><td class=n>70.0%<tr><td>auction bid to cover<td>compute<td class=n>85.0%<td><i style='width:85%'></i><td class=n>2.5%<tr><td>discount window record check<td>compute<td class=n>85.0%<td><i style='width:85%'></i><td class=n>0.0%<tr><td>nonprofit return check<td>compute<td class=n>85.0%<td><i style='width:85%'></i><td class=n>0.0%<tr><td>small business award agency<td>classify<td class=n>85.0%<td><i style='width:85%'></i><td class=n>20.0%<tr><td>vehicle recall component<td>classify<td class=n>85.0%<td><i style='width:85%'></i><td class=n>72.5%<tr><td>xbrl tag for definition<td>match<td class=n>85.0%<td><i style='width:85%'></i><td class=n>57.5%<tr><td>audit questioned costs<td>read<td class=n>87.5%<td><i style='width:88%'></i><td class=n>67.5%<tr><td>bank item for definition<td>match<td class=n>87.5%<td><i style='width:88%'></i><td class=n>67.5%<tr><td>chain proposal type<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>70.0%<tr><td>retracted paper field<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>77.5%<tr><td>roll call result<td>compute<td class=n>87.5%<td><i style='width:88%'></i><td class=n>12.5%<tr><td>vehicle complaint component<td>classify<td class=n>87.5%<td><i style='width:88%'></i><td class=n>77.5%<tr><td>bank fails within two years<td>forecast<td class=n>90.0%<td><i style='width:90%'></i><td class=n>5.0%<tr><td>line item tag<td>match<td class=n>90.0%<td><i style='width:90%'></i><td class=n>85.0%<tr><td>yield curve inverted<td>compute<td class=n>90.0%<td><i style='width:90%'></i><td class=n>55.0%<tr><td>bank enforcement type<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>87.5%<tr><td>bdc loan marked below 90<td>compute<td class=n>92.5%<td><i style='width:92%'></i><td class=n>95.0%<tr><td>doj case topic<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>85.0%<tr><td>fcm net capital check<td>compute<td class=n>92.5%<td><i style='width:92%'></i><td class=n>7.5%<tr><td>import code industry<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>65.0%<tr><td>rule action type<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>92.5%<tr><td>storm event type<td>classify<td class=n>92.5%<td><i style='width:92%'></i><td class=n>70.0%<tr><td>claim vs fed paper<td>verify<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>claim vs prospectus<td>verify<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>contract goods works services<td>classify<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>fed release topic<td>classify<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>largest change in series<td>compute<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>loan within conforming limit<td>read<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>pension funding status<td>compute<td class=n>95.0%<td><i style='width:95%'></i><td class=n>100.0%<tr><td>claim vs fed document<td>verify<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>claim vs sec complaint<td>verify<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>indicator for definition<td>match<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>notice issuing agency<td>classify<td class=n>97.5%<td><i style='width:98%'></i><td class=n>100.0%<tr><td>chain vote tally<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs doj release<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>claim vs regulation<td>verify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>cot speculators net long<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>disaster federal share<td>compute<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>emissions allowances surrendered<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>occupation for duties<td>match<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>prospectus section<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>real balance sheet mismatch<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>regulation heading match<td>match<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>storm casualties reported<td>read<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%<tr><td>treasury security type<td>classify<td class=n>100.0%<td><i style='width:100%'></i><td class=n>100.0%</table><h2>Most confident wrong answers</h2><details><summary>audit finding requirement <b>allowable_costs</b> at 1.00, right answer <b>reporting</b></summary><pre>Finding number: 2025-001
+AL number: 14.228
+AL title: Community Development Block Grants / Recovery Housing Program
+Federal award
+identification number
+and year:
+2024-02159-1415-00 (2024) and 2025-02159-0425-01 (2025)
+Name of federal agency:
+U.S. Department of Housing and Urban Development (HUD)
+Name of pass-through entity: New Jersey Department of Community Affairs
+Repeat finding: No
+Criteria: The Foundation is required to establish and maintain effective internal control
+over federal awards to provide reasonable assurance that federal awards are
+properly identified, recorded, reported, and administered in compliance with
+applicable federal statutes, regulations, and the terms and conditions of the
+award. The Recovery Housing Program awards are subject to applicable
+CDBG/RHP requirements, including requirements over allowable activities and
+costs, real property use restrictions, reporting, preparation of the Schedule of
+Expenditures of Federal Awards (SEFA), and proper accounting for grant-related
+expenditures, receivables, advances, and liabilities.
+Condition: The Foundation did not have sufficient controls and processes in place to
+identify the Recovery Housing Programs funding as a federal award and to
+understand, monitor, and apply the related compliance and [...]</pre><p>Which compliance requirement does this single-audit finding concern?</p><pre>{
+ &quot;code&quot;: &quot;L&quot;
+}</pre><a href='https://app.fac.gov/dissemination/summary/2025-12-GSAFAC-0000431679'>source</a></details><details><summary>nonprofit return check <b>yes</b> at 1.00, right answer <b>no</b></summary><pre>Form 990PF, tax year 2021
+Total revenue: $1,878,484
+Total expenses: $1,935,635
+Revenue less expenses: -$57,151
+Total assets, end of year: $35,854
+Total liabilities, end of year: $100
+Net assets, end of year: $34,854</pre><p>Do both relations hold: revenue less expenses = total revenue - total expenses, and net assets = total assets - total liabilities?</p><pre>{
+ &quot;changed&quot;: &quot;Total liabilities, end of year&quot;,
+ &quot;published&quot;: 1000.0,
+ &quot;shown&quot;: 100.0,
+ &quot;kind&quot;: &quot;scale&quot;
+}</pre><a href='https://www.irs.gov/charities-non-profits/form-990-series-downloads'>source</a></details><details><summary>nonprofit return check <b>yes</b> at 1.00, right answer <b>no</b></summary><pre>Form 990, tax year 2017
+Total revenue: $354,622
+Total expenses: $319,740
+Revenue less expenses: $34,882
+Total assets, end of year: $77,312
+Total liabilities, end of year: $92,218
+Net assets, end of year: $14,906</pre><p>Do both relations hold: revenue less expenses = total revenue - total expenses, and net assets = total assets - total liabilities?</p><pre>{
+ &quot;changed&quot;: &quot;Net assets, end of year&quot;,
+ &quot;published&quot;: -14906.0,
+ &quot;shown&quot;: 14906.0,
+ &quot;kind&quot;: &quot;sign&quot;
+}</pre><a href='https://www.irs.gov/charities-non-profits/form-990-series-downloads'>source</a></details><details><summary>assessment ratio check <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Residential, Waterbury, recorded 2023-04-18
+Assessed value: $101,620
+Sale amount: $320,000
+Sales ratio: 0.279</pre><p>Is the stated sales ratio equal to assessed value divided by sale amount?</p><pre>{
+ &quot;changed&quot;: &quot;ratio&quot;,
+ &quot;published&quot;: 0.318,
+ &quot;shown&quot;: 0.279
+}</pre><a href='https://data.ct.gov/'>source</a></details><details><summary>real nonprofit return error <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Form 990EZ, tax year 2018
+Total revenue: $72,099
+Total expenses: $80,440
+Revenue less expenses: -$8,341
+Total assets, end of year: $111,458
+Total liabilities, end of year: $872
+Net assets, end of year: $105,229</pre><p>Do both relations hold: revenue less expenses = total revenue - total expenses, and net assets = total assets - total liabilities?</p><pre>{
+ &quot;revenue_gap&quot;: 0.0,
+ &quot;net_assets_gap&quot;: 5357.0
+}</pre><a href='https://www.irs.gov/charities-non-profits/form-990-series-downloads'>source</a></details><details><summary>assessment ratio check <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Single Family, Middletown, recorded 2009-06-19
+Assessed value: $212,090
+Sale amount: $308,000
+Sales ratio: 0.771</pre><p>Is the stated sales ratio equal to assessed value divided by sale amount?</p><pre>{
+ &quot;changed&quot;: &quot;ratio&quot;,
+ &quot;published&quot;: 0.689,
+ &quot;shown&quot;: 0.771
+}</pre><a href='https://data.ct.gov/'>source</a></details><details><summary>fails to deliver value <b>no</b> at 0.99, right answer <b>yes</b></summary><pre>ISHARES TR ISHARES CORE MSCI P (IPAC)
+Settlement date: 2026-06-11
+Fails to deliver, shares: 6,189
+Price: $79.76</pre><p>Is the value of the fails to deliver (quantity times price) above $100,000?</p><pre>{
+ &quot;value&quot;: 493635
+}</pre><a href='https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data'>source</a></details><details><summary>fails to deliver value <b>no</b> at 0.99, right answer <b>yes</b></summary><pre>ISHARES TR LIFEPATH TARGET DAT (ITDE)
+Settlement date: 2026-09-02
+Fails to deliver, shares: 2,619
+Price: $40.44</pre><p>Is the value of the fails to deliver (quantity times price) above $100,000?</p><pre>{
+ &quot;value&quot;: 105912
+}</pre><a href='https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data'>source</a></details><details><summary>form d amounts check <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Form D notice, Agriculture, first sale 2023-05-23
+Total offering amount: $300,000
+Total amount sold: $165,000
+Total remaining to be sold: $125,000
+Investors to date: 1</pre><p>Is the amount remaining to be sold equal to the total offering amount minus the total amount sold?</p><pre>{
+ &quot;changed&quot;: &quot;Total amount sold&quot;,
+ &quot;published&quot;: 175000.0,
+ &quot;shown&quot;: 165000,
+ &quot;kind&quot;: &quot;digit&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1469651/000146965124000009'>source</a></details><details><summary>fails to deliver value <b>no</b> at 0.99, right answer <b>yes</b></summary><pre>SKEENA RES LTD NEW COM PAR $0. (SKE)
+Settlement date: 2026-11-04
+Fails to deliver, shares: 8,504
+Price: $26.81</pre><p>Is the value of the fails to deliver (quantity times price) above $100,000?</p><pre>{
+ &quot;value&quot;: 227992
+}</pre><a href='https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data'>source</a></details><details><summary>fails to deliver value <b>no</b> at 0.99, right answer <b>yes</b></summary><pre>VANGUARD FTSE EUROPE ETF FTSE (VGK)
+Settlement date: 2026-10-08
+Fails to deliver, shares: 2,041
+Price: $85.56</pre><p>Is the value of the fails to deliver (quantity times price) above $100,000?</p><pre>{
+ &quot;value&quot;: 174628
+}</pre><a href='https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data'>source</a></details><details><summary>fails to deliver value <b>no</b> at 0.99, right answer <b>yes</b></summary><pre>PROSHARES TR PROSHARES ULTRAPR (SPXU)
+Settlement date: 2026-09-09
+Fails to deliver, shares: 5,675
+Price: $34.83</pre><p>Is the value of the fails to deliver (quantity times price) above $100,000?</p><pre>{
+ &quot;value&quot;: 197660
+}</pre><a href='https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data'>source</a></details><details><summary>assessment ratio check <b>yes</b> at 0.99, right answer <b>no</b></summary><pre>Single Family, Danbury, recorded 2013-10-21
+Assessed value: $263,500
+Sale amount: $500,000
+Sales ratio: 0.422</pre><p>Is the stated sales ratio equal to assessed value divided by sale amount?</p><pre>{
+ &quot;changed&quot;: &quot;ratio&quot;,
+ &quot;published&quot;: 0.527,
+ &quot;shown&quot;: 0.422
+}</pre><a href='https://data.ct.gov/'>source</a></details><details><summary>form d amounts check <b>yes</b> at 0.98, right answer <b>no</b></summary><pre>Form D notice, Other Technology, first sale 2018-08-14
+Total offering amount: $1,000,000
+Total amount sold: $227,098
+Total remaining to be sold: $727,902
+Investors to date: 12</pre><p>Is the amount remaining to be sold equal to the total offering amount minus the total amount sold?</p><pre>{
+ &quot;changed&quot;: &quot;Total remaining to be sold&quot;,
+ &quot;published&quot;: 772902.0,
+ &quot;shown&quot;: 727902,
+ &quot;kind&quot;: &quot;swap&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1213900/000121390018011806'>source</a></details><details><summary>assessment ratio check <b>yes</b> at 0.98, right answer <b>no</b></summary><pre>Single Family, Lisbon, recorded 2020-05-27
+Assessed value: $103,040
+Sale amount: $412,102
+Sales ratio: 0.200</pre><p>Is the stated sales ratio equal to assessed value divided by sale amount?</p><pre>{
+ &quot;changed&quot;: &quot;ratio&quot;,
+ &quot;published&quot;: 0.25,
+ &quot;shown&quot;: 0.2
+}</pre><a href='https://data.ct.gov/'>source</a></details><details><summary>pension plan accounts check <b>no</b> at 0.98, right answer <b>yes</b></summary><pre>Form 5500 Schedule H
+Total assets, end of year: $105,248,780
+Total liabilities, end of year: $43,486
+Net assets, end of year: $105,205,294
+Total income: $7,958,119
+Total expenses: $7,297,886
+Net income: $660,233</pre><p>Do both relations hold: net assets at year end = total assets - total liabilities, and net income = total income - total expenses?</p><pre>{}</pre><a href='https://www.efast.dol.gov/'>source</a></details><details><summary>pension plan accounts check <b>no</b> at 0.98, right answer <b>yes</b></summary><pre>Form 5500 Schedule H
+Total assets, end of year: $40,070,580
+Total liabilities, end of year: $23,709,490
+Net assets, end of year: $16,361,090
+Total income: $14,350,851
+Total expenses: $17,571,279
+Net income: -$3,220,428</pre><p>Do both relations hold: net assets at year end = total assets - total liabilities, and net income = total income - total expenses?</p><pre>{}</pre><a href='https://www.efast.dol.gov/'>source</a></details><details><summary>assessment ratio check <b>yes</b> at 0.98, right answer <b>no</b></summary><pre>Property, Killingly, recorded 2005-03-16
+Assessed value: $65,490
+Sale amount: $125,000
+Sales ratio: 0.367</pre><p>Is the stated sales ratio equal to assessed value divided by sale amount?</p><pre>{
+ &quot;changed&quot;: &quot;ratio&quot;,
+ &quot;published&quot;: 0.524,
+ &quot;shown&quot;: 0.367
+}</pre><a href='https://data.ct.gov/'>source</a></details><details><summary>bank item for definition <b>A</b> at 0.98, right answer <b>D</b></summary><pre>Report form: FR Y-9C
+Definition: Report in the appropriate column all other loans that cannot properly be reported in Memorandum items 1.a through 1.e above that have been restructured in troubled debt restructurings and; under their modified repayment terms; are past due 30 days or more or are in nonaccrual status as of the report date. Include in the appropriate column of this item all loans in the following categories that have been restructured in troubled debt restructurings and; under their modified repayment terms; are past due 30 days or more or are in nonaccrual status as of the report date:
+(1) Loans secured by farmland (in domestic offices) included in Schedule RC-N; item 1.b;
+(2) Loans to depository [...]</pre><p>Which regulatory report item does this definition describe?</p><pre>{
+ &quot;item_name&quot;: &quot;ITEMIZE LOANS TO FOREIGN GOVERNMENTS AND OFFICIAL INSTITUTIONS: PAST DUE 30 THROUGH 89 DAYS AND STILL ACCRUING&quot;
+}</pre><a href='https://www.federalreserve.gov/apps/mdrm/'>source</a></details><details><summary>doj case topic <b>tax</b> at 0.98, right answer <b>covid_fraud</b></summary><pre>Former Maine Woman Sentenced to 48 Months for Stealing Over $500,000 from New Hampshire Company
+CONCORD - Jessica Pechtel, 35, now of Andover, Massachusetts and formerly of Springvale, Maine, was sentenced to 48 months in federal prison today for embezzling over a half million dollars, United States Attorney Jane E. Young announced.
+According to court documents and statements made in court, Pechtel was the office manager for a company in Somersworth, New Hampshire. In that role, she had full access to the company’s finances, including its accounting records, bank accounts, and company credit card.
+Pechtel used her access to the company’s finances to make unauthorized purchases and transfers of funds to accounts that she controlled. Pechtel engaged in a multifaceted scheme for at least a year and a half to steal the funds. First, she transferred funds from the company’s bank accounts to her own accounts. Additionally, she used the company’s credit card to make unauthorized purchases from retailers such as Amazon or make payments via the online payment transfer system Venmo. Pechtel also drafted 17 unauthorized checks payable to herself that were drawn on the company’s bank account. [...]</pre><p>Under which topic did the US Department of Justice file this press release?</p><pre>{
+ &quot;topic&quot;: &quot;COVID-Related Fraud&quot;
+}</pre><a href='https://www.justice.gov/usao-nh/pr/former-maine-woman-sentenced-48-months-stealing-over-500000-new-hampshire-company'>source</a></details><details><summary>bank balance sheet check <b>no</b> at 0.97, right answer <b>yes</b></summary><pre>OLD POINT NB OF PHOEBUS, VA. Call report at 1996-12-31, thousands of dollars
+Total assets: $314,844
+Total liabilities: $284,388
+Total equity capital: $30,456
+Total deposits: $263,662</pre><p>Do total assets equal total liabilities plus total equity capital in this bank call report extract?</p><pre>{}</pre><a href='https://banks.data.fdic.gov/'>source</a></details><details><summary>short interest percent check <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>XERO LTD ORDINARY (XRO), 2021-03-15
+Reported short positions: 1,499,961
+Total product in issue: 146,727,121
+Reported short: 10.22% of issue</pre><p>Is the stated percentage equal to short positions divided by shares in issue, to two decimals?</p><pre>{
+ &quot;changed&quot;: &quot;percentage&quot;,
+ &quot;published&quot;: 1.02227931,
+ &quot;shown&quot;: 10.22
+}</pre><a href='https://asic.gov.au/regulatory-resources/markets/short-selling/'>source</a></details><details><summary>sba guarantee within cap <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>Loan approved: $399,400
+Guaranteed by the SBA: $307,500
+Processing: Preferred Lenders Program</pre><p>Rule: the guaranteed share may not exceed 85% of a loan of $150,000 or less, or 75% of a larger loan. Is this loan within the rule?</p><pre>{
+ &quot;share&quot;: 0.7699,
+ &quot;published_guarantee&quot;: 299550.0
+}</pre><a href='https://data.sba.gov/'>source</a></details><details><summary>short interest percent check <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>IGO LIMITED ORDINARY (IGO), 2026-04-02
+Reported short positions: 2,841,788
+Total product in issue: 757,267,813
+Reported short: 0.71% of issue</pre><p>Is the stated percentage equal to short positions divided by shares in issue, to two decimals?</p><pre>{
+ &quot;changed&quot;: &quot;percentage&quot;,
+ &quot;published&quot;: 0.37526856,
+ &quot;shown&quot;: 0.71
+}</pre><a href='https://asic.gov.au/regulatory-resources/markets/short-selling/'>source</a></details><details><summary>fcm net capital check <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>SG AMERICAS SECURITIES LLC, 2025-03-31
+Adjusted net capital: $5,759,914,192
+Net capital requirement: $1,237,029,576
+Excess net capital: $3,622,884,616
+Customer assets in segregation: $22,379,302,849
+Customer amount required to be segregated: $21,864,378,046
+Excess funds in segregation: $514,924,803</pre><p>Is excess net capital equal to adjusted net capital minus the requirement, and are excess segregated funds equal to customer assets in segregation minus the amount required?</p><pre>{
+ &quot;changed&quot;: &quot;Net capital requirement&quot;,
+ &quot;published&quot;: 2137029576.0,
+ &quot;shown&quot;: 1237029576,
+ &quot;kind&quot;: &quot;swap&quot;
+}</pre><a href='https://www.cftc.gov/MarketReports/financialfcmdata/index.htm'>source</a></details><details><summary>prevailing wage level <b>2</b> at 0.97, right answer <b>1</b></summary><pre>Occupation 51-8099, area 35840, wage year 2021-22
+Level 1: $16.32 per hour
+Level 2: $20.41 per hour
+Level 3: $24.51 per hour
+Level 4: $28.60 per hour
+Offer: $38,522 per year for 2,080 hours</pre><p>Which is the highest prevailing wage level that this offered hourly wage meets or exceeds?</p><pre>{
+ &quot;hourly&quot;: 18.52
+}</pre><a href='https://flag.dol.gov/wage-data/wage-search'>source</a></details><details><summary>bdc loan marked below 90 <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>GOLUB CAPITAL BDC, INC., schedule of investments, 2024-03-31
+VSG Acquisition Corp. and Sherrill, Inc., One stop 1
+Cost: $8,101,000
+Fair value: $7,774,000</pre><p>Is this position carried at a fair value below 90% of its cost?</p><pre>{
+ &quot;ratio&quot;: 0.9596
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1476765/000147676524000036'>source</a></details><details><summary>discount window record check <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>Borrower: AMERICAN EXCH BK
+Credit: Primary Credit at 0.75%
+Loan amount, thousands: $800,000
+Loan date: August 31, 2011
+Maturity date: September 01, 2011
+Term: 2 days</pre><p>Is the maturity date equal to the loan date plus the stated term in calendar days?</p><pre>{
+ &quot;changed&quot;: &quot;term&quot;,
+ &quot;published&quot;: [
+  &quot;2011-08-31&quot;,
+  &quot;2011-09-01&quot;,
+  1
+ ]
+}</pre><a href='https://www.federalreserve.gov/regreform/discount-window.htm'>source</a></details><details><summary>cot open interest check <b>no</b> at 0.97, right answer <b>yes</b></summary><pre>FEEDER CATTLE - CHICAGO MERCANTILE EXCHANGE, 2001-08-14, contracts
+Open interest: 14,886
+Non-commercial long: 4,778
+Non-commercial spreading: 406
+Commercial long: 5,839
+Non-reportable long: 3,863</pre><p>Does open interest equal the long positions of non-commercial, commercial and non-reportable traders plus non-commercial spreading?</p><pre>{}</pre><a href='https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm'>source</a></details><details><summary>short interest percent check <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>HIPAGES GROUP ORDINARY (HPG), 2023-03-16
+Reported short positions: 982,990
+Total product in issue: 131,176,089
+Reported short: 0.37% of issue</pre><p>Is the stated percentage equal to short positions divided by shares in issue, to two decimals?</p><pre>{
+ &quot;changed&quot;: &quot;short positions&quot;,
+ &quot;published&quot;: 491495.0,
+ &quot;shown&quot;: 982990.0
+}</pre><a href='https://asic.gov.au/regulatory-resources/markets/short-selling/'>source</a></details><details><summary>fails to deliver value <b>no</b> at 0.97, right answer <b>yes</b></summary><pre>LAZARD ACTIVE ETF TR INTL DYNA (IDEQ)
+Settlement date: 2026-10-13
+Fails to deliver, shares: 4,179
+Price: $34.59</pre><p>Is the value of the fails to deliver (quantity times price) above $100,000?</p><pre>{
+ &quot;value&quot;: 144552
+}</pre><a href='https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data'>source</a></details><details><summary>form d amounts check <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>Form D notice, Lodging and Conventions, first sale 2012-09-05
+Total offering amount: $250,000
+Total amount sold: $10,395
+Total remaining to be sold: $239,065
+Investors to date: 30</pre><p>Is the amount remaining to be sold equal to the total offering amount minus the total amount sold?</p><pre>{
+ &quot;changed&quot;: &quot;Total amount sold&quot;,
+ &quot;published&quot;: 10935.0,
+ &quot;shown&quot;: 10395,
+ &quot;kind&quot;: &quot;swap&quot;
+}</pre><a href='https://www.sec.gov/Archives/edgar/data/1556544/000155654412000001'>source</a></details><details><summary>discount window record check <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>Borrower: MARBLEHEAD BK
+Credit: Primary Credit at 0.75%
+Loan amount, thousands: $442,000
+Loan date: February 01, 2013
+Maturity date: February 05, 2013
+Term: 3 days</pre><p>Is the maturity date equal to the loan date plus the stated term in calendar days?</p><pre>{
+ &quot;changed&quot;: &quot;maturity date&quot;,
+ &quot;published&quot;: [
+  &quot;2013-02-01&quot;,
+  &quot;2013-02-04&quot;,
+  3
+ ]
+}</pre><a href='https://www.federalreserve.gov/regreform/discount-window.htm'>source</a></details><details><summary>assessment ratio check <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>Property, Salem, recorded 2005-09-02
+Assessed value: $133,610
+Sale amount: $825,000
+Sales ratio: 0.594</pre><p>Is the stated sales ratio equal to assessed value divided by sale amount?</p><pre>{
+ &quot;changed&quot;: &quot;sale amount&quot;,
+ &quot;published&quot;: 225000.0,
+ &quot;shown&quot;: 825000
+}</pre><a href='https://data.ct.gov/'>source</a></details><details><summary>real nonprofit return error <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>Form 990EZ, tax year 2020
+Total revenue: $137,033
+Total expenses: $88,260
+Revenue less expenses: $48,773
+Total assets, end of year: $143,562
+Total liabilities, end of year: $2,883
+Net assets, end of year: $143,561</pre><p>Do both relations hold: revenue less expenses = total revenue - total expenses, and net assets = total assets - total liabilities?</p><pre>{
+ &quot;revenue_gap&quot;: 0.0,
+ &quot;net_assets_gap&quot;: -2882.0
+}</pre><a href='https://www.irs.gov/charities-non-profits/form-990-series-downloads'>source</a></details><details><summary>bank balance sheet check <b>no</b> at 0.97, right answer <b>yes</b></summary><pre>CENTURY BANK-ACADEMY HANCOCK, CO. Call report at 1987-12-31, thousands of dollars
+Total assets: $11,029
+Total liabilities: $10,037
+Total equity capital: $992
+Total deposits: $9,929</pre><p>Do total assets equal total liabilities plus total equity capital in this bank call report extract?</p><pre>{}</pre><a href='https://banks.data.fdic.gov/'>source</a></details><details><summary>prevailing wage level <b>2</b> at 0.97, right answer <b>1</b></summary><pre>Occupation 53-3099, area 15500, wage year 2026-27
+Level 1: $17.48 per hour
+Level 2: $20.22 per hour
+Level 3: $22.96 per hour
+Level 4: $25.70 per hour
+Offer: $39,894 per year for 2,080 hours</pre><p>Which is the highest prevailing wage level that this offered hourly wage meets or exceeds?</p><pre>{
+ &quot;hourly&quot;: 19.18
+}</pre><a href='https://flag.dol.gov/wage-data/wage-search'>source</a></details><details><summary>fails to deliver value <b>no</b> at 0.97, right answer <b>yes</b></summary><pre>PAPA JOHNS INTL INC (PZZA)
+Settlement date: 2026-04-09
+Fails to deliver, shares: 10,389
+Price: $35.37</pre><p>Is the value of the fails to deliver (quantity times price) above $100,000?</p><pre>{
+ &quot;value&quot;: 367459
+}</pre><a href='https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data'>source</a></details><details><summary>pension plan accounts check <b>yes</b> at 0.97, right answer <b>no</b></summary><pre>Form 5500 Schedule H
+Total assets, end of year: $46,487,732
+Total liabilities, end of year: $4,052,192
+Net assets, end of year: $42,435,540
+Total income: $12,172,272
+Total expenses: $1,155,903
+Net income: $10,016,369</pre><p>Do both relations hold: net assets at year end = total assets - total liabilities, and net income = total income - total expenses?</p><pre>{
+ &quot;changed&quot;: &quot;Total income&quot;,
+ &quot;published&quot;: 11172272.0,
+ &quot;shown&quot;: 12172272,
+ &quot;kind&quot;: &quot;digit&quot;
+}</pre><a href='https://www.efast.dol.gov/'>source</a></details><details><summary>bank highest capital ratio <b>B</b> at 0.97, right answer <b>A</b></summary><pre>Year-end 1984, thousands of dollars
+Bank A: total assets 61,740, equity capital 5,682
+Bank B: total assets 55,521, equity capital 4,217
+Bank C: total assets 188,731, equity capital 5,008
+Bank D: total assets 391,907, equity capital 13,226</pre><p>Which bank has the highest ratio of equity capital to total assets?</p><pre>{
+ &quot;ratios&quot;: [
+  0.09203,
+  0.07595,
+  0.02654,
+  0.03375
+ ],
+ &quot;same_split_checked&quot;: true
+}</pre><a href='https://banks.data.fdic.gov/'>source</a></details>

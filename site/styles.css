@@ -1,0 +1,526 @@
+:root {
+  --paper: #ffffff;
+  --ink: #1b1d20;
+
+  --serif: 'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* The painting sits behind everything and never takes input. */
+.shanshui {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* One screen: everything is in view at once, in a single centred column.
+   Type and spacing scale with the shorter side of the window so the column
+   still fits a laptop or a phone; only a very small window scrolls. */
+.page {
+  --step: clamp(9px, 2vmin, 20px);
+
+  min-height: 100svh;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  /* a little more room below than above keeps the text off the near ridges */
+  padding: calc(var(--step) * 2) clamp(20px, 5vw, 64px) calc(var(--step) * 3.4);
+  text-align: center;
+  font-variant-numeric: lining-nums;
+}
+
+.lockup {
+  display: grid;
+  justify-items: center;
+}
+
+.mark {
+  width: clamp(64px, 11.5vmin, 124px);
+  aspect-ratio: 1;
+  color: var(--ink);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mark canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.wordmark {
+  margin: calc(var(--step) * 1.5) 0 0;
+  /* tracking adds space after the last letter; pad the left to re-centre */
+  padding-left: 0.44em;
+  font-size: clamp(0.76rem, 0.56rem + 0.66vmin, 1.08rem);
+  font-weight: 500;
+  letter-spacing: 0.44em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.tagline {
+  margin: calc(var(--step) * 1.7) 0 0;
+  font-size: clamp(1.4rem, 0.9rem + 1.9vmin, 2.2rem);
+  font-weight: 400;
+  line-height: 1.22;
+  text-wrap: balance;
+}
+
+.lede {
+  max-width: 39em;
+  margin: calc(var(--step) * 1.9) 0 0;
+  font-size: clamp(1.06rem, 0.72rem + 1vmin, 1.36rem);
+  font-weight: 500;
+  line-height: 1.48;
+  text-wrap: balance;
+}
+
+.lede a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, var(--ink) 45%, transparent);
+  transition: text-decoration-color 0.2s ease;
+}
+
+.lede a:hover,
+.lede a:focus-visible {
+  text-decoration-color: var(--ink);
+}
+
+/* The thesis is the one line to take away, so it is set larger than the
+   paragraph that leads up to it. */
+.thesis {
+  margin: calc(var(--step) * 2.1) 0 0;
+}
+
+.claim {
+  max-width: 27em;
+  margin: calc(var(--step) * 0.8) 0 0;
+  font-size: clamp(1.24rem, 0.8rem + 1.5vmin, 1.8rem);
+  font-weight: 500;
+  line-height: 1.28;
+  text-wrap: balance;
+}
+
+.claim strong {
+  font-weight: 600;
+}
+
+.work {
+  width: min(100%, 60rem);
+  margin: calc(var(--step) * 2.6) 0 0;
+}
+
+.label {
+  margin: 0;
+  padding-left: 0.3em;
+  font-size: clamp(0.66rem, 0.5rem + 0.5vmin, 0.84rem);
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+/* Three areas side by side, each under its own hairline. */
+.areas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(18px, 3.2vw, 44px);
+  margin: calc(var(--step) * 1.2) 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: clamp(1rem, 0.7rem + 0.9vmin, 1.26rem);
+  font-weight: 500;
+  line-height: 1.38;
+}
+
+.areas li {
+  padding-top: calc(var(--step) * 0.9);
+  border-top: 1px solid color-mix(in srgb, var(--ink) 22%, transparent);
+  text-wrap: balance;
+}
+
+/* The header sits in the top corner, clear of the column: a link to what we
+   have published, then where else to find us. */
+.top {
+  --gap: clamp(10px, 1.8vmin, 20px);
+
+  position: absolute;
+  top: var(--gap);
+  right: var(--gap);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: clamp(2px, 0.8vmin, 10px);
+}
+
+.top-link {
+  padding: 12px 10px;
+  color: inherit;
+  font-size: clamp(0.72rem, 0.56rem + 0.42vmin, 0.84rem);
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0.78;
+  transition: opacity 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.top-link:hover,
+.top-link:focus-visible,
+.top-link[aria-current] {
+  opacity: 1;
+}
+
+.elsewhere {
+  display: flex;
+  align-items: center;
+}
+
+/* The two marks keep their owners' colours, so they are not dimmed at rest. */
+.elsewhere a {
+  display: block;
+  padding: 9px;
+  transition: opacity 0.2s ease;
+}
+
+.elsewhere a:hover,
+.elsewhere a:focus-visible {
+  opacity: 0.7;
+}
+
+.elsewhere img {
+  display: block;
+  width: clamp(20px, 2.6vmin, 24px);
+  height: auto;
+}
+
+/* The Hugging Face logo is wider than GitHub's disc, with its hands below the
+   face; a little larger gives the two the same weight. */
+.elsewhere .hf {
+  width: clamp(23px, 3vmin, 28px);
+}
+
+/* The "Our work" page: the way home in the other top corner, then a plain
+   column of what we have published, one entry under each hairline. */
+.home {
+  --gap: clamp(10px, 1.8vmin, 20px);
+
+  position: absolute;
+  top: var(--gap);
+  left: var(--gap);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.9em;
+  padding: 7px 10px;
+  color: inherit;
+  font-size: clamp(0.72rem, 0.56rem + 0.42vmin, 0.84rem);
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.home img {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
+
+.shelf {
+  width: min(100%, 46rem);
+  margin: 0 auto;
+  padding: clamp(120px, 22svh, 220px) 24px 34svh;
+  font-variant-numeric: lining-nums;
+}
+
+.shelf-title {
+  margin: 0;
+  font-size: clamp(2rem, 1.3rem + 2.4vmin, 3rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.entries {
+  margin: clamp(28px, 5vmin, 52px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entry {
+  padding: clamp(20px, 3vmin, 30px) 0;
+  border-top: 1px solid color-mix(in srgb, var(--ink) 22%, transparent);
+}
+
+.entry:last-child {
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 22%, transparent);
+}
+
+.entry-name {
+  margin: 0;
+  font-size: clamp(1.5rem, 1.1rem + 1.2vmin, 1.9rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.entry-name a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.entry-name a:hover,
+.entry-name a:focus-visible {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.entry-note {
+  max-width: 36em;
+  margin: 10px 0 0;
+  font-size: clamp(1.1rem, 0.9rem + 0.7vmin, 1.3rem);
+  font-weight: 500;
+  line-height: 1.48;
+  text-wrap: pretty;
+}
+
+.entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0 0;
+}
+
+/* The same buttons as on the project's own page: one filled, for the main
+   link, the rest outlined, each with its owner's mark in its owner's colours. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--paper) 82%, transparent);
+  color: var(--ink);
+  font-size: clamp(1.06rem, 0.9rem + 0.6vmin, 1.2rem);
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: color-mix(in srgb, var(--ink) 7%, var(--paper));
+}
+
+.button.filled {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.button.filled:hover,
+.button.filled:focus-visible {
+  background: #000;
+}
+
+.button svg,
+.button img {
+  display: block;
+  flex: none;
+  width: 22px;
+  height: auto;
+}
+
+.button img {
+  width: 26px;
+}
+
+/* A short laptop window: draw the spacing in so the last line still fits. */
+@media (min-width: 721px) and (max-height: 720px) {
+  .page {
+    --step: clamp(8px, 1.75vmin, 13px);
+  }
+}
+
+/* A phone is a different page, not a smaller one. Nothing is squeezed onto
+   one screen: the mark, name and tagline open it, centred, and the rest reads
+   down the page at a comfortable size, set left like any long text. */
+@media (max-width: 720px) {
+  .page {
+    display: block;
+    min-height: 0;
+    padding: 0 24px 30svh;
+    text-align: left;
+  }
+
+  .lockup {
+    padding-top: clamp(96px, 17svh, 150px);
+    text-align: center;
+  }
+
+  .mark {
+    width: 92px;
+  }
+
+  .wordmark {
+    margin-top: 26px;
+    font-size: 0.8rem;
+  }
+
+  .tagline {
+    margin-top: 30px;
+    font-size: 1.8rem;
+    line-height: 1.2;
+  }
+
+  .lede {
+    margin-top: 60px;
+    font-size: 1.3rem;
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+
+  .label {
+    padding-left: 0;
+    font-size: 0.74rem;
+  }
+
+  .thesis {
+    margin-top: 52px;
+  }
+
+  .claim {
+    margin-top: 14px;
+    font-size: 1.62rem;
+    line-height: 1.26;
+    text-wrap: pretty;
+  }
+
+  .work {
+    margin-top: 56px;
+  }
+
+  .areas {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 16px;
+    font-size: 1.24rem;
+    line-height: 1.36;
+  }
+
+  .areas li {
+    padding: 16px 0;
+    text-wrap: pretty;
+  }
+
+  .areas li:last-child {
+    border-bottom: 1px solid color-mix(in srgb, var(--ink) 22%, transparent);
+  }
+
+  .home span {
+    display: none;
+  }
+}
+
+/* The Chinese page (/cn/). Han characters fill their whole square, so they are
+   set smaller than Cormorant and given more leading to look the same size. The
+   name stays in Latin letters and keeps its own face. */
+:root:lang(zh) {
+  --serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', STSong, SimSun, serif;
+}
+
+.wordmark:lang(en) {
+  font-family: 'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+}
+
+/* Chinese may break between any two characters, even inside a word. The short
+   lines break only at punctuation or a <wbr>. */
+.tagline:lang(zh),
+.claim:lang(zh),
+.areas:lang(zh) {
+  word-break: keep-all;
+}
+
+.lede a:lang(zh) {
+  white-space: nowrap;
+}
+
+.tagline:lang(zh) {
+  font-size: clamp(1.2rem, 0.76rem + 1.6vmin, 1.86rem);
+  line-height: 1.5;
+}
+
+.lede:lang(zh) {
+  font-size: clamp(0.92rem, 0.64rem + 0.8vmin, 1.14rem);
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.claim:lang(zh) {
+  font-size: clamp(1.06rem, 0.7rem + 1.2vmin, 1.5rem);
+  line-height: 1.6;
+}
+
+.areas:lang(zh) {
+  font-size: clamp(0.88rem, 0.62rem + 0.72vmin, 1.06rem);
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.label:lang(zh),
+.top-link:lang(zh) {
+  letter-spacing: 0.2em;
+}
+
+@media (max-width: 720px) {
+  .tagline:lang(zh) {
+    font-size: 1.44rem;
+  }
+
+  .lede:lang(zh) {
+    font-size: 1.08rem;
+    line-height: 1.85;
+  }
+
+  .claim:lang(zh) {
+    font-size: 1.32rem;
+  }
+
+  .areas:lang(zh) {
+    font-size: 1.04rem;
+  }
+}
