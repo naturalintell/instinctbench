@@ -97,7 +97,7 @@ NOTICES = """- Contains public sector information licensed under the Open Govern
 - This product uses the Federal Emergency Management Agency's OpenFEMA API, but is not endorsed by FEMA.
 - Public Plans Data, non-commercial use only: © 2026 Trustees of Boston College, Center for Retirement Research; MissionSquare Research Institute, National Association of State Retirement Administrators, and the Government Finance Officers Association.
 - No agency listed here endorses this dataset."""
-HUB = "https://huggingface.co/datasets/naturalinc/instinctbench"; GIT = "https://github.com/naturalintell/instinctbench"; PAGE = None   # set to https://natural.inc/instinctbench/ once the page is live
+HUB = "https://huggingface.co/datasets/naturalinc/instinctbench"; GIT = "https://github.com/naturalintell/instinctbench"; PAGE = "https://natural.inc/instinctbench/"
 PLAIN = {"compute": "arithmetic or a multi-step rule", "verify": "checking a statement against its source", "classify": "choosing the publisher's category", "match": "matching near-identical names or terms", "read": "finding what the text says", "forecast": "predicting what happened later"}
 VERDICTS = (("reasoning pays", "Reasoning pays", "accuracy rises 10 points or more"), ("fast is enough", "Fast is enough", "90% or more without reasoning"), ("hard for both", "Hard for both", "below 75% even with reasoning"), ("no clear gap", "No clear gap", "everything else"))
 P = lambda x: "%.0f%%" % (100 * x)

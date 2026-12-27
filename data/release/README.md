@@ -32,7 +32,7 @@ configs:
 ---
 
 <p align="center">
-<a href="https://github.com/naturalintell/instinctbench"><img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/hero-light.png" alt="InstinctBench, by Natural Intelligence. The largest open benchmark of System One models for finance" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/hero-dark.png" alt="InstinctBench, by Natural Intelligence. The largest open benchmark of System One models for finance" width="100%"></a>
+<a href="https://natural.inc/instinctbench/"><img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/hero-light.png" alt="InstinctBench, by Natural Intelligence. The largest open benchmark of System One models for finance" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/hero-dark.png" alt="InstinctBench, by Natural Intelligence. The largest open benchmark of System One models for finance" width="100%"></a>
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@ each with an answer no model wrote. Free and open source.
 </p>
 
 <p align="center">
-<a href="#quick-start">Quick start</a> · <a href="#when-reasoning-pays">When reasoning pays</a> · <a href="#leaderboard">Leaderboard</a> · <a href="#score-your-model">Score your model</a> · <a href="#for-ai-agents">For AI agents</a>
+<a href="#quick-start">Quick start</a> · <a href="#when-reasoning-pays">When reasoning pays</a> · <a href="#leaderboard">Leaderboard</a> · <a href="#score-your-model">Score your model</a> · <a href="#for-ai-agents">For AI agents</a> · <a href="https://natural.inc/instinctbench/">Explore the decisions</a>
 </p>
 
 <img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-light.png" alt="1,446,549 decisions, 92 kinds of decision, 848,720 public documents, 24 areas of finance, 12 models scored, 0 answers written by a model" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-dark.png" alt="1,446,549 decisions, 92 kinds of decision, 848,720 public documents, 24 areas of finance, 12 models scored, 0 answers written by a model" width="100%">
