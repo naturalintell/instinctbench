@@ -98,7 +98,7 @@
         <p style="margin-top:18px" id="real"></p>
         <p>Classes are balanced, so error rates here will differ from a stream where one answer is rare. Check a threshold on your own data before relying on it.</p>
         <details class="sources"><summary>Sources and licences</summary>
-          <p>The rights in each record stay with its publisher, and no agency listed here endorses this benchmark. Figures were changed only in items built with an injected error, and each of those says what was changed. A person named in a charge or complaint is presumed innocent until proven guilty.</p>
+          <p>The rights in each source record stay with its publisher, and no agency listed here endorses this benchmark. Figures were changed only in items built with an injected error, and each of those says what was changed. A person named in a charge or complaint is presumed innocent until proven guilty.</p>
           <p>One source allows non-commercial use only, and its items say so. Corrections to any licence are welcome <a href="https://github.com/naturalintell" rel="noopener">on GitHub</a>.</p>
           <ul id="sources"></ul>
           <p>Contains public sector information licensed under the Open Government Licence v3.0, and Parliamentary information licensed under the Open Parliament Licence v3.0. This product uses the Federal Emergency Management Agency’s OpenFEMA API, but is not endorsed by FEMA.</p>
@@ -113,6 +113,7 @@ items = load_dataset("naturalinc/instinctbench")</pre>
         <p>To score your own model, export the items, answer them, and ask for a report card. Agents can start from AGENTS.md in the repository.</p>
         <pre class="code">python -m instinctbench export > items.jsonl
 python -m instinctbench card answers.jsonl --name my-model</pre>
+        <p>InstinctBench is free and open source. The code is <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener">Apache 2.0</a>. The questions, labels and model results are <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Source records keep their publishers’ terms, listed above.</p>
       </section>
     </main>
     <div id="tip" hidden></div>

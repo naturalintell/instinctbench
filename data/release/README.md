@@ -235,7 +235,7 @@ Press releases, court complaints, sanctions entries and registers name people, a
 
 ## Sources and licences
 
-The rows come from [naturalinc/open-financial-data](https://huggingface.co/datasets/naturalinc/open-financial-data) at one pinned revision. The rights in each record stay with its publisher. The generated questions and labels are CC BY 4.0. Values were changed only where `label_origin` is `injected_error`, and numbers may be reprinted in another format. One family, `pension_funding_status`, may be used for non-commercial purposes only, with credit to Public Plans Data: leave it out of any commercial use. Corrections to any licence are welcome: open a discussion on this dataset.
+The rows come from [naturalinc/open-financial-data](https://huggingface.co/datasets/naturalinc/open-financial-data) at one pinned revision. InstinctBench is free and open source: the code is Apache 2.0, and the questions, labels and model results are CC BY 4.0. The rights in each source record stay with its publisher. Values were changed only where `label_origin` is `injected_error`, and numbers may be reprinted in another format. One family, `pension_funding_status`, may be used for non-commercial purposes only, with credit to Public Plans Data: leave it out of any commercial use. Corrections to any licence are welcome: open a discussion on this dataset.
 
 | Source | Publisher | Terms |
 |---|---|---|

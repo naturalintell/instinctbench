@@ -35,4 +35,10 @@ The full data is not in git; only the evaluation set is. `scripts/build_all.sh` 
 
 ## Licence
 
-Code: Apache 2.0. Generated questions and labels: CC BY 4.0. Source records keep the terms of their publishers, listed in the dataset card.
+InstinctBench is free and open source.
+
+- **Code:** [Apache 2.0](LICENSE).
+- **Our questions, labels and model results:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use them for anything, with credit.
+- **Source records:** they keep the terms of their publishers, listed in the dataset card. One family, `pension_funding_status`, comes from Public Plans Data and may be used for non-commercial purposes only, with credit. Leave it out of any commercial use.
+
+Corrections to any licence are welcome.
