@@ -22,13 +22,13 @@ configs:
   - {split: test, path: eval/test.parquet}
 - config_name: families
   data_files:
-  - {split: train, path: index/families.jsonl}
+  - {split: train, path: index/families.parquet}
 - config_name: leaderboard
   data_files:
-  - {split: train, path: index/leaderboard.jsonl}
+  - {split: train, path: index/leaderboard.parquet}
 - config_name: scores
   data_files:
-  - {split: train, path: index/scores.jsonl}
+  - {split: train, path: index/scores.parquet}
 ---
 
 <p align="center">

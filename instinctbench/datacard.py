@@ -29,13 +29,13 @@ configs:
   - {split: test, path: eval/test.parquet}
 - config_name: families
   data_files:
-  - {split: train, path: index/families.jsonl}
+  - {split: train, path: index/families.parquet}
 - config_name: leaderboard
   data_files:
-  - {split: train, path: index/leaderboard.jsonl}
+  - {split: train, path: index/leaderboard.parquet}
 - config_name: scores
   data_files:
-  - {split: train, path: index/scores.jsonl}
+  - {split: train, path: index/scores.parquet}
 ---
 """
 METHOD = """## Reasoning off and on
@@ -106,6 +106,8 @@ def img(name, alt, cls="", width="100%"): return "".join('<img class="%s%s" src=
 def details(title, inner): return "<details>\n<summary><b>%s</b></summary>\n\n%s\n\n</details>\n" % (title, inner)
 def dump(name, rows):
     with open("data/release/index/%s.jsonl" % name, "w") as f: f.writelines(json.dumps(r, ensure_ascii=False) + "\n" for r in rows)
+    import duckdb   # load_dataset accepts one file format per dataset, so the configs read these; the .jsonl is for reading by eye or curl
+    duckdb.execute("copy (select * from read_json('data/release/index/%s.jsonl', format='newline_delimited', sample_size=-1)) to 'data/release/index/%s.parquet' (format parquet)" % (name, name))
 
 def index():
     """The three small tables an agent can read without the items: every family, the leaderboard, every model's score per family."""
