@@ -78,11 +78,11 @@ fetch('data/main.json').then((r) => r.json()).then((D) => {
   const load = async (keep) => {
     const f = $('ef').value; picked = f; if (!cache[f]) Object.assign(cache, await fetch(`data/items/${F[f].vertical}.json`).then((r) => r.json())); if ($('ef').value !== f) return;
     const w = $('ew').value, ok = (x, s) => x.answers[s][0] === x.label, half = (x, k) => { const g = Ms.filter((m) => m.mode === k); return g.filter((m) => ok(x, m.slug)).length / g.length; };
-    view = cache[f].filter((x) => (w === 'all' ? true : w === 'split' ? half(x, 'fast') < 0.5 && half(x, 'slow') > 0.5 : !ok(x, w))); if (!keep) at = 0; item();
+    view = (cache[f] || []).filter((x) => (w === 'all' ? true : w === 'split' ? half(x, 'fast') < 0.5 && half(x, 'slow') > 0.5 : !ok(x, w))); if (!keep) at = 0; item();
   };
   const item = () => {
     const x = view[at], f = F[$('ef').value]; $('prev').disabled = $('next').disabled = view.length < 2;
-    if (!x) { $('item').innerHTML = '<p>No item in this family matches.</p>'; return; }
+    if (!x) { $('item').innerHTML = f.held ? '<p>The records of this family are not shown, because their publisher states no open licence. Its scores are above.</p>' : '<p>No item in this family matches.</p>'; return; }
     const ev = Object.entries(x.evidence).map(([k, v]) => `${nice(k)}: ${typeof v === 'object' ? JSON.stringify(v) : v}`).join('\n');
     $('item').innerHTML = `<div><h3>Item ${at + 1} of ${view.length}</h3><pre class="item" tabindex="0">${esc(x.state)}</pre><p><b>${esc(x.question)}</b></p><ul class="opts">${Object.entries(x.options).map(([k, v]) => `<li class="${k === x.label ? 'right' : ''}"><span>${esc(v)}</span><span>${k === x.label ? 'Right answer' : ''}</span></li>`).join('')}</ul></div><div><h3>What the models said</h3><table class="ans"><tbody>${Ms.map((m) => { const a = x.answers[m.slug], r = a[0] === x.label; return `<tr><td><span class="key"><span class="dot ${m.mode}"></span>${esc(m.name)}</span></td><td class="${r ? '' : 'no'}">${r ? 'Right' : 'Wrong'}</td><td class="n">${pct(a[1])}</td></tr>`; }).join('')}</tbody></table><h3 style="margin-top:22px">How we know</h3><p>${esc(f.label_source)}</p>${ev ? `<pre class="item" style="max-height:200px">${esc(ev)}</pre>` : ''}${/^https:/.test(x.url) ? `<p><a href="${esc(x.url)}" rel="noopener">Open the public record</a></p>` : ''}</div>`;
   };
@@ -92,7 +92,8 @@ fetch('data/main.json').then((r) => r.json()).then((D) => {
   const O = { publisher_field: 'A field the publisher filled in: an XBRL tag, a statutory code, a form field.', injected_error: 'Code changed one recorded value in a published text, or left it as it was.', arithmetic: 'Code worked it out from the content shown, under the rule in the question.', later_record: 'A later record settled it: a bank closing, a loan written off, a corrected filing.' }, om = Math.max(...Object.values(st.origins));
   $('orig').innerHTML = Object.entries(O).map(([k, t]) => `<tr><td>${t}</td><td class="n">${st.origins[k].toLocaleString()}</td><td style="width:28%"><div class="bar"><i class="fast" style="width:${(100 * st.origins[k]) / om}%"></i></div></td></tr>`).join('');
   $('real').textContent = `${total.toLocaleString()} items from ${st.source_documents.toLocaleString()} public documents, across ${st.verticals} areas of finance and regulation. ${st.real_errors.toLocaleString()} of them are built on errors that companies or agencies really made. Those were checked by code, and in part by AI reviewers. No panel of experts has read them.`;
-  const draw = () => { scatter(); casc(); cal(); }; list(); board(); thr(); draw(); $('ef').value = 'amendment_applied'; $('ew').value = 'split'; load().then(() => { if (!view.length) { $('ew').value = 'all'; load(); } picked = null; scatter(); });
+  $('sources').innerHTML = D.sources.map(([id, who, terms, url]) => `<li>${esc(who)} (${esc(id.replace(/-/g, ' '))}): <a href="${esc(url)}" rel="noopener">${esc(terms)}</a></li>`).join('');
+  const draw = () => { scatter(); casc(); cal(); }; list(); board(); thr(); draw(); $('ef').value = 'amendment_applied'; $('ew').value = 'split'; load().then(() => { if (!view.length) { $('ew').value = 'all'; load(); } picked = null; scatter(); if (location.hash.length > 1) $(location.hash.slice(1))?.scrollIntoView(); });
   let lastW = innerWidth; addEventListener('resize', () => { if (innerWidth !== lastW) { lastW = innerWidth; draw(); } });
 }).catch((e) => { $('lead').textContent = 'The results could not be loaded.'; console.error(e); });
 }

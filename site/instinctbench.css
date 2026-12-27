@@ -59,6 +59,9 @@
 .ans td { padding-block: 6px; }
 .ans .no { color: var(--slow); font-weight: 700; }
 .fp pre.code { margin: 0 0 14px; padding: 14px 18px; overflow-x: auto; background: var(--soft); font: 14px/1.6 ui-monospace, Menlo, monospace; }
+.sources summary { cursor: pointer; font-weight: 600; }
+.sources ul { columns: 2 22rem; margin: 0 0 16px; padding: 0; list-style: none; }
+.sources li { padding: 3px 0; break-inside: avoid; }
 #tip { position: fixed; z-index: 9; max-width: min(21rem, calc(100vw - 24px)); padding: 10px 14px; border: 1px solid var(--ink); background: var(--paper); font-size: 1.02rem; font-weight: 500; line-height: 1.35; pointer-events: none; }
 #tip b { font-weight: 700; }
 @media (max-width: 860px) { .two { grid-template-columns: minmax(0, 1fr); } .fams { height: 320px; } }

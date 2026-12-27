@@ -86,7 +86,7 @@
 
       <section id="items">
         <h2>Read the items</h2>
-        <p>Every item on the leaderboard, with what each model answered and the record that settles it.</p>
+        <p>The items on the leaderboard, with what each model answered and the record that settles it.</p>
         <div class="row"><label class="wide">Task family <select id="ef"></select></label><label class="wide">Show <select id="ew"></select></label><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button></div>
         <div id="item" class="two"></div>
       </section>
@@ -97,6 +97,11 @@
         <div class="scroll"><table><tbody id="orig"></tbody></table></div>
         <p style="margin-top:18px" id="real"></p>
         <p>Classes are balanced, so error rates here will differ from a stream where one answer is rare. Check a threshold on your own data before relying on it.</p>
+        <details class="sources"><summary>Sources and licences</summary>
+          <p>The rights in each record stay with its publisher, and no agency listed here endorses this benchmark. Figures were changed only in items built with an injected error, and each of those says what was changed. A person named in a charge or complaint is presumed innocent until proven guilty.</p>
+          <ul id="sources"></ul>
+          <p>Contains public sector information licensed under the Open Government Licence v3.0, and Parliamentary information licensed under the Open Parliament Licence v3.0. This product uses the Federal Emergency Management Agency’s OpenFEMA API, but is not endorsed by FEMA.</p>
+        </details>
       </section>
 
       <section id="use">
