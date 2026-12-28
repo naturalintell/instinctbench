@@ -1,0 +1,18 @@
+- dataset:
+    id: naturalinc/instinctbench
+    task_id: accuracy
+  value: 0.4947
+  date: "2026-12-27"
+  source:
+    url: https://github.com/naturalintell/instinctbench/blob/a48c4c94793d0a04eba17b9028ceffa60a081ed5/results/open/laya.jsonl
+    name: "InstinctBench: every answer"
+  notes: "BF16 GGUF in llama.cpp, one pass, no reasoning. 3,663 items, 1 failed and counted as wrong."
+- dataset:
+    id: naturalinc/instinctbench
+    task_id: calibration_error
+  value: 0.1821
+  date: "2026-12-27"
+  source:
+    url: https://github.com/naturalintell/instinctbench/blob/a48c4c94793d0a04eba17b9028ceffa60a081ed5/results/open/laya.jsonl
+    name: "InstinctBench: every answer"
+  notes: "BF16 GGUF in llama.cpp, one pass, no reasoning. 3,663 items, 1 failed and counted as wrong."
