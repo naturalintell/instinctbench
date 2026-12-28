@@ -259,6 +259,8 @@ Claude Sonnet 5.6 with thinking answers the most decisions right, 92.7%. Jev 1.1
 | jev-1.13.0 | fast | 78.8% (77.4 to 80.1) | 0.058 | 55% | 68 | 0.022 |
 | grok-4.3 (no reasoning) | fast | 75.6% (74.2 to 77.0) | 0.124 | 0% | 540 | 0.659 |
 
+Open-weight decision models, run on the same items, have [their own table](https://github.com/naturalintell/instinctbench/blob/main/results/open/README.md).
+
 - **Safe to act on** is the share of answers code can accept on the model's own probability while keeping errors at 5%.
 - **Calibration error** is how far stated probabilities are from the real hit rate. Lower is better. Jev returns its own probabilities; the other models were asked to state one, which is a weaker signal.
 - **Mixing two models works.** Let Jev 1.16 answer first and send the 30% it is least sure of to Sonnet 5.6: accuracy is 91.8%, for $0.94 per 1,000.

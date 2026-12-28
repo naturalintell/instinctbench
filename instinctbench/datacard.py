@@ -45,7 +45,9 @@ description: >
   record, answers one typed question, and gives a probability for every option.
   No model wrote an answer. No expert panel has read the items.
 
+# Scores are fractions from 0 to 1. An item a model fails to answer counts as wrong.
 # Scoring: github.com/naturalintell/instinctbench, `python -m instinctbench card`.
+# Open-model results: github.com/naturalintell/instinctbench/tree/main/results/open
 # calibration_error is the expected calibration error of the stated probabilities.
 leaderboard:
   base_models_only: false
@@ -200,6 +202,7 @@ The model returns an option and a probability. Here code worked out the answer f
     a(img("leaderboard", "Accuracy against price per 1,000 decisions. " + "; ".join("%s %.1f%%, $%.3f" % (m["model"], 100 * m["accuracy"], m["usd_per_1000"]) for m in board)) + "\n")
     a("| Model | Mode | Accuracy (95% interval) | Calibration error | Safe to act on | Median ms | $ per 1,000 |\n|---|---|---|---|---|---|---|")
     for m in board: a("| %s | %s | %.1f%% (%.1f to %.1f) | %.3f | %s | %s | %.3f |" % (m["model"], m["mode"], 100 * m["accuracy"], 100 * m["accuracy_low"], 100 * m["accuracy_high"], m["calibration_error"], P(m["actionable_at_5pct_error"]), m["median_ms"] or "-", m["usd_per_1000"]))
+    if os.path.exists("results/open/README.md"): a("\nOpen-weight decision models, run on the same items, have [their own table](https://github.com/naturalintell/instinctbench/blob/main/results/open/README.md).")
     c = S.cascade(S.runs()["jev-1.16.0"], S.runs()["claude-sonnet-5.6 (thinking)"], "jev-1.16.0", "claude-sonnet-5.6 (thinking)")[6]
     a("""
 - **Safe to act on** is the share of answers code can accept on the model's own probability while keeping errors at 5%%.

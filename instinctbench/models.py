@@ -10,9 +10,16 @@ M = {
     "gemini-3.5-flash-lite (minimal)": ("google", "gemini-3.5-flash-lite", "fast", {"level": "minimal"}, .3, 2.5), "grok-4.3 (no reasoning)": ("xai", "grok-4.3", "fast", {"effort": "none"}, 1.25, 2.5),
     "gpt-6.2-sol (reasoning, medium)": ("openai", "gpt-6.2-sol", "slow", {"effort": "medium"}, 2, 10), "gpt-6.2-sol (reasoning, high)": ("openai", "gpt-6.2-sol", "slow", {"effort": "high"}, 2, 10), "claude-sonnet-5.6 (thinking)": ("anthropic", "claude-sonnet-5-6", "slow", {"think": True, "effort": "medium"}, 2, 10),
 }
+# Open weights, run on our own machine with llama.cpp, which serves the same /v1/systemone interface as TypeSafe. No price, and response times are not comparable.
+# id: (provider, file, mode, settings, price in, price out). "repo" is the model as its authors publish it; "gguf" is the conversion that was run.
+OPEN = {n: ("local", g, "fast", {"repo": r, "gguf": g}, 0, 0) for n, r, g in (
+    ("laya", "convaiinnovations/laya", "ggml-org/Laya-GGUF:BF16"), ("kev-4b", "jaredpalmer/kev-4b", "ggml-org/Kev-4B-GGUF:BF16"),
+    ("d3-flash", "vllm-sr/d3-flash", "ggml-org/vllm-d3-flash-GGUF:BF16"), ("nemotron-3.5-decision-8b", "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16", "ggml-org/NVIDIA-Nemotron-3.5-Decision-8B-GGUF:BF16"))}
+ALL = {**M, **OPEN}
 KEYS = {"typesafe": ("TYPESAFE_AI_KEY", "TYPESAFE_API_KEY"), "anthropic": ("ANTHROPIC_API_KEY",), "openai": ("OPENAI_API_KEY",), "google": ("GEMINI_API_KEY",), "xai": ("XAI_API_KEY",)}
 
 def key(provider):
+    if provider == "local": return ""
     env = {}
     p = os.path.expanduser("~/.env")
     if os.path.exists(p):
@@ -38,12 +45,12 @@ def spread(o, a, p):
 
 def call(cl, name, it, k):
     """-> dict(probs, answer, tin, tout, ms, served). Raises Fail."""
-    prov, model, _, cfg, _, _ = M[name]; o = json.loads(it["options"]); t = time.perf_counter()
-    if prov == "typesafe":
+    prov, model, _, cfg, _, _ = ALL[name]; o = json.loads(it["options"]); t = time.perf_counter()
+    if prov in ("typesafe", "local"):
         q = {"type": it["type"], "instructions": it["question"], "criteria": o}
         if it["type"] == "noul": q["criteria"] = {"true": o["yes"], "false": o["no"]}
         if it["type"] == "score": q["criteria"] = [o[x] for x in sorted(o)]
-        r = cl.post("https://api.typesafe.ai/v1/systemone", headers={"Authorization": "Bearer " + k}, json={"model": model, "state": it["state"], "questions": {"q": q}})
+        r = cl.post((os.environ.get("INSTINCTBENCH_URL", "http://127.0.0.1:8091") if prov == "local" else "https://api.typesafe.ai") + "/v1/systemone", headers={"Authorization": "Bearer " + k} if k else {}, json={"model": model, "state": it["state"], "questions": {"q": q}})
     elif prov == "anthropic":
         b = {"model": model, "max_tokens": 8000 if cfg["think"] else 200, "messages": [{"role": "user", "content": prompt(it)}], "output_config": {"format": {"type": "json_schema", "schema": schema(o)}}}
         if cfg["think"]: b["thinking"] = {"type": "adaptive"}; b["output_config"]["effort"] = cfg["effort"]
@@ -59,7 +66,7 @@ def call(cl, name, it, k):
     if r.status_code != 200:
         w = r.headers.get("retry-after"); raise Fail("HTTP %d %s" % (r.status_code, r.text[:300]), r.status_code in (408, 409, 429, 500, 502, 503, 504, 529), float(w) if w and w.replace(".", "").isdigit() else None)
     d = r.json()
-    if prov == "typesafe":
+    if prov in ("typesafe", "local"):
         a = d["answers"]["q"]; pr = {"yes": a["noul"], "no": 1 - a["noul"]} if it["type"] == "noul" else a["probabilities"]
         if isinstance(pr, list): pr = dict(zip(sorted(o), pr))
         if set(pr) != set(o): raise Fail("unexpected answer keys %s" % list(pr)[:6])

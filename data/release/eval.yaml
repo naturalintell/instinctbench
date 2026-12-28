@@ -4,7 +4,9 @@ description: >
   record, answers one typed question, and gives a probability for every option.
   No model wrote an answer. No expert panel has read the items.
 
+# Scores are fractions from 0 to 1. An item a model fails to answer counts as wrong.
 # Scoring: github.com/naturalintell/instinctbench, `python -m instinctbench card`.
+# Open-model results: github.com/naturalintell/instinctbench/tree/main/results/open
 # calibration_error is the expected calibration error of the stated probabilities.
 leaderboard:
   base_models_only: false
