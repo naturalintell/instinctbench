@@ -5,7 +5,7 @@ license: other
 license_name: mixed-public-sources
 license_link: https://huggingface.co/datasets/naturalinc/instinctbench#licences
 task_categories: [text-classification, zero-shot-classification, question-answering]
-tags: [finance, regulation, benchmark, calibration, decision-models, system-1, system-2]
+tags: [finance, regulation, benchmark, calibration, system-one, decision-models, jev, llm-evaluation, compliance, system-1, system-2]
 size_categories: ["1M<n<10M"]
 configs:
 - config_name: items
@@ -40,14 +40,16 @@ configs:
 </p>
 
 <p align="center">
-<b>Which decisions can a fast model take, and which need one that reasons?</b><br>
-1.4 million finance and regulatory decisions, from filings, rules, markets and courts,<br>
+<b>The largest open benchmark of System One models for finance.</b><br>
+1.4 million decisions of 92 kinds, from filings, rules, markets and courts,<br>
 each with an answer no model wrote. Free and open source.
 </p>
 
 <p align="center">
 <a href="#quick-start">Quick start</a> · <a href="#when-reasoning-pays">When reasoning pays</a> · <a href="#leaderboard">Leaderboard</a> · <a href="#score-your-model">Score your model</a> · <a href="#for-ai-agents">For AI agents</a> · <a href="https://natural.inc/instinctbench/">Explore the decisions</a>
 </p>
+
+System One models, such as TypeSafe's Jev, answer in one step with a probability. InstinctBench shows which finance and compliance decisions they can take, and which need a model that reasons.
 
 <img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-light.png" alt="1,446,549 decisions, 92 kinds of decision, 848,720 public documents, 24 areas of finance, 12 models scored, 0 answers written by a model" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-dark.png" alt="1,446,549 decisions, 92 kinds of decision, 848,720 public documents, 24 areas of finance, 12 models scored, 0 answers written by a model" width="100%">
 
@@ -334,6 +336,24 @@ No model wrote or chose any answer.
 
 The records come from [Open Financial Data](https://huggingface.co/datasets/naturalinc/open-financial-data).
 
+## Next to other benchmarks
+
+| Benchmark | Released size | Covers |
+|---|---|---|
+| **InstinctBench** | 1,446,549 decisions | finance and regulated work, 92 kinds |
+| [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance: 58,800 cases, each in three languages |
+| [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | financial risk, 31 tasks |
+| [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | finance; scores 27 models |
+| [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 records | general, with images |
+| [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | general, 122 languages |
+| [System1-Arena](https://arxiv.org/abs/2610.21244) | 92,125 questions | general, 105 tasks; also 138 interactive environments and 30 models |
+| [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | general, 16 categories |
+| [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | general, templated tasks |
+
+“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,446,549, of which 1,145,495 are for training. Counting test items alone it is still the largest: 155,859, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
+
+System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field: public financial and regulatory records, with the origin of every answer stated.
+
 ## Know before you use it
 
 - **Answers are balanced.** Real work is not: errors are rare. Expect different error rates on your own data.
@@ -343,7 +363,7 @@ The records come from [Open Financial Data](https://huggingface.co/datasets/natu
 - **Models may have seen the records.** They are public, and mostly American and in English.
 - **It names people.** Some records are complaints or sanctions entries, and some keep a printed phone number or email. A person charged is presumed innocent. Do not use this to decide anything about a person.
 
-[How it was built, how verdicts were set, and how it compares with other benchmarks](https://huggingface.co/datasets/naturalinc/instinctbench/blob/main/docs/method.md)
+[How it was built and how verdicts were set](https://huggingface.co/datasets/naturalinc/instinctbench/blob/main/docs/method.md)
 
 ## Licences
 

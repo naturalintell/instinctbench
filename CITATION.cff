@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use InstinctBench, please cite it.
+title: "InstinctBench: an open benchmark of System One models for finance"
+type: dataset
+authors:
+  - name: Natural Intelligence
+    website: https://natural.inc
+version: 0.1.0
+date-released: 2026-12-27
+url: https://natural.inc/instinctbench/
+repository-code: https://github.com/naturalintell/instinctbench
+repository: https://huggingface.co/datasets/naturalinc/instinctbench
+license-url: https://huggingface.co/datasets/naturalinc/instinctbench/blob/main/docs/licences.md
+keywords: [benchmark, finance, regulation, System One models, decision models, calibration]

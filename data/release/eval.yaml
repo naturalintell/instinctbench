@@ -1,0 +1,19 @@
+name: InstinctBench
+description: >
+  Finance and regulatory decisions for System One models. A model reads a public
+  record, answers one typed question, and gives a probability for every option.
+  No model wrote an answer. No expert panel has read the items.
+
+# Scoring: github.com/naturalintell/instinctbench, `python -m instinctbench card`.
+# calibration_error is the expected calibration error of the stated probabilities.
+leaderboard:
+  base_models_only: false
+
+tasks:
+  - id: accuracy
+    config: eval
+    split: test
+  - id: calibration_error
+    config: eval
+    split: test
+    lower_is_better: true

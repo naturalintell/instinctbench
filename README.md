@@ -2,9 +2,13 @@
 
 **The largest open benchmark of System One models for finance.** 1.4 million decisions of 92 kinds, from filings, rules, markets and courts, each with an answer no model wrote. Free and open source.
 
-System One models are fast, single-step models that return a typed answer with a probability. InstinctBench shows which decisions they can take, and which need a model that reasons.
+System One models, such as TypeSafe's Jev, are fast, single-step models that return a typed answer with a probability. InstinctBench shows which decisions they can take, and which need a model that reasons.
 
 Each answer comes from a field the publisher filled in, from arithmetic, from an error put in by code, or from a later record. The [dataset card](https://huggingface.co/datasets/naturalinc/instinctbench) says where the label of every family came from, and carries the leaderboard and the known limits.
+
+[Leaderboard and explorer](https://natural.inc/instinctbench/) · [Dataset](https://huggingface.co/datasets/naturalinc/instinctbench) · [Next to other benchmarks, and what "largest" counts](https://huggingface.co/datasets/naturalinc/instinctbench#next-to-other-benchmarks)
+
+No finance or legal expert has read the items built from real errors. Code checked them, and AI systems reviewed part of them.
 
 ## Use it
 
@@ -34,6 +38,10 @@ The full data is not in git; only the evaluation set is. `scripts/build_all.sh` 
 | `results/runs/` | every answer of every leaderboard model |
 | `results/wide/` | the same for more items per family, used for the fast-against-slow comparison |
 | `results/cards/` | a report card per model, with its failed items and their evidence |
+
+## Cite it
+
+Use GitHub's "Cite this repository" button, which reads [CITATION.cff](CITATION.cff).
 
 ## Licence
 

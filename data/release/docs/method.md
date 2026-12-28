@@ -34,18 +34,21 @@ A hash of the source document or entity decides the split, so no document sits i
 
 ## Next to earlier benchmarks
 
-| Benchmark | Size | Domain |
+| Benchmark | Released size | Covers |
 |---|---|---|
-| [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | templated tasks |
-| [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 items | general |
+| **InstinctBench** | 1,446,549 decisions | finance and regulated work, 92 kinds |
+| [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance: 58,800 cases, each in three languages |
+| [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | financial risk, 31 tasks |
+| [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | finance; scores 27 models |
+| [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 records | general, with images |
 | [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | general, 122 languages |
-| [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 items | general, multimodal |
-| [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark), and its harder version | 2,605 and 7,228 items | finance; scores 27 models |
-| [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test items | financial risk, 31 tasks |
-| [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance, the same questions in three languages |
-| InstinctBench | 1.4 million items | finance and regulated work, 92 kinds of decision, with the origin of every label |
+| [System1-Arena](https://arxiv.org/abs/2610.21244) | 92,125 questions | general, 105 tasks; also 138 interactive environments and 30 models |
+| [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | general, 16 categories |
+| [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | general, templated tasks |
 
-"Largest" means the released benchmarks of this kind we could find and count in December 2026. JevFinBench also describes a larger training pool that is not part of its release.
+“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,446,549, of which 1,145,495 are for training. Counting test items alone it is still the largest: 155,859, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
+
+System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field: public financial and regulatory records, with the origin of every answer stated.
 
 ## Known limits
 

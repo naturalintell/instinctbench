@@ -5,6 +5,7 @@ from . import families  # noqa: F401
 from .core import DEMANDS, FAMILIES, ORIGINS
 from . import score as S
 from .models import M
+from . import compare
 HEAD = """---
 pretty_name: InstinctBench
 language: [en]
@@ -12,7 +13,7 @@ license: other
 license_name: mixed-public-sources
 license_link: https://huggingface.co/datasets/naturalinc/instinctbench#licences
 task_categories: [text-classification, zero-shot-classification, question-answering]
-tags: [finance, regulation, benchmark, calibration, decision-models, system-1, system-2]
+tags: [finance, regulation, benchmark, calibration, system-one, decision-models, jev, llm-evaluation, compliance, system-1, system-2]
 size_categories: ["1M<n<10M"]
 configs:
 - config_name: items
@@ -37,6 +38,26 @@ configs:
   data_files:
   - {split: train, path: index/scores.parquet}
 ---
+"""
+EVAL = """name: InstinctBench
+description: >
+  Finance and regulatory decisions for System One models. A model reads a public
+  record, answers one typed question, and gives a probability for every option.
+  No model wrote an answer. No expert panel has read the items.
+
+# Scoring: github.com/naturalintell/instinctbench, `python -m instinctbench card`.
+# calibration_error is the expected calibration error of the stated probabilities.
+leaderboard:
+  base_models_only: false
+
+tasks:
+  - id: accuracy
+    config: eval
+    split: test
+  - id: calibration_error
+    config: eval
+    split: test
+    lower_is_better: true
 """
 METHOD = """## Reasoning off and on
 
@@ -70,19 +91,7 @@ A hash of the source document or entity decides the split, so no document sits i
 
 ## Next to earlier benchmarks
 
-| Benchmark | Size | Domain |
-|---|---|---|
-| [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | templated tasks |
-| [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 items | general |
-| [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | general, 122 languages |
-| [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 items | general, multimodal |
-| [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark), and its harder version | 2,605 and 7,228 items | finance; scores 27 models |
-| [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test items | financial risk, 31 tasks |
-| [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance, the same questions in three languages |
-| InstinctBench | 1.4 million items | finance and regulated work, 92 kinds of decision, with the origin of every label |
-
-"Largest" means the released benchmarks of this kind we could find and count in December 2026. JevFinBench also describes a larger training pool that is not part of its release.
-
+%s
 ## Known limits
 
 - Classes are balanced. Error rates and thresholds measured here do not carry over to a stream where one answer is rare. Check a threshold on your own data.
@@ -132,8 +141,9 @@ def main():
     D = {k: [f for f in fam if f["demand"] == k] for k in DEMANDS}; avg = lambda k, c: sum(f[c] for f in D[k]) / len(D[k]); off, on = "accuracy_reasoning_off", "accuracy_reasoning_on"; B = {m["model"]: m for m in board}; top, jev = board[0], B["jev-1.16.0"]
     title = "InstinctBench, by Natural Intelligence. The largest open benchmark of System One models for finance"
     a('<p align="center">\n<a href="%s">%s</a>\n</p>\n\n<p align="center">\n<a href="%s">%s</a>\n</p>\n' % (PAGE or GIT, img("hero", title), GIT, img("star", "Star us on GitHub", " mx-auto", "340")))
-    a('<p align="center">\n<b>Which decisions can a fast model take, and which need one that reasons?</b><br>\n1.4 million finance and regulatory decisions, from filings, rules, markets and courts,<br>\neach with an answer no model wrote. Free and open source.\n</p>\n')
+    a('<p align="center">\n<b>The largest open benchmark of System One models for finance.</b><br>\n1.4 million decisions of 92 kinds, from filings, rules, markets and courts,<br>\neach with an answer no model wrote. Free and open source.\n</p>\n')
     a('<p align="center">\n<a href="#quick-start">Quick start</a> · <a href="#when-reasoning-pays">When reasoning pays</a> · <a href="#leaderboard">Leaderboard</a> · <a href="#score-your-model">Score your model</a> · <a href="#for-ai-agents">For AI agents</a>%s\n</p>\n' % (' · <a href="%s">Explore the decisions</a>' % PAGE if PAGE else ""))
+    a("System One models, such as TypeSafe's Jev, answer in one step with a probability. InstinctBench shows which finance and compliance decisions they can take, and which need a model that reasons.\n")
     a(img("stats", "%s decisions, %d kinds of decision, %s public documents, %d areas of finance, %d models scored, 0 answers written by a model" % (n(total), len(fam), n(st["source_documents"]), st["verticals"], len(board))) + "\n")
     a("""## Quick start
 
@@ -240,6 +250,7 @@ Follow these rules when you use or quote the benchmark:
     vert = {}
     for f in fam: vert.setdefault(f["vertical"], []).append(f)
     a("## What's inside\n\n" + img("contents", "Decisions by area of finance. " + "; ".join("%s %s" % (k, n(sum(f["items"] for f in v))) for k, v in sorted(vert.items(), key=lambda z: -sum(f["items"] for f in z[1])))) + "\n\nThe records come from [Open Financial Data](https://huggingface.co/datasets/naturalinc/open-financial-data).\n")
+    a("## Next to other benchmarks\n\n" + compare.markdown(st, len(fam)))
     a("""## Know before you use it
 
 - **Answers are balanced.** Real work is not: errors are rare. Expect different error rates on your own data.
@@ -249,7 +260,7 @@ Follow these rules when you use or quote the benchmark:
 - **Models may have seen the records.** They are public, and mostly American and in English.
 - **It names people.** Some records are complaints or sanctions entries, and some keep a printed phone number or email. A person charged is presumed innocent. Do not use this to decide anything about a person.
 
-[How it was built, how verdicts were set, and how it compares with other benchmarks](%s/blob/main/docs/method.md)
+[How it was built and how verdicts were set](%s/blob/main/docs/method.md)
 
 ## Licences
 
@@ -274,11 +285,12 @@ Our questions, answers and results are [CC BY 4.0](https://creativecommons.org/l
 
 <p align="center">Built by <a href="https://natural.inc">Natural Intelligence</a></p>
 """ % (HUB, GIT, HUB, HUB))
+    open("data/release/eval.yaml", "w").write(EVAL)
     os.makedirs("data/release/docs", exist_ok=True); back = "[← Back to the dataset card](%s)\n\n" % HUB; w = lambda p, s: (open("data/release/" + p, "w").write(s), print("data/release/" + p, len(s)))
     w("README.md", "\n".join(o))
     d = ["# Every kind of decision\n\n" + back + "The %d kinds, by area. The same table is in [`index/families.jsonl`](%s/resolve/main/index/families.jsonl), with more columns.\n\nThe simple baseline is the best of three: always giving the commonest answer, counting shared words, and a small classifier trained on the train split. Where it is near 100%%, a trained model can pass on surface patterns.\n" % (len(fam), HUB)]
     for k in sorted(vert): d.append("## %s\n\n| Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |\n|---|---|---|---|---|---|---|\n" % k + "\n".join("| `%s` | %s | %s | %s | %s | %s | %s |" % (f["family"], f["decision"], n(f["items"]), f["label_source"].replace("|", "/"), P(f[off]), P(f[on]), P(f["cheap_baseline"]) if f["cheap_baseline"] is not None else "-") for f in vert[k]) + "\n")
     w("docs/families.md", "\n".join(d))
     w("docs/licences.md", "# Licences\n\n" + back + "InstinctBench is free and open source. The code is Apache 2.0, and the questions, labels and model results are CC BY 4.0. The rights in each source record stay with its publisher. The rows come from [naturalinc/open-financial-data](https://huggingface.co/datasets/naturalinc/open-financial-data) at one pinned revision. Values were changed only where `label_origin` is `injected_error`, and numbers may be reprinted in another format.\n\nOne kind, `pension_funding_status`, may be used for non-commercial purposes only, with credit to Public Plans Data. Corrections to any licence are welcome: [open a discussion](%s/discussions).\n\n| Source | Publisher | Terms |\n|---|---|---|\n" % HUB + "\n".join("| `%s` | %s | [%s](%s) |" % (s, *L[s]) for s in src) + "\n\n" + NOTICES + "\n")
-    w("docs/method.md", "# Method\n\n" + back + METHOD % (max(f["items_compared"] for f in fam), n(st["eval_items"])))
+    w("docs/method.md", "# Method\n\n" + back + METHOD % (max(f["items_compared"] for f in fam), n(st["eval_items"]), compare.markdown(st, len(fam))))
 if __name__ == "__main__": main()
