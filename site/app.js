@@ -45,7 +45,7 @@ fetch('data/main.json').then((r) => r.json()).then((D) => {
   };
   // ---- threshold
   const famOpts = [...D.families].sort((a, b) => a.id.localeCompare(b.id)), mopt = (f) => Ms.filter(f).map((m) => `<option value="${m.slug}">${esc(m.name)}</option>`).join('');
-  $('tf').innerHTML = famOpts.map((f) => `<option value="${f.id}">${esc(nice(f.id))}: ${esc(f.decision.replace(/^./, (c) => c.toLowerCase()))}</option>`).join(''); $('tm').innerHTML = $('pm').innerHTML = mopt(() => true); $('cf').innerHTML = mopt((m) => m.mode === 'fast'); $('cs').innerHTML = mopt((m) => m.mode === 'slow'); $('tf').value = 'claim_vs_sec_complaint'; $('tm').value = $('cf').value = 'jev-1.16.0'; $('pm').value = 'jev-1.16.0';
+  $('tf').innerHTML = famOpts.map((f) => `<option value="${f.id}">${esc(nice(f.id))}: ${esc(f.decision.replace(/^./, (c) => c.toLowerCase()))}</option>`).join(''); $('tm').innerHTML = mopt(() => true); $('cf').innerHTML = mopt((m) => m.mode === 'fast'); $('cs').innerHTML = mopt((m) => m.mode === 'slow'); $('tf').value = 'claim_vs_sec_complaint'; $('tm').value = $('cf').value = 'jev-1.16.0';
   const best = (a, e, up) => { a = [...a].sort((p, q) => q[0] - p[0]); let w = 0, r = null; a.forEach((p, i) => { w += !p[1]; if (i + 1 < a.length && a[i + 1][0] === p[0]) return; const n = i + 1; if ((up ? wilsonHigh(w, n) : w / n) <= e) r = { t: p[0], share: n / a.length, err: w / n, hi: wilsonHigh(w, n) }; }); return r; };
   const thr = () => {
     const f = F[$('tf').value], m = M[$('tm').value], e = +$('te').value, a = D.wide.model === m.name && D.wide.families[f.id] ? D.wide.families[f.id] : m.conf.map((c, i) => [c, +m.ok[i], D.of[i]]).filter((x) => x[2] === f.id), r = best(a, e), s = best(a, e, true), acc = a.reduce((x, y) => x + y[1], 0) / a.length;
@@ -66,13 +66,33 @@ fetch('data/main.json').then((r) => r.json()).then((D) => {
   };
   $('cf').onchange = $('cs').onchange = $('cr').oninput = casc;
   // ---- calibration
-  const cal = () => {
-    const m = M[$('pm').value], el = $('cal'), w = el.clientWidth, h = Math.min(w, 420), l = 46, b = 46, x = (v) => l + v * (w - l - 14), y = (v) => h - b - v * (h - b - 14); el.setAttribute('viewBox', `0 0 ${w} ${h}`); el.style.height = h + 'px';
-    el.innerHTML = [0, 0.25, 0.5, 0.75, 1].map((v) => `<line class="grid" x1="${l}" x2="${w - 14}" y1="${y(v)}" y2="${y(v)}"/><text x="${l - 8}" y="${y(v) + 5}" text-anchor="end">${pct(v)}</text><text x="${x(v)}" y="${h - b + 20}" text-anchor="${v === 1 ? 'end' : 'middle'}">${pct(v)}</text>`).join('') + `<line x1="${x(0)}" y1="${y(0)}" x2="${x(1)}" y2="${y(1)}" stroke="var(--ink)" stroke-dasharray="4 5"/><text x="${w - 14}" y="${h - 4}" text-anchor="end">Probability the model gave</text><text x="${l + 8}" y="28">Share right, up</text>` + m.calibration.map((c) => `<circle class="pt" cx="${x(c.conf)}" cy="${y(c.acc)}" r="${5 + 16 * Math.sqrt(c.n / m.n)}" fill="var(--${m.mode})"/>`).join('');
-    el.querySelectorAll('.pt').forEach((c, i) => { const z = m.calibration[i]; tip(c, `<b>${z.n.toLocaleString()} answers</b><br>said ${pct(z.conf)}, right ${pct(z.acc)}`); });
-    $('pout').innerHTML = `Calibration error ${m.ece.toFixed(3)}, where 0 is perfect. <a href="cards/${m.slug}.html">Open the full report card</a>`;
+  const ranked = [...Ms].sort((a, b) => a.ece - b.ece), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, slots = Math.max(...Ms.map((m) => m.calibration.length)), said = (m) => m.calibration.reduce((a, z) => a + z.n * z.conf, 0) / m.calibration.reduce((a, z) => a + z.n, 0);
+  let shown = ranked[0].slug, playing = !calm, inView = false, held = false, timer = 0;
+  $('ch').innerHTML = '<tr><th colspan="3">Ranked by calibration error, best first</th></tr>';
+  $('cb').innerHTML = ranked.map((m, i) => `<tr data-m="${m.slug}"><td class="n">${i + 1}</td><td><button type="button"><span class="dot ${m.mode}"></span>${esc(m.name)}</button></td><td class="n">${m.ece.toFixed(3)}</td></tr>`).join('');
+  $('cal').innerHTML = '<g></g>' + '<circle class="pt" r="0"/>'.repeat(slots);
+  // the dots stay in place between models, so that they glide; "fresh" redraws the axes at a new size
+  const cal = (fresh) => {
+    const m = M[shown], el = $('cal'); $('cb').querySelectorAll('tr').forEach((r) => { const on = r.dataset.m === shown; r.classList.toggle('on', on); r.querySelector('button').setAttribute('aria-pressed', on); });
+    $('pout').innerHTML = `<b>${esc(m.name)}</b><br>Says ${pct(said(m))} on average, right ${pct(m.accuracy)}. <a href="cards/${m.slug}.html">Report card</a>`;
+    if (fresh) el.dataset.h = innerWidth > 860 ? document.querySelector('.ranks').offsetHeight - (el.getBoundingClientRect().top - el.parentElement.getBoundingClientRect().top) : Math.min(el.clientWidth, 420);
+    const w = el.clientWidth, h = +el.dataset.h, l = 46, b = 48, t = 36, r = 16, x = (v) => l + v * (w - l - r), y = (v) => h - b - v * (h - b - t);
+    if (fresh) {
+      el.setAttribute('viewBox', `0 0 ${w} ${h}`); el.style.height = h + 'px';
+      el.querySelector('g').innerHTML = [0, 0.25, 0.5, 0.75, 1].map((v) => `<line class="grid" x1="${l}" x2="${w - r}" y1="${y(v)}" y2="${y(v)}"/><text x="${l - 8}" y="${y(v) + 5}" text-anchor="end">${pct(v)}</text><text x="${x(v)}" y="${h - b + 20}" text-anchor="${v === 1 ? 'end' : 'middle'}">${pct(v)}</text>`).join('') + `<line x1="${x(0)}" y1="${y(0)}" x2="${x(1)}" y2="${y(1)}" stroke="var(--ink)" stroke-dasharray="4 5"/><text x="${w - r}" y="${h - 6}" text-anchor="end">Probability the model gave</text><text x="0" y="14">Share right</text>`;
+    }
+    const z = m.calibration, spare = slots - z.length; el.querySelectorAll('.pt').forEach((c, i) => {   // lined up from the most certain answers down
+      const p = z[i - spare], at = p || z[0]; c.style.cx = x(at.conf) + 'px'; c.style.cy = y(at.acc) + 'px'; c.style.r = (p ? 4 + 12 * Math.sqrt(p.n / m.n) : 0) + 'px'; c.style.fill = `var(--${m.mode})`; if (p) tip(c, `<b>${p.n.toLocaleString()} answers</b><br>said ${pct(p.conf)}, right ${pct(p.acc)}`);
+    });
   };
-  $('pm').onchange = cal;
+  const run = () => {
+    clearInterval(timer); $('cplay').textContent = playing ? 'Pause' : 'Play'; $('pout').setAttribute('aria-live', playing ? 'off' : 'polite');
+    if (playing && inView && !held) timer = setInterval(() => { if (document.hidden) return; shown = ranked[(ranked.findIndex((m) => m.slug === shown) + 1) % ranked.length].slug; $('tip').hidden = true; cal(); }, 2600);
+  };
+  $('cplay').onclick = () => { playing = !playing; held = false; run(); };
+  $('cb').querySelectorAll('tr').forEach((r) => (r.onclick = () => { playing = false; shown = r.dataset.m; cal(); run(); if (innerWidth <= 860) $('pout').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }); }));
+  [$('cal'), document.querySelector('.ranks')].forEach((e) => { e.onpointerenter = (v) => { if (v.pointerType === 'mouse') { held = true; run(); } }; e.onpointerleave = () => { if (held) { held = false; run(); } }; });
+  new IntersectionObserver((e) => { inView = e[e.length - 1].isIntersecting; run(); }, { threshold: 0.5 }).observe($('cal'));
   // ---- items
   const cache = {}; let at = 0, view = [];
   $('ef').innerHTML = [...D.families].sort((a, b) => a.id.localeCompare(b.id)).map((f) => `<option value="${f.id}">${esc(nice(f.id))}</option>`).join('');
@@ -95,7 +115,7 @@ fetch('data/main.json').then((r) => r.json()).then((D) => {
   $('orig').innerHTML = Object.entries(O).map(([k, t]) => `<tr><td>${t}</td><td class="n">${st.origins[k].toLocaleString()}</td><td style="width:28%"><div class="bar"><i class="fast" style="width:${(100 * st.origins[k]) / om}%"></i></div></td></tr>`).join('');
   $('real').textContent = `${total.toLocaleString()} items from ${st.source_documents.toLocaleString()} public documents, across ${st.verticals} areas of finance and regulation. ${st.real_errors.toLocaleString()} of them are built on errors that companies or agencies really made. Those were checked by code, and in part by AI reviewers. No panel of experts has read them.`;
   $('sources').innerHTML = D.sources.map(([id, who, terms, url]) => `<li>${esc(who)} (${esc(id.replace(/-/g, ' '))}): <a href="${esc(url)}" rel="noopener">${esc(terms)}</a></li>`).join('');
-  const draw = () => { scatter(); casc(); cal(); }; list(); board(); thr(); draw(); $('ef').value = 'amendment_applied'; $('ew').value = 'split'; load().then(() => { if (!view.length) { $('ew').value = 'all'; load(); } picked = null; scatter(); if (location.hash.length > 1) $(location.hash.slice(1))?.scrollIntoView(); });
+  const draw = () => { scatter(); casc(); cal(true); }; list(); board(); thr(); draw(); $('ef').value = 'amendment_applied'; $('ew').value = 'split'; load().then(() => { if (!view.length) { $('ew').value = 'all'; load(); } picked = null; scatter(); if (location.hash.length > 1) $(location.hash.slice(1))?.scrollIntoView(); });
   let lastW = innerWidth; addEventListener('resize', () => { if (innerWidth !== lastW) { lastW = innerWidth; draw(); } });
 }).catch((e) => { $('lead').textContent = 'The results could not be loaded.'; console.error(e); });
 }

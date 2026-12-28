@@ -80,15 +80,16 @@
         </div>
       </section>
 
-      <section>
-        <div class="two">
+      <section id="calibration">
+        <h2>Are the probabilities calibrated?</h2>
+        <p>On the dashed line, answers given at 80% are right 80% of the time. Below it, the model is too sure of itself. Larger dots hold more answers. Calibration error is the average distance from the line, so 0 is perfect.</p>
+        <p><span class="key"><span class="dot fast"></span>Fast</span><span class="key"><span class="dot slow"></span>Reasons first</span></p>
+        <div class="two calib">
           <div>
-            <h2>Can the probability be trusted?</h2>
-            <p>On the dashed line, answers given at 80% are right 80% of the time. Below it, the model is too sure of itself. Larger dots hold more answers.</p>
-            <div class="row"><label class="wide">Model <select id="pm"></select></label></div>
-            <p id="pout"></p>
+            <div class="now"><p id="pout"></p><button id="cplay" type="button">Pause</button></div>
+            <svg id="cal" role="img" aria-label="Stated probability against share right. The table beside it ranks the models."></svg>
           </div>
-          <svg id="cal" role="img" aria-label="Stated probability against share right"></svg>
+          <table class="ranks"><thead id="ch"></thead><tbody id="cb"></tbody></table>
         </div>
       </section>
 
