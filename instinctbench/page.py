@@ -17,7 +17,7 @@ def fill(h):
         nonlocal h; c = "<!--%s-->" % name; assert h.count(c) == 1, name; h = h.replace(c, inner)
     count = lambda v: sum(f["verdict"] == v for f in F); avg = lambda k, z: sum(f[z] for f in F if f["demand"] == k) / sum(f["demand"] == k for f in F)
     put("lead", "In %d of %d kinds of finance and regulatory decision, reasoning first makes a model clearly more accurate. Most of those take arithmetic, where it lifts accuracy from %s to %s. For sorting things into categories it adds little: %s to %s." % (count("reasoning pays"), len(F), P(avg("compute", "fast")), P(avg("compute", "slow")), P(avg("classify", "fast")), P(avg("classify", "slow"))))
-    put("figures", "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (k, N(v)) for k, v in (("Decisions", total), ("Kinds", len(F)), ("Public documents", st["source_documents"]), ("Models scored", len(Ms)))))
+    put("figures", "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (k, N(v)) for k, v in (("Decisions", total), ("Kinds", len(F)), ("Areas of finance", st["verticals"]), ("Models scored", len(Ms)))))
     put("gapnote", "Two models, Claude Haiku 5.5 and GPT-6 Luna, answered the same items both ways, up to %d per family. A family high above the diagonal gains from reasoning. Choose a dot to read its items." % max(f["n"] for f in F))
     put("kinds", "".join('<div class="kind"><span>%s (%d)</span><span></span><span>%s to %s</span></div>' % (t, sum(f["demand"] == k for f in F), P(avg(k, "fast")), P(avg(k, "slow"))) for k, t in KINDS))
     put("boardnote", "%s test items from %d families, with the 95%% interval. Jev 1.16 is shown at its introductory price, which doubles on 1 January 2027." % (N(st["eval_items"]), len(F)))
