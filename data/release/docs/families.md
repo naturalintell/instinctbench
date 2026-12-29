@@ -174,7 +174,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `short_interest_percent_check` | Check a derived figure | 24,000 | ASIC daily short position reports; in half of them code changed the percentage or one count. | 58% | 99% | 74% |
+| `short_interest_percent_check` | Check a derived figure | 23,995 | ASIC daily short position reports; in half of them code changed the percentage or one count. | 58% | 99% | 74% |
 | `fails_to_deliver_value` | Apply a value threshold | 23,164 | Product of the two figures in the SEC's fails-to-deliver file. | 80% | 100% | 99% |
 
 ## real-estate
@@ -182,7 +182,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
 | `loan_within_conforming_limit` | Apply an eligibility rule from a table | 22,515 | Comparison with the FHFA limit for the county and number of units. The limits are published; the loan amount is drawn by code. | 97% | 100% | 99% |
-| `assessment_ratio_check` | Check a derived figure | 24,000 | Connecticut property sale records; in half of them code changed the ratio or one amount. | 71% | 100% | 73% |
+| `assessment_ratio_check` | Check a derived figure | 23,999 | Connecticut property sale records; in half of them code changed the ratio or one amount. | 71% | 100% | 73% |
 
 ## regulation
 

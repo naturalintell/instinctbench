@@ -9,6 +9,8 @@ import duckdb
 from . import families  # noqa: F401
 from .core import FAMILIES, h
 OUT = "data/release"; EVAL_N = 40
+# Labelled "yes", but the figures shown round to a different last digit than the one stated.
+WRONG = ["short_interest_percent_check-" + k for k in ("bc3baac5254c", "6c4df9bfc1c0", "98f35c868e20", "cc29b43e0d88", "e36e60e97f4d")] + ["assessment_ratio_check-08ac3dd2d337"]
 # One name per published document, however a kind writes its id: SEC accession number, Federal Register number, Federal Reserve release page.
 DOC = r"""coalesce(nullif(regexp_extract(source_id,'\d{10}-\d{2}-\d{6}'),''),
   'fr:'||nullif(regexp_extract(source_url,'federalregister\.gov/(?:d|documents/\d+/\d+/\d+)/([A-Z0-9]+-\d+)',1),''),
@@ -25,6 +27,7 @@ def main():
     ls = lambda ks: "[" + ",".join("'data/items/%s.parquet'" % k for k in ks) + "]"
     c.execute("create table r as select * replace('test' as split) from read_parquet(%s)" % ls(real))
     c.execute("create table g as select * from read_parquet(%s)" % ls(gen))
+    c.executemany("delete from g where id=?", [[x] for x in WRONG])
     n0 = c.execute("select count(*) from g").fetchone()[0]
     # nothing from a document in the real-error set may sit in train or validation
     c.execute("delete from g where split<>'test' and \"group\" in (select \"group\" from r)")

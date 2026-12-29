@@ -1,27 +1,27 @@
 {
- "items": 1380662,
+ "items": 1380656,
  "real_errors": 5577,
  "dropped_for_real_errors": 800,
  "dropped_for_shared_documents": 60204,
  "families": 92,
  "verticals": 24,
  "splits": {
-  "train": 1090741,
   "validation": 139639,
-  "test": 150282
+  "test": 150281,
+  "train": 1090736
  },
  "origins": {
-  "injected_error": 360631,
-  "later_record": 77732,
+  "injected_error": 360625,
   "arithmetic": 226523,
-  "publisher_field": 721353
+  "publisher_field": 721353,
+  "later_record": 77732
  },
  "types": {
-  "noul": 627878,
+  "score": 52463,
   "choice": 700321,
-  "score": 52463
+  "noul": 627872
  },
- "source_documents": 816153,
+ "source_documents": 816152,
  "eval_items": 3663,
  "checks": {
   "ids used twice": 0,

@@ -29,7 +29,7 @@ def _():
 @family("real_filing_error_term", "company-filings", "choice", "later_record", "compute", "The accounting identity should hold for the listed terms of this filing, but the signed sum is not zero beyond rounding. One reported value is wrong. Which term carries the error?", {},
         "The one term for which a later filing by the same company reports a different value that makes the identity hold.", ["sec-financial-statement-data-sets"], numeric=True, real=True, decision="Send the right cell back for re-keying")
 def _():
-    for x in lines("filing_error_term.jsonl"): yield Cand("adsh:" + x["accn"], x["state"], x["label"], x["options"], x["accn"], "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=%s" % x["cik"], {"cause": x["cause"]})
+    for x in lines("filing_error_term.jsonl"): yield Cand("adsh:" + x["accn"], x["state"], x["label"], x["options"], x["accn"], "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=%s" % x["cik"], {"cause": x["cause"], **x["proof"]})
 
 @family("real_cfr_amendment_error", "regulation", "noul", "arithmetic", "verify", "Is the candidate text exactly what the section should say after the Federal Register instruction is applied to the text before the amendment?", {},
         "Errors found in the published Code of Federal Regulations, each paired with the corrected text. Code found them by applying the Federal Register instruction and comparing. Of the 190 cases, the agency later corrected 74, and 113 were still in the published text when checked. Reviewed by AI systems, including the agent that built the set, not by lawyers.", ["ecfr", "federal-register"], numeric=True, real=True, decision="Check a consolidated legal text")

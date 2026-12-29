@@ -178,11 +178,11 @@ def _():
     R = [x for x in rows("select * from {lei} where other is not null and length(other)>3") if x["name"] and x["other"].lower() != x["name"].lower()]; idx = defaultdict(list)
     tk = lambda s: {w for w in re.findall(r"[A-Z]{4,}", s.upper())}
     for i, x in enumerate(R):
-        for w in tk(x["other"]): idx[x["country"], w].append(i)
+        for w in sorted(tk(x["other"])): idx[x["country"], w].append(i)
     for i, x in enumerate(R):
         r = rng("ent", x["lei"]); o, lab = x["other"], "yes"
         if r.random() < .5:
-            c = [j for w in tk(x["name"]) for j in idx[x["country"], w][:200] if j != i and R[j]["name"] != x["name"]]
+            c = [j for w in sorted(tk(x["name"])) for j in idx[x["country"], w][:200] if j != i and R[j]["name"] != x["name"]]
             if not c: continue
             j = max(r.sample(c, min(8, len(c))), key=lambda j: len(tk(x["name"]) & tk(R[j]["other"]))); o, lab = R[j]["other"], "no"
         yield Cand("lei:" + x["lei"], "Name: %s (%s, %s)\nOther name: %s" % (x["name"], x["city"], x["country"], o), lab, None, x["lei"], "https://search.gleif.org/", {"other_name_type": x["othertype"]})

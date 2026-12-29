@@ -402,8 +402,8 @@
  "assessment_ratio_check": {
   "test_n": 1500,
   "majority": 0.5,
-  "words": 0.5347,
-  "numbers": 0.7267
+  "words": 0.528,
+  "numbers": 0.726
  },
  "retracted_paper_field": {
   "test_n": 1500,
