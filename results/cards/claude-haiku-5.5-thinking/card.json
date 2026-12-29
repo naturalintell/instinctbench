@@ -2688,7 +2688,7 @@
     "accepted": 11,
     "of": 40
    },
-   "decision": "Send the right cell back for re-keying"
+   "decision": "Pick the figure to check against the filing"
   },
   "real_nonprofit_return_error": {
    "n": 40,

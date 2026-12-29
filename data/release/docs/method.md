@@ -41,6 +41,7 @@ A hash of the source document or entity decides the split. Some kinds split by i
 | Benchmark | Released size | Covers |
 |---|---|---|
 | **InstinctBench** | 1,385,714 decisions | finance and regulated work, 92 kinds |
+| [Muhakeme](https://huggingface.co/datasets/Sengil/muhakeme-tr-banking-decisions) | 1,126,177 questions | finance: Turkish banking, made for training; 3,642 are test questions |
 | [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance: 58,800 cases, each in three languages |
 | [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | financial risk, 31 tasks |
 | [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | finance; scores 27 models |
@@ -50,7 +51,7 @@ A hash of the source document or entity decides the split. Some kinds split by i
 | [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | general, 16 categories |
 | [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | general, templated tasks |
 
-“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,385,714, of which 1,090,251 are for training. Counting test items alone it is still the largest: 155,858, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
+“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 28 December 2026. Ours has 1,385,714, of which 1,090,251 are for training. The next largest, Muhakeme, has 1,126,177, of which 1,100,127 are for training. Counting test items alone it is still the largest: 155,858, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
 
 System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field: public financial and regulatory records, with the origin of every answer stated.
 
@@ -60,7 +61,7 @@ System1-Arena asks a similar question across general tasks, and covers more mode
 - A publisher's label is what the publisher filed. It is sometimes wrong or debatable: recall severity, audit findings and accident classes include cases where a careful reader would disagree.
 - Some families can be solved exactly by a few lines of code. They are here to measure whether a model can, not to suggest it should.
 - In the injected-error families changed numbers are drawn from the passage or nearby values. In `claim_vs_prospectus` a trained word model reaches 60%, because round legal numbers are more often the true ones. In the six `claim_vs_*` families, answering yes only when the statement appears word for word in the passage is right 68% to 91% of the time.
-- Filed figures are rounded. In the kinds that ask whether filed totals hold, a gap of up to $2, or of one part in ten million for large company figures, counts as holding. Where a ratio falls exactly between two roundings, either is accepted as right.
+- Filed figures are rounded. In the kinds that ask whether filed totals hold, a small gap counts as holding: up to $2 in most kinds, one part in ten million for large company figures, and $1,000 in `bank_balance_sheet_check`, whose figures are in thousands of dollars. Where a ratio falls exactly between two roundings, either is accepted as right.
 - Some records tell the outcome. About half of the fatal cases in `mine_injury_severity` mention the death, and 13 recalls were classified on or before the day the recall started. Read "later record" there as the final record, not as a forecast.
 - When a model named an answer but gave it a probability below chance, the scorer reads that as the probability of the other side. This moves the calibration error of a model by at most 0.002.
 - The code that picks the wrong names in `entity_other_name_match` gave different picks on each run until version 0.2.0. The released items are from the first run, so a rebuild gives other items for that family.

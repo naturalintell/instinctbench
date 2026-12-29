@@ -1,4 +1,4 @@
-"""Real errors: mistakes that were in the published record, not put there by code. Kept in their own config."""
+"""The real_errors config: published records that do not add up or misstate a rule, as published, with correct records paired with some of them."""
 import json, os, re
 from ..core import *
 from .util import rows
@@ -27,7 +27,7 @@ def _():
         yield Cand("adsh:" + x["adsh"], "%s, %s, balance sheet at %s\nTotal assets: %s\nTotal liabilities and equity: %s" % (x["name"], x["form"], x["ddate"], money(x["a"]), money(x["l"])), "no" if g else "yes", None, x["adsh"], edgar(x["adsh"]), {"gap": x["a"] - x["l"]})
 
 @family("real_filing_error_term", "company-filings", "choice", "later_record", "compute", "The accounting identity should hold for the listed terms of this filing, but the signed sum is not zero beyond rounding. One reported value is wrong. Which term carries the error?", {},
-        "The one term for which a later filing by the same company reports a different value that makes the identity hold. This shows which term the company changed, not why it changed it.", ["sec-financial-statement-data-sets"], numeric=True, real=True, decision="Send the right cell back for re-keying")
+        "The one term for which a later filing by the same company reports a different value that makes the identity hold. This shows which term the company changed, not why it changed it.", ["sec-financial-statement-data-sets"], numeric=True, real=True, decision="Pick the figure to check against the filing")
 def _():
     for x in lines("filing_error_term.jsonl"): yield Cand("adsh:" + x["accn"], x["state"], x["label"], x["options"], x["accn"], "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=%s" % x["cik"], {"cause": x["cause"], **x["proof"]})
 

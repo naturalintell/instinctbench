@@ -36,7 +36,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 | `filing_which_figure_is_wrong` | Send the right cell back for re-keying | 15,952 | Figures the company tagged in XBRL, one of them changed by code. Only the changes that the two relations pin to one figure or one pair are used; options are figures the relations can separate. | 58% | 99% | 53% |
 | `insider_transaction_code` | Separate signal trades from tax withholding | 23,994 | The transaction code box of the filed form. | 70% | 75% | 81% |
 | `real_balance_sheet_mismatch` | Accept or reject a filed statement | 306 | Values exactly as the company tagged them in XBRL. The mismatches are the companies' own errors; each is paired with a filing that agrees. | 100% | 100% | 50% |
-| `real_filing_error_term` | Send the right cell back for re-keying | 4,525 | The one term for which a later filing by the same company reports a different value that makes the identity hold. This shows which term the company changed, not why it changed it. | 27% | 67% | 23% |
+| `real_filing_error_term` | Pick the figure to check against the filing | 4,525 | The one term for which a later filing by the same company reports a different value that makes the identity hold. This shows which term the company changed, not why it changed it. | 27% | 67% | 23% |
 
 ## credit
 

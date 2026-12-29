@@ -123,7 +123,7 @@ Open a group to see its decisions. The two figures are accuracy with reasoning o
 | `filing_which_figure_is_wrong` | Send the right cell back for re-keying | 58% | 99% |
 | `cot_open_interest_check` | Validate a market data load | 58% | 100% |
 | `short_interest_percent_check` | Check a derived figure | 58% | 99% |
-| `real_filing_error_term` | Send the right cell back for re-keying | 27% | 67% |
+| `real_filing_error_term` | Pick the figure to check against the filing | 27% | 67% |
 | `prevailing_wage_level` | Check an offer against a wage floor | 63% | 100% |
 | `lei_checksum` | Validate an identifier | 53% | 90% |
 | `fund_fee_table_check` | Check a fee table before publication | 65% | 100% |
@@ -343,6 +343,7 @@ The records come from [Open Financial Data](https://huggingface.co/datasets/natu
 | Benchmark | Released size | Covers |
 |---|---|---|
 | **InstinctBench** | 1,385,714 decisions | finance and regulated work, 92 kinds |
+| [Muhakeme](https://huggingface.co/datasets/Sengil/muhakeme-tr-banking-decisions) | 1,126,177 questions | finance: Turkish banking, made for training; 3,642 are test questions |
 | [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance: 58,800 cases, each in three languages |
 | [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | financial risk, 31 tasks |
 | [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | finance; scores 27 models |
@@ -352,7 +353,7 @@ The records come from [Open Financial Data](https://huggingface.co/datasets/natu
 | [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | general, 16 categories |
 | [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | general, templated tasks |
 
-“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,385,714, of which 1,090,251 are for training. Counting test items alone it is still the largest: 155,858, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
+“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 28 December 2026. Ours has 1,385,714, of which 1,090,251 are for training. The next largest, Muhakeme, has 1,126,177, of which 1,100,127 are for training. Counting test items alone it is still the largest: 155,858, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
 
 System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field: public financial and regulatory records, with the origin of every answer stated.
 

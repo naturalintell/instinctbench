@@ -2572,7 +2572,7 @@
    "demand": "compute",
    "label_origin": "later_record",
    "act_at_5pct_error": null,
-   "decision": "Send the right cell back for re-keying"
+   "decision": "Pick the figure to check against the filing"
   },
   "real_nonprofit_return_error": {
    "n": 40,
