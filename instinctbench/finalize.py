@@ -4,7 +4,7 @@
   real_errors/test/*.parquet                errors that were in the published record (evaluation only)
   eval/test.parquet                         the fixed evaluation set every leaderboard model is run on
 """
-import glob, json, os, sys
+import re, glob, json, os, sys
 import duckdb
 from . import families  # noqa: F401
 from .core import FAMILIES, h
@@ -13,10 +13,12 @@ OUT = "data/release"; EVAL_N = 40
 DOC = r"""coalesce(nullif(regexp_extract(source_id,'\d{10}-\d{2}-\d{6}'),''),
   'fr:'||nullif(regexp_extract(source_url,'federalregister\.gov/(?:d|documents/\d+/\d+/\d+)/([A-Z0-9]+-\d+)',1),''),
   nullif(regexp_extract(source_url,'federalreserve\.gov/newsevents/[^#?]+\.(?:htm|pdf)'),''),
-  case when source='sbir-sttr-awards' then 'sbir:'||nullif(source_id,'') end)"""
-# The same record under another id: a research project's title without its phase, or a long text that is the same once digits and punctuation go.
-TWIN = r"""case when source='sbir-sttr-awards' then 'sbir:'||regexp_replace(regexp_replace(lower(split_part(state,chr(10),1)),'\b(sbir|sttr|phase|i|ii|iib)\b','','g'),'[^a-z0-9]','','g')
-  when length(state)>500 then family||':'||md5(regexp_replace(lower(state),'[^a-z]','','g')) end"""
+  case when source='nsf-awards' then 'nsf:'||source_id
+    when source='sbir-sttr-awards' and source_id not in ('','None') then case when label='nsf' then 'nsf:'||source_id
+      when label='health' and regexp_matches(source_id,'[A-Z]{2}\d{6}') then 'nih:'||regexp_extract(source_id,'[A-Z]{2}\d{6}') else 'award:'||label||':'||source_id end end)"""
+# The same record under another id: a research project's title without its phase, and a long text that is the same once digits, spaces and punctuation go.
+TITLE = r"""case when source='sbir-sttr-awards' then nullif(regexp_replace(regexp_replace(lower(split_part(state,chr(10),1)),'\b(sbir|sttr|phase|i|ii|iib)\b','','g'),'[^a-z0-9]','','g'),'') end"""
+TWIN = r"""case when length(state)>500 then md5(regexp_replace(lower(state),'[^a-z]','','g')) end"""
 
 def main():
     c = duckdb.connect(); gen = [k for k, f in FAMILIES.items() if not f.real]; real = [k for k, f in FAMILIES.items() if f.real]
@@ -26,14 +28,15 @@ def main():
     n0 = c.execute("select count(*) from g").fetchone()[0]
     # nothing from a document in the real-error set may sit in train or validation
     c.execute("delete from g where split<>'test' and \"group\" in (select \"group\" from r)")
-    cites = {json.loads(l)["citation"].replace(" § ", " ").replace("§ ", "") for l in open("core/cfr_amendment.jsonl")}
+    # an error may cite a paragraph, the regulation items carry whole sections: compare title and section
+    cites = {re.match(r"\d+ CFR [\w.]+(?:-\w+)*", json.loads(l)["citation"].replace("§ ", ""))[0] for l in open("core/cfr_amendment.jsonl")}
     c.execute("create table ct(x varchar)"); c.executemany("insert into ct values (?)", [[x] for x in sorted(cites)])
     c.execute("delete from g where split<>'test' and source='ecfr' and regexp_replace(source_id,'#\\d+$','') in (select id from 'data/raw/ecfr.parquet' where citation in (select x from ct))")
     n1 = c.execute("select count(*) from g").fetchone()[0]
     # Some kinds split by issuer, position or fund, and one filing covers many of those. An item leaves train or validation when its
     # document is also in a later split, of any kind. Validation comes before train, so that small kinds keep enough items to tune on.
     # The test split is not touched, so scores on it do not change.
-    keys = {"doc": DOC, "twin": TWIN}; crossing = {}
+    keys = {"doc": DOC, "title": TITLE, "twin": TWIN}; crossing = {}
     for t in ("g", "r"):
         for k, expr in keys.items(): c.execute("alter table %s add column %s varchar" % (t, k)); c.execute("update %s set %s=%s" % (t, k, expr))
     for s, later in (("validation", "'test'"), ("train", "'validation','test'")):
@@ -54,7 +57,7 @@ def main():
     q = lambda s: c.execute(s).fetchall(); bad = {}
     bad["ids used twice"] = q("select count(*)-count(distinct id) from a")[0][0] + q("select count(*)-count(distinct id) from g")[0][0]
     bad["split keys in two splits"] = q("select count(*) from (select \"group\" from (select \"group\",split from g union all select \"group\",split from r) group by 1 having count(distinct split)>1)")[0][0]
-    bad["published documents in two splits"] = crossing["doc"]; bad["repeated records in two splits"] = crossing["twin"]
+    bad["published documents in two splits"] = crossing["doc"]; bad["repeated records in two splits"] = crossing["title"] + crossing["twin"]
     bad["labels not among the options"] = q("select count(*) from a where not json_exists(options,'$.\"'||label||'\"')")[0][0]
     bad["same content and options in train and test"] = q("select count(*) from (select family,state,options from g group by all having count(distinct split)>1)")[0][0]
     bad["label word in the id"] = q("select count(*) from a where position(label in split_part(id,'-',2))>0 and length(label)>3")[0][0]

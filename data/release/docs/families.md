@@ -161,7 +161,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `audit_finding_requirement` | Route an audit finding | 23,995 | The compliance requirement code the auditor entered on the federal audit form. | 88% | 91% | 90% |
+| `audit_finding_requirement` | Route an audit finding | 23,994 | The compliance requirement code the auditor entered on the federal audit form. | 88% | 91% | 91% |
 | `audit_material_weakness` | Grade the severity of a finding | 23,998 | The auditor's check boxes on the federal audit form. The two terms are masked in the text. | 53% | 66% | 71% |
 | `audit_questioned_costs` | Find money at risk | 23,994 | The questioned costs box on the federal audit form. | 86% | 88% | 85% |
 | `grant_activity_category` | Match an opportunity to a programme | 23,982 | The category code on grants.gov. Opportunities with more than one code are left out. | 66% | 69% | 87% |
@@ -188,12 +188,12 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `claim_vs_regulation` | Check a generated sentence against its source before it is used | 15,893 | Sections of the Code of Federal Regulations. Half of the statements are a sentence of the passage; in the other half code replaced one number, often with another number from the same passage. In both halves code may print numbers and dates in another form ($2 million for $2,000,000). | 98% | 100% | 51% |
+| `claim_vs_regulation` | Check a generated sentence against its source before it is used | 15,857 | Sections of the Code of Federal Regulations. Half of the statements are a sentence of the passage; in the other half code replaced one number, often with another number from the same passage. In both halves code may print numbers and dates in another form ($2 million for $2,000,000). | 98% | 100% | 51% |
 | `rule_action_type` | Decide whether a rule already binds | 5,073 | The ACTION line of the Federal Register document, which is removed from the text shown. | 94% | 96% | 93% |
 | `notice_issuing_agency` | Route a notice to an owner | 23,988 | The agency on the Federal Register record. Agency names and acronyms are removed from the text shown. | 99% | 99% | 66% |
-| `regulation_heading_match` | Find the governing section | 15,338 | The section heading in the eCFR. Wrong options are headings from the same CFR part or the nearest parts. | 96% | 96% | 64% |
-| `amendment_applied` | Check a consolidated legal text | 13,490 | The instruction is written by code from a paragraph of the CFR and applied by code. In half of the items code then puts in one error: the change is not made, made in the wrong place, made with a wrong word or number, or a second change is added. | 66% | 99% | 51% |
-| `real_cfr_amendment_error` | Check a consolidated legal text | 380 | Errors found in the published Code of Federal Regulations, each paired with the corrected text. Code found them by applying the Federal Register instruction and comparing. The agency later corrected 74 of the 191; 114 were still in the published text when checked. Reviewed by AI systems and one sampled pass, not by lawyers. | 83% | 95% | 50% |
+| `regulation_heading_match` | Find the governing section | 15,307 | The section heading in the eCFR. Wrong options are headings from the same CFR part or the nearest parts. | 96% | 96% | 64% |
+| `amendment_applied` | Check a consolidated legal text | 13,456 | The instruction is written by code from a paragraph of the CFR and applied by code. In half of the items code then puts in one error: the change is not made, made in the wrong place, made with a wrong word or number, or a second change is added. | 66% | 99% | 51% |
+| `real_cfr_amendment_error` | Check a consolidated legal text | 380 | Errors found in the published Code of Federal Regulations, each paired with the corrected text. Code found them by applying the Federal Register instruction and comparing. Of the 190 cases, the agency later corrected 74, and 113 were still in the published text when checked. Reviewed by AI systems, including the agent that built the set, not by lawyers. | 83% | 95% | 50% |
 
 ## research-text
 
@@ -213,7 +213,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `research_award_directorate` | Classify funded research | 23,999 | The directorate on the NSF award record. | 79% | 84% | 85% |
-| `small_business_award_agency` | Match a technology to a buyer | 19,295 | The agency on the SBIR/STTR award record. Agency names and acronyms are masked. | 75% | 81% | 77% |
+| `research_award_directorate` | Classify funded research | 23,962 | The directorate on the NSF award record. | 79% | 84% | 85% |
+| `small_business_award_agency` | Match a technology to a buyer | 19,306 | The agency on the SBIR/STTR award record. Agency names and acronyms are masked. | 75% | 81% | 77% |
 | `device_recall_severity` | Triage a product event before the regulator rules | 4,278 | The FDA's classification, made after the firm started the recall. | 65% | 70% | 70% |
 | `drug_recall_severity` | Triage a product event before the regulator rules | 4,519 | The FDA's classification, made after the firm started the recall. | 52% | 59% | 73% |

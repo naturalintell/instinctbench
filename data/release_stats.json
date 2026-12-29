@@ -1,27 +1,27 @@
 {
- "items": 1380790,
+ "items": 1380662,
  "real_errors": 5577,
- "dropped_for_real_errors": 699,
- "dropped_for_shared_documents": 60177,
+ "dropped_for_real_errors": 800,
+ "dropped_for_shared_documents": 60204,
  "families": 92,
  "verticals": 24,
  "splits": {
-  "validation": 139651,
-  "test": 150282,
-  "train": 1090857
+  "train": 1090741,
+  "validation": 139639,
+  "test": 150282
  },
  "origins": {
-  "injected_error": 360701,
-  "arithmetic": 226523,
+  "injected_error": 360631,
   "later_record": 77732,
-  "publisher_field": 721411
+  "arithmetic": 226523,
+  "publisher_field": 721353
  },
  "types": {
-  "score": 52463,
-  "choice": 700379,
-  "noul": 627948
+  "noul": 627878,
+  "choice": 700321,
+  "score": 52463
  },
- "source_documents": 816216,
+ "source_documents": 816153,
  "eval_items": 3663,
  "checks": {
   "ids used twice": 0,

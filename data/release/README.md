@@ -51,7 +51,7 @@ each with an answer no model wrote. Free and open source.
 
 System One models, such as TypeSafe's Jev, answer in one step with a probability. InstinctBench shows, for finance and compliance decisions, how often they are right and where reasoning helps a model.
 
-<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-light.png" alt="1,386,367 decisions, 92 kinds of decision, 816,216 documents and entities, 24 areas of finance, 12 models scored, 0 answers written by a model" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-dark.png" alt="1,386,367 decisions, 92 kinds of decision, 816,216 documents and entities, 24 areas of finance, 12 models scored, 0 answers written by a model" width="100%">
+<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-light.png" alt="1,386,239 decisions, 92 kinds of decision, 816,153 documents and entities, 24 areas of finance, 12 models scored, 0 answers written by a model" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-dark.png" alt="1,386,239 decisions, 92 kinds of decision, 816,153 documents and entities, 24 areas of finance, 12 models scored, 0 answers written by a model" width="100%">
 
 ## Quick start
 
@@ -65,7 +65,7 @@ print(test[0]["state"], test[0]["question"], test[0]["options"], test[0]["label"
 | Config | Rows | What it is for |
 |---|---|---|
 | `eval` | 3,663 | Scoring a model. Every leaderboard model answers these. |
-| `items` (default) | 1,380,790 | Training and larger tests: `train` 1,090,857, `validation` 139,651, `test` 150,282 |
+| `items` (default) | 1,380,662 | Training and larger tests: `train` 1,090,741, `validation` 139,639, `test` 150,282 |
 | `real_errors` | 5,577 | Testing on mistakes found in published records |
 | `families` | 92 | One row per kind of decision: what it is, how hard it is, where its answers come from |
 | `leaderboard`, `scores` | 12, 1,104 | Results by model, and by model and kind of decision |
@@ -334,7 +334,7 @@ No model wrote or chose any answer. An AI agent wrote the code that builds the i
 
 ## What's inside
 
-<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/contents-light.png" alt="Decisions by area of finance. public-finance 168,232; company-filings 121,120; enforcement-legal 76,632; regulation 74,162; insurance 70,498; funds 70,204; esg-climate 69,206; central-banks 67,435; banking 67,433; derivatives-commodities 58,318; entities-ownership 57,407; pensions 56,109; venture-innovation 52,091; private-markets 51,699; politics-influence 48,100; public-markets 47,164; real-estate 46,515; trade-supply-chain 35,467; credit 35,402; research-text 30,066; macro 25,421; fixed-income 24,295; households-labor 21,118; crypto 12,273" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/contents-dark.png" alt="Decisions by area of finance. public-finance 168,232; company-filings 121,120; enforcement-legal 76,632; regulation 74,162; insurance 70,498; funds 70,204; esg-climate 69,206; central-banks 67,435; banking 67,433; derivatives-commodities 58,318; entities-ownership 57,407; pensions 56,109; venture-innovation 52,091; private-markets 51,699; politics-influence 48,100; public-markets 47,164; real-estate 46,515; trade-supply-chain 35,467; credit 35,402; research-text 30,066; macro 25,421; fixed-income 24,295; households-labor 21,118; crypto 12,273" width="100%">
+<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/contents-light.png" alt="Decisions by area of finance. public-finance 168,231; company-filings 121,120; enforcement-legal 76,632; regulation 74,061; insurance 70,498; funds 70,204; esg-climate 69,206; central-banks 67,435; banking 67,433; derivatives-commodities 58,318; entities-ownership 57,407; pensions 56,109; venture-innovation 52,065; private-markets 51,699; politics-influence 48,100; public-markets 47,164; real-estate 46,515; trade-supply-chain 35,467; credit 35,402; research-text 30,066; macro 25,421; fixed-income 24,295; households-labor 21,118; crypto 12,273" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/contents-dark.png" alt="Decisions by area of finance. public-finance 168,231; company-filings 121,120; enforcement-legal 76,632; regulation 74,061; insurance 70,498; funds 70,204; esg-climate 69,206; central-banks 67,435; banking 67,433; derivatives-commodities 58,318; entities-ownership 57,407; pensions 56,109; venture-innovation 52,065; private-markets 51,699; politics-influence 48,100; public-markets 47,164; real-estate 46,515; trade-supply-chain 35,467; credit 35,402; research-text 30,066; macro 25,421; fixed-income 24,295; households-labor 21,118; crypto 12,273" width="100%">
 
 The records come from [Open Financial Data](https://huggingface.co/datasets/naturalinc/open-financial-data).
 
@@ -342,7 +342,7 @@ The records come from [Open Financial Data](https://huggingface.co/datasets/natu
 
 | Benchmark | Released size | Covers |
 |---|---|---|
-| **InstinctBench** | 1,386,367 decisions | finance and regulated work, 92 kinds |
+| **InstinctBench** | 1,386,239 decisions | finance and regulated work, 92 kinds |
 | [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance: 58,800 cases, each in three languages |
 | [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | financial risk, 31 tasks |
 | [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | finance; scores 27 models |
@@ -352,13 +352,13 @@ The records come from [Open Financial Data](https://huggingface.co/datasets/natu
 | [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | general, 16 categories |
 | [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | general, templated tasks |
 
-“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,386,367, of which 1,090,857 are for training. Counting test items alone it is still the largest: 155,859, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
+“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,386,239, of which 1,090,741 are for training. Counting test items alone it is still the largest: 155,859, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
 
 System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field: public financial and regulatory records, with the origin of every answer stated.
 
 ## Know before you use it
 
-- **Answers are balanced.** Real work is not: errors are rare. Expect different error rates on your own data.
+- **Answers were balanced, then thinned.** Removing shared documents left some training sets uneven. Real work is far less balanced: errors are rare. Expect different error rates on your own data.
 - **Publishers make mistakes too.** An answer is what the publisher filed, and a careful reader would sometimes disagree.
 - **No expert panel has read it.** Code checked every item. The rule errors in `real_errors` were also reviewed by AI systems, and the AI agent that built the set read a sample of them, seeing the answers.
 - **Some kinds need only a few lines of code.** They test whether a model can do it, not whether it should.

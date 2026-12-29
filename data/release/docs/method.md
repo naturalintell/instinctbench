@@ -27,20 +27,20 @@ Prices are the ones charged on 27 December 2026. The Jev 1.16 price is an introd
 The `real_errors` config holds errors people or companies made in published records. It is for evaluation only.
 
 - Balance sheets that do not balance and nonprofit returns that do not add up, exactly as filed. Each is paired with a filing that does.
-- Filings with one wrong term, located by a later filing of the same company that reports a different value which makes the identity hold. More than half of them (2,425 of 4,525) are sign errors, which a simple rule can find.
+- Filings with one wrong term, located by a later filing of the same company that reports a different value which makes the identity hold. More than half of them (2,425 of 4,525) are labelled as sign errors. Flipping one sign to make the sum work points to a single term, the labelled one, in 2,365 of those.
 - Errors in the published Code of Federal Regulations, each paired with corrected text. Code found them by applying the Federal Register instruction.
 
 **What "checked" means here.** The code checks cover every item. The regulation errors were also reviewed by AI systems, and the AI agent that built the set read a sample of them, seeing the answers. No panel of lawyers or accountants has read this set.
 
 ## Splits
 
-A hash of the source document or entity decides the split. Some kinds split by issuer, position or fund, so items whose document is also in a later split are then removed from train and validation. No SEC filing, Federal Register document, Federal Reserve release or small business award sits in two splits, and neither does a long text that is the same apart from its numbers and punctuation. Different documents about the same company, fund or lender can. Version 0.1.0 did not do this: in five kinds most test items shared a filing with a training item. The test items are the same in both versions, so scores of models that were not trained on this dataset do not change. Generated items from documents in the real-error set are removed from train and validation. The build fails if a split key, one of these documents or a repeated text is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
+A hash of the source document or entity decides the split. Some kinds split by issuer, position or fund, so items whose document is also in a later split are then removed from train and validation. No SEC filing, Federal Register document, Federal Reserve release, National Science Foundation award or numbered small business award sits in two splits, and neither does a text of more than 500 characters that is the same apart from its numbers and punctuation. Shorter texts are not checked this way. Different documents about the same company, fund or lender can. Version 0.1.0 did not do this: in five kinds most test items shared a filing with a training item. The test items are the same in both versions, so scores of models that were not trained on this dataset do not change. Generated items from documents in the real-error set, and from the regulation sections it cites, are removed from train and validation. The build fails if a split key, one of these documents or a repeated text is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
 
 ## Next to earlier benchmarks
 
 | Benchmark | Released size | Covers |
 |---|---|---|
-| **InstinctBench** | 1,386,367 decisions | finance and regulated work, 92 kinds |
+| **InstinctBench** | 1,386,239 decisions | finance and regulated work, 92 kinds |
 | [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance: 58,800 cases, each in three languages |
 | [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | financial risk, 31 tasks |
 | [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | finance; scores 27 models |
@@ -50,7 +50,7 @@ A hash of the source document or entity decides the split. Some kinds split by i
 | [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | general, 16 categories |
 | [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | general, templated tasks |
 
-“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,386,367, of which 1,090,857 are for training. Counting test items alone it is still the largest: 155,859, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
+“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,386,239, of which 1,090,741 are for training. Counting test items alone it is still the largest: 155,859, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
 
 System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field: public financial and regulatory records, with the origin of every answer stated.
 
@@ -59,7 +59,7 @@ System1-Arena asks a similar question across general tasks, and covers more mode
 - Classes were balanced before items with shared documents were removed, so some training sets are uneven: `fund_holding_asset_class` keeps 47 training items labelled as loans. Error rates and thresholds measured here do not carry over to a stream where one answer is rare. Check a threshold on your own data.
 - A publisher's label is what the publisher filed. It is sometimes wrong or debatable: recall severity, audit findings and accident classes include cases where a careful reader would disagree.
 - Some families can be solved exactly by a few lines of code. They are here to measure whether a model can, not to suggest it should.
-- In the injected-error families changed numbers are drawn from the passage or nearby values. In `claim_vs_prospectus` a trained word model reaches 63%, because round legal numbers are more often the true ones.
+- In the injected-error families changed numbers are drawn from the passage or nearby values. In `claim_vs_prospectus` a trained word model reaches 60%, because round legal numbers are more often the true ones.
 - Public records may be in a model's training data. Company names are shown where the task needs them.
 - About 40 items per family on the leaderboard gives an interval of roughly 15 points either way for one family. Use the wider test split to compare models on one family.
 - Mostly US records, in English.

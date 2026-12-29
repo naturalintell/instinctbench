@@ -55,7 +55,7 @@
  "claim_vs_regulation": {
   "test_n": 1500,
   "majority": 0.512,
-  "words": 0.4867
+  "words": 0.4913
  },
  "claim_vs_prospectus": {
   "test_n": 1500,
@@ -261,7 +261,7 @@
  "amendment_applied": {
   "test_n": 1294,
   "majority": 0.5093,
-  "words": 0.493
+  "words": 0.4946
  },
  "bill_policy_area": {
   "test_n": 1500,
@@ -360,7 +360,7 @@
  "audit_finding_requirement": {
   "test_n": 1500,
   "majority": 0.206,
-  "words": 0.9013
+  "words": 0.9053
  },
  "audit_material_weakness": {
   "test_n": 1500,
@@ -423,12 +423,12 @@
  "research_award_directorate": {
   "test_n": 1500,
   "majority": 0.2353,
-  "words": 0.8547
+  "words": 0.854
  },
  "small_business_award_agency": {
   "test_n": 1500,
   "majority": 0.1893,
-  "words": 0.766
+  "words": 0.7687
  },
  "device_recall_severity": {
   "test_n": 433,
