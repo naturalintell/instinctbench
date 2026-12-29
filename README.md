@@ -8,7 +8,7 @@ Each answer comes from a field the publisher filled in, from arithmetic, from an
 
 [Leaderboard and explorer](https://natural.inc/instinctbench/) · [Dataset](https://huggingface.co/datasets/naturalinc/instinctbench) · [Next to other benchmarks, and what "largest" counts](https://huggingface.co/datasets/naturalinc/instinctbench#next-to-other-benchmarks)
 
-No finance or legal expert has read the items built from real errors. Code checked them, and AI systems reviewed part of them.
+No finance or legal expert has read the `real_errors` items, which come from published records that do not add up or misstate a rule. Code checked them, and AI systems reviewed part of them.
 
 ## Use it
 

@@ -1,33 +1,34 @@
 {
- "items": 1380656,
+ "items": 1380137,
  "real_errors": 5577,
- "dropped_for_real_errors": 800,
+ "dropped_for_real_errors": 1319,
  "dropped_for_shared_documents": 60204,
  "families": 92,
  "verticals": 24,
  "splits": {
-  "validation": 139639,
+  "train": 1090251,
   "test": 150281,
-  "train": 1090736
+  "validation": 139605
  },
  "origins": {
-  "injected_error": 360625,
   "arithmetic": 226523,
-  "publisher_field": 721353,
-  "later_record": 77732
+  "later_record": 77732,
+  "injected_error": 360364,
+  "publisher_field": 721095
  },
  "types": {
-  "score": 52463,
-  "choice": 700321,
-  "noul": 627872
+  "choice": 699921,
+  "noul": 627753,
+  "score": 52463
  },
- "source_documents": 816152,
+ "source_documents": 815969,
  "eval_items": 3663,
  "checks": {
   "ids used twice": 0,
   "split keys in two splits": 0,
   "published documents in two splits": 0,
   "repeated records in two splits": 0,
+  "training items from a later filing that settles a real-error item": 0,
   "labels not among the options": 0,
   "same content and options in train and test": 0,
   "label word in the id": 0

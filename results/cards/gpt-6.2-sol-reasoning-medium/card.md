@@ -123,4 +123,4 @@
 - `tariff_heading-bdc9b63ea90a`: answered **F** at 0.99, right answer **A**. Label from: publisher field. Evidence: `{}`
 - `mp_interest_category-f38306d06e83`: answered **land** at 0.99, right answer **misc**. Label from: publisher field. Evidence: `{"category": "Miscellaneous"}`
 - `line_item_statement-e57c60c2bff3`: answered **BS** at 0.99, right answer **CF**. Label from: publisher field. Evidence: `{"tag": "IncreaseDecreaseInDeferredRevenue"}`
-- `real_filing_error_term-63dce4192fe2`: answered **fx** at 0.99, right answer **cash_end**. Label from: later record. Evidence: `{"cause": "sign_flip", "wrong_tag": "CashAndCashEquivalentsAtCarryingValue", "filed_value": 33769, "corrected_value": 33923, "later_filing": "0001213900-21-039956", "later_form": "10-Q/A", "later_filed": "2021-08-03"}`
+- `real_filing_error_term-63dce4192fe2`: answered **fx** at 0.99, right answer **cash_end**. Label from: later record. Evidence: `{"cause": "sign_flip", "wrong_tag": "CashAndCashEquivalentsAtCarryingValue", "period": "2019-06-30", "filed_value": 33769, "later_value": 33923, "later_filing": "0001213900-21-039956", "later_form": "10-Q/A", "later_file`

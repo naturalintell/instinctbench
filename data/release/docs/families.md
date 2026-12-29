@@ -30,13 +30,13 @@ The simple baseline is the best of three: always giving the commonest answer, co
 |---|---|---|---|---|---|---|
 | `xbrl_tag_for_definition` | Tag a reported figure | 4,584 | The element whose documentation text this is in the FASB US GAAP taxonomy. Wrong options are elements with overlapping names. | 91% | 91% | 50% |
 | `xbrl_debit_or_credit` | Set the sign of an extracted figure | 4,188 | The balance attribute in the FASB US GAAP taxonomy. | 74% | 77% | 85% |
-| `line_item_statement` | Place an extracted line item | 19,803 | The statement code of the line in the company's own XBRL presentation. Labels that companies place on more than one statement are left out. | 78% | 85% | 79% |
-| `line_item_tag` | Tag a reported figure | 23,822 | The company's own XBRL tag for the line. Wrong options are other tags on the same statement of the same filing. | 90% | 92% | 66% |
-| `filing_totals_check` | Accept or reject figures extracted from a filing | 23,804 | Figures the company tagged in XBRL. Only sets whose published figures satisfy the relations are used; in half of them code changed one figure. | 68% | 100% | 56% |
-| `filing_which_figure_is_wrong` | Send the right cell back for re-keying | 16,094 | Figures the company tagged in XBRL, one of them changed by code. Only the changes that the two relations pin to one figure or one pair are used; options are figures the relations can separate. | 58% | 99% | 53% |
+| `line_item_statement` | Place an extracted line item | 19,667 | The statement code of the line in the company's own XBRL presentation. Labels that companies place on more than one statement are left out. | 78% | 85% | 81% |
+| `line_item_tag` | Tag a reported figure | 23,700 | The company's own XBRL tag for the line. Wrong options are other tags on the same statement of the same filing. | 90% | 92% | 66% |
+| `filing_totals_check` | Accept or reject figures extracted from a filing | 23,685 | Figures the company tagged in XBRL. Only sets whose published figures satisfy the relations are used; in half of them code changed one figure. | 68% | 100% | 57% |
+| `filing_which_figure_is_wrong` | Send the right cell back for re-keying | 15,952 | Figures the company tagged in XBRL, one of them changed by code. Only the changes that the two relations pin to one figure or one pair are used; options are figures the relations can separate. | 58% | 99% | 53% |
 | `insider_transaction_code` | Separate signal trades from tax withholding | 23,994 | The transaction code box of the filed form. | 70% | 75% | 81% |
 | `real_balance_sheet_mismatch` | Accept or reject a filed statement | 306 | Values exactly as the company tagged them in XBRL. The mismatches are the companies' own errors; each is paired with a filing that agrees. | 100% | 100% | 50% |
-| `real_filing_error_term` | Send the right cell back for re-keying | 4,525 | The one term for which a later filing by the same company reports a different value that makes the identity hold. | 27% | 67% | 23% |
+| `real_filing_error_term` | Send the right cell back for re-keying | 4,525 | The one term for which a later filing by the same company reports a different value that makes the identity hold. This shows which term the company changed, not why it changed it. | 27% | 67% | 23% |
 
 ## credit
 

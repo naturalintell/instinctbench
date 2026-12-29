@@ -35,6 +35,9 @@ def main():
     cites = {re.match(r"\d+ CFR [\w.]+(?:-\w+)*", json.loads(l)["citation"].replace("§ ", ""))[0] for l in open("core/cfr_amendment.jsonl")}
     c.execute("create table ct(x varchar)"); c.executemany("insert into ct values (?)", [[x] for x in sorted(cites)])
     c.execute("delete from g where split<>'test' and source='ecfr' and regexp_replace(source_id,'#\\d+$','') in (select id from 'data/raw/ecfr.parquet' where citation in (select x from ct))")
+    # nor from the later filing that settles a real-error item
+    LATER = "select json_extract_string(evidence,'$.later_filing') from r where json_extract_string(evidence,'$.later_filing') is not null"; ACC = "regexp_extract(source_id,'\\d{10}-\\d{2}-\\d{6}')"
+    c.execute("delete from g where split<>'test' and %s in (%s)" % (ACC, LATER))
     n1 = c.execute("select count(*) from g").fetchone()[0]
     # Some kinds split by issuer, position or fund, and one filing covers many of those. An item leaves train or validation when its
     # document is also in a later split, of any kind. Validation comes before train, so that small kinds keep enough items to tune on.
@@ -61,6 +64,7 @@ def main():
     bad["ids used twice"] = q("select count(*)-count(distinct id) from a")[0][0] + q("select count(*)-count(distinct id) from g")[0][0]
     bad["split keys in two splits"] = q("select count(*) from (select \"group\" from (select \"group\",split from g union all select \"group\",split from r) group by 1 having count(distinct split)>1)")[0][0]
     bad["published documents in two splits"] = crossing["doc"]; bad["repeated records in two splits"] = crossing["title"] + crossing["twin"]
+    bad["training items from a later filing that settles a real-error item"] = q("select count(*) from g where split<>'test' and %s in (%s)" % (ACC, LATER))[0][0]
     bad["labels not among the options"] = q("select count(*) from a where not json_exists(options,'$.\"'||label||'\"')")[0][0]
     bad["same content and options in train and test"] = q("select count(*) from (select family,state,options from g group by all having count(distinct split)>1)")[0][0]
     bad["label word in the id"] = q("select count(*) from a where position(label in split_part(id,'-',2))>0 and length(label)>3")[0][0]

@@ -80,7 +80,7 @@
  "line_item_statement": {
   "test_n": 1500,
   "majority": 0.344,
-  "words": 0.7927
+  "words": 0.806
  },
  "line_item_tag": {
   "test_n": 1500,
@@ -90,8 +90,8 @@
  "filing_totals_check": {
   "test_n": 1500,
   "majority": 0.5027,
-  "words": 0.52,
-  "numbers": 0.5647
+  "words": 0.532,
+  "numbers": 0.5727
  },
  "filing_which_figure_is_wrong": {
   "test_n": 1500,

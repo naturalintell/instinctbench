@@ -81,19 +81,19 @@ The verdicts compare two chat models with reasoning off and on. They do not say 
 
 Prices are the ones charged on 27 December 2026. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on 1 January 2027, which doubles its cost per 1,000 decisions.
 
-## The real errors
+## The `real_errors` set
 
-The `real_errors` config holds errors people or companies made in published records. It is for evaluation only.
+The `real_errors` config holds published records that do not add up or that misstate a rule, and correct records paired with some of them. It is for evaluation only.
 
 - Balance sheets that do not balance and nonprofit returns that do not add up, exactly as filed. Each is paired with a filing that does.
-- Filings with one wrong term, located by a later filing of the same company that reports a different value which makes the identity hold. Each item's evidence names that filing, its date, the wrong tag and the corrected value. More than half of them (2,425 of 4,525) are labelled as sign errors. Flipping one sign to make the sum work points to a single term, the labelled one, in 2,365 of those.
+- Filings whose figures do not add up. The answer is the one term that a later filing of the same company reports with a different value, which makes the identity hold. Each item's evidence names that filing, its date, the tag and both values. It shows which term the company changed, not that the first value was a mistake. In 485 of the 4,525 the later filing changed many other figures too (`other_figures_changed` is `many`), so the company may have restated its accounts. More than half of them (2,425 of 4,525) are labelled as sign errors. Flipping one sign to make the sum work points to a single term, the labelled one, in 2,365 of those.
 - Errors in the published Code of Federal Regulations, each paired with corrected text. Code found them by applying the Federal Register instruction.
 
 **What "checked" means here.** The code checks cover every item. The regulation errors were also reviewed by AI systems, and the AI agent that built the set read a sample of them, seeing the answers. No panel of lawyers or accountants has read this set.
 
 ## Splits
 
-A hash of the source document or entity decides the split. Some kinds split by issuer, position or fund, so items whose document is also in a later split are then removed from train and validation. No SEC filing, Federal Register document, Federal Reserve release, National Science Foundation award or numbered small business award sits in two splits, and neither does a text of more than 500 characters that is the same apart from its numbers and punctuation. Shorter texts are not checked this way. Different documents about the same company, fund or lender can. Version 0.1.0 did not do this: in five kinds most test items shared a filing with a training item. One test item whose answer was wrong is gone (`short_interest_percent_check-bc3baac5254c`). It was never scored. The other test items are the same in both versions, so scores of models that were not trained on this dataset do not change. Generated items from documents in the real-error set, and from the regulation sections it cites, are removed from train and validation. The build fails if a split key, one of these documents or a repeated text is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
+A hash of the source document or entity decides the split. Some kinds split by issuer, position or fund, so items whose document is also in a later split are then removed from train and validation. No SEC filing, Federal Register document, Federal Reserve release, National Science Foundation award or numbered small business award sits in two splits, and neither does a text of more than 500 characters that is the same apart from its numbers and punctuation. Shorter texts are not checked this way. Different documents about the same company, fund or lender can. Version 0.1.0 did not do this: in five kinds most test items shared a filing with a training item. One test item whose answer was wrong is gone (`short_interest_percent_check-bc3baac5254c`). It was never scored. The other test items are the same in both versions, so scores of models that were not trained on this dataset do not change. Generated items from documents in the real-error set, from the later filings that settle its answers and from the regulation sections it cites are removed from train and validation. The build fails if a split key, one of these documents or a repeated text is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
 
 ## Next to earlier benchmarks
 
@@ -104,6 +104,7 @@ A hash of the source document or entity decides the split. Some kinds split by i
 - A publisher's label is what the publisher filed. It is sometimes wrong or debatable: recall severity, audit findings and accident classes include cases where a careful reader would disagree.
 - Some families can be solved exactly by a few lines of code. They are here to measure whether a model can, not to suggest it should.
 - In the injected-error families changed numbers are drawn from the passage or nearby values. In `claim_vs_prospectus` a trained word model reaches 60%%, because round legal numbers are more often the true ones. In the six `claim_vs_*` families, answering yes only when the statement appears word for word in the passage is right 68%% to 91%% of the time.
+- Filed figures are rounded. In the kinds that ask whether filed totals hold, a gap of up to $2, or of one part in ten million for large company figures, counts as holding. Where a ratio falls exactly between two roundings, either is accepted as right.
 - Some records tell the outcome. About half of the fatal cases in `mine_injury_severity` mention the death, and 13 recalls were classified on or before the day the recall started. Read "later record" there as the final record, not as a forecast.
 - When a model named an answer but gave it a probability below chance, the scorer reads that as the probability of the other side. This moves the calibration error of a model by at most 0.002.
 - The code that picks the wrong names in `entity_other_name_match` gave different picks on each run until version 0.2.0. The released items are from the first run, so a rebuild gives other items for that family.
@@ -167,7 +168,7 @@ print(test[0]["state"], test[0]["question"], test[0]["options"], test[0]["label"
 |---|---|---|
 | `eval` | %s | Scoring a model. Every leaderboard model answers these. |
 | `items` (default) | %s | Training and larger tests: `train` %s, `validation` %s, `test` %s |
-| `real_errors` | %s | Testing on mistakes found in published records |
+| `real_errors` | %s | Testing on published records that do not add up or misstate a rule |
 | `families` | %d | One row per kind of decision: what it is, how hard it is, where its answers come from |
 | `leaderboard`, `scores` | %d, %s | Results by model, and by model and kind of decision |
 """ % (n(st["eval_items"]), n(st["items"]), *(n(st["splits"][k]) for k in ("train", "validation", "test")), n(st["real_errors"]), len(fam), len(board), n(len(board) * len(fam))))

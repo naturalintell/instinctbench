@@ -22,7 +22,7 @@ ORIGINS = {
     "publisher_field": "A structured field the publisher filled in (an XBRL tag, a statutory code, a form field).",
     "arithmetic": "Computed by code from the content shown, under a rule stated in the question.",
     "injected_error": "Published values are left as they are or changed by code in one recorded place.",
-    "later_record": "A record dated after the text shown: a closing, a charge-off, a vote, a correction.",
+    "later_record": "A record dated after the text shown: a closing, a charge-off, a vote, a changed figure in a later filing.",
 }
 DEMANDS = {
     "read": "The answer is stated in the content, in other words.",
