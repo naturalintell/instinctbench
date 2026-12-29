@@ -1,0 +1,14 @@
+assessment_ratio_check             test  2408 share id with train, same kind  1046 (43%); any kind     0
+bdc_loan_marked_below_90           test  1899 share id with train, same kind  1685 (89%); any kind  1687
+claim_vs_prospectus                test  2866 share id with train, same kind  1953 (68%); any kind  2510
+filing_totals_check                test  2417 share id with train, same kind     0 (0%); any kind    12
+form_d_amounts_check               test  2375 share id with train, same kind     0 (0%); any kind   514
+fund_fee_table_check               test  2803 share id with train, same kind     0 (0%); any kind  1274
+fund_holding_asset_class           test  2195 share id with train, same kind  2130 (97%); any kind  2130
+line_item_statement                test  2178 share id with train, same kind     0 (0%); any kind    12
+line_item_tag                      test  5560 share id with train, same kind     0 (0%); any kind    22
+money_fund_holding_category        test  2935 share id with train, same kind  1728 (59%); any kind  1728
+private_issuer_industry            test  2477 share id with train, same kind    21 (1%); any kind   533
+prospectus_section                 test  2524 share id with train, same kind     0 (0%); any kind  1956
+small_business_award_agency        test  1918 share id with train, same kind    24 (1%); any kind     0
+all test 150282 same-kind overlap 8587 any-kind overlap (accession numbers) or same-kind 13448

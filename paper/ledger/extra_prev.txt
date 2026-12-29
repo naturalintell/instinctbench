@@ -1,0 +1,19 @@
+bank_fails_within_two_years        minority: candidates 0.117 released 0.400
+sba_loan_charged_off               minority: candidates 0.079 released 0.500
+sba_guarantee_within_cap           minority: candidates 0.366 released 0.420
+chain_vote_tally                   minority: candidates 0.153 released 0.333
+chain_proposal_outcome             minority: candidates 0.208 released 0.500
+cot_speculators_net_long           minority: candidates 0.445 released 0.490
+fund_fee_table_check               minority: candidates 0.396 released 0.490
+bdc_loan_marked_below_90           minority: candidates 0.096 released 0.455
+fails_to_deliver_value             minority: candidates 0.398 released 0.472
+proxy_proposal_sponsor             minority: candidates 0.028 released 0.400
+proxy_vote_cast                    minority: candidates 0.277 released 0.490
+roll_call_result                   minority: candidates 0.315 released 0.400
+storm_casualties_reported          minority: candidates 0.267 released 0.500
+audit_material_weakness            minority: candidates 0.416 released 0.490
+audit_questioned_costs             minority: candidates 0.168 released 0.490
+emissions_allowances_surrendered   minority: candidates 0.183 released 0.500
+real_nonprofit_return_error        minority: candidates 0.086 released 0.500
+real_balance_sheet_mismatch        minority: candidates 0.072 released 0.500
+18 binary families shifted; 1599 conflicting contents dropped

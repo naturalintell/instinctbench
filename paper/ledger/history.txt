@@ -1,0 +1,25 @@
+eval items answered by Jev 1.16 and later replaced 273 still in test pool 21 [('sba_loan_charged_off', 40), ('claim_vs_regulation', 33), ('claim_vs_sec_complaint', 30), ('claim_vs_fed_paper', 30), ('rule_action_type', 25), ('insider_transaction_code', 22), ('claim_vs_prospectus', 21), ('claim_vs_doj_release', 18), ('claim_vs_fed_document', 11), ('storm_casualties_reported', 11), ('indicator_for_definition', 10), ('entity_other_name_match', 8), ('bank_item_for_definition', 4), ('contract_goods_works_services', 4), ('small_business_award_agency', 3), ('doj_case_topic', 2), ('line_item_statement', 1)]
+('classify', 'fast is enough') 9
+('classify', 'hard for both') 8
+('classify', 'no clear gap') 18
+('classify', 'reasoning pays') 2
+('compute', 'fast is enough') 5
+('compute', 'reasoning pays') 22
+('forecast', 'hard for both') 3
+('forecast', 'no clear gap') 1
+('forecast', 'reasoning pays') 1
+('match', 'fast is enough') 5
+('match', 'hard for both') 1
+('match', 'no clear gap') 2
+('match', 'reasoning pays') 1
+('read', 'fast is enough') 5
+('read', 'no clear gap') 1
+('verify', 'fast is enough') 6
+('verify', 'reasoning pays') 2
+chat, reasoning off macro mean over kinds 0.796
+chat, reasoning on macro mean over kinds 0.890
+Jev 1.16 macro mean over kinds 0.853
+pays and Jev below .9: 10 ['audit_material_weakness', 'chain_proposal_outcome', 'cot_open_interest_check', 'entity_other_name_match', 'filing_which_figure_is_wrong', 'lei_checksum', 'mp_interest_category', 'prevailing_wage_level', 'real_filing_error_term', 'yield_curve_inverted']
+pays, slow >= jev + .1: ['cot_open_interest_check', 'filing_which_figure_is_wrong', 'lei_checksum', 'mp_interest_category', 'prevailing_wage_level', 'real_filing_error_term', 'yield_curve_inverted']
+not pays, slow >= jev + .1: [('device_recall_severity', 0.11), ('drug_recall_severity', 0.15), ('money_fund_holding_category', 0.14), ('small_business_award_agency', 0.17)]
+same rule, reasoning chat models vs Jev 1.16: reasoning ahead by >=10 points in 9 [(0.45, 'filing_which_figure_is_wrong'), (0.35, 'real_filing_error_term'), (0.29, 'lei_checksum'), (0.18, 'yield_curve_inverted'), (0.17, 'small_business_award_agency'), (0.16, 'prevailing_wage_level'), (0.14, 'money_fund_holding_category'), (0.13, 'cot_open_interest_check'), (0.11, 'mp_interest_category')] | Jev ahead 0 []

@@ -1,0 +1,370 @@
+{
+ "device_recall_severity": [
+  -0.056666666666666664,
+  0.3426187993445553
+ ],
+ "proxy_proposal_sponsor": [
+  0.043333333333333335,
+  0.23857614238576144
+ ],
+ "loan_within_conforming_limit": [
+  0.02666666666666667,
+  0.02478448275862069
+ ],
+ "bank_balance_sheet_check": [
+  0.18,
+  0.00043805143295194297
+ ],
+ "fund_holding_asset_class": [
+  0.006666666666666667,
+  1.0
+ ],
+ "sba_loan_charged_off": [
+  -0.006666666666666667,
+  1.0
+ ],
+ "assessment_ratio_check": [
+  0.29333333333333333,
+  0.00043805143295194297
+ ],
+ "audit_questioned_costs": [
+  -0.016666666666666666,
+  0.6352293342094362
+ ],
+ "mine_accident_class": [
+  -0.006666666666666667,
+  1.0
+ ],
+ "pension_plan_accounts_check": [
+  0.13666666666666666,
+  0.00043805143295194297
+ ],
+ "bank_enforcement_type": [
+  0.013333333333333334,
+  0.6921212640640698
+ ],
+ "cot_speculators_net_long": [
+  0.0,
+  1.0
+ ],
+ "doj_case_topic": [
+  0.05,
+  0.06036896310368963
+ ],
+ "amendment_applied": [
+  0.2833333333333333,
+  0.00043805143295194297
+ ],
+ "charity_purpose": [
+  -0.016666666666666666,
+  0.7214909278302938
+ ],
+ "mp_interest_category": [
+  0.02666666666666667,
+  0.9216164097875926
+ ],
+ "form_d_amounts_check": [
+  0.07,
+  0.0019164750191647502
+ ],
+ "private_issuer_industry": [
+  -0.02,
+  0.6921212640640698
+ ],
+ "cot_open_interest_check": [
+  0.2833333333333333,
+  0.00043805143295194297
+ ],
+ "contract_goods_works_services": [
+  -0.01,
+  0.9216164097875926
+ ],
+ "real_cfr_amendment_error": [
+  0.10666666666666667,
+  0.00043805143295194297
+ ],
+ "storm_casualties_reported": [
+  -0.0033333333333333335,
+  1.0
+ ],
+ "fails_to_deliver_value": [
+  0.19666666666666666,
+  0.00043805143295194297
+ ],
+ "claim_vs_regulation": [
+  -0.0033333333333333335,
+  1.0
+ ],
+ "discount_window_record_check": [
+  0.09666666666666666,
+  0.00043805143295194297
+ ],
+ "claim_vs_fed_paper": [
+  0.02666666666666667,
+  0.13975694444444445
+ ],
+ "money_fund_holding_category": [
+  -0.08666666666666667,
+  0.0540075024755589
+ ],
+ "auction_bid_to_cover": [
+  0.44333333333333336,
+  0.00043805143295194297
+ ],
+ "bank_fails_within_two_years": [
+  0.006666666666666667,
+  1.0
+ ],
+ "prospectus_section": [
+  0.0,
+  1.0
+ ],
+ "storm_event_type": [
+  -0.043333333333333335,
+  0.15997424647779127
+ ],
+ "country_income_group": [
+  0.022321428571428572,
+  0.42592592592592593
+ ],
+ "research_award_directorate": [
+  0.016666666666666666,
+  0.8194046267015089
+ ],
+ "occupation_for_duties": [
+  0.0,
+  1.0
+ ],
+ "yield_curve_inverted": [
+  0.14,
+  0.1839657738095238
+ ],
+ "insider_transaction_code": [
+  0.02,
+  0.6921212640640698
+ ],
+ "pension_funding_status": [
+  0.19666666666666666,
+  0.00043805143295194297
+ ],
+ "claim_vs_fed_document": [
+  0.03333333333333333,
+  0.013822115384615384
+ ],
+ "entity_other_name_match": [
+  0.12333333333333334,
+  0.0008362800083628002
+ ],
+ "audit_finding_requirement": [
+  -0.03666666666666667,
+  0.35011698830116983
+ ],
+ "line_item_statement": [
+  0.01,
+  0.9216164097875926
+ ],
+ "filing_totals_check": [
+  0.30333333333333334,
+  0.00043805143295194297
+ ],
+ "chain_vote_tally": [
+  0.0033333333333333335,
+  1.0
+ ],
+ "small_business_award_agency": [
+  -0.11,
+  0.019760986864276534
+ ],
+ "fed_release_topic": [
+  0.03333333333333333,
+  0.02478448275862069
+ ],
+ "drug_recall_severity": [
+  -0.07666666666666666,
+  0.23857614238576144
+ ],
+ "largest_change_in_series": [
+  0.14666666666666667,
+  0.00043805143295194297
+ ],
+ "filing_which_figure_is_wrong": [
+  -0.03,
+  0.6921212640640698
+ ],
+ "emissions_allowances_surrendered": [
+  0.0033333333333333335,
+  1.0
+ ],
+ "short_interest_percent_check": [
+  0.38,
+  0.00043805143295194297
+ ],
+ "disaster_damage_category": [
+  0.0,
+  1.0
+ ],
+ "fed_document_type": [
+  -0.0033333333333333335,
+  1.0
+ ],
+ "vehicle_complaint_component": [
+  0.03,
+  0.14743589743589744
+ ],
+ "vehicle_recall_component": [
+  0.02,
+  0.42592592592592593
+ ],
+ "bdc_loan_marked_below_90": [
+  0.08666666666666667,
+  0.00043805143295194297
+ ],
+ "real_filing_error_term": [
+  0.06,
+  0.2346835083933467
+ ],
+ "disaster_federal_share": [
+  0.0,
+  1.0
+ ],
+ "xbrl_tag_for_definition": [
+  0.04,
+  0.1306810495421046
+ ],
+ "sba_guarantee_within_cap": [
+  0.19,
+  0.00043805143295194297
+ ],
+ "company_sector_from_name": [
+  -0.0033333333333333335,
+  1.0
+ ],
+ "audit_material_weakness": [
+  0.05333333333333334,
+  0.071083800710838
+ ],
+ "line_item_tag": [
+  0.03,
+  0.25968236509682363
+ ],
+ "grant_activity_category": [
+  0.03,
+  0.5962676459626765
+ ],
+ "lei_checksum": [
+  0.08,
+  0.14643941011304276
+ ],
+ "sanctions_alias_match": [
+  -0.0033333333333333335,
+  1.0
+ ],
+ "nonprofit_return_check": [
+  0.09333333333333334,
+  0.0019164750191647502
+ ],
+ "claim_vs_prospectus": [
+  0.013333333333333334,
+  0.24468085106382978
+ ],
+ "fcm_net_capital_check": [
+  0.09666666666666666,
+  0.15997424647779127
+ ],
+ "bank_item_for_definition": [
+  0.013333333333333334,
+  0.7214909278302938
+ ],
+ "chain_proposal_outcome": [
+  0.2733333333333333,
+  0.00043805143295194297
+ ],
+ "fund_fee_table_check": [
+  0.34,
+  0.00043805143295194297
+ ],
+ "retracted_paper_field": [
+  -0.05,
+  0.13956318653848898
+ ],
+ "rule_action_type": [
+  0.02666666666666667,
+  0.04791666666666667
+ ],
+ "real_nonprofit_return_error": [
+  0.13333333333333333,
+  0.00043805143295194297
+ ],
+ "roll_call_result": [
+  0.08333333333333333,
+  0.00043805143295194297
+ ],
+ "claim_vs_sec_complaint": [
+  0.01,
+  0.8194046267015089
+ ],
+ "proxy_vote_cast": [
+  0.013333333333333334,
+  1.0
+ ],
+ "tariff_heading": [
+  0.03666666666666667,
+  0.35461551884027287
+ ],
+ "import_code_industry": [
+  -0.03,
+  0.6921212640640698
+ ],
+ "prevailing_wage_level": [
+  0.21333333333333335,
+  0.00043805143295194297
+ ],
+ "xbrl_debit_or_credit": [
+  0.0,
+  1.0
+ ],
+ "claim_vs_doj_release": [
+  0.0033333333333333335,
+  1.0
+ ],
+ "real_balance_sheet_mismatch": [
+  0.0,
+  1.0
+ ],
+ "complaint_product": [
+  -0.043478260869565216,
+  0.971830985915493
+ ],
+ "mine_injury_severity": [
+  -0.02666666666666667,
+  0.6574170169189977
+ ],
+ "treasury_security_type": [
+  -0.07333333333333333,
+  0.0071875
+ ],
+ "bill_policy_area": [
+  0.03333333333333333,
+  0.42592592592592593
+ ],
+ "bank_highest_capital_ratio": [
+  0.22333333333333333,
+  0.00043805143295194297
+ ],
+ "indicator_for_definition": [
+  0.023333333333333334,
+  0.14743589743589744
+ ],
+ "notice_issuing_agency": [
+  -0.02666666666666667,
+  0.23857614238576144
+ ],
+ "regulation_heading_match": [
+  -0.013333333333333334,
+  0.6557017543859649
+ ],
+ "chain_proposal_type": [
+  -0.006666666666666667,
+  1.0
+ ]
+}

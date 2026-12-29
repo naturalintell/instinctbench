@@ -1,0 +1,1 @@
+77 kinds; baseline >= both reasoning models 22 >= their mean 24 >= Jev 1.16 35 | baseline >= .9: 21

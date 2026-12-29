@@ -1,0 +1,5 @@
+claude-sonnet-5.6-thinking     held-out error 0.050 (95th pct 0.066) coverage 0.952 exceed5% 0.54
+jev-1.16.0                     held-out error 0.049 (95th pct 0.064) coverage 0.779 exceed5% 0.42
+jev-1.14.0                     held-out error 0.049 (95th pct 0.064) coverage 0.597 exceed5% 0.42
+gpt-6-luna-reasoning           held-out error 0.049 (95th pct 0.061) coverage 0.853 exceed5% 0.42
+nemotron-3.5-decision-8b       held-out error 0.050 (95th pct 0.067) coverage 0.748 exceed5% 0.49

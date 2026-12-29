@@ -1,0 +1,16 @@
+claude-sonnet-5.6-thinking     {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.95, 'real_filing_error_term': 0.78, 'real_nonprofit_return_error': 1.0}
+gpt-6.2-sol-reasoning-high     {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.95, 'real_filing_error_term': 0.75, 'real_nonprofit_return_error': 1.0}
+gpt-6.2-sol-reasoning-medium   {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.97, 'real_filing_error_term': 0.68, 'real_nonprofit_return_error': 1.0}
+gpt-6-luna-reasoning           {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.97, 'real_filing_error_term': 0.7, 'real_nonprofit_return_error': 1.0}
+claude-haiku-5.5-thinking      {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.95, 'real_filing_error_term': 0.62, 'real_nonprofit_return_error': 1.0}
+jev-1.16.0                     {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.97, 'real_filing_error_term': 0.23, 'real_nonprofit_return_error': 0.93}
+gpt-6-luna-no-reasoning        {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.82, 'real_filing_error_term': 0.28, 'real_nonprofit_return_error': 0.97}
+gemini-3.5-flash-lite-minimal  {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.68, 'real_filing_error_term': 0.2, 'real_nonprofit_return_error': 0.8}
+jev-1.14.0                     {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.88, 'real_filing_error_term': 0.38, 'real_nonprofit_return_error': 0.6}
+claude-haiku-5.5-no-thinking   {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.78, 'real_filing_error_term': 0.2, 'real_nonprofit_return_error': 0.68}
+jev-1.13.0                     {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.82, 'real_filing_error_term': 0.33, 'real_nonprofit_return_error': 0.55}
+grok-4.3-no-reasoning          {'real_balance_sheet_mismatch': 0.97, 'real_cfr_amendment_error': 0.8, 'real_filing_error_term': 0.23, 'real_nonprofit_return_error': 0.57}
+nemotron-3.5-decision-8b       {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.7, 'real_filing_error_term': 0.23, 'real_nonprofit_return_error': 1.0}
+d3-flash                       {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.65, 'real_filing_error_term': 0.3, 'real_nonprofit_return_error': 0.8}
+kev-4b                         {'real_balance_sheet_mismatch': 1.0, 'real_cfr_amendment_error': 0.45, 'real_filing_error_term': 0.33, 'real_nonprofit_return_error': 0.47}
+laya                           {'real_balance_sheet_mismatch': 0.78, 'real_cfr_amendment_error': 0.42, 'real_filing_error_term': 0.07, 'real_nonprofit_return_error': 0.47}

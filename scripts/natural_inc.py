@@ -1,5 +1,5 @@
 """python scripts/natural_inc.py <natural.inc checkout>: copy the page into public/instinctbench/, using that site's own styles and icons."""
-import os, re, shutil, sys
+import hashlib, os, re, shutil, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from instinctbench import page
 out = os.path.join(sys.argv[1], "public", "instinctbench"); assert os.path.isdir(os.path.dirname(out)), "not a natural.inc checkout"
@@ -25,5 +25,7 @@ h = h.replace('    <link rel="icon" href="assets/favicon.png" type="image/png" s
 {page.dataset_markup(D)}
 ''').replace('href="styles.css"', 'href="../styles.css"').replace('src="assets/', 'src="../assets/').replace('href="https://natural.inc/work/"', 'href="../work/"').replace('href="https://natural.inc/"', 'href="../"')
 h = page.fill(h)
+for f in ("app.js", "instinctbench.css"):   # a new address for each version, so a browser never pairs a new page with an old script
+    assert h.count('"%s"' % f) == 1, f; h = h.replace('"%s"' % f, '"%s?v=%s"' % (f, hashlib.sha256(open("site/" + f, "rb").read()).hexdigest()[:8]))
 assert 'og:url' in h and '="assets/' not in h
 open(os.path.join(out, "index.html"), "w").write(h); print("wrote", out)

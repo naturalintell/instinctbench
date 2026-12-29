@@ -1,0 +1,4 @@
+fund_holding_asset_class       n  2224 filing-disjoint 0.488 (0.441-0.564) | random from old train 0.751 (0.702-0.772)
+bdc_loan_marked_below_90       n  3528 filing-disjoint 0.763 (0.763-0.763) | random from old train 0.813 (0.804-0.825)
+money_fund_holding_category    n  8000 filing-disjoint 0.863 (0.857-0.870) | random from old train 0.857 (0.850-0.863)
+claim_vs_prospectus            n  8000 filing-disjoint 0.624 (0.613-0.638) | random from old train 0.622 (0.608-0.647)

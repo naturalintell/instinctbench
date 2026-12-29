@@ -1,0 +1,13 @@
+claude-sonnet-5.6-thinking         median 70 p90 185 share<=25 0.11 | acc when<=25 1.000, >25 0.918
+gpt-6.2-sol-reasoning-high         median 20 p90 152 share<=25 0.65 | acc when<=25 0.986, >25 0.805
+gpt-6.2-sol-reasoning-medium       median 19 p90 25 share<=25 0.90 | acc when<=25 0.941, >25 0.753
+gpt-6-luna-reasoning               median 62 p90 295 share<=25 0.07 | acc when<=25 0.975, >25 0.890
+claude-haiku-5.5-thinking          median 127 p90 359 share<=25 0.16 | acc when<=25 0.980, >25 0.877
+gpt-6-luna-no-reasoning            median 19 p90 20 share<=25 1.00 | acc when<=25 0.815, >25 nan
+gemini-3.5-flash-lite-minimal      median 20 p90 22 share<=25 0.99 | acc when<=25 0.811, >25 0.655
+claude-haiku-5.5-no-thinking       median 18 p90 20 share<=25 0.99 | acc when<=25 0.792, >25 0.750
+grok-4.3-no-reasoning              median 11 p90 12 share<=25 1.00 | acc when<=25 0.756, >25 nan
+wide claude-haiku-5.5-no-thinking  median 18 p90 20 share<=25 0.99 | acc when<=25 0.782, >25 0.777
+wide claude-haiku-5.5-thinking     median 129 p90 354 share<=25 0.15 | acc when<=25 0.981, >25 0.878
+wide gpt-6-luna-reasoning          median 63 p90 291 share<=25 0.06 | acc when<=25 0.967, >25 0.884
+wide gpt-6-luna-no-reasoning       median 19 p90 20 share<=25 1.00 | acc when<=25 0.812, >25 nan

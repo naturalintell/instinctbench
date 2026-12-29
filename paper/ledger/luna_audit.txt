@@ -1,0 +1,10 @@
+failures Counter({'refused': 75}) [('company_sector_from_name', 41), ('fund_holding_asset_class', 9), ('tariff_heading', 5), ('claim_vs_sec_complaint', 3), ('proxy_proposal_sponsor', 3), ('doj_case_topic', 3), ('filing_totals_check', 2), ('bank_item_for_definition', 2)] cost 0.0004805
+ties 528 noul 505 ours correct 0.5454545454545454 expected if broken at random 0.4943181818181818
+[('proxy_vote_cast', 146), ('sba_loan_charged_off', 137), ('audit_material_weakness', 99), ('chain_proposal_outcome', 93), ('proxy_proposal_sponsor', 10), ('audit_questioned_costs', 9), ('storm_casualties_reported', 3), ('prevailing_wage_level', 3)]
+macro acc with fractional ties, refusals wrong 0.8036825996939418
+{'pred yes': 0.568, 'true yes': 0.498}
+sba_guarantee_within_cap 150 acc 0.647 jev 1.000 best threshold acc 0.800
+assessment_ratio_check 150 acc 0.847 jev 1.000 best threshold acc 0.860
+bank_balance_sheet_check 150 acc 0.960 jev 1.000 best threshold acc 0.967
+pension_funding_status 150 acc 0.693 jev 1.000 
+auction_bid_to_cover 150 acc 0.347 jev 1.000 

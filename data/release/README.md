@@ -51,7 +51,7 @@ each with an answer no model wrote. Free and open source.
 
 System One models, such as TypeSafe's Jev, answer in one step with a probability. InstinctBench shows, for finance and compliance decisions, how often they are right and where reasoning helps a model.
 
-<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-light.png" alt="1,385,714 decisions, 92 kinds of decision, 815,969 documents and entities, 24 areas of finance, 12 models scored, 0 answers written by a model" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-dark.png" alt="1,385,714 decisions, 92 kinds of decision, 815,969 documents and entities, 24 areas of finance, 12 models scored, 0 answers written by a model" width="100%">
+<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-light.png" alt="1,385,714 decisions, 92 kinds of decision, 815,969 documents and entities, 24 areas of finance, 13 models scored, 0 answers written by a model" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-dark.png" alt="1,385,714 decisions, 92 kinds of decision, 815,969 documents and entities, 24 areas of finance, 13 models scored, 0 answers written by a model" width="100%">
 
 ## Quick start
 
@@ -68,7 +68,7 @@ print(test[0]["state"], test[0]["question"], test[0]["options"], test[0]["label"
 | `items` (default) | 1,380,137 | Training and larger tests: `train` 1,090,251, `validation` 139,605, `test` 150,281 |
 | `real_errors` | 5,577 | Testing on published records that do not add up or misstate a rule |
 | `families` | 92 | One row per kind of decision: what it is, how hard it is, where its answers come from |
-| `leaderboard`, `scores` | 12, 1,104 | Results by model, and by model and kind of decision |
+| `leaderboard`, `scores` | 13, 1,196 | Results by model, and by model and kind of decision |
 
 <details>
 <summary><b>Load one kind of decision, or use pandas or DuckDB</b></summary>
@@ -242,7 +242,7 @@ Open a group to see its decisions. The two figures are accuracy with reasoning o
 
 Claude Sonnet 5.6 with thinking answers the most decisions right, 92.7%. Jev 1.16 gets 85.5% at about 1/210 of the price, in 71 ms. That is its introductory price, which doubles on 1 January 2027.
 
-<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/leaderboard-light.png" alt="Accuracy against price per 1,000 decisions. claude-sonnet-5.6 (thinking) 92.7%, $2.349; gpt-6.2-sol (reasoning, high) 92.3%, $1.259; gpt-6.2-sol (reasoning, medium) 92.2%, $0.924; gpt-6-luna (reasoning) 89.5%, $0.102; claude-haiku-5.5 (thinking) 89.4%, $0.162; jev-1.16.0 85.5%, $0.011; gpt-6-luna (no reasoning) 81.5%, $0.040; gemini-3.5-flash-lite (minimal) 81.0%, $0.134; jev-1.14.0 80.7%, $0.022; claude-haiku-5.5 (no thinking) 79.2%, $0.076; jev-1.13.0 78.8%, $0.022; grok-4.3 (no reasoning) 75.6%, $0.659" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/leaderboard-dark.png" alt="Accuracy against price per 1,000 decisions. claude-sonnet-5.6 (thinking) 92.7%, $2.349; gpt-6.2-sol (reasoning, high) 92.3%, $1.259; gpt-6.2-sol (reasoning, medium) 92.2%, $0.924; gpt-6-luna (reasoning) 89.5%, $0.102; claude-haiku-5.5 (thinking) 89.4%, $0.162; jev-1.16.0 85.5%, $0.011; gpt-6-luna (no reasoning) 81.5%, $0.040; gemini-3.5-flash-lite (minimal) 81.0%, $0.134; jev-1.14.0 80.7%, $0.022; claude-haiku-5.5 (no thinking) 79.2%, $0.076; jev-1.13.0 78.8%, $0.022; grok-4.3 (no reasoning) 75.6%, $0.659" width="100%">
+<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/leaderboard-light.png" alt="Accuracy against price per 1,000 decisions. claude-sonnet-5.6 (thinking) 92.7%, $2.349; gpt-6.2-sol (reasoning, high) 92.3%, $1.259; gpt-6.2-sol (reasoning, medium) 92.2%, $0.924; gpt-6-luna (reasoning) 89.5%, $0.102; claude-haiku-5.5 (thinking) 89.4%, $0.162; jev-1.16.0 85.5%, $0.011; gpt-6-luna (no reasoning) 81.5%, $0.040; gpt-6-luna (one step) 81.0%, $0.032; gemini-3.5-flash-lite (minimal) 81.0%, $0.134; jev-1.14.0 80.7%, $0.022; claude-haiku-5.5 (no thinking) 79.2%, $0.076; jev-1.13.0 78.8%, $0.022; grok-4.3 (no reasoning) 75.6%, $0.659" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/leaderboard-dark.png" alt="Accuracy against price per 1,000 decisions. claude-sonnet-5.6 (thinking) 92.7%, $2.349; gpt-6.2-sol (reasoning, high) 92.3%, $1.259; gpt-6.2-sol (reasoning, medium) 92.2%, $0.924; gpt-6-luna (reasoning) 89.5%, $0.102; claude-haiku-5.5 (thinking) 89.4%, $0.162; jev-1.16.0 85.5%, $0.011; gpt-6-luna (no reasoning) 81.5%, $0.040; gpt-6-luna (one step) 81.0%, $0.032; gemini-3.5-flash-lite (minimal) 81.0%, $0.134; jev-1.14.0 80.7%, $0.022; claude-haiku-5.5 (no thinking) 79.2%, $0.076; jev-1.13.0 78.8%, $0.022; grok-4.3 (no reasoning) 75.6%, $0.659" width="100%">
 
 | Model | Mode | Accuracy (95% interval) | Calibration error | Safe to act on | Median ms | $ per 1,000 |
 |---|---|---|---|---|---|---|
@@ -253,6 +253,7 @@ Claude Sonnet 5.6 with thinking answers the most decisions right, 92.7%. Jev 1.1
 | claude-haiku-5.5 (thinking) | slow | 89.4% (88.3 to 90.3) | 0.025 | 85% | 1193 | 0.162 |
 | jev-1.16.0 | fast | 85.5% (84.3 to 86.6) | 0.042 | 78% | 71 | 0.011 |
 | gpt-6-luna (no reasoning) | fast | 81.5% (80.2 to 82.7) | 0.130 | 19% | 550 | 0.040 |
+| gpt-6-luna (one step) | fast | 81.0% (79.7 to 82.2) | 0.055 | 60% | 130 | 0.032 |
 | gemini-3.5-flash-lite (minimal) | fast | 81.0% (79.7 to 82.2) | 0.137 | 0% | 499 | 0.134 |
 | jev-1.14.0 | fast | 80.7% (79.4 to 82.0) | 0.034 | 59% | 70 | 0.022 |
 | claude-haiku-5.5 (no thinking) | fast | 79.2% (77.8 to 80.5) | 0.068 | 0% | 605 | 0.076 |
@@ -262,7 +263,7 @@ Claude Sonnet 5.6 with thinking answers the most decisions right, 92.7%. Jev 1.1
 Open-weight decision models, run on the same items, have [their own table](https://github.com/naturalintell/instinctbench/blob/main/results/open/README.md).
 
 - **Safe to act on** is the share of answers code can accept on the model's own probability while keeping errors at 5%.
-- **Calibration error** is how far stated probabilities are from the real hit rate. Lower is better. Jev returns its own probabilities; the other models were asked to state one, which is a weaker signal.
+- **Calibration error** is how far stated probabilities are from the real hit rate. Lower is better. Jev and one-step GPT-6 Luna return their own probabilities; the other models were asked to state one, which is a weaker signal.
 - **Mixing two models works.** Let Jev 1.16 answer first and send the 30% it is least sure of to Sonnet 5.6: accuracy is 91.8%, for $0.94 per 1,000.
 
 ## Score your model

@@ -79,7 +79,9 @@ Claude Haiku 5.5 and GPT-6 Luna answered the same items with reasoning off and o
 
 The verdicts compare two chat models with reasoning off and on. They do not say that a System One model fails where reasoning pays: Jev 1.16 gets 90%% or more right in many of those families.
 
-Prices are the ones charged on 27 December 2026. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on 1 January 2027, which doubles its cost per 1,000 decisions.
+GPT-6 Luna is listed three times. With reasoning on and off it is a chat model that writes its answer and a probability. "One step" is the same model name through OpenAI's Decisions API, which writes no text and returns a probability for every option. It refused 22 of the leaderboard items, and those count as wrong.
+
+Prices are the ones charged on 27 December 2026, or on 28 December for one-step GPT-6 Luna. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on 1 January 2027, which doubles its cost per 1,000 decisions.
 
 ## The `real_errors` set
 
@@ -214,7 +216,7 @@ The model returns an option and a probability. Here code worked out the answer f
     c = S.cascade(S.runs()["jev-1.16.0"], S.runs()["claude-sonnet-5.6 (thinking)"], "jev-1.16.0", "claude-sonnet-5.6 (thinking)")[6]
     a("""
 - **Safe to act on** is the share of answers code can accept on the model's own probability while keeping errors at 5%%.
-- **Calibration error** is how far stated probabilities are from the real hit rate. Lower is better. Jev returns its own probabilities; the other models were asked to state one, which is a weaker signal.
+- **Calibration error** is how far stated probabilities are from the real hit rate. Lower is better. Jev and one-step GPT-6 Luna return their own probabilities; the other models were asked to state one, which is a weaker signal.
 - **Mixing two models works.** Let Jev 1.16 answer first and send the %s it is least sure of to Sonnet 5.6: accuracy is %.1f%%, for $%.2f per 1,000.
 """ % (P(c["sent_on"]), 100 * c["accuracy"], c["usd_per_1000"]))
     a("""## Score your model

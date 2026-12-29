@@ -1,0 +1,39 @@
+claude-sonnet-5.6-thinking     acc 0.9268 raw-ECE 0.0177 cost 2.3485
+gpt-6.2-sol-reasoning-high     acc 0.9227 raw-ECE 0.0491 cost 1.2587
+gpt-6.2-sol-reasoning-medium   acc 0.9219 raw-ECE 0.0484 cost 0.9245
+gpt-6-luna-reasoning           acc 0.8954 raw-ECE 0.0553 cost 0.1022
+claude-haiku-5.5-thinking      acc 0.8938 raw-ECE 0.0261 cost 0.1618
+jev-1.16.0                     acc 0.8550 raw-ECE 0.0417 cost 0.0111
+gpt-6-luna-no-reasoning        acc 0.8146 raw-ECE 0.1312 cost 0.0403
+gemini-3.5-flash-lite-minimal  acc 0.8100 raw-ECE 0.1363 cost 0.1339
+jev-1.14.0                     acc 0.8073 raw-ECE 0.0344 cost 0.0222
+claude-haiku-5.5-no-thinking   acc 0.7917 raw-ECE 0.0672 cost 0.0756
+jev-1.13.0                     acc 0.7879 raw-ECE 0.0584 cost 0.0222
+grok-4.3-no-reasoning          acc 0.7559 raw-ECE 0.1250 cost 0.6590
+nemotron-3.5-decision-8b       acc 0.8433 raw-ECE 0.0728 cost 0.0000
+d3-flash                       acc 0.8064 raw-ECE 0.0312 cost 0.0000
+kev-4b                         acc 0.7136 raw-ECE 0.0284 cost 0.0000
+laya                           acc 0.4947 raw-ECE 0.1821 cost 0.0000
+Jev->claude-sonnet-5.6-thinking   10% acc 0.8842 cost 0.3493 at 2x Jev price 0.3604
+Jev->claude-sonnet-5.6-thinking   20% acc 0.9047 cost 0.6665 at 2x Jev price 0.6776
+Jev->claude-sonnet-5.6-thinking   30% acc 0.9178 cost 0.9447 at 2x Jev price 0.9558
+   Sol medium alone minus this mix 0.0041 [-0.0019  0.0104]
+Jev->claude-sonnet-5.6-thinking   50% acc 0.9241 cost 1.3939 at 2x Jev price 1.4050
+Jev->gpt-6.2-sol-reasoning-medium 10% acc 0.8818 cost 0.1304 at 2x Jev price 0.1415
+Jev->gpt-6.2-sol-reasoning-medium 20% acc 0.9025 cost 0.2463 at 2x Jev price 0.2574
+Jev->gpt-6.2-sol-reasoning-medium 30% acc 0.9148 cost 0.3503 at 2x Jev price 0.3614
+Jev->gpt-6.2-sol-reasoning-medium 50% acc 0.9200 cost 0.5210 at 2x Jev price 0.5321
+Jev->gpt-6-luna-reasoning         10% acc 0.8763 cost 0.0378 at 2x Jev price 0.0489
+Jev->gpt-6-luna-reasoning         20% acc 0.8856 cost 0.0560 at 2x Jev price 0.0671
+Jev->gpt-6-luna-reasoning         30% acc 0.8916 cost 0.0696 at 2x Jev price 0.0807
+Jev->gpt-6-luna-reasoning         50% acc 0.8949 cost 0.0845 at 2x Jev price 0.0956
+Jev->claude-haiku-5.5-thinking    10% acc 0.8711 cost 0.0371 at 2x Jev price 0.0482
+Jev->claude-haiku-5.5-thinking    20% acc 0.8842 cost 0.0655 at 2x Jev price 0.0766
+Jev->claude-haiku-5.5-thinking    30% acc 0.8916 cost 0.0864 at 2x Jev price 0.0975
+Jev->claude-haiku-5.5-thinking    50% acc 0.8935 cost 0.1158 at 2x Jev price 0.1269
+answer changes between two runs of the same item:
+  claude-haiku-5.5-no-thinking   n 3663 changed 105 identical records 1833 | acc run1 0.7917 run2 0.7939
+  claude-haiku-5.5-thinking      n 3663 changed 107 identical records 440 | acc run1 0.8938 run2 0.8935
+  gpt-6-luna-reasoning           n 3663 changed 137 identical records 0 | acc run1 0.8954 run2 0.8919
+  jev-1.16.0                     n 3663 changed 67 identical records 2 | acc run1 0.8550 run2 0.8564
+  gpt-6-luna-no-reasoning        n 3663 changed 215 identical records 0 | acc run1 0.8146 run2 0.8155

@@ -1,0 +1,26 @@
+failures Counter({'refusal': 75}) [('company_sector_from_name', 41), ('fund_holding_asset_class', 9), ('tariff_heading', 5), ('claim_vs_sec_complaint', 3), ('proxy_proposal_sponsor', 3), ('doj_case_topic', 3), ('filing_totals_check', 2), ('bank_item_for_definition', 2)] cost 0.0004805
+ties 528 noul 505 ours correct 0.5454545454545454 expected if broken at random 0.4943181818181818
+[('proxy_vote_cast', 146), ('sba_loan_charged_off', 137), ('audit_material_weakness', 99), ('chain_proposal_outcome', 93), ('proxy_proposal_sponsor', 10), ('audit_questioned_costs', 9), ('storm_casualties_reported', 3), ('prevailing_wage_level', 3)]
+macro acc with fractional ties, refusals wrong 0.8036825996939418
+{'pred yes': 0.568, 'true yes': 0.498}
+sba_guarantee_within_cap 150 acc 0.647 jev 1.000 best threshold acc 0.800
+assessment_ratio_check 150 acc 0.847 jev 1.000 best threshold acc 0.860
+bank_balance_sheet_check 150 acc 0.960 jev 1.000 best threshold acc 0.967
+pension_funding_status 150 acc 0.693 jev 1.000 
+auction_bid_to_cover 150 acc 0.347 jev 1.000 
+--- links through sampled items only
+R4 Luna on - one-step              >=10 pts & q<.05: 24 ahead 0 behind | any size: 32 ahead 0 behind
+    borderline: [('money_fund_holding_category', np.float64(0.113), 0.047, 75), ('yield_curve_inverted', np.float64(0.567), 0.026, 43), ('xbrl_debit_or_credit', np.float64(0.1), 0.047, 150)]
+R3 on - off, two pairs             >=10 pts & q<.05: 28 ahead 0 behind | any size: 42 ahead 0 behind
+R4 with fractional ties            >=10 pts & q<.05: 24 ahead 0 behind | any size: 33 ahead 0 behind
+Chat reasoning - Jev 1.16          >=10 pts & q<.05: 8 ahead 0 behind | any size: 10 ahead 0 behind
+R5 classifier - reasoning mean     >=10 pts & q<.05: 5 ahead 27 behind | any size: 7 ahead 33 behind
+[('proxy_vote_cast', np.float64(0.203), 0.0, 129), ('grant_activity_category', np.float64(0.16), 0.001, 150), ('fed_document_type', np.float64(0.153), 0.0, 112), ('money_fund_holding_category', np.float64(0.127), 0.039, 75), ('country_income_group', np.float64(0.112), 0.356, 14), ('retracted_paper_field', np.float64(0.107), 0.011, 150), ('drug_recall_severity', np.float64(0.1), 0.08, 148), ('chain_proposal_type', np.float64(0.087), 0.01, 150), ('xbrl_debit_or_credit', np.float64(0.07), 0.127, 150)]
+--- links through all test items of the kind
+R4 Luna on - one-step              >=10 pts & q<.05: 24 ahead 0 behind | any size: 33 ahead 0 behind
+    borderline: [('yield_curve_inverted', np.float64(0.567), 0.025, 43), ('xbrl_debit_or_credit', np.float64(0.1), 0.044, 150)]
+R3 on - off, two pairs             >=10 pts & q<.05: 28 ahead 0 behind | any size: 43 ahead 1 behind
+R4 with fractional ties            >=10 pts & q<.05: 25 ahead 0 behind | any size: 34 ahead 0 behind
+Chat reasoning - Jev 1.16          >=10 pts & q<.05: 8 ahead 0 behind | any size: 10 ahead 0 behind
+R5 classifier - reasoning mean     >=10 pts & q<.05: 4 ahead 27 behind | any size: 6 ahead 33 behind
+[('proxy_vote_cast', np.float64(0.203), 0.001, 129), ('grant_activity_category', np.float64(0.16), 0.0, 150), ('fed_document_type', np.float64(0.153), 0.0, 112), ('money_fund_holding_category', np.float64(0.127), 0.194, 37), ('country_income_group', np.float64(0.112), 0.345, 14), ('retracted_paper_field', np.float64(0.107), 0.009, 150), ('drug_recall_severity', np.float64(0.1), 0.081, 148), ('chain_proposal_type', np.float64(0.087), 0.015, 150), ('xbrl_debit_or_credit', np.float64(0.07), 0.123, 150)]

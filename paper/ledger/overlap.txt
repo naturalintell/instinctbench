@@ -1,0 +1,33 @@
+no id at all [('prevailing_wage_level', 16000), ('sba_guarantee_within_cap', 21089), ('sba_loan_charged_off', 14120), ('proxy_vote_cast', 24000)]
+== SEC accession only | shares with test: [('test', 39530, 155859), ('train', 39222, 1145495), ('validation', 5511, 145195)]
+  drop from validation (vs test) 5511 | from train (vs test) 39222 | from train (vs test or kept validation) 54314
+   fund_holding_asset_class           train  15869 drop  11723 (3-way  13645) | validation  2482 drop  2070
+   bdc_loan_marked_below_90           train  13677 drop   8415 (3-way  10149) | validation  1553 drop  1057
+   claim_vs_prospectus                train  18673 drop   5679 (3-way   8917) | validation  2461 drop   755
+   prospectus_section                 train  18986 drop   4610 (3-way   7495) | validation  2490 drop   635
+   money_fund_holding_category        train  18744 drop   4605 (3-way   7132) | validation  2321 drop   571
+   fund_fee_table_check               train  18809 drop   3019 (3-way   4745) | validation  2388 drop   291
+   private_issuer_industry            train  19106 drop    564 (3-way   1086) | validation  2417 drop    67
+   form_d_amounts_check               train  19253 drop    516 (3-way   1022) | validation  2372 drop    49
+   line_item_statement                train  15814 drop     30 (3-way     42) | validation  1858 drop     5
+   filing_totals_check                train  19071 drop     28 (3-way     41) | validation  2362 drop     5
+   line_item_tag                      train  16190 drop     33 (3-way     40) | validation  2118 drop     6
+== any record id | shares with test: [('test', 148267, 155859), ('train', 40871, 1145495), ('validation', 5721, 145195)]
+  drop from validation (vs test) 5721 | from train (vs test) 40871 | from train (vs test or kept validation) 57409
+   fund_holding_asset_class           train  15869 drop  11723 (3-way  13645) | validation  2482 drop  2070
+   bdc_loan_marked_below_90           train  13677 drop   8415 (3-way  10149) | validation  1553 drop  1057
+   claim_vs_prospectus                train  18673 drop   5679 (3-way   8917) | validation  2461 drop   755
+   prospectus_section                 train  18986 drop   4610 (3-way   7495) | validation  2490 drop   635
+   money_fund_holding_category        train  18744 drop   4605 (3-way   7132) | validation  2321 drop   571
+   fund_fee_table_check               train  18809 drop   3019 (3-way   4745) | validation  2388 drop   291
+   assessment_ratio_check             train  19134 drop   1588 (3-way   3009) | validation  2458 drop   199
+   private_issuer_industry            train  19106 drop    564 (3-way   1086) | validation  2417 drop    67
+   form_d_amounts_check               train  19253 drop    516 (3-way   1022) | validation  2372 drop    49
+   small_business_award_agency        train  15581 drop     61 (3-way     86) | validation  1935 drop    11
+   line_item_statement                train  15814 drop     30 (3-way     42) | validation  1858 drop     5
+   filing_totals_check                train  19071 drop     28 (3-way     41) | validation  2362 drop     5
+   line_item_tag                      train  16190 drop     33 (3-way     40) | validation  2118 drop     6
+same id, different groups, examples:
+assessment_ratio_check [('connecticut-real-estate-sales|2002|20054', 8, 8, 1), ('connecticut-real-estate-sales|2004|40072', 8, 8, 3), ('connecticut-real-estate-sales|2005|50026', 8, 8, 2), ('connecticut-real-estate-sales|2009|90009', 8, 8, 2)]
+small_business_award_agency [('sbir-sttr-awards|None', 53, 53, 3), ('sbir-sttr-awards|N172-139-0684', 2, 1, 1), ('sbir-sttr-awards|R44AI136201', 2, 1, 1), ('sbir-sttr-awards|2007-00189', 2, 2, 1)]
+[('Property, Seymour, recorded 2002-11-04\nAssessed value: $266,000\nSale amount: $389,900\nSales ratio: 0.682', 'https://data.ct.gov/', '2002|20054'), ('Property, Torrington, recorded 2002-10-16\nAssessed value: $74,900\nSale amount: $138,000\nSales ratio: 0.543', 'https://data.ct.gov/', '2002|20054'), ('Property, Watertown, recorded 2002-11-15\nAssessed value: $71,520\nSale amount: $134,500\nSales ratio: 0.532', 'https://data.ct.gov/', '2002|20054')]

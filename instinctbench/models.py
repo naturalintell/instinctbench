@@ -7,6 +7,7 @@ M = {
     "jev-1.16.0": ("typesafe", "jev-1.16.0", "fast", {}, .021, 0), "jev-1.14.0": ("typesafe", "jev-1.14.0", "fast", {}, .042, 0), "jev-1.13.0": ("typesafe", "jev-1.13.0", "fast", {}, .042, 0),
     "claude-haiku-5.5 (no thinking)": ("anthropic", "claude-haiku-5-5", "fast", {"think": False}, .1, .5), "claude-haiku-5.5 (thinking)": ("anthropic", "claude-haiku-5-5", "slow", {"think": True, "effort": "high"}, .1, .5),
     "gpt-6-luna (no reasoning)": ("openai", "gpt-6-luna", "fast", {"effort": "none"}, .1, .5), "gpt-6-luna (reasoning)": ("openai", "gpt-6-luna", "slow", {"effort": "high"}, .1, .5),
+    "gpt-6-luna (one step)": ("openai-decisions", "gpt-6-luna", "fast", {}, .1, 0),   # the Decisions API: no text is written, output is not charged
     "gemini-3.5-flash-lite (minimal)": ("google", "gemini-3.5-flash-lite", "fast", {"level": "minimal"}, .3, 2.5), "grok-4.3 (no reasoning)": ("xai", "grok-4.3", "fast", {"effort": "none"}, 1.25, 2.5),
     "gpt-6.2-sol (reasoning, medium)": ("openai", "gpt-6.2-sol", "slow", {"effort": "medium"}, 2, 10), "gpt-6.2-sol (reasoning, high)": ("openai", "gpt-6.2-sol", "slow", {"effort": "high"}, 2, 10), "claude-sonnet-5.6 (thinking)": ("anthropic", "claude-sonnet-5-6", "slow", {"think": True, "effort": "medium"}, 2, 10),
 }
@@ -16,7 +17,7 @@ OPEN = {n: ("local", g, "fast", {"repo": r, "gguf": g}, 0, 0) for n, r, g in (
     ("laya", "convaiinnovations/laya", "ggml-org/Laya-GGUF:BF16"), ("kev-4b", "jaredpalmer/kev-4b", "ggml-org/Kev-4B-GGUF:BF16"),
     ("d3-flash", "vllm-sr/d3-flash", "ggml-org/vllm-d3-flash-GGUF:BF16"), ("nemotron-3.5-decision-8b", "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16", "ggml-org/NVIDIA-Nemotron-3.5-Decision-8B-GGUF:BF16"))}
 ALL = {**M, **OPEN}
-KEYS = {"typesafe": ("TYPESAFE_AI_KEY", "TYPESAFE_API_KEY"), "anthropic": ("ANTHROPIC_API_KEY",), "openai": ("OPENAI_API_KEY",), "google": ("GEMINI_API_KEY",), "xai": ("XAI_API_KEY",)}
+KEYS = {"typesafe": ("TYPESAFE_AI_KEY", "TYPESAFE_API_KEY"), "anthropic": ("ANTHROPIC_API_KEY",), "openai": ("OPENAI_API_KEY",), "openai-decisions": ("OPENAI_API_KEY",), "google": ("GEMINI_API_KEY",), "xai": ("XAI_API_KEY",)}
 
 def key(provider):
     if provider == "local": return ""
@@ -43,6 +44,13 @@ def spread(o, a, p):
     p = min(max(float(p), 0.0), 1.0); n = len(o)
     return {k: p if k == a else (1 - p) / (n - 1) for k in o}
 
+def decision(it, o):
+    """One item as a question for OpenAI's Decisions API."""
+    q = {"name": "q", "instructions": it["question"]}
+    if it["type"] == "noul": return {**q, "type": "predicate", "instructions": "%s\nTrue: %s\nFalse: %s" % (it["question"], o["yes"], o["no"])}
+    if it["type"] == "score": return {**q, "type": "score", "levels": [{"label": x, "description": o[x]} for x in sorted(o)]}
+    return {**q, "type": "choice", "choices": [{"value": x, "description": v} for x, v in o.items()]}
+
 def call(cl, name, it, k):
     """-> dict(probs, answer, tin, tout, ms, served). Raises Fail."""
     prov, model, _, cfg, _, _ = ALL[name]; o = json.loads(it["options"]); t = time.perf_counter()
@@ -58,6 +66,8 @@ def call(cl, name, it, k):
         r = cl.post("https://api.anthropic.com/v1/messages", headers={"x-api-key": k, "anthropic-version": "2026-10-21"}, json=b)
     elif prov == "openai":
         r = cl.post("https://api.openai.com/v1/responses", headers={"Authorization": "Bearer " + k}, json={"model": model, "input": prompt(it), "store": False, "max_output_tokens": 8000, "reasoning": {"effort": cfg["effort"]}, "text": {"format": {"type": "json_schema", "name": "answer", "strict": True, "schema": schema(o)}}})
+    elif prov == "openai-decisions":
+        r = cl.post("https://api.openai.com/v1/decisions", headers={"Authorization": "Bearer " + k}, json={"model": model, "input": it["state"], "questions": [decision(it, o)]})
     elif prov == "google":
         r = cl.post("https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % model, headers={"x-goog-api-key": k}, json={"contents": [{"role": "user", "parts": [{"text": prompt(it)}]}], "generationConfig": {"maxOutputTokens": 1024, "thinkingConfig": {"thinkingLevel": cfg["level"]}, "responseMimeType": "application/json", "responseJsonSchema": schema(o)}})
     else:
@@ -69,6 +79,12 @@ def call(cl, name, it, k):
     if prov in ("typesafe", "local"):
         a = d["answers"]["q"]; pr = {"yes": a["noul"], "no": 1 - a["noul"]} if it["type"] == "noul" else a["probabilities"]
         if isinstance(pr, list): pr = dict(zip(sorted(o), pr))
+        if set(pr) != set(o): raise Fail("unexpected answer keys %s" % list(pr)[:6])
+        tin, tout, served = d["usage"]["input_tokens"], 0, d.get("model", model)
+    elif prov == "openai-decisions":
+        a = d["answers"][0]; ks = sorted(o)
+        if a["type"] == "refusal": raise Fail("refused")
+        pr = {"yes": a["probability"], "no": 1 - a["probability"]} if a["type"] == "predicate" else {ks[z["value"]] if a["type"] == "score" else z["value"]: z["probability"] for z in a["probabilities"]}
         if set(pr) != set(o): raise Fail("unexpected answer keys %s" % list(pr)[:6])
         tin, tout, served = d["usage"]["input_tokens"], 0, d.get("model", model)
     else:

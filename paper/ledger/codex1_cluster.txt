@@ -1,0 +1,9 @@
+reasoning on - off, mean of pairs | by item {0.05: (np.int64(40), np.int64(0)), 0.1: (np.int64(28), np.int64(0)), 0.15: (np.int64(21), np.int64(0))} significant any size 43
+reasoning on - off, mean of pairs | by split key {0.05: (np.int64(39), np.int64(0)), 0.1: (np.int64(28), np.int64(0)), 0.15: (np.int64(21), np.int64(0))} significant any size 42
+   >=.1 but not significant: []
+reasoning chat models - Jev 1.16 | by item {0.05: (np.int64(13), np.int64(0)), 0.1: (np.int64(9), np.int64(0)), 0.15: (np.int64(6), np.int64(0))} significant any size 13
+reasoning chat models - Jev 1.16 | by split key {0.05: (np.int64(10), np.int64(0)), 0.1: (np.int64(8), np.int64(0)), 0.15: (np.int64(5), np.int64(0))} significant any size 10
+   >=.1 but not significant: [('device_recall_severity', np.float64(0.107), 0.155), ('yield_curve_inverted', np.float64(0.183), 0.06), ('drug_recall_severity', np.float64(0.153), 0.151)]
+Jev 1.16 - chat, reasoning off | by item {0.05: (np.int64(26), np.int64(3)), 0.1: (np.int64(20), np.int64(1)), 0.15: (np.int64(14), np.int64(0))} significant any size 30
+Jev 1.16 - chat, reasoning off | by split key {0.05: (np.int64(24), np.int64(2)), 0.1: (np.int64(19), np.int64(1)), 0.15: (np.int64(14), np.int64(0))} significant any size 28
+   >=.1 but not significant: [('yield_curve_inverted', np.float64(0.14), 0.184)]

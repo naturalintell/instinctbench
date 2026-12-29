@@ -1,0 +1,5 @@
+held-out cascade sent/acc/jev/sonnet [0.2963 0.9172 0.8545 0.9267] sd [0.0147 0.0046 0.0062 0.0043]
+random 30% deferral 0.8764
+sonnet minus cascade 0.0093 [0.006  0.0128]
+jev price 0.021 jev/1k 0.0111 cascade/1k 0.945
+jev price 0.042 jev/1k 0.0222 cascade/1k 0.956

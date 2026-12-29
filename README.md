@@ -38,6 +38,7 @@ The full data is not in git; only the evaluation set is. `scripts/build_all.sh` 
 | `results/runs/` | every answer of every leaderboard model |
 | `results/wide/` | the same for more items per family, used for the fast-against-slow comparison |
 | `results/cards/` | a report card per model, with its failed items and their evidence |
+| `paper/` | the analysis code behind the paper, and its saved outputs |
 
 ## Cite it
 

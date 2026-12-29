@@ -1,0 +1,6 @@
+matched 4525 class Counter({'some': 1828, 'isolated': 1781, 'recast': 485, 'signs only': 415, 'isolated+some': 12, 'isolated+signs only': 4}) later in every match 4525
+uses a later filing: train [(0, 0)]
+uses a later filing: validation [(0, 0)]
+test items behind them [(0,)]
+filing totals, yes, gap over $1 {('test', 2): 1, ('train', 3): 1}
+[('Single Family, Madison, recorded 2014-12-01\nAssessed value: $355,000\nSale amount: $512,500\nSales ratio: 0.693', 'yes')]

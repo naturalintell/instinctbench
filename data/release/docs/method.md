@@ -20,7 +20,9 @@ Claude Haiku 5.5 and GPT-6 Luna answered the same items with reasoning off and o
 
 The verdicts compare two chat models with reasoning off and on. They do not say that a System One model fails where reasoning pays: Jev 1.16 gets 90% or more right in many of those families.
 
-Prices are the ones charged on 27 December 2026. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on 1 January 2027, which doubles its cost per 1,000 decisions.
+GPT-6 Luna is listed three times. With reasoning on and off it is a chat model that writes its answer and a probability. "One step" is the same model name through OpenAI's Decisions API, which writes no text and returns a probability for every option. It refused 22 of the leaderboard items, and those count as wrong.
+
+Prices are the ones charged on 27 December 2026, or on 28 December for one-step GPT-6 Luna. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on 1 January 2027, which doubles its cost per 1,000 decisions.
 
 ## The `real_errors` set
 

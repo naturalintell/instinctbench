@@ -1,0 +1,16 @@
+answered 13560 of 13635 refused, counted as wrong 75 cost $0.435 served {'gpt-6-luna'} reasoning/output tokens 0
+all kinds            {'off': (np.float64(0.811), 36), 'dec': (np.float64(0.806), 35), 'on': (np.float64(0.888), 56), 'jev': (np.float64(0.853), 50)} (mean, kinds >=.9)
+28 reasoning pays    {'off': (np.float64(0.735), 6), 'dec': (np.float64(0.75), 7), 'on': (np.float64(0.944), 22), 'jev': (np.float64(0.875), 18)} (mean, kinds >=.9)
+30 fast is enough    {'off': (np.float64(0.966), 29), 'dec': (np.float64(0.953), 27), 'on': (np.float64(0.977), 30), 'jev': (np.float64(0.971), 29)} (mean, kinds >=.9)
+  verify     8 {'off': np.float64(0.942), 'dec': np.float64(0.916), 'on': np.float64(0.987), 'jev': np.float64(0.978)}
+  compute   27 {'off': np.float64(0.788), 'dec': np.float64(0.794), 'on': np.float64(0.98), 'jev': np.float64(0.915)}
+  classify  37 {'off': np.float64(0.789), 'dec': np.float64(0.776), 'on': np.float64(0.816), 'jev': np.float64(0.779)}
+  read       6 {'off': np.float64(0.972), 'dec': np.float64(0.94), 'on': np.float64(0.973), 'jev': np.float64(0.968)}
+  forecast   5 {'off': np.float64(0.607), 'dec': np.float64(0.651), 'on': np.float64(0.672), 'jev': np.float64(0.665)}
+  match      9 {'off': np.float64(0.859), 'dec': np.float64(0.861), 'on': np.float64(0.88), 'jev': np.float64(0.884)}
+Luna reasoning on - off (chat)   mean +0.077 | ahead >=10 pts & q<.05: 20 | behind: 0 of the 28: 18
+Luna reasoning on - one-step     mean +0.082 | ahead >=10 pts & q<.05: 24 | behind: 0 of the 28: 18
+Luna one-step - chat off         mean -0.005 | ahead >=10 pts & q<.05: 3 | behind: 4 of the 28: 2
+Jev 1.16 - Luna one-step         mean +0.047 | ahead >=10 pts & q<.05: 13 | behind: 1 of the 28: 11
+leaderboard set, refusals wrong: n 3663 acc 0.8100
+leaderboard set n 3641 acc 0.8149 ECE 0.0550 p50 ms 130 $/1k 0.0323 exact .5 ties 142

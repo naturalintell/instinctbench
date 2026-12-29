@@ -38,7 +38,7 @@ def dataset_markup(description):
     """schema.org/Dataset, which Google Dataset Search reads."""
     st = json.load(open("site/data/main.json"))["stats"]; org = {"@type": "Organization", "name": "Natural Intelligence", "url": "https://natural.inc/"}
     d = {"@context": "https://schema.org", "@type": "Dataset", "name": "InstinctBench", "alternateName": "InstinctBench: a benchmark of System One models for finance", "description": description + " It shows how often fast models such as Jev are right on finance and compliance decisions, and where reasoning helps a model. No expert panel has read the items.",
-         "url": URL, "sameAs": [HUB, GIT], "creator": org, "publisher": org, "datePublished": "2026-12-27", "version": "0.2.0", "isAccessibleForFree": True, "inLanguage": "en", "license": HUB + "/blob/main/docs/licences.md",
+         "url": URL, "sameAs": [HUB, GIT], "creator": org, "publisher": org, "datePublished": "2026-12-27", "dateModified": "2026-12-28", "version": "0.2.0", "isAccessibleForFree": True, "inLanguage": "en", "license": HUB + "/blob/main/docs/licences.md",
          "keywords": ["System One models", "decision models", "Jev", "finance benchmark", "regulation", "compliance", "calibration", "LLM evaluation"], "isBasedOn": "https://natural.inc/open-financial-data/",
          "variableMeasured": ["accuracy", "calibration error", "share of answers safe to act on at 5% error", "response time", "price per 1,000 decisions"], "size": "%s decisions" % N(st["items"] + st["real_errors"]),
          "includedInDataCatalog": {"@type": "DataCatalog", "name": "Hugging Face", "url": "https://huggingface.co/datasets"},

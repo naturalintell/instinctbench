@@ -1,0 +1,16 @@
+claude-sonnet-5.6-thinking     ECE 0.018 [0.012,0.024] noise floor 0.007 | conf-acc +0.018 | Brier(answer) 0.0489
+gpt-6.2-sol-reasoning-high     ECE 0.049 [0.043,0.058] noise floor 0.005 | conf-acc +0.048 | Brier(answer) 0.0589
+gpt-6.2-sol-reasoning-medium   ECE 0.048 [0.042,0.057] noise floor 0.005 | conf-acc +0.048 | Brier(answer) 0.0603
+gpt-6-luna-reasoning           ECE 0.055 [0.047,0.065] noise floor 0.007 | conf-acc +0.054 | Brier(answer) 0.0775
+claude-haiku-5.5-thinking      ECE 0.026 [0.024,0.037] noise floor 0.010 | conf-acc -0.023 | Brier(answer) 0.0687
+jev-1.16.0                     ECE 0.042 [0.032,0.051] noise floor 0.009 | conf-acc +0.042 | Brier(answer) 0.0893
+gpt-6-luna-no-reasoning        ECE 0.131 [0.121,0.144] noise floor 0.007 | conf-acc +0.127 | Brier(answer) 0.1536
+gemini-3.5-flash-lite-minimal  ECE 0.136 [0.126,0.149] noise floor 0.006 | conf-acc +0.134 | Brier(answer) 0.1590
+jev-1.14.0                     ECE 0.034 [0.025,0.046] noise floor 0.011 | conf-acc +0.034 | Brier(answer) 0.1184
+claude-haiku-5.5-no-thinking   ECE 0.067 [0.058,0.082] noise floor 0.011 | conf-acc +0.037 | Brier(answer) 0.1499
+jev-1.13.0                     ECE 0.058 [0.048,0.071] noise floor 0.011 | conf-acc +0.058 | Brier(answer) 0.1301
+grok-4.3-no-reasoning          ECE 0.125 [0.112,0.138] noise floor 0.010 | conf-acc +0.114 | Brier(answer) 0.1900
+nemotron-3.5-decision-8b       ECE 0.073 [0.062,0.083] noise floor 0.008 | conf-acc +0.072 | Brier(answer) 0.1013
+d3-flash                       ECE 0.031 [0.024,0.044] noise floor 0.012 | conf-acc +0.030 | Brier(answer) 0.1126
+kev-4b                         ECE 0.028 [0.021,0.044] noise floor 0.015 | conf-acc -0.010 | Brier(answer) 0.1746
+laya                           ECE 0.182 [0.169,0.200] noise floor 0.015 | conf-acc +0.182 | Brier(answer) 0.2712

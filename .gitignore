@@ -9,3 +9,4 @@ results/wide/*.batch.json
 results/runs/*.batch.json
 .env
 .DS_Store
+paper/tex/

@@ -1,0 +1,6 @@
+claim_vs_doj_release 2396 case kept 83.4 case ignored 83.4
+claim_vs_fed_document 1611 case kept 72.7 case ignored 72.7
+claim_vs_fed_paper 587 case kept 89.4 case ignored 89.4
+claim_vs_prospectus 2866 case kept 67.6 case ignored 67.6
+claim_vs_regulation 1582 case kept 90.8 case ignored 90.8
+claim_vs_sec_complaint 1182 case kept 87.6 case ignored 87.6

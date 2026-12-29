@@ -1,0 +1,10 @@
+jev-1.13.0                     mean 0.670  kinds>=.9: 3 of 28
+jev-1.14.0                     mean 0.726  kinds>=.9: 7 of 28
+jev-1.16.0                     mean 0.873  kinds>=.9: 19 of 28
+nemotron-3.5-decision-8b       mean 0.851  kinds>=.9: 16 of 28
+d3-flash                       mean 0.762  kinds>=.9: 6 of 28
+kev-4b                         mean 0.543  kinds>=.9: 1 of 28
+gemini-3.5-flash-lite-minimal  mean 0.720  kinds>=.9: 6 of 28
+grok-4.3-no-reasoning          mean 0.602  kinds>=.9: 1 of 28
+gpt-6-luna-no-reasoning        mean 0.736  kinds>=.9: 5 of 28
+claude-haiku-5.5-no-thinking   mean 0.670  kinds>=.9: 4 of 28

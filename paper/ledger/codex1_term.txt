@@ -1,0 +1,67 @@
+Counter({'sign_flip': 2425, 'unexplained': 987, 'missing_term': 659, 'drop_term': 386, 'scale': 37, 'misdated': 31}) options Counter({3: 3412, 4: 497, 5: 436, 6: 179, 7: 1})
+  claude-haiku-5.5-no-thinking   {'sign_flip': (0.1, 77), 'missing_term': (0.18, 22), 'drop_term': (0.62, 21), 'unexplained': (0.21, 28), 'scale': (1.0, 1), 'misdated': (0.0, 1)}
+  claude-haiku-5.5-thinking      {'sign_flip': (0.96, 77), 'missing_term': (0.45, 22), 'drop_term': (0.52, 21), 'unexplained': (0.25, 28), 'scale': (1.0, 1), 'misdated': (0.0, 1)}
+  gpt-6-luna-reasoning           {'sign_flip': (0.91, 77), 'missing_term': (0.32, 22), 'drop_term': (0.62, 21), 'unexplained': (0.29, 28), 'scale': (1.0, 1), 'misdated': (0.0, 1)}
+  jev-1.16.0                     {'sign_flip': (0.29, 133), 'missing_term': (0.46, 35), 'drop_term': (0.37, 30), 'unexplained': (0.24, 49), 'scale': (1.0, 2), 'misdated': (0.0, 1)}
+  gpt-6-luna-no-reasoning        {'sign_flip': (0.34, 77), 'missing_term': (0.36, 22), 'drop_term': (0.38, 21), 'unexplained': (0.18, 28), 'scale': (1.0, 1), 'misdated': (0.0, 1)}
+{
+ "identity": "Pre-tax income - income tax = after-tax income",
+ "filing": "10-Q",
+ "filed_year": 2012,
+ "period": "2012-07-01..2012-09-29",
+ "terms": [
+  {
+   "role": "pretax",
+   "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments",
+   "sign": "+",
+   "period": "2012-07-01..2012-09-29",
+   "value": -11018000
+  },
+  {
+   "role": "income_tax",
+   "tag": "IncomeTaxExpenseBenefit",
+   "sign": "-",
+   "period": "2012-07-01..2012-09-29",
+   "value": 3011000
+  },
+  {
+   "role": "after_tax",
+   "tag": "NetIncomeLoss",
+   "sign": "-",
+   "period": "2012-07-01..2012-09-29",
+   "value": -8007000
+  }
+ ],
+ "signed_sum_of_terms": -6022000, {"pretax": "the `pretax` term of the identity (sign +)", "income_tax": "the `income tax` term of the identity (sign -)", "after_tax": "the `after tax` term of the identity (sign -)"} income_tax {"cause": "sign_flip"} 
+
+{
+ "identity": "Net income including noncontrolling interest = net income to parent + net income to noncontrolling interest",
+ "filing": "10-K",
+ "filed_year": 2020,
+ "period": "2018-01-01..2018-12-31",
+ "terms": [
+  {
+   "role": "profit_loss",
+   "tag": "ProfitLoss",
+   "sign": "+",
+   "period": "2018-01-01..2018-12-31",
+   "value": -13092000
+  },
+  {
+   "role": "net_income_parent",
+   "tag": "NetIncomeLoss",
+   "sign": "-",
+   "period": "2018-01-01..2018-12-31",
+   "value": -10610000
+  },
+  {
+   "role": "nci",
+   "tag": "NetIncomeLossAttributableToNoncontrollingInterest",
+   "sign": "-",
+   "period": "2018-01-01..2018-12-31",
+   "value": 2482000
+  }
+ ],
+ "signed_sum_of_terms": -4964000,
+ " {"profit_loss": "the `profit loss` term of the identity (sign +)", "net_income_parent": "the `net income parent` term of the identity (sign -)", "nci": "the `nci` term of the identity (sign -)"} nci {"cause": "sign_flip"} 
+
