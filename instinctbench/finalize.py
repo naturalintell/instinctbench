@@ -12,7 +12,11 @@ OUT = "data/release"; EVAL_N = 40
 # One name per published document, however a kind writes its id: SEC accession number, Federal Register number, Federal Reserve release page.
 DOC = r"""coalesce(nullif(regexp_extract(source_id,'\d{10}-\d{2}-\d{6}'),''),
   'fr:'||nullif(regexp_extract(source_url,'federalregister\.gov/(?:d|documents/\d+/\d+/\d+)/([A-Z0-9]+-\d+)',1),''),
-  nullif(regexp_extract(source_url,'federalreserve\.gov/newsevents/[^#?]+\.(?:htm|pdf)'),''))"""
+  nullif(regexp_extract(source_url,'federalreserve\.gov/newsevents/[^#?]+\.(?:htm|pdf)'),''),
+  case when source='sbir-sttr-awards' then 'sbir:'||nullif(source_id,'') end)"""
+# The same record under another id: a research project's title without its phase, or a long text that is the same once digits and punctuation go.
+TWIN = r"""case when source='sbir-sttr-awards' then 'sbir:'||regexp_replace(regexp_replace(lower(split_part(state,chr(10),1)),'\b(sbir|sttr|phase|i|ii|iib)\b','','g'),'[^a-z0-9]','','g')
+  when length(state)>500 then family||':'||md5(regexp_replace(lower(state),'[^a-z]','','g')) end"""
 
 def main():
     c = duckdb.connect(); gen = [k for k, f in FAMILIES.items() if not f.real]; real = [k for k, f in FAMILIES.items() if f.real]
@@ -29,13 +33,15 @@ def main():
     # Some kinds split by issuer, position or fund, and one filing covers many of those. An item leaves train or validation when its
     # document is also in a later split, of any kind. Validation comes before train, so that small kinds keep enough items to tune on.
     # The test split is not touched, so scores on it do not change.
-    for t in ("g", "r"): c.execute("alter table %s add column doc varchar" % t); c.execute("update %s set doc=%s" % (t, DOC))
-    test = "select doc from g where split='test' and doc is not null union select doc from r where doc is not null"
-    c.execute("delete from g where split='validation' and doc in (%s)" % test)
-    c.execute("delete from g where split='train' and doc in (%s union select doc from g where split='validation' and doc is not null)" % test)
+    keys = {"doc": DOC, "twin": TWIN}; crossing = {}
+    for t in ("g", "r"):
+        for k, expr in keys.items(): c.execute("alter table %s add column %s varchar" % (t, k)); c.execute("update %s set %s=%s" % (t, k, expr))
+    for s, later in (("validation", "'test'"), ("train", "'validation','test'")):
+        c.execute("delete from g where split='%s' and (%s)" % (s, " or ".join("coalesce({0} in (select {0} from g where split in ({1}) and {0} is not null union select {0} from r where {0} is not null),false)".format(k, later) for k in keys)))
     n2 = c.execute("select count(*) from g").fetchone()[0]
-    crossing = c.execute("select count(*) from (select doc from (select doc,split from g union all select doc,split from r) where doc is not null group by 1 having count(distinct split)>1)").fetchone()[0]
-    for t in ("g", "r"): c.execute("alter table %s drop column doc" % t)
+    for k in keys: crossing[k] = c.execute("select count(*) from (select {0} from (select {0},split from g union all select {0},split from r) where {0} is not null group by 1 having count(distinct split)>1)".format(k)).fetchone()[0]
+    for t in ("g", "r"):
+        for k in keys: c.execute("alter table %s drop column %s" % (t, k))
     for d in ("items/train", "items/validation", "items/test", "real_errors/test", "eval"): os.makedirs(OUT + "/" + d, exist_ok=True)
     for f in glob.glob(OUT + "/*/*/*.parquet"): os.remove(f)
     for s in ("train", "validation", "test"):
@@ -48,7 +54,7 @@ def main():
     q = lambda s: c.execute(s).fetchall(); bad = {}
     bad["ids used twice"] = q("select count(*)-count(distinct id) from a")[0][0] + q("select count(*)-count(distinct id) from g")[0][0]
     bad["split keys in two splits"] = q("select count(*) from (select \"group\" from (select \"group\",split from g union all select \"group\",split from r) group by 1 having count(distinct split)>1)")[0][0]
-    bad["published documents in two splits"] = crossing
+    bad["published documents in two splits"] = crossing["doc"]; bad["repeated records in two splits"] = crossing["twin"]
     bad["labels not among the options"] = q("select count(*) from a where not json_exists(options,'$.\"'||label||'\"')")[0][0]
     bad["same content and options in train and test"] = q("select count(*) from (select family,state,options from g group by all having count(distinct split)>1)")[0][0]
     bad["label word in the id"] = q("select count(*) from a where position(label in split_part(id,'-',2))>0 and length(label)>3")[0][0]

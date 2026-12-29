@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: Natural Intelligence
     website: https://natural.inc
-version: 0.1.0
+version: 0.2.0
 date-released: 2026-12-27
 url: https://natural.inc/instinctbench/
 repository-code: https://github.com/naturalintell/instinctbench

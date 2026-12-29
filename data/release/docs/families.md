@@ -10,7 +10,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `bank_item_for_definition` | Map a bank's data field to the regulatory report item | 24,000 | The item name the Federal Reserve's data dictionary (MDRM) gives for the definition. Wrong options are items of the same report form. | 91% | 93% | 72% |
+| `bank_item_for_definition` | Map a bank's data field to the regulatory report item | 23,993 | The item name the Federal Reserve's data dictionary (MDRM) gives for the definition. Wrong options are items of the same report form. | 91% | 93% | 72% |
 | `bank_balance_sheet_check` | Accept or reject an extracted balance sheet | 24,000 | FDIC BankFind year-end figures. Half are shown as published; in the other half code changed one figure. Only reports whose published figures balance are used. | 82% | 100% | 76% |
 | `bank_fails_within_two_years` | Flag counterparties for credit review | 3,440 | The FDIC list of failed banks, joined by certificate number. The bank's name is withheld so the answer cannot be recalled. | 87% | 89% | 92% |
 | `bank_highest_capital_ratio` | Rank institutions on a ratio not in the data | 16,000 | Equity divided by assets, computed from the FDIC figures shown. | 78% | 100% | 27% |
@@ -34,7 +34,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 | `line_item_tag` | Tag a reported figure | 23,822 | The company's own XBRL tag for the line. Wrong options are other tags on the same statement of the same filing. | 90% | 92% | 66% |
 | `filing_totals_check` | Accept or reject figures extracted from a filing | 23,804 | Figures the company tagged in XBRL. Only sets whose published figures satisfy the relations are used; in half of them code changed one figure. | 68% | 100% | 56% |
 | `filing_which_figure_is_wrong` | Send the right cell back for re-keying | 16,094 | Figures the company tagged in XBRL, one of them changed by code. Only the changes that the two relations pin to one figure or one pair are used; options are figures the relations can separate. | 58% | 99% | 53% |
-| `insider_transaction_code` | Separate signal trades from tax withholding | 24,000 | The transaction code box of the filed form. | 70% | 75% | 81% |
+| `insider_transaction_code` | Separate signal trades from tax withholding | 23,994 | The transaction code box of the filed form. | 70% | 75% | 81% |
 | `real_balance_sheet_mismatch` | Accept or reject a filed statement | 306 | Values exactly as the company tagged them in XBRL. The mismatches are the companies' own errors; each is paired with a filing that agrees. | 100% | 100% | 50% |
 | `real_filing_error_term` | Send the right cell back for re-keying | 4,525 | The one term for which a later filing by the same company reports a different value that makes the identity hold. | 27% | 67% | 23% |
 
@@ -50,7 +50,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `chain_proposal_type` | Decide which proposals need a security review | 5,700 | The message type inside the proposal transaction. Proposals with several kinds of message are left out. | 84% | 86% | 93% |
+| `chain_proposal_type` | Decide which proposals need a security review | 5,697 | The message type inside the proposal transaction. Proposals with several kinds of message are left out. | 84% | 86% | 93% |
 | `chain_vote_tally` | Compute an outcome from a tally | 3,726 | Computed from the on-chain tally under the rule in the question. Only proposals where the rule gives the outcome the chain recorded are used. | 99% | 100% | 99% |
 | `chain_proposal_outcome` | Anticipate a governance outcome | 2,850 | The final status recorded on chain after voting closed. | 53% | 76% | 82% |
 
@@ -87,7 +87,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 | `mine_accident_class` | Code a safety incident | 20,000 | The accident classification on the MSHA report. | 71% | 74% | 79% |
 | `mine_injury_severity` | Set a reserve from a first report | 20,000 | The degree of injury on the MSHA record, settled once lost days were known. | 63% | 67% | 62% |
 | `vehicle_complaint_component` | Route a product complaint | 5,387 | The component field of the NHTSA complaint. Complaints filed under more than one component are left out. | 88% | 92% | 85% |
-| `vehicle_recall_component` | Match a defect to a supplier | 15,376 | The component name on the NHTSA recall campaign. | 90% | 92% | 89% |
+| `vehicle_recall_component` | Match a defect to a supplier | 15,375 | The component name on the NHTSA recall campaign. | 90% | 92% | 90% |
 | `emissions_allowances_surrendered` | Check a compliance obligation | 8,444 | Comparison of two figures in the EU emissions trading log. All shortfalls are as published. | 100% | 100% | 73% |
 
 ## fixed-income
@@ -102,11 +102,11 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `claim_vs_prospectus` | Check a generated sentence against its source before it is used | 14,328 | Mutual fund prospectus text filed with the SEC. Half of the statements are a sentence of the passage; in the other half code replaced one number, often with another number from the same passage. In both halves code may print numbers and dates in another form ($2 million for $2,000,000). | 99% | 100% | 62% |
+| `claim_vs_prospectus` | Check a generated sentence against its source before it is used | 14,252 | Mutual fund prospectus text filed with the SEC. Half of the statements are a sentence of the passage; in the other half code replaced one number, often with another number from the same passage. In both halves code may print numbers and dates in another form ($2 million for $2,000,000). | 99% | 100% | 60% |
 | `fund_holding_asset_class` | Classify a holding from its name | 4,831 | The asset category on the fund's Form N-PORT. | 66% | 68% | 44% |
 | `money_fund_holding_category` | Classify a holding from its name | 16,297 | The investment category on Form N-MFP. | 67% | 73% | 86% |
-| `prospectus_section` | Segment a long document | 15,870 | The XBRL block the fund filed the text under. | 99% | 100% | 100% |
-| `fund_fee_table_check` | Check a fee table before publication | 18,964 | Fee tables tagged in XBRL by the fund; in half of them code changed one line. | 65% | 100% | 59% |
+| `prospectus_section` | Segment a long document | 15,847 | The XBRL block the fund filed the text under. | 99% | 100% | 99% |
+| `fund_fee_table_check` | Check a fee table before publication | 18,977 | Fee tables tagged in XBRL by the fund; in half of them code changed one line. | 65% | 100% | 61% |
 
 ## households-labor
 
@@ -145,7 +145,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `bill_policy_area` | Route a bill to a policy desk | 24,000 | The policy area that Congressional Research Service legislative analysts assigned on congress.gov. | 78% | 81% | 79% |
+| `bill_policy_area` | Route a bill to a policy desk | 23,999 | The policy area that Congressional Research Service legislative analysts assigned on congress.gov. | 78% | 81% | 79% |
 | `roll_call_result` | Compute an outcome from a tally | 17,480 | Computed from the party tallies and required to agree with the result the House Clerk recorded. The totals are left out. | 91% | 100% | 99% |
 | `mp_interest_category` | Classify a conflict-of-interest disclosure | 6,621 | The register category. | 71% | 85% | 80% |
 
@@ -161,12 +161,12 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `audit_finding_requirement` | Route an audit finding | 24,000 | The compliance requirement code the auditor entered on the federal audit form. | 88% | 91% | 91% |
-| `audit_material_weakness` | Grade the severity of a finding | 24,000 | The auditor's check boxes on the federal audit form. The two terms are masked in the text. | 53% | 66% | 71% |
-| `audit_questioned_costs` | Find money at risk | 24,000 | The questioned costs box on the federal audit form. | 86% | 88% | 84% |
-| `grant_activity_category` | Match an opportunity to a programme | 24,000 | The category code on grants.gov. Opportunities with more than one code are left out. | 66% | 69% | 87% |
+| `audit_finding_requirement` | Route an audit finding | 23,995 | The compliance requirement code the auditor entered on the federal audit form. | 88% | 91% | 90% |
+| `audit_material_weakness` | Grade the severity of a finding | 23,998 | The auditor's check boxes on the federal audit form. The two terms are masked in the text. | 53% | 66% | 71% |
+| `audit_questioned_costs` | Find money at risk | 23,994 | The questioned costs box on the federal audit form. | 86% | 88% | 85% |
+| `grant_activity_category` | Match an opportunity to a programme | 23,982 | The category code on grants.gov. Opportunities with more than one code are left out. | 66% | 69% | 87% |
 | `contract_goods_works_services` | Apply the right procurement threshold | 24,000 | The main procurement category on the UK government notice. | 91% | 92% | 84% |
-| `charity_purpose` | Classify a donee | 24,000 | The 'what the charity does' classification in the Charity Commission register. Charities with more than one purpose are left out. | 87% | 83% | 86% |
+| `charity_purpose` | Classify a donee | 23,958 | The 'what the charity does' classification in the Charity Commission register. Charities with more than one purpose are left out. | 87% | 83% | 86% |
 | `nonprofit_return_check` | Accept or reject an extracted return | 23,939 | IRS Form 990 figures as filed; in half of them code changed one figure. | 87% | 100% | 62% |
 | `real_nonprofit_return_error` | Accept or reject a filed return | 366 | IRS Form 990 figures exactly as filed. The returns that do not add up are the filers' own errors; each is paired with a return that does. | 85% | 100% | 50% |
 
@@ -190,8 +190,8 @@ The simple baseline is the best of three: always giving the commonest answer, co
 |---|---|---|---|---|---|---|
 | `claim_vs_regulation` | Check a generated sentence against its source before it is used | 15,893 | Sections of the Code of Federal Regulations. Half of the statements are a sentence of the passage; in the other half code replaced one number, often with another number from the same passage. In both halves code may print numbers and dates in another form ($2 million for $2,000,000). | 98% | 100% | 51% |
 | `rule_action_type` | Decide whether a rule already binds | 5,073 | The ACTION line of the Federal Register document, which is removed from the text shown. | 94% | 96% | 93% |
-| `notice_issuing_agency` | Route a notice to an owner | 24,000 | The agency on the Federal Register record. Agency names and acronyms are removed from the text shown. | 99% | 99% | 66% |
-| `regulation_heading_match` | Find the governing section | 15,340 | The section heading in the eCFR. Wrong options are headings from the same CFR part or the nearest parts. | 96% | 96% | 64% |
+| `notice_issuing_agency` | Route a notice to an owner | 23,988 | The agency on the Federal Register record. Agency names and acronyms are removed from the text shown. | 99% | 99% | 66% |
+| `regulation_heading_match` | Find the governing section | 15,338 | The section heading in the eCFR. Wrong options are headings from the same CFR part or the nearest parts. | 96% | 96% | 64% |
 | `amendment_applied` | Check a consolidated legal text | 13,490 | The instruction is written by code from a paragraph of the CFR and applied by code. In half of the items code then puts in one error: the change is not made, made in the wrong place, made with a wrong word or number, or a second change is added. | 66% | 99% | 51% |
 | `real_cfr_amendment_error` | Check a consolidated legal text | 380 | Errors found in the published Code of Federal Regulations, each paired with the corrected text. Code found them by applying the Federal Register instruction and comparing. The agency later corrected 74 of the 191; 114 were still in the published text when checked. Reviewed by AI systems and one sampled pass, not by lawyers. | 83% | 95% | 50% |
 
@@ -213,7 +213,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `research_award_directorate` | Classify funded research | 24,000 | The directorate on the NSF award record. | 79% | 84% | 85% |
-| `small_business_award_agency` | Match a technology to a buyer | 19,434 | The agency on the SBIR/STTR award record. Agency names and acronyms are masked. | 75% | 81% | 77% |
+| `research_award_directorate` | Classify funded research | 23,999 | The directorate on the NSF award record. | 79% | 84% | 85% |
+| `small_business_award_agency` | Match a technology to a buyer | 19,295 | The agency on the SBIR/STTR award record. Agency names and acronyms are masked. | 75% | 81% | 77% |
 | `device_recall_severity` | Triage a product event before the regulator rules | 4,278 | The FDA's classification, made after the firm started the recall. | 65% | 70% | 70% |
 | `drug_recall_severity` | Triage a product event before the regulator rules | 4,519 | The FDA's classification, made after the firm started the recall. | 52% | 59% | 73% |

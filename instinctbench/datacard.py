@@ -77,19 +77,23 @@ Claude Haiku 5.5 and GPT-6 Luna answered the same items with reasoning off and o
 
 %s test items, up to 40 per family, chosen by hash. A failed call counts as wrong. The threshold behind "safe to act on" was chosen on these same items. Response times were measured from one machine and include the network. A model that states the same high probability for every answer has nothing that is safe to act on.
 
+The verdicts compare two chat models with reasoning off and on. They do not say that a System One model fails where reasoning pays: Jev 1.16 gets 90%% or more right in many of those families.
+
+Prices are the ones charged on 27 December 2026. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on 1 January 2027, which doubles its cost per 1,000 decisions.
+
 ## The real errors
 
 The `real_errors` config holds errors people or companies made in published records. It is for evaluation only.
 
 - Balance sheets that do not balance and nonprofit returns that do not add up, exactly as filed. Each is paired with a filing that does.
-- Filings with one wrong term, located by a later filing of the same company that reports a different value which makes the identity hold.
+- Filings with one wrong term, located by a later filing of the same company that reports a different value which makes the identity hold. More than half of them (2,425 of 4,525) are sign errors, which a simple rule can find.
 - Errors in the published Code of Federal Regulations, each paired with corrected text. Code found them by applying the Federal Register instruction.
 
-**What "checked" means here.** The code checks cover every item. The regulation errors were also reviewed by AI systems, with one sampled manual pass. No panel of lawyers or accountants has read this set.
+**What "checked" means here.** The code checks cover every item. The regulation errors were also reviewed by AI systems, and the AI agent that built the set read a sample of them, seeing the answers. No panel of lawyers or accountants has read this set.
 
 ## Splits
 
-A hash of the source document or entity decides the split. Some kinds split by issuer, position or fund, so items whose document is also in a later split are then removed from train and validation. No SEC filing, Federal Register document or Federal Reserve release sits in two splits. Different documents about the same company, fund or lender can. Generated items from documents in the real-error set are removed from train and validation. The build fails if a split key or one of these documents is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
+A hash of the source document or entity decides the split. Some kinds split by issuer, position or fund, so items whose document is also in a later split are then removed from train and validation. No SEC filing, Federal Register document, Federal Reserve release or small business award sits in two splits, and neither does a long text that is the same apart from its numbers and punctuation. Different documents about the same company, fund or lender can. Version 0.1.0 did not do this: in five kinds most test items shared a filing with a training item. The test items are the same in both versions, so scores of models that were not trained on this dataset do not change. Generated items from documents in the real-error set are removed from train and validation. The build fails if a split key, one of these documents or a repeated text is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
 
 ## Next to earlier benchmarks
 
@@ -145,8 +149,8 @@ def main():
     a('<p align="center">\n<a href="%s">%s</a>\n</p>\n\n<p align="center">\n<a href="%s">%s</a>\n</p>\n' % (PAGE or GIT, img("hero", title), GIT, img("star", "Star us on GitHub", " mx-auto", "340")))
     a('<p align="center">\n<b>The largest open benchmark of System One models for finance.</b><br>\n1.4 million decisions of 92 kinds, from filings, rules, markets and courts,<br>\neach with an answer no model wrote. Free and open source.\n</p>\n')
     a('<p align="center">\n<a href="#quick-start">Quick start</a> · <a href="#when-reasoning-pays">When reasoning pays</a> · <a href="#leaderboard">Leaderboard</a> · <a href="#score-your-model">Score your model</a> · <a href="#for-ai-agents">For AI agents</a>%s\n</p>\n' % (' · <a href="%s">Explore the decisions</a>' % PAGE if PAGE else ""))
-    a("System One models, such as TypeSafe's Jev, answer in one step with a probability. InstinctBench shows which finance and compliance decisions they can take, and which need a model that reasons.\n")
-    a(img("stats", "%s decisions, %d kinds of decision, %s public documents, %d areas of finance, %d models scored, 0 answers written by a model" % (n(total), len(fam), n(st["source_documents"]), st["verticals"], len(board))) + "\n")
+    a("System One models, such as TypeSafe's Jev, answer in one step with a probability. InstinctBench shows, for finance and compliance decisions, how often they are right and where reasoning helps a model.\n")
+    a(img("stats", "%s decisions, %d kinds of decision, %s documents and entities, %d areas of finance, %d models scored, 0 answers written by a model" % (n(total), len(fam), n(st["source_documents"]), st["verticals"], len(board))) + "\n")
     a("""## Quick start
 
 ```python
@@ -198,7 +202,7 @@ The model returns an option and a probability. Here code worked out the answer f
     a(img("kinds", "Each kind of decision by accuracy without and with reasoning. " + ", ".join("%s: %d" % (t, len(by(k))) for k, t, _ in VERDICTS)) + "\n")
     a("Open a group to see its decisions. The two figures are accuracy with reasoning off and on.\n")
     for k, t, why in VERDICTS: a(details("%s: %d kinds" % (t, len(by(k))) + " (%s)" % why, "| Kind | The step it stands for | Off | On |\n|---|---|---|---|\n" + "\n".join("| `%s` | %s | %s | %s |" % (f["family"], f["decision"], P(f[off]), P(f[on])) for f in by(k))))
-    a("## Leaderboard\n\n%s answers the most decisions right, %.1f%%. Jev 1.16 gets %.1f%% at about 1/%d of the price, in %d ms.\n" % ("Claude Sonnet 5.6 with thinking" if top["model"].startswith("claude-sonnet-5.6") else top["model"], 100 * top["accuracy"], 100 * jev["accuracy"], round(top["usd_per_1000"] / jev["usd_per_1000"], -1), jev["median_ms"]))
+    a("## Leaderboard\n\n%s answers the most decisions right, %.1f%%. Jev 1.16 gets %.1f%% at about 1/%d of the price, in %d ms. That is its introductory price, which doubles on 1 January 2027.\n" % ("Claude Sonnet 5.6 with thinking" if top["model"].startswith("claude-sonnet-5.6") else top["model"], 100 * top["accuracy"], 100 * jev["accuracy"], round(top["usd_per_1000"] / jev["usd_per_1000"], -1), jev["median_ms"]))
     a(img("leaderboard", "Accuracy against price per 1,000 decisions. " + "; ".join("%s %.1f%%, $%.3f" % (m["model"], 100 * m["accuracy"], m["usd_per_1000"]) for m in board)) + "\n")
     a("| Model | Mode | Accuracy (95% interval) | Calibration error | Safe to act on | Median ms | $ per 1,000 |\n|---|---|---|---|---|---|---|")
     for m in board: a("| %s | %s | %.1f%% (%.1f to %.1f) | %.3f | %s | %s | %.3f |" % (m["model"], m["mode"], 100 * m["accuracy"], 100 * m["accuracy_low"], 100 * m["accuracy_high"], m["calibration_error"], P(m["actionable_at_5pct_error"]), m["median_ms"] or "-", m["usd_per_1000"]))
@@ -247,7 +251,7 @@ Follow these rules when you use or quote the benchmark:
 """ % dict(h=HUB, g=GIT))
     a(details("Columns of a decision", "| Column | Meaning |\n|---|---|\n| `id` | unique name of the item |\n| `family`, `vertical` | the kind of decision, and its area of finance |\n| `type` | `noul` (yes or no), `choice` (one of several) or `score` (ordered levels) |\n| `demand` | what the answer takes: " + "; ".join("`%s`: %s" % (k, d[0].lower() + d[1:-1]) for k, d in DEMANDS.items()) + " |\n| `state`, `question`, `options` | what the model sees; `options` is a JSON string, key to meaning |\n| `label` | the key of the right option |\n| `label_origin` | where the answer came from, see below |\n| `evidence` | JSON string: what the label was read from |\n| `split`, `group` | the split, and the source document or entity; a group is only ever in one split |\n| `source`, `source_id`, `source_url` | the public record |"))
     ORIG = {"publisher_field": ("Filled in by the publisher", "The tag a company put on a number in its filing"), "injected_error": ("Published values, kept or changed by code", "One figure in a fee table altered, or none"), "arithmetic": ("Worked out by code", "A ratio from two published amounts"), "later_record": ("Settled by a later record", "Whether the bank closed within two years")}; tot = sum(st["origins"].values())
-    a("## Where the answers come from\n\nNo model wrote or chose any answer.\n\n| Origin | `label_origin` | Share | Example |\n|---|---|---|---|")
+    a("## Where the answers come from\n\nNo model wrote or chose any answer. An AI agent wrote the code that builds the items, and revised some kinds after reading items that models got wrong.\n\n| Origin | `label_origin` | Share | Example |\n|---|---|---|---|")
     for k, v in sorted(st["origins"].items(), key=lambda z: -z[1]): a("| %s | `%s` | %s | %s |" % (ORIG[k][0], k, P(v / tot), ORIG[k][1]))
     a("\n[Where the answers of every kind come from](%s/blob/main/docs/families.md)\n" % HUB)
     vert = {}
@@ -258,7 +262,7 @@ Follow these rules when you use or quote the benchmark:
 
 - **Answers are balanced.** Real work is not: errors are rare. Expect different error rates on your own data.
 - **Publishers make mistakes too.** An answer is what the publisher filed, and a careful reader would sometimes disagree.
-- **No expert panel has read it.** Code checked every item. The rule errors in `real_errors` were also reviewed by AI systems, with one sampled manual pass.
+- **No expert panel has read it.** Code checked every item. The rule errors in `real_errors` were also reviewed by AI systems, and the AI agent that built the set read a sample of them, seeing the answers.
 - **Some kinds need only a few lines of code.** They test whether a model can do it, not whether it should.
 - **Models may have seen the records.** They are public, and mostly American and in English.
 - **It names people.** Some records are complaints or sanctions entries, and some keep a printed phone number or email. A person charged is presumed innocent. Do not use this to decide anything about a person.

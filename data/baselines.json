@@ -60,7 +60,7 @@
  "claim_vs_prospectus": {
   "test_n": 1500,
   "majority": 0.518,
-  "words": 0.6213
+  "words": 0.6007
  },
  "claim_vs_fed_paper": {
   "test_n": 587,
@@ -101,7 +101,7 @@
  "insider_transaction_code": {
   "test_n": 1500,
   "majority": 0.2247,
-  "words": 0.808
+  "words": 0.81
  },
  "complaint_product": {
   "test_n": 23,
@@ -123,7 +123,7 @@
  "chain_proposal_type": {
   "test_n": 562,
   "majority": 0.29,
-  "words": 0.9306
+  "words": 0.9253
  },
  "chain_vote_tally": {
   "test_n": 360,
@@ -184,13 +184,13 @@
  "prospectus_section": {
   "test_n": 1500,
   "majority": 0.348,
-  "words": 0.9967
+  "words": 0.9947
  },
  "fund_fee_table_check": {
   "test_n": 1500,
   "majority": 0.51,
-  "words": 0.5593,
-  "numbers": 0.5907
+  "words": 0.5513,
+  "numbers": 0.6073
  },
  "form_d_amounts_check": {
   "test_n": 1500,
@@ -266,7 +266,7 @@
  "bill_policy_area": {
   "test_n": 1500,
   "majority": 0.1367,
-  "words": 0.7853
+  "words": 0.7893
  },
  "roll_call_result": {
   "test_n": 1500,
@@ -360,22 +360,22 @@
  "audit_finding_requirement": {
   "test_n": 1500,
   "majority": 0.206,
-  "words": 0.9087
+  "words": 0.9013
  },
  "audit_material_weakness": {
   "test_n": 1500,
   "majority": 0.52,
-  "words": 0.7067
+  "words": 0.7107
  },
  "audit_questioned_costs": {
   "test_n": 1500,
   "majority": 0.546,
-  "words": 0.8353
+  "words": 0.8513
  },
  "grant_activity_category": {
   "test_n": 1500,
   "majority": 0.1587,
-  "words": 0.8713
+  "words": 0.8707
  },
  "contract_goods_works_services": {
   "test_n": 1500,
@@ -385,7 +385,7 @@
  "charity_purpose": {
   "test_n": 1500,
   "majority": 0.2073,
-  "words": 0.8607
+  "words": 0.86
  },
  "nonprofit_return_check": {
   "test_n": 1500,
@@ -423,12 +423,12 @@
  "research_award_directorate": {
   "test_n": 1500,
   "majority": 0.2353,
-  "words": 0.848
+  "words": 0.8547
  },
  "small_business_award_agency": {
   "test_n": 1500,
   "majority": 0.1893,
-  "words": 0.7673
+  "words": 0.766
  },
  "device_recall_severity": {
   "test_n": 433,
@@ -458,7 +458,7 @@
  "vehicle_recall_component": {
   "test_n": 1500,
   "majority": 0.1447,
-  "words": 0.8927
+  "words": 0.8987
  },
  "emissions_allowances_surrendered": {
   "test_n": 899,

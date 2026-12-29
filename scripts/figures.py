@@ -45,7 +45,7 @@ def hero(t):
       <div class="serif" style="position:absolute;top:145px;width:100%;font-size:28px;font-weight:500;color:{t['ink2']}">The largest open benchmark of System One models for finance</div></div>"""
 
 def stats(t):
-    tiles = [("{:,}".format(STATS["items"] + STATS["real_errors"]), "decisions"), (len(FAM), "kinds of decision"), ("{:,}".format(STATS["source_documents"]), "public documents"), (STATS["verticals"], "areas of finance"), (len(BOARD), "models scored"), (0, "answers written by a model")]
+    tiles = [("{:,}".format(STATS["items"] + STATS["real_errors"]), "decisions"), (len(FAM), "kinds of decision"), ("{:,}".format(STATS["source_documents"]), "documents and entities"), (STATS["verticals"], "areas of finance"), (len(BOARD), "models scored"), (0, "answers written by a model")]
     w, h, out = WIDTH / 3, 196, []
     for i, (v, label) in enumerate(tiles):
         x, y = w * (i % 3) + w / 2, 98 * (i // 3); out += [text(x, y + 50, v, "num", "middle", 46, t["ink"]), text(x, y + 78, label, "", "middle", 19, t["ink3"])]

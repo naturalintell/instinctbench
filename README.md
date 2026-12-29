@@ -2,7 +2,7 @@
 
 **The largest open benchmark of System One models for finance.** 1.4 million decisions of 92 kinds, from filings, rules, markets and courts, each with an answer no model wrote. Free and open source.
 
-System One models, such as TypeSafe's Jev, are fast, single-step models that return a typed answer with a probability. InstinctBench shows which decisions they can take, and which need a model that reasons.
+System One models, such as TypeSafe's Jev, are fast, single-step models that return a typed answer with a probability. InstinctBench shows, kind by kind, how often they are right and where reasoning helps a model.
 
 Each answer comes from a field the publisher filled in, from arithmetic, from an error put in by code, or from a later record. The [dataset card](https://huggingface.co/datasets/naturalinc/instinctbench) says where the label of every family came from, and carries the leaderboard and the known limits.
 

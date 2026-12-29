@@ -19,7 +19,7 @@ An answers file has one line per item: `{"id": "...", "probs": {"<option key>": 
 
 - Give the interval, not only the score. One family has about 40 leaderboard items, so 95% can mean anything from 83% to 99%.
 - Thresholds were measured on class-balanced items. Tell the user to check the threshold on their own data.
-- Only say a family "needs reasoning" when `leaderboard` lists it under "reasoning pays".
+- Only say reasoning helps on a family when `leaderboard` lists it under "reasoning pays".
 - Map the user's decision to a family by its `stands_for` field. If none fits, say so.
 
 ## Rules for changing the benchmark

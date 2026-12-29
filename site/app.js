@@ -36,7 +36,7 @@ fetch('data/main.json').then((r) => r.json()).then((D) => {
   };
   // ---- leaderboard
   const C = [['name', 'Model', 1], ['accuracy', 'Right', -1], ['cover_5', 'Code can act on, at 5% wrong', -1], ['ece', 'Calibration error', 1], ['p50_ms', 'Median response', 1], ['usd_per_1000', 'Per 1,000 decisions', 1]]; let by = 'accuracy';
-  $('boardnote').innerHTML = `${st.eval_items.toLocaleString()} test items from ${D.families.length} families. The black line on each bar is the 95% interval. <span class="key" style="margin-left:14px"><span class="dot fast"></span>Fast</span><span class="key"><span class="dot slow"></span>Reasons first</span>`;
+  $('boardnote').innerHTML = `${st.eval_items.toLocaleString()} test items from ${D.families.length} families. The black line on each bar is the 95% interval. Jev 1.16 is shown at its introductory price, which doubles on 1 January 2027. <span class="key" style="margin-left:14px"><span class="dot fast"></span>Fast</span><span class="key"><span class="dot slow"></span>Reasons first</span>`;
   const board = () => {
     const k = C.find((c) => c[0] === by);
     $('bh').innerHTML = '<tr>' + C.map((c, i) => `<th class="${i > 1 ? 'n' : ''}" ${i === 1 ? 'colspan="2"' : ''}><button type="button" aria-pressed="${c[0] === by}" data-k="${c[0]}">${c[1]}</button></th>`).join('') + '<th></th></tr>';
@@ -113,7 +113,7 @@ fetch('data/main.json').then((r) => r.json()).then((D) => {
   // ---- labels
   const O = { publisher_field: 'A field the publisher filled in: an XBRL tag, a statutory code, a form field.', injected_error: 'Code changed one recorded value in a published text, or left it as it was.', arithmetic: 'Code worked it out from the content shown, under the rule in the question.', later_record: 'A later record settled it: a bank closing, a loan written off, a corrected filing.' }, om = Math.max(...Object.values(st.origins));
   $('orig').innerHTML = Object.entries(O).map(([k, t]) => `<tr><td>${t}</td><td class="n">${st.origins[k].toLocaleString()}</td><td style="width:28%"><div class="bar"><i class="fast" style="width:${(100 * st.origins[k]) / om}%"></i></div></td></tr>`).join('');
-  $('real').textContent = `${total.toLocaleString()} items from ${st.source_documents.toLocaleString()} public documents, across ${st.verticals} areas of finance and regulation. ${st.real_errors.toLocaleString()} of them are built on errors that companies or agencies really made. Those were checked by code, and in part by AI reviewers. No panel of experts has read them.`;
+  $('real').textContent = `${total.toLocaleString()} items from ${st.source_documents.toLocaleString()} documents and entities, across ${st.verticals} areas of finance and regulation. ${st.real_errors.toLocaleString()} of them are built on errors that companies or agencies really made. Those were checked by code, and in part by AI reviewers. No panel of experts has read them.`;
   $('sources').innerHTML = D.sources.map(([id, who, terms, url]) => `<li>${esc(who)} (${esc(id.replace(/-/g, ' '))}): <a href="${esc(url)}" rel="noopener">${esc(terms)}</a></li>`).join('');
   const draw = () => { scatter(); casc(); cal(true); }; list(); board(); thr(); draw(); $('ef').value = 'amendment_applied'; $('ew').value = 'split'; load().then(() => { if (!view.length) { $('ew').value = 'all'; load(); } picked = null; scatter(); if (location.hash.length > 1) $(location.hash.slice(1))?.scrollIntoView(); });
   let lastW = innerWidth; addEventListener('resize', () => { if (innerWidth !== lastW) { lastW = innerWidth; draw(); } });
