@@ -30,9 +30,9 @@ The simple baseline is the best of three: always giving the commonest answer, co
 |---|---|---|---|---|---|---|
 | `xbrl_tag_for_definition` | Tag a reported figure | 4,584 | The element whose documentation text this is in the FASB US GAAP taxonomy. Wrong options are elements with overlapping names. | 91% | 91% | 50% |
 | `xbrl_debit_or_credit` | Set the sign of an extracted figure | 4,188 | The balance attribute in the FASB US GAAP taxonomy. | 74% | 77% | 85% |
-| `line_item_statement` | Place an extracted line item | 19,850 | The statement code of the line in the company's own XBRL presentation. Labels that companies place on more than one statement are left out. | 78% | 85% | 80% |
-| `line_item_tag` | Tag a reported figure | 23,868 | The company's own XBRL tag for the line. Wrong options are other tags on the same statement of the same filing. | 90% | 92% | 66% |
-| `filing_totals_check` | Accept or reject figures extracted from a filing | 23,850 | Figures the company tagged in XBRL. Only sets whose published figures satisfy the relations are used; in half of them code changed one figure. | 68% | 100% | 57% |
+| `line_item_statement` | Place an extracted line item | 19,803 | The statement code of the line in the company's own XBRL presentation. Labels that companies place on more than one statement are left out. | 78% | 85% | 79% |
+| `line_item_tag` | Tag a reported figure | 23,822 | The company's own XBRL tag for the line. Wrong options are other tags on the same statement of the same filing. | 90% | 92% | 66% |
+| `filing_totals_check` | Accept or reject figures extracted from a filing | 23,804 | Figures the company tagged in XBRL. Only sets whose published figures satisfy the relations are used; in half of them code changed one figure. | 68% | 100% | 56% |
 | `filing_which_figure_is_wrong` | Send the right cell back for re-keying | 16,094 | Figures the company tagged in XBRL, one of them changed by code. Only the changes that the two relations pin to one figure or one pair are used; options are figures the relations can separate. | 58% | 99% | 53% |
 | `insider_transaction_code` | Separate signal trades from tax withholding | 24,000 | The transaction code box of the filed form. | 70% | 75% | 81% |
 | `real_balance_sheet_mismatch` | Accept or reject a filed statement | 306 | Values exactly as the company tagged them in XBRL. The mismatches are the companies' own errors; each is paired with a filing that agrees. | 100% | 100% | 50% |
@@ -102,11 +102,11 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `claim_vs_prospectus` | Check a generated sentence against its source before it is used | 24,000 | Mutual fund prospectus text filed with the SEC. Half of the statements are a sentence of the passage; in the other half code replaced one number, often with another number from the same passage. In both halves code may print numbers and dates in another form ($2 million for $2,000,000). | 99% | 100% | 63% |
-| `fund_holding_asset_class` | Classify a holding from its name | 20,546 | The asset category on the fund's Form N-PORT. | 66% | 68% | 68% |
-| `money_fund_holding_category` | Classify a holding from its name | 24,000 | The investment category on Form N-MFP. | 67% | 73% | 87% |
-| `prospectus_section` | Segment a long document | 24,000 | The XBRL block the fund filed the text under. | 99% | 100% | 100% |
-| `fund_fee_table_check` | Check a fee table before publication | 24,000 | Fee tables tagged in XBRL by the fund; in half of them code changed one line. | 65% | 100% | 60% |
+| `claim_vs_prospectus` | Check a generated sentence against its source before it is used | 14,328 | Mutual fund prospectus text filed with the SEC. Half of the statements are a sentence of the passage; in the other half code replaced one number, often with another number from the same passage. In both halves code may print numbers and dates in another form ($2 million for $2,000,000). | 99% | 100% | 62% |
+| `fund_holding_asset_class` | Classify a holding from its name | 4,831 | The asset category on the fund's Form N-PORT. | 66% | 68% | 44% |
+| `money_fund_holding_category` | Classify a holding from its name | 16,297 | The investment category on Form N-MFP. | 67% | 73% | 86% |
+| `prospectus_section` | Segment a long document | 15,870 | The XBRL block the fund filed the text under. | 99% | 100% | 100% |
+| `fund_fee_table_check` | Check a fee table before publication | 18,964 | Fee tables tagged in XBRL by the fund; in half of them code changed one line. | 65% | 100% | 59% |
 
 ## households-labor
 
@@ -153,9 +153,9 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `form_d_amounts_check` | Validate a filing before it goes in | 24,000 | Form D notices filed with the SEC; in half of them code changed one amount. | 90% | 100% | 68% |
-| `private_issuer_industry` | Classify a private company from its name | 24,000 | The industry group ticked on Form D. Related boxes are merged; 'other' boxes are left out. | 75% | 77% | 70% |
-| `bdc_loan_marked_below_90` | Build a watch list | 17,129 | Fair value divided by cost, from the lender's own XBRL schedule of investments. | 91% | 100% | 84% |
+| `form_d_amounts_check` | Validate a filing before it goes in | 22,929 | Form D notices filed with the SEC; in half of them code changed one amount. | 90% | 100% | 69% |
+| `private_issuer_industry` | Classify a private company from its name | 22,847 | The industry group ticked on Form D. Related boxes are merged; 'other' boxes are left out. | 75% | 77% | 71% |
+| `bdc_loan_marked_below_90` | Build a watch list | 5,923 | Fair value divided by cost, from the lender's own XBRL schedule of investments. | 91% | 100% | 76% |
 
 ## public-finance
 

@@ -89,7 +89,7 @@ The `real_errors` config holds errors people or companies made in published reco
 
 ## Splits
 
-A hash of the source document or entity decides the split, so no document sits in two splits. Generated items from documents in the real-error set are removed from train and validation. The build fails if a document is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
+A hash of the source document or entity decides the split. Some kinds split by issuer, position or fund, so items whose SEC filing is also in a later split are then removed from train and validation. No SEC filing sits in two splits. Different filings by the same company, fund or lender can. Generated items from documents in the real-error set are removed from train and validation. The build fails if a split key or an SEC filing is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
 
 ## Next to earlier benchmarks
 

@@ -30,13 +30,13 @@ The `real_errors` config holds errors people or companies made in published reco
 
 ## Splits
 
-A hash of the source document or entity decides the split, so no document sits in two splits. Generated items from documents in the real-error set are removed from train and validation. The build fails if a document is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
+A hash of the source document or entity decides the split. Some kinds split by issuer, position or fund, so items whose SEC filing is also in a later split are then removed from train and validation. No SEC filing sits in two splits. Different filings by the same company, fund or lender can. Generated items from documents in the real-error set are removed from train and validation. The build fails if a split key or an SEC filing is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
 
 ## Next to earlier benchmarks
 
 | Benchmark | Released size | Covers |
 |---|---|---|
-| **InstinctBench** | 1,446,549 decisions | finance and regulated work, 92 kinds |
+| **InstinctBench** | 1,386,724 decisions | finance and regulated work, 92 kinds |
 | [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance: 58,800 cases, each in three languages |
 | [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | financial risk, 31 tasks |
 | [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | finance; scores 27 models |
@@ -46,7 +46,7 @@ A hash of the source document or entity decides the split, so no document sits i
 | [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | general, 16 categories |
 | [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | general, templated tasks |
 
-“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,446,549, of which 1,145,495 are for training. Counting test items alone it is still the largest: 155,859, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
+“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,386,724, of which 1,091,181 are for training. Counting test items alone it is still the largest: 155,859, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
 
 System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field: public financial and regulatory records, with the origin of every answer stated.
 

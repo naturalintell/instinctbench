@@ -19,7 +19,7 @@ def one(name):
     f = FAMILIES[name]
     if f.real: rows = lambda s, n: []; te = duckdb.execute("select state,options,label from 'data/items/%s.parquet'" % name).fetchall()
     else:
-        rows = lambda s, n: duckdb.execute("select state,options,label from 'data/items/%s.parquet' where split='%s' order by id limit %d" % (name, s, n)).fetchall(); te = rows("test", 1500)
+        rows = lambda s, n: duckdb.execute("select state,options,label from 'data/release/items/%s/part-0.parquet' where family='%s' order by id limit %d" % (s, name, n)).fetchall(); te = rows("test", 1500)
     tr = rows("train", 8000); y = [r[2] for r in te]; out = {"test_n": len(te), "majority": max(Counter(y).values()) / len(y)}
     if not f.options and list(json.loads(te[0][1]))[0] == "A":
         ok = 0
