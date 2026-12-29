@@ -22,7 +22,7 @@ The simple baseline is the best of three: always giving the commonest answer, co
 | `fed_document_type` | Route an archive page to the right collection | 24,000 | The document series under which the Board of Governors published the file. | 67% | 75% | 93% |
 | `fed_release_topic` | Route a regulator's release to a desk | 4,332 | The press release category on federalreserve.gov. | 94% | 95% | 98% |
 | `discount_window_record_check` | Validate a loan tape | 24,000 | Federal Reserve discount window loan records. In half of them code moved one date or changed the term. | 90% | 100% | 87% |
-| `claim_vs_fed_document` | Check a generated sentence against its source before it is used | 15,104 | Federal Open Market Committee documents. Half of the statements are a sentence of the passage; in the other half code replaced one number, often with another number from the same passage. In both halves code may print numbers and dates in another form ($2 million for $2,000,000). | 96% | 100% | 52% |
+| `claim_vs_fed_document` | Check a generated sentence against its source before it is used | 15,103 | Federal Open Market Committee documents. Half of the statements are a sentence of the passage; in the other half code replaced one number, often with another number from the same passage. In both halves code may print numbers and dates in another form ($2 million for $2,000,000). | 96% | 100% | 52% |
 
 ## company-filings
 
@@ -188,8 +188,8 @@ The simple baseline is the best of three: always giving the commonest answer, co
 
 | Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |
 |---|---|---|---|---|---|---|
-| `claim_vs_regulation` | Check a generated sentence against its source before it is used | 15,898 | Sections of the Code of Federal Regulations. Half of the statements are a sentence of the passage; in the other half code replaced one number, often with another number from the same passage. In both halves code may print numbers and dates in another form ($2 million for $2,000,000). | 98% | 100% | 51% |
-| `rule_action_type` | Decide whether a rule already binds | 5,093 | The ACTION line of the Federal Register document, which is removed from the text shown. | 94% | 96% | 93% |
+| `claim_vs_regulation` | Check a generated sentence against its source before it is used | 15,893 | Sections of the Code of Federal Regulations. Half of the statements are a sentence of the passage; in the other half code replaced one number, often with another number from the same passage. In both halves code may print numbers and dates in another form ($2 million for $2,000,000). | 98% | 100% | 51% |
+| `rule_action_type` | Decide whether a rule already binds | 5,073 | The ACTION line of the Federal Register document, which is removed from the text shown. | 94% | 96% | 93% |
 | `notice_issuing_agency` | Route a notice to an owner | 24,000 | The agency on the Federal Register record. Agency names and acronyms are removed from the text shown. | 99% | 99% | 66% |
 | `regulation_heading_match` | Find the governing section | 15,340 | The section heading in the eCFR. Wrong options are headings from the same CFR part or the nearest parts. | 96% | 96% | 64% |
 | `amendment_applied` | Check a consolidated legal text | 13,490 | The instruction is written by code from a paragraph of the CFR and applied by code. In half of the items code then puts in one error: the change is not made, made in the wrong place, made with a wrong word or number, or a second change is added. | 66% | 99% | 51% |

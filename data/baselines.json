@@ -55,7 +55,7 @@
  "claim_vs_regulation": {
   "test_n": 1500,
   "majority": 0.512,
-  "words": 0.4887
+  "words": 0.4867
  },
  "claim_vs_prospectus": {
   "test_n": 1500,
@@ -246,7 +246,7 @@
  "rule_action_type": {
   "test_n": 501,
   "majority": 0.3453,
-  "words": 0.9281
+  "words": 0.9341
  },
  "notice_issuing_agency": {
   "test_n": 1500,

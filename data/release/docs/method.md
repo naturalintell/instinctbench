@@ -30,13 +30,13 @@ The `real_errors` config holds errors people or companies made in published reco
 
 ## Splits
 
-A hash of the source document or entity decides the split. Some kinds split by issuer, position or fund, so items whose SEC filing is also in a later split are then removed from train and validation. No SEC filing sits in two splits. Different filings by the same company, fund or lender can. Generated items from documents in the real-error set are removed from train and validation. The build fails if a split key or an SEC filing is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
+A hash of the source document or entity decides the split. Some kinds split by issuer, position or fund, so items whose document is also in a later split are then removed from train and validation. No SEC filing, Federal Register document or Federal Reserve release sits in two splits. Different documents about the same company, fund or lender can. Generated items from documents in the real-error set are removed from train and validation. The build fails if a split key or one of these documents is in two splits, if the same content and options appear in train and test, or if a label is not among the options.
 
 ## Next to earlier benchmarks
 
 | Benchmark | Released size | Covers |
 |---|---|---|
-| **InstinctBench** | 1,386,724 decisions | finance and regulated work, 92 kinds |
+| **InstinctBench** | 1,386,698 decisions | finance and regulated work, 92 kinds |
 | [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance: 58,800 cases, each in three languages |
 | [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | financial risk, 31 tasks |
 | [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | finance; scores 27 models |
@@ -46,13 +46,13 @@ A hash of the source document or entity decides the split. Some kinds split by i
 | [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | general, 16 categories |
 | [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | general, templated tasks |
 
-“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,386,724, of which 1,091,181 are for training. Counting test items alone it is still the largest: 155,859, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
+“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 27 December 2026. Ours has 1,386,698, of which 1,091,155 are for training. Counting test items alone it is still the largest: 155,859, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
 
 System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field: public financial and regulatory records, with the origin of every answer stated.
 
 ## Known limits
 
-- Classes are balanced. Error rates and thresholds measured here do not carry over to a stream where one answer is rare. Check a threshold on your own data.
+- Classes were balanced before items with shared documents were removed, so some training sets are uneven: `fund_holding_asset_class` keeps 47 training items labelled as loans. Error rates and thresholds measured here do not carry over to a stream where one answer is rare. Check a threshold on your own data.
 - A publisher's label is what the publisher filed. It is sometimes wrong or debatable: recall severity, audit findings and accident classes include cases where a careful reader would disagree.
 - Some families can be solved exactly by a few lines of code. They are here to measure whether a model can, not to suggest it should.
 - In the injected-error families changed numbers are drawn from the passage or nearby values. In `claim_vs_prospectus` a trained word model reaches 63%, because round legal numbers are more often the true ones.
