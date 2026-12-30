@@ -1,0 +1,115 @@
+{
+ "flaw_severity": {
+  "test_n": 1500,
+  "majority": 0.4053,
+  "words": 0.638
+ },
+ "flaw_weakness_type": {
+  "test_n": 1500,
+  "majority": 0.0967,
+  "words": 0.854
+ },
+ "flaw_access_needed": {
+  "test_n": 1500,
+  "majority": 0.6393,
+  "words": 0.762
+ },
+ "flaw_attack_automatable": {
+  "test_n": 1500,
+  "majority": 0.5027,
+  "words": 0.7367
+ },
+ "flaw_exploited_later": {
+  "test_n": 269,
+  "majority": 0.6394,
+  "words": 0.7435
+ },
+ "cvss_score_matches_vector": {
+  "test_n": 358,
+  "majority": 0.5,
+  "words": 0.5,
+  "numbers": 0.4804
+ },
+ "vendor_severity_rating": {
+  "test_n": 1500,
+  "majority": 0.488,
+  "words": 0.5787
+ },
+ "vendor_fix_shipped": {
+  "test_n": 1500,
+  "majority": 0.5227,
+  "words": 0.714
+ },
+ "same_flaw_in_vendor_notice": {
+  "test_n": 1500,
+  "majority": 0.2227,
+  "overlap": 0.7453
+ },
+ "installed_version_affected": {
+  "test_n": 1500,
+  "majority": 0.51,
+  "words": 0.5373,
+  "numbers": 0.7487
+ },
+ "advisory_names_fixed_version": {
+  "test_n": 201,
+  "majority": 0.2388,
+  "overlap": 0.2289
+ },
+ "advisory_is_duplicate": {
+  "test_n": 269,
+  "majority": 0.6097,
+  "words": 0.7658
+ },
+ "inventory_entry_matches_flaw": {
+  "test_n": 458,
+  "majority": 0.5044,
+  "words": 0.5218
+ },
+ "attack_technique_of_act": {
+  "test_n": 1500,
+  "majority": 0.214,
+  "overlap": 0.446
+ },
+ "detection_rule_technique": {
+  "test_n": 212,
+  "majority": 0.2358,
+  "overlap": 0.5047
+ },
+ "defense_for_technique": {
+  "test_n": 111,
+  "majority": 0.2973,
+  "overlap": 0.5315
+ },
+ "audit_finding_category": {
+  "test_n": 479,
+  "majority": 0.5866,
+  "words": 0.7119
+ },
+ "audit_finding_fix": {
+  "test_n": 1500,
+  "majority": 0.2607,
+  "overlap": 0.7453
+ },
+ "setting_passes_audit": {
+  "test_n": 179,
+  "majority": 0.5251,
+  "words": 0.5196,
+  "numbers": 0.743
+ },
+ "control_behind_test": {
+  "test_n": 314,
+  "majority": 0.242,
+  "overlap": 0.5191
+ },
+ "breach_type": {
+  "test_n": 217,
+  "majority": 0.447,
+  "words": 0.9355
+ },
+ "breach_data_location": {
+  "test_n": 189,
+  "majority": 0.3069,
+  "words": 0.8413
+ }
+}

@@ -1,0 +1,445 @@
+{
+ "water_limit_exceeded_again": {
+  "family": "water_limit_exceeded_again",
+  "candidates": 16843,
+  "conflicts_dropped": 0,
+  "items": 16840,
+  "splits": {
+   "train": 13476,
+   "test": 1652,
+   "validation": 1712
+  },
+  "labels": {
+   "yes": 8687,
+   "no": 8153
+  },
+  "natural_labels": {
+   "yes": 8687,
+   "no": 8153
+  }
+ },
+ "real_water_violation_value": {
+  "family": "real_water_violation_value",
+  "candidates": 2195,
+  "conflicts_dropped": 0,
+  "items": 1420,
+  "splits": {
+   "train": 1134,
+   "validation": 167,
+   "test": 119
+  },
+  "labels": {
+   "yes": 1065,
+   "no": 355
+  },
+  "natural_labels": {
+   "yes": 1746,
+   "no": 355
+  }
+ },
+ "planned_generator_outcome": {
+  "family": "planned_generator_outcome",
+  "candidates": 17370,
+  "conflicts_dropped": 107,
+  "items": 15491,
+  "splits": {
+   "train": 12297,
+   "validation": 1720,
+   "test": 1474
+  },
+  "labels": {
+   "operating": 8804,
+   "planned": 5662,
+   "dropped": 1025
+  },
+  "natural_labels": {
+   "operating": 8804,
+   "planned": 5662,
+   "dropped": 1025
+  }
+ },
+ "planned_retirement_kept": {
+  "family": "planned_retirement_kept",
+  "candidates": 2951,
+  "conflicts_dropped": 0,
+  "items": 2939,
+  "splits": {
+   "test": 278,
+   "train": 2398,
+   "validation": 263
+  },
+  "labels": {
+   "yes": 1871,
+   "no": 1068
+  },
+  "natural_labels": {
+   "yes": 1871,
+   "no": 1068
+  }
+ },
+ "electricity_bill_amount": {
+  "family": "electricity_bill_amount",
+  "candidates": 9967,
+  "conflicts_dropped": 0,
+  "items": 9967,
+  "splits": {
+   "test": 1095,
+   "train": 7847,
+   "validation": 1025
+  },
+  "labels": {
+   "A": 2524,
+   "D": 2496,
+   "C": 2494,
+   "B": 2453
+  },
+  "natural_labels": {
+   "A": 2524,
+   "D": 2496,
+   "C": 2494,
+   "B": 2453
+  }
+ },
+ "spill_case_open_after_year": {
+  "family": "spill_case_open_after_year",
+  "candidates": 41427,
+  "conflicts_dropped": 125,
+  "items": 24000,
+  "splits": {
+   "train": 19227,
+   "validation": 2370,
+   "test": 2403
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 11760
+  },
+  "natural_labels": {
+   "yes": 0.138,
+   "no": 0.862
+  }
+ },
+ "generator_technology": {
+  "family": "generator_technology",
+  "candidates": 20717,
+  "conflicts_dropped": 5,
+  "items": 11493,
+  "splits": {
+   "train": 9185,
+   "validation": 1164,
+   "test": 1144
+  },
+  "labels": {
+   "solar": 1236,
+   "wind": 1236,
+   "hydro": 1236,
+   "oil": 1236,
+   "turbine": 1236,
+   "combined": 1181,
+   "coal": 821,
+   "landfill": 723,
+   "engine": 710,
+   "steam": 687,
+   "wood": 343,
+   "battery": 309,
+   "biomass": 189,
+   "geothermal": 121,
+   "nuclear": 102,
+   "waste": 96,
+   "pumped": 31
+  },
+  "natural_labels": {
+   "solar": 7327,
+   "hydro": 2375,
+   "wind": 1621,
+   "oil": 1538,
+   "turbine": 1491,
+   "combined": 1181,
+   "coal": 821,
+   "landfill": 723,
+   "engine": 710,
+   "steam": 687,
+   "wood": 343,
+   "battery": 309,
+   "biomass": 189,
+   "geothermal": 121,
+   "nuclear": 102,
+   "waste": 96,
+   "pumped": 31
+  }
+ },
+ "renewable_project_decision": {
+  "family": "renewable_project_decision",
+  "candidates": 12484,
+  "conflicts_dropped": 23,
+  "items": 8890,
+  "splits": {
+   "train": 7107,
+   "test": 928,
+   "validation": 855
+  },
+  "labels": {
+   "granted": 6087,
+   "refused": 2029,
+   "withdrawn": 774
+  },
+  "natural_labels": {
+   "granted": 9478,
+   "refused": 2029,
+   "withdrawn": 774
+  }
+ },
+ "flood_alert_escalates": {
+  "family": "flood_alert_escalates",
+  "candidates": 18310,
+  "conflicts_dropped": 0,
+  "items": 17011,
+  "splits": {
+   "test": 1678,
+   "train": 13759,
+   "validation": 1574
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 4771
+  },
+  "natural_labels": {
+   "no": 13539,
+   "yes": 4771
+  }
+ },
+ "complaint_program": {
+  "family": "complaint_program",
+  "candidates": 106547,
+  "conflicts_dropped": 178,
+  "items": 20748,
+  "splits": {
+   "train": 16620,
+   "test": 2050,
+   "validation": 2078
+  },
+  "labels": {
+   "hazardous": 2928,
+   "waste": 2928,
+   "water": 2928,
+   "air": 2928,
+   "drinking": 2928,
+   "tanks": 2339,
+   "rights": 1537,
+   "licence": 911,
+   "farm": 732,
+   "emergency": 372,
+   "floodplain": 85,
+   "quarry": 72,
+   "utility": 60
+  },
+  "natural_labels": {
+   "air": 30182,
+   "water": 27696,
+   "waste": 14070,
+   "drinking": 13715,
+   "hazardous": 3673,
+   "tanks": 2339,
+   "rights": 1537,
+   "licence": 911,
+   "farm": 732,
+   "emergency": 372,
+   "floodplain": 85,
+   "quarry": 72,
+   "utility": 60
+  }
+ },
+ "complaint_leads_to_notice": {
+  "family": "complaint_leads_to_notice",
+  "candidates": 77211,
+  "conflicts_dropped": 483,
+  "items": 24000,
+  "splits": {
+   "train": 19154,
+   "test": 2438,
+   "validation": 2408
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 11760
+  },
+  "natural_labels": {
+   "no": 46471,
+   "yes": 25247
+  }
+ },
+ "violation_severity_class": {
+  "family": "violation_severity_class",
+  "candidates": 74564,
+  "conflicts_dropped": 1486,
+  "items": 24000,
+  "splits": {
+   "test": 2612,
+   "train": 18956,
+   "validation": 2432
+  },
+  "labels": {
+   "moderate": 14434,
+   "minor": 9134,
+   "major": 432
+  },
+  "natural_labels": {
+   "moderate": 24306,
+   "minor": 15447,
+   "major": 707
+  }
+ },
+ "greenhouse_reporting_first_exit": {
+  "family": "greenhouse_reporting_first_exit",
+  "candidates": 2538,
+  "conflicts_dropped": 0,
+  "items": 2538,
+  "splits": {
+   "train": 2045,
+   "validation": 272,
+   "test": 221
+  },
+  "labels": {
+   "D": 662,
+   "A": 647,
+   "B": 619,
+   "C": 610
+  },
+  "natural_labels": {
+   "D": 662,
+   "A": 647,
+   "B": 619,
+   "C": 610
+  }
+ },
+ "discharge_within_limit": {
+  "family": "discharge_within_limit",
+  "candidates": 39987,
+  "conflicts_dropped": 0,
+  "items": 30000,
+  "splits": {
+   "test": 2817,
+   "train": 24568,
+   "validation": 2615
+  },
+  "labels": {
+   "within": 13963,
+   "not_stated": 9759,
+   "over": 6278
+  },
+  "natural_labels": {
+   "within": 18487,
+   "not_stated": 13107,
+   "over": 8392
+  }
+ },
+ "discharge_reportable_noncompliance": {
+  "family": "discharge_reportable_noncompliance",
+  "candidates": 5675,
+  "conflicts_dropped": 0,
+  "items": 5674,
+  "splits": {
+   "test": 515,
+   "train": 4503,
+   "validation": 656
+  },
+  "labels": {
+   "no": 3248,
+   "yes": 2426
+  },
+  "natural_labels": {
+   "yes": 0.28,
+   "no": 0.72
+  }
+ },
+ "mine_penalty_amount": {
+  "family": "mine_penalty_amount",
+  "candidates": 21358,
+  "conflicts_dropped": 0,
+  "items": 21358,
+  "splits": {
+   "train": 17650,
+   "validation": 1944,
+   "test": 1764
+  },
+  "labels": {
+   "A": 5435,
+   "B": 5341,
+   "D": 5296,
+   "C": 5286
+  },
+  "natural_labels": {
+   "A": 5435,
+   "B": 5341,
+   "D": 5296,
+   "C": 5286
+  }
+ },
+ "mine_penalty_after_contest": {
+  "family": "mine_penalty_after_contest",
+  "candidates": 90760,
+  "conflicts_dropped": 877,
+  "items": 24000,
+  "splits": {
+   "validation": 2522,
+   "train": 19075,
+   "test": 2403
+  },
+  "labels": {
+   "all": 9889,
+   "over_half": 7705,
+   "under_half": 5971,
+   "none": 435
+  },
+  "natural_labels": {
+   "all": 35813,
+   "over_half": 27399,
+   "under_half": 21620,
+   "none": 1579
+  }
+ },
+ "air_quality_category": {
+  "family": "air_quality_category",
+  "candidates": 63643,
+  "conflicts_dropped": 0,
+  "items": 9591,
+  "splits": {
+   "train": 7470,
+   "validation": 1150,
+   "test": 971
+  },
+  "labels": {
+   "moderate": 2829,
+   "good": 2829,
+   "sensitive": 2829,
+   "unhealthy": 943,
+   "very": 161
+  },
+  "natural_labels": {
+   "good": 39916,
+   "moderate": 18029,
+   "sensitive": 4594,
+   "unhealthy": 943,
+   "very": 161
+  }
+ },
+ "unhealthy_air_next_day": {
+  "family": "unhealthy_air_next_day",
+  "candidates": 31379,
+  "conflicts_dropped": 0,
+  "items": 18430,
+  "splits": {
+   "train": 14126,
+   "test": 2131,
+   "validation": 2173
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 6190
+  },
+  "natural_labels": {
+   "yes": 0.012,
+   "no": 0.988
+  }
+ }
+}

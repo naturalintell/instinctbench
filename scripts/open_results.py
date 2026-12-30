@@ -17,7 +17,7 @@ for n, (_, _, _, cfg, _, _) in OPEN.items():
     note = "BF16 GGUF in llama.cpp, one pass, no reasoning. 3,663 items, %d failed and counted as wrong." % s["failed"]
     open("results/open/eval_results/%s.yaml" % slug(n), "w").write("".join('- dataset:\n    id: %s\n    task_id: %s\n  value: %.4f\n  date: "%s"\n  source:\n    url: %s\n    name: "InstinctBench: every answer"\n  notes: "%s"\n' % (DATASET, t, s[k], DATE, src, note) for t, k in (("accuracy", "accuracy"), ("calibration_error", "ece"))))
 rows.sort(key=lambda r: -r[0])
-md = ["# Open models", "", "Open-weight decision models on the same 3,663 evaluation items as the main leaderboard. We ran each one ourselves with llama.cpp 1.2.0 at full BF16 precision, in one pass without reasoning. An item a model could not answer counts as wrong.", "",
+md = ["# Open models", "", "Open-weight decision models on the 3,663 finance items of version 0.2.0. The items of the other sectors have not been run on them, and names in 107 of these items were replaced by letters since. We ran each one ourselves with llama.cpp 1.2.0 at full BF16 precision, in one pass without reasoning. An item a model could not answer counts as wrong.", "",
       "| Model | Accuracy | 95% interval | Calibration error | Failed items | Every answer |", "|---|---|---|---|---|---|"]
 md += ["| [%s](https://huggingface.co/%s) | %s | %s to %s | %.3f | %d | [%s.jsonl](%s.jsonl) |" % (n, c["repo"], P(a), P(s["ci"][0]), P(s["ci"][1]), s["ece"], s["failed"], slug(n), slug(n)) for a, n, c, s in rows]
 md += ["", "The files run are the conversions llama.cpp's maintainers publish: " + ", ".join("`%s`" % c["gguf"] for _, _, c, _ in rows) + ". Response times are left out: these ran on a laptop.", "",

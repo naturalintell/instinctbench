@@ -27,29 +27,29 @@ $$('[data-sort]').forEach((b) => (b.onclick = () => {
 // ---- the list of decisions
 if ($('list')) {
   const rows = $$('#list a'), seg = $$('.tools .seg button'), words = rows.map((r) => r.textContent.toLowerCase()); let v = '';
-  const show = () => { const q = $('find').value.toLowerCase().split(/\s+/).filter(Boolean), a = $('area').value; let n = 0; rows.forEach((r, i) => { r.hidden = !((!v || r.dataset.v === v) && (!a || r.dataset.a === a) && q.every((w) => words[i].includes(w))); n += !r.hidden; }); $('none').hidden = n > 0; };
+  const show = () => { const q = $('find').value.toLowerCase().split(/\s+/).filter(Boolean), a = $('area').value; let n = 0; const where = (d) => !a || (a.startsWith('s:') ? d.s === a.slice(2) : d.a === a); rows.forEach((r, i) => { r.hidden = !((!v || r.dataset.v === v) && where(r.dataset) && q.every((w) => words[i].includes(w))); n += !r.hidden; }); $('none').hidden = n > 0; };
   $('find').oninput = $('area').onchange = show; seg.forEach((b) => (b.onclick = () => { v = b.dataset.v; seg.forEach((x) => x.setAttribute('aria-pressed', x === b)); show(); }));
 }
 // ---- one kind of decision: threshold and items
-if ($('thr-model')) get(`data/kinds/${location.pathname.match(/decisions\/([^/]+)/)[1]}.json`).then((D) => {
-  const M = Object.fromEntries(D.models.map((m) => [m[0], m])), right = (x, s) => x.answers[s][0] === x.label;
+if ($('item')) get(`data/kinds/${location.pathname.match(/decisions\/([^/]+)/)[1]}.json`).then((D) => {
+  const M = Object.fromEntries(D.models.map((m) => [m[0], m])), right = (x, s) => x.answers[s]?.[0] === x.label;
   const best = (a, e, up) => { a = [...a].sort((p, q) => q[0] - p[0]); let w = 0, r = null; a.forEach((p, i) => { w += !p[1]; if (i + 1 < a.length && a[i + 1][0] === p[0]) return; const n = i + 1; if ((up ? wilsonHigh(w, n) : w / n) <= e) r = { t: p[0], share: n / a.length, err: w / n, hi: wilsonHigh(w, n) }; }); return r; };
   const thr = () => {
-    const s = $('thr-model').value, e = +$('thr-error').value, a = D.wide[s] || D.items.map((x) => [x.answers[s][1], right(x, s)]), r = best(a, e), c = best(a, e, true), acc = a.reduce((t, y) => t + +y[1], 0) / a.length;
+    const s = $('thr-model').value, e = +$('thr-error').value, a = D.wide[s] || D.items.filter((x) => x.answers[s]).map((x) => [x.answers[s][1], right(x, s)]), r = best(a, e), c = best(a, e, true), acc = a.reduce((t, y) => t + +y[1], 0) / a.length;
     $('thr-out').textContent = r ? `Act when the probability is ${r.t.toFixed(2)} or higher. That covers ${pct(r.share)} of decisions, with ${pct(r.err, 1)} wrong.` : `No threshold keeps wrong answers within ${pct(e)}. Send this decision to a slower model or a person.`;
     $('thr-note').textContent = `Right on ${pct(acc)} of ${a.length} items when it answers all of them, at ${usd(M[s][3])} per 1,000. ${r ? `With this few items the true error could be as high as ${pct(r.hi, 1)}. ` : ''}${c ? `To be 95% certain of staying within ${pct(e)}, act at ${c.t.toFixed(2)} or higher, which covers ${pct(c.share)}.` : `There are too few items to be 95% certain of staying within ${pct(e)}.`} Check it on your own data.`;
   };
-  $('thr-model').onchange = $('thr-error').onchange = thr; thr();
-  $('item-show').insertAdjacentHTML('beforeend', D.models.map((m) => `<option value="${m[0]}">Wrong: ${esc(m[1])}</option>`).join(''));
+  if (D.models.length) { $('thr-model').onchange = $('thr-error').onchange = thr; thr(); }
+  $('item-show')?.insertAdjacentHTML('beforeend', D.models.map((m) => `<option value="${m[0]}">Wrong: ${esc(m[1])}</option>`).join(''));
   let at = 0, view = D.items; const half = (x, k) => { const g = D.models.filter((m) => m[2] === k); return g.filter((m) => right(x, m[0])).length / g.length; };
   const draw = () => {
     const x = view[at]; $('prev').disabled = $('next').disabled = view.length < 2; if (!x) { $('item').innerHTML = '<p>No item matches.</p>'; return; }
     const ev = Object.entries(x.evidence).map(([k, v]) => `${nice(k)}: ${v === null ? 'none' : typeof v === 'object' ? JSON.stringify(v) : v}`).join('\n');
-    $('item').innerHTML = `<div><h3>Item ${at + 1} of ${view.length}</h3><pre tabindex="0">${esc(x.state)}</pre><p class="q">${esc(x.question)}</p><ul class="opts">${Object.entries(x.options).map(([k, v]) => `<li class="${k === x.label ? 'yes' : ''}"><span>${esc(v)}</span><span>${k === x.label ? 'Right answer' : ''}</span></li>`).join('')}</ul></div><div><h3>What the models said</h3><table><tbody>${D.models.map((m) => `<tr class="${m[2]}"><td class="who">${esc(m[1])}</td><td class="${right(x, m[0]) ? '' : 'no'}">${right(x, m[0]) ? 'Right' : 'Wrong'}</td><td class="n">${pct(x.answers[m[0]][1])}</td></tr>`).join('')}</tbody></table>${ev ? `<h3>The evidence</h3><pre class="ev">${esc(ev)}</pre>` : ''}${/^https:/.test(x.url) ? `<p><a href="${esc(x.url)}">Open the source</a></p>` : ''}</div>`;
+    $('item').innerHTML = `<div><h3>Item ${at + 1} of ${view.length}</h3><pre tabindex="0">${esc(x.state)}</pre><p class="q">${esc(x.question)}</p><ul class="opts">${Object.entries(x.options).map(([k, v]) => `<li class="${k === x.label ? 'yes' : ''}"><span>${esc(v)}</span><span>${k === x.label ? 'Right answer' : ''}</span></li>`).join('')}</ul></div><div>${D.models.length && !Object.keys(x.answers).length ? '<p class="note">Not every model has answered this item, so it is not scored.</p>' : D.models.length ? `<h3>What the models said</h3><table><tbody>${D.models.map((m) => `<tr class="${m[2]}"><td class="who">${esc(m[1])}</td><td class="${right(x, m[0]) ? '' : 'no'}">${right(x, m[0]) ? 'Right' : 'Wrong'}</td><td class="n">${pct(x.answers[m[0]][1])}</td></tr>`).join('')}</tbody></table>` : ''}${ev ? `<h3>The evidence</h3><pre class="ev">${esc(ev)}</pre>` : ''}${/^https:/.test(x.url) ? `<p><a href="${esc(x.url)}">Open the source</a></p>` : ''}</div>`;
   };
-  $('item-show').onchange = () => { const w = $('item-show').value; view = D.items.filter((x) => (w === 'all' ? true : w === 'split' ? half(x, 'fast') < 0.5 && half(x, 'slow') > 0.5 : !right(x, w))); at = 0; draw(); };
+  if ($('item-show')) $('item-show').onchange = () => { const w = $('item-show').value; view = D.items.filter((x) => (w === 'all' ? true : !Object.keys(x.answers).length ? false : w === 'split' ? half(x, 'fast') < 0.5 && half(x, 'slow') > 0.5 : !right(x, w))); at = 0; draw(); };
   $('next').onclick = () => { at = (at + 1) % view.length; draw(); }; $('prev').onclick = () => { at = (at - 1 + view.length) % view.length; draw(); };
-}).catch(() => { $('thr-out').textContent = 'The answers could not be loaded.'; });
+}).catch(() => { if ($('thr-out')) $('thr-out').textContent = 'The answers could not be loaded.'; });
 // ---- calibration and "fast first, then slow"
 if ($('cal')) get('data/models.json').then((D) => {
   const M = Object.fromEntries(D.models.map((m) => [m.slug, m])), opt = (f) => D.models.filter(f).map((m) => `<option value="${m.slug}">${esc(m.name)}</option>`).join('');

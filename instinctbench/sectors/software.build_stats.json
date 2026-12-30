@@ -1,0 +1,1094 @@
+{
+ "commit_later_reverted": {
+  "family": "commit_later_reverted",
+  "candidates": 27750,
+  "conflicts_dropped": 185,
+  "items": 16000,
+  "splits": {
+   "train": 12871,
+   "validation": 1556,
+   "test": 1573
+  },
+  "labels": {
+   "no": 8140,
+   "yes": 7860
+  },
+  "natural_labels": {
+   "yes": 0.019,
+   "no": 0.981
+  }
+ },
+ "commit_introduced_bug": {
+  "family": "commit_introduced_bug",
+  "candidates": 35780,
+  "conflicts_dropped": 2,
+  "items": 16000,
+  "splits": {
+   "train": 12902,
+   "validation": 1553,
+   "test": 1545
+  },
+  "labels": {
+   "no": 8016,
+   "yes": 7984
+  },
+  "natural_labels": {
+   "yes": 0.096,
+   "no": 0.904
+  }
+ },
+ "fix_belongs_on_stable": {
+  "family": "fix_belongs_on_stable",
+  "candidates": 29758,
+  "conflicts_dropped": 2,
+  "items": 16000,
+  "splits": {
+   "train": 12797,
+   "test": 1591,
+   "validation": 1612
+  },
+  "labels": {
+   "yes": 8022,
+   "no": 7978
+  },
+  "natural_labels": {
+   "yes": 0.158,
+   "no": 0.842
+  }
+ },
+ "diff_matches_message": {
+  "family": "diff_matches_message",
+  "candidates": 41994,
+  "conflicts_dropped": 0,
+  "items": 12000,
+  "splits": {
+   "train": 9564,
+   "test": 1257,
+   "validation": 1179
+  },
+  "labels": {
+   "yes": 6051,
+   "no": 5949
+  },
+  "natural_labels": {
+   "yes": 21062,
+   "no": 20199
+  }
+ },
+ "which_version_is_fixed": {
+  "family": "which_version_is_fixed",
+  "candidates": 2267,
+  "conflicts_dropped": 3,
+  "items": 2188,
+  "splits": {
+   "validation": 214,
+   "train": 1744,
+   "test": 230
+  },
+  "labels": {
+   "A": 1094,
+   "B": 1094
+  },
+  "natural_labels": {
+   "A": 1142,
+   "B": 1094
+  }
+ },
+ "real_bug_still_in_code": {
+  "family": "real_bug_still_in_code",
+  "candidates": 4446,
+  "conflicts_dropped": 1,
+  "items": 4000,
+  "splits": {
+   "train": 3177,
+   "validation": 404,
+   "test": 419
+  },
+  "labels": {
+   "no": 2039,
+   "yes": 1961
+  },
+  "natural_labels": {
+   "no": 2227,
+   "yes": 2162
+  }
+ },
+ "function_description": {
+  "family": "function_description",
+  "candidates": 32489,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "validation": 1601,
+   "train": 12707,
+   "test": 1692
+  },
+  "labels": {
+   "C": 2715,
+   "B": 2677,
+   "A": 2673,
+   "D": 2670,
+   "E": 2639,
+   "F": 2626
+  },
+  "natural_labels": {
+   "B": 5447,
+   "C": 5407,
+   "A": 5395,
+   "E": 5369,
+   "F": 5343,
+   "D": 5325
+  }
+ },
+ "function_was_altered": {
+  "family": "function_was_altered",
+  "candidates": 19964,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "train": 12774,
+   "test": 1617,
+   "validation": 1609
+  },
+  "labels": {
+   "yes": 8014,
+   "no": 7986
+  },
+  "natural_labels": {
+   "yes": 9946,
+   "no": 9881
+  }
+ },
+ "exception_to_raise": {
+  "family": "exception_to_raise",
+  "candidates": 5745,
+  "conflicts_dropped": 0,
+  "items": 4338,
+  "splits": {
+   "train": 3465,
+   "test": 413,
+   "validation": 460
+  },
+  "labels": {
+   "ValueError": 1737,
+   "NotImplementedError": 1064,
+   "TypeError": 736,
+   "RuntimeError": 579,
+   "AttributeError": 222
+  },
+  "natural_labels": {
+   "ValueError": 3089,
+   "NotImplementedError": 1064,
+   "TypeError": 736,
+   "RuntimeError": 579,
+   "AttributeError": 222
+  }
+ },
+ "commit_change_type": {
+  "family": "commit_change_type",
+  "candidates": 36429,
+  "conflicts_dropped": 2,
+  "items": 16000,
+  "splits": {
+   "train": 12815,
+   "test": 1564,
+   "validation": 1621
+  },
+  "labels": {
+   "fix": 4571,
+   "docs": 3523,
+   "refactor": 2938,
+   "build": 2130,
+   "feat": 1598,
+   "test": 989,
+   "perf": 251
+  },
+  "natural_labels": {
+   "fix": 11009,
+   "docs": 7414,
+   "refactor": 6338,
+   "build": 4702,
+   "feat": 3444,
+   "test": 2151,
+   "perf": 566
+  }
+ },
+ "commit_that_caused_bug": {
+  "family": "commit_that_caused_bug",
+  "candidates": 24117,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "train": 12708,
+   "validation": 1626,
+   "test": 1666
+  },
+  "labels": {
+   "F": 2725,
+   "B": 2724,
+   "A": 2680,
+   "C": 2665,
+   "D": 2622,
+   "E": 2584
+  },
+  "natural_labels": {
+   "C": 4077,
+   "B": 4067,
+   "A": 4063,
+   "F": 4044,
+   "D": 3943,
+   "E": 3918
+  }
+ },
+ "log_level": {
+  "family": "log_level",
+  "candidates": 28532,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "train": 12642,
+   "test": 1715,
+   "validation": 1643
+  },
+  "labels": {
+   "0": 5112,
+   "1": 5009,
+   "2": 3401,
+   "3": 2478
+  },
+  "natural_labels": {
+   "0": 8757,
+   "1": 8598,
+   "2": 5762,
+   "3": 4434
+  }
+ },
+ "log_line_source": {
+  "family": "log_line_source",
+  "candidates": 22271,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "validation": 1664,
+   "train": 12678,
+   "test": 1658
+  },
+  "labels": {
+   "B": 2741,
+   "D": 2720,
+   "C": 2671,
+   "E": 2638,
+   "A": 2625,
+   "F": 2605
+  },
+  "natural_labels": {
+   "C": 3743,
+   "B": 3740,
+   "D": 3722,
+   "E": 3694,
+   "F": 3688,
+   "A": 3672
+  }
+ },
+ "test_file_for_change": {
+  "family": "test_file_for_change",
+  "candidates": 15240,
+  "conflicts_dropped": 0,
+  "items": 15239,
+  "splits": {
+   "train": 12345,
+   "validation": 1565,
+   "test": 1329
+  },
+  "labels": {
+   "F": 2625,
+   "E": 2572,
+   "D": 2536,
+   "C": 2510,
+   "B": 2505,
+   "A": 2491
+  },
+  "natural_labels": {
+   "F": 2625,
+   "E": 2572,
+   "D": 2536,
+   "C": 2510,
+   "B": 2505,
+   "A": 2491
+  }
+ },
+ "flaky_test_or_not": {
+  "family": "flaky_test_or_not",
+  "candidates": 6063,
+  "conflicts_dropped": 0,
+  "items": 2826,
+  "splits": {
+   "train": 2296,
+   "validation": 264,
+   "test": 266
+  },
+  "labels": {
+   "yes": 1413,
+   "no": 1413
+  },
+  "natural_labels": {
+   "no": 4616,
+   "yes": 1413
+  }
+ },
+ "workflow_starts": {
+  "family": "workflow_starts",
+  "candidates": 22347,
+  "conflicts_dropped": 0,
+  "items": 8000,
+  "splits": {
+   "train": 6368,
+   "validation": 795,
+   "test": 837
+  },
+  "labels": {
+   "no": 4080,
+   "yes": 3920
+  },
+  "natural_labels": {
+   "no": 12299,
+   "yes": 10048
+  }
+ },
+ "sql_query_result": {
+  "family": "sql_query_result",
+  "candidates": 13930,
+  "conflicts_dropped": 0,
+  "items": 9000,
+  "splits": {
+   "train": 7243,
+   "validation": 867,
+   "test": 890
+  },
+  "labels": {
+   "B": 1795,
+   "C": 1752,
+   "D": 1714,
+   "A": 1677,
+   "E": 1202,
+   "F": 860
+  },
+  "natural_labels": {
+   "B": 2735,
+   "D": 2685,
+   "C": 2660,
+   "A": 2650,
+   "E": 1892,
+   "F": 1308
+  }
+ },
+ "sql_queries_agree": {
+  "family": "sql_queries_agree",
+  "candidates": 16000,
+  "conflicts_dropped": 0,
+  "items": 8000,
+  "splits": {
+   "validation": 753,
+   "train": 6418,
+   "test": 829
+  },
+  "labels": {
+   "yes": 4080,
+   "no": 3920
+  },
+  "natural_labels": {
+   "yes": 10121,
+   "no": 5879
+  }
+ },
+ "migration_before_or_after_deploy": {
+  "family": "migration_before_or_after_deploy",
+  "candidates": 12378,
+  "conflicts_dropped": 0,
+  "items": 11714,
+  "splits": {
+   "train": 9380,
+   "validation": 1084,
+   "test": 1250
+  },
+  "labels": {
+   "after": 5857,
+   "before": 5857
+  },
+  "natural_labels": {
+   "before": 6516,
+   "after": 5857
+  }
+ },
+ "licence_of_notice": {
+  "family": "licence_of_notice",
+  "candidates": 4942,
+  "conflicts_dropped": 0,
+  "items": 4877,
+  "splits": {
+   "train": 3929,
+   "test": 477,
+   "validation": 471
+  },
+  "labels": {
+   "B": 861,
+   "D": 844,
+   "C": 822,
+   "E": 816,
+   "F": 770,
+   "A": 764
+  },
+  "natural_labels": {
+   "B": 861,
+   "D": 844,
+   "C": 822,
+   "E": 816,
+   "F": 770,
+   "A": 764
+  }
+ },
+ "licence_category": {
+  "family": "licence_category",
+  "candidates": 3856,
+  "conflicts_dropped": 0,
+  "items": 2544,
+  "splits": {
+   "train": 2010,
+   "validation": 250,
+   "test": 284
+  },
+  "labels": {
+   "permissive": 771,
+   "free_proprietary": 607,
+   "weak_copyleft": 512,
+   "copyleft": 257,
+   "non_commercial": 249,
+   "commercial": 148
+  },
+  "natural_labels": {
+   "permissive": 1970,
+   "free_proprietary": 607,
+   "weak_copyleft": 512,
+   "copyleft": 257,
+   "non_commercial": 249,
+   "commercial": 148
+  }
+ },
+ "licences_fit_together": {
+  "family": "licences_fit_together",
+  "candidates": 7456,
+  "conflicts_dropped": 0,
+  "items": 6492,
+  "splits": {
+   "validation": 503,
+   "train": 5244,
+   "test": 745
+  },
+  "labels": {
+   "no": 3246,
+   "yes": 3246
+  },
+  "natural_labels": {
+   "yes": 0.718,
+   "no": 0.282
+  }
+ },
+ "next_version_number": {
+  "family": "next_version_number",
+  "candidates": 15647,
+  "conflicts_dropped": 4,
+  "items": 15043,
+  "splits": {
+   "train": 11997,
+   "validation": 1502,
+   "test": 1544
+  },
+  "labels": {
+   "0": 7848,
+   "1": 6750,
+   "2": 445
+  },
+  "natural_labels": {
+   "0": 7848,
+   "1": 6750,
+   "2": 445
+  }
+ },
+ "version_installed": {
+  "family": "version_installed",
+  "candidates": 12792,
+  "conflicts_dropped": 0,
+  "items": 8000,
+  "splits": {
+   "test": 798,
+   "train": 6377,
+   "validation": 825
+  },
+  "labels": {
+   "C": 1708,
+   "D": 1664,
+   "B": 1640,
+   "A": 1638,
+   "E": 747,
+   "F": 603
+  },
+  "natural_labels": {
+   "C": 2692,
+   "D": 2671,
+   "A": 2629,
+   "B": 2615,
+   "E": 1230,
+   "F": 955
+  }
+ },
+ "system_past_support": {
+  "family": "system_past_support",
+  "candidates": 13295,
+  "conflicts_dropped": 0,
+  "items": 8000,
+  "splits": {
+   "train": 6410,
+   "validation": 790,
+   "test": 800
+  },
+  "labels": {
+   "A": 1646,
+   "D": 1610,
+   "B": 1604,
+   "C": 1585,
+   "E": 1555
+  },
+  "natural_labels": {
+   "D": 2688,
+   "C": 2685,
+   "A": 2679,
+   "E": 2633,
+   "B": 2610
+  }
+ },
+ "command_for_task": {
+  "family": "command_for_task",
+  "candidates": 27710,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "train": 15923,
+   "test": 1998,
+   "validation": 2079
+  },
+  "labels": {
+   "B": 3775,
+   "D": 3747,
+   "C": 3728,
+   "A": 3685,
+   "E": 2908,
+   "F": 2157
+  },
+  "natural_labels": {
+   "D": 5212,
+   "B": 5199,
+   "C": 5152,
+   "A": 5097,
+   "E": 4034,
+   "F": 2958
+  }
+ },
+ "command_does_what_is_asked": {
+  "family": "command_does_what_is_asked",
+  "candidates": 27736,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "validation": 1668,
+   "test": 1623,
+   "train": 12709
+  },
+  "labels": {
+   "yes": 8055,
+   "no": 7945
+  },
+  "natural_labels": {
+   "yes": 13863,
+   "no": 13795
+  }
+ },
+ "api_operation_for_task": {
+  "family": "api_operation_for_task",
+  "candidates": 10785,
+  "conflicts_dropped": 0,
+  "items": 10765,
+  "splits": {
+   "train": 8593,
+   "validation": 1113,
+   "test": 1059
+  },
+  "labels": {
+   "B": 1853,
+   "A": 1827,
+   "E": 1816,
+   "D": 1787,
+   "F": 1760,
+   "C": 1722
+  },
+  "natural_labels": {
+   "B": 1853,
+   "A": 1827,
+   "E": 1816,
+   "D": 1787,
+   "F": 1760,
+   "C": 1722
+  }
+ },
+ "api_error_status": {
+  "family": "api_error_status",
+  "candidates": 3043,
+  "conflicts_dropped": 6,
+  "items": 2636,
+  "splits": {
+   "train": 2075,
+   "test": 278,
+   "validation": 283
+  },
+  "labels": {
+   "400": 981,
+   "404": 463,
+   "409": 370,
+   "500": 327,
+   "403": 254,
+   "429": 241
+  },
+  "natural_labels": {
+   "400": 1317,
+   "404": 463,
+   "409": 370,
+   "500": 327,
+   "403": 254,
+   "429": 241
+  }
+ },
+ "program_output": {
+  "family": "program_output",
+  "candidates": 14195,
+  "conflicts_dropped": 0,
+  "items": 9000,
+  "splits": {
+   "train": 7031,
+   "test": 1086,
+   "validation": 883
+  },
+  "labels": {
+   "C": 1660,
+   "D": 1652,
+   "B": 1620,
+   "A": 1606,
+   "E": 1353,
+   "F": 1109
+  },
+  "natural_labels": {
+   "D": 2141,
+   "A": 2129,
+   "C": 2125,
+   "B": 2118,
+   "E": 1785,
+   "F": 1429
+  }
+ },
+ "tests_catch_the_bug": {
+  "family": "tests_catch_the_bug",
+  "candidates": 12326,
+  "conflicts_dropped": 0,
+  "items": 8000,
+  "splits": {
+   "train": 6400,
+   "test": 809,
+   "validation": 791
+  },
+  "labels": {
+   "yes": 4080,
+   "no": 3920
+  },
+  "natural_labels": {
+   "yes": 5859,
+   "no": 5312
+  }
+ },
+ "file_survives_commands": {
+  "family": "file_survives_commands",
+  "candidates": 12637,
+  "conflicts_dropped": 0,
+  "items": 8000,
+  "splits": {
+   "train": 6390,
+   "validation": 761,
+   "test": 849
+  },
+  "labels": {
+   "yes": 4080,
+   "no": 3920
+  },
+  "natural_labels": {
+   "yes": 6443,
+   "no": 6194
+  }
+ },
+ "change_is_on_branch": {
+  "family": "change_is_on_branch",
+  "candidates": 11169,
+  "conflicts_dropped": 0,
+  "items": 8000,
+  "splits": {
+   "train": 6437,
+   "test": 788,
+   "validation": 775
+  },
+  "labels": {
+   "yes": 4080,
+   "no": 3920
+  },
+  "natural_labels": {
+   "yes": 6267,
+   "no": 4886
+  }
+ },
+ "cron_next_run": {
+  "family": "cron_next_run",
+  "candidates": 8885,
+  "conflicts_dropped": 0,
+  "items": 6000,
+  "splits": {
+   "train": 4788,
+   "test": 625,
+   "validation": 587
+  },
+  "labels": {
+   "A": 1128,
+   "B": 1078,
+   "D": 1074,
+   "C": 1042,
+   "E": 953,
+   "F": 725
+  },
+  "natural_labels": {
+   "A": 1696,
+   "D": 1611,
+   "B": 1597,
+   "C": 1542,
+   "E": 1409,
+   "F": 1030
+  }
+ },
+ "change_inside_window": {
+  "family": "change_inside_window",
+  "candidates": 15162,
+  "conflicts_dropped": 0,
+  "items": 6000,
+  "splits": {
+   "train": 4812,
+   "test": 607,
+   "validation": 581
+  },
+  "labels": {
+   "no": 3030,
+   "yes": 2970
+  },
+  "natural_labels": {
+   "no": 7689,
+   "yes": 7473
+  }
+ },
+ "firewall_lets_through": {
+  "family": "firewall_lets_through",
+  "candidates": 10016,
+  "conflicts_dropped": 0,
+  "items": 6000,
+  "splits": {
+   "validation": 606,
+   "train": 4788,
+   "test": 606
+  },
+  "labels": {
+   "no": 3060,
+   "yes": 2940
+  },
+  "natural_labels": {
+   "no": 5245,
+   "yes": 4771
+  }
+ },
+ "team_that_must_review": {
+  "family": "team_that_must_review",
+  "candidates": 3892,
+  "conflicts_dropped": 0,
+  "items": 3892,
+  "splits": {
+   "validation": 434,
+   "train": 3150,
+   "test": 308
+  },
+  "labels": {
+   "D": 814,
+   "B": 814,
+   "A": 807,
+   "C": 793,
+   "E": 398,
+   "F": 266
+  },
+  "natural_labels": {
+   "B": 814,
+   "D": 814,
+   "A": 807,
+   "C": 793,
+   "E": 398,
+   "F": 266
+  }
+ },
+ "real_typo_in_text": {
+  "family": "real_typo_in_text",
+  "candidates": 569,
+  "conflicts_dropped": 0,
+  "items": 550,
+  "splits": {
+   "train": 430,
+   "validation": 67,
+   "test": 53
+  },
+  "labels": {
+   "no": 275,
+   "yes": 275
+  },
+  "natural_labels": {
+   "yes": 294,
+   "no": 275
+  }
+ },
+ "release_that_has_the_change": {
+  "family": "release_that_has_the_change",
+  "candidates": 6318,
+  "conflicts_dropped": 0,
+  "items": 6318,
+  "splits": {
+   "train": 4998,
+   "validation": 661,
+   "test": 659
+  },
+  "labels": {
+   "none": 1184,
+   "A": 1056,
+   "C": 1049,
+   "B": 1025,
+   "D": 1025,
+   "E": 979
+  },
+  "natural_labels": {
+   "none": 1184,
+   "A": 1056,
+   "C": 1049,
+   "B": 1025,
+   "D": 1025,
+   "E": 979
+  }
+ },
+ "issue_priority": {
+  "family": "issue_priority",
+  "candidates": 3150,
+  "conflicts_dropped": 2,
+  "items": 2456,
+  "splits": {
+   "train": 1952,
+   "test": 258,
+   "validation": 246
+  },
+  "labels": {
+   "1": 1059,
+   "2": 903,
+   "0": 353,
+   "3": 141
+  },
+  "natural_labels": {
+   "1": 1732,
+   "2": 903,
+   "0": 353,
+   "3": 141
+  }
+ },
+ "faulty_file": {
+  "family": "faulty_file",
+  "candidates": 3518,
+  "conflicts_dropped": 0,
+  "items": 3518,
+  "splits": {
+   "train": 2799,
+   "test": 336,
+   "validation": 383
+  },
+  "labels": {
+   "D": 603,
+   "A": 599,
+   "B": 592,
+   "C": 590,
+   "F": 574,
+   "E": 560
+  },
+  "natural_labels": {
+   "D": 603,
+   "A": 599,
+   "B": 592,
+   "C": 590,
+   "F": 574,
+   "E": 560
+  }
+ },
+ "issue_type": {
+  "family": "issue_type",
+  "candidates": 21456,
+  "conflicts_dropped": 1,
+  "items": 10135,
+  "splits": {
+   "train": 8064,
+   "validation": 1034,
+   "test": 1037
+  },
+  "labels": {
+   "feature": 3045,
+   "bug": 3045,
+   "test": 2128,
+   "question": 1015,
+   "docs": 902
+  },
+  "natural_labels": {
+   "bug": 12514,
+   "feature": 4873,
+   "test": 2128,
+   "question": 1015,
+   "docs": 902
+  }
+ },
+ "issue_team": {
+  "family": "issue_team",
+  "candidates": 8898,
+  "conflicts_dropped": 1,
+  "items": 5356,
+  "splits": {
+   "test": 558,
+   "train": 4236,
+   "validation": 562
+  },
+  "labels": {
+   "apps": 508,
+   "node": 508,
+   "scheduling": 508,
+   "api-machinery": 508,
+   "storage": 508,
+   "network": 508,
+   "auth": 382,
+   "cli": 366,
+   "windows": 237,
+   "testing": 235,
+   "release": 160,
+   "cloud-provider": 150,
+   "autoscaling": 150,
+   "cluster-lifecycle": 139,
+   "instrumentation": 127,
+   "architecture": 118,
+   "scalability": 108,
+   "docs": 47,
+   "security": 35,
+   "k8s-infra": 21,
+   "etcd": 19,
+   "contributor-experience": 14
+  },
+  "natural_labels": {
+   "node": 2271,
+   "api-machinery": 1445,
+   "network": 824,
+   "scheduling": 786,
+   "storage": 738,
+   "apps": 511,
+   "auth": 382,
+   "cli": 366,
+   "windows": 237,
+   "testing": 235,
+   "release": 160,
+   "autoscaling": 150,
+   "cloud-provider": 150,
+   "cluster-lifecycle": 139,
+   "instrumentation": 127,
+   "architecture": 118,
+   "scalability": 108,
+   "docs": 47,
+   "security": 35,
+   "k8s-infra": 21,
+   "etcd": 19,
+   "contributor-experience": 14
+  }
+ },
+ "issue_component": {
+  "family": "issue_component",
+  "candidates": 17258,
+  "conflicts_dropped": 0,
+  "items": 17242,
+  "splits": {
+   "train": 13711,
+   "test": 1789,
+   "validation": 1742
+  },
+  "labels": {
+   "B": 2961,
+   "D": 2932,
+   "F": 2926,
+   "C": 2823,
+   "E": 2814,
+   "A": 2786
+  },
+  "natural_labels": {
+   "B": 2961,
+   "D": 2932,
+   "F": 2926,
+   "C": 2823,
+   "E": 2814,
+   "A": 2786
+  }
+ },
+ "issue_outcome": {
+  "family": "issue_outcome",
+  "candidates": 41707,
+  "conflicts_dropped": 24,
+  "items": 9276,
+  "splits": {
+   "train": 7426,
+   "validation": 920,
+   "test": 930
+  },
+  "labels": {
+   "fixed": 3656,
+   "duplicate": 3528,
+   "rejected": 1828,
+   "no_repro": 264
+  },
+  "natural_labels": {
+   "fixed": 34827,
+   "duplicate": 3528,
+   "rejected": 1828,
+   "no_repro": 264
+  }
+ },
+ "pull_request_merged": {
+  "family": "pull_request_merged",
+  "candidates": 8720,
+  "conflicts_dropped": 9,
+  "items": 8558,
+  "splits": {
+   "train": 6862,
+   "validation": 832,
+   "test": 864
+  },
+  "labels": {
+   "yes": 4279,
+   "no": 4279
+  },
+  "natural_labels": {
+   "yes": 0.862,
+   "no": 0.138
+  }
+ }
+}

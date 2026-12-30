@@ -1,0 +1,113 @@
+{
+ "baton-rouge-311": {
+  "retrieved": "2026-12-30",
+  "rows": 300000,
+  "bytes": 10886943,
+  "sha256": "20fa9cb5859a04cdc66493f2d06bb858892a59b3eba3177d9e829aeff2bd333c",
+  "addresses": [
+   "https://data.brla.gov/resource/7ixm-mnvx.json?%24limit=50000&%24offset=0&%24select=id%2Ccreatedate%2Ccloseddate%2Cparenttype%2Ctypename%2Ccomments%2Cdepartment%2Cdivision%2Cstatusdesc&%24where=createdate%3E%272019-01-01%27+and+length%28comments%29%3E40+and+not+%28typename+like+%27%25MISSED+GARBAGE%25%27%29&%24order=id+desc",
+   "https://data.brla.gov/resource/7ixm-mnvx.json?%24limit=50000&%24offset=50000&%24select=id%2Ccreatedate%2Ccloseddate%2Cparenttype%2Ctypename%2Ccomments%2Cdepartment%2Cdivision%2Cstatusdesc&%24where=createdate%3E%272019-01-01%27+and+length%28comments%29%3E40+and+not+%28typename+like+%27%25MISSED+GARBAGE%25%27%29&%24order=id+desc",
+   "https://data.brla.gov/resource/7ixm-mnvx.json?%24limit=50000&%24offset=100000&%24select=id%2Ccreatedate%2Ccloseddate%2Cparenttype%2Ctypename%2Ccomments%2Cdepartment%2Cdivision%2Cstatusdesc&%24where=createdate%3E%272019-01-01%27+and+length%28comments%29%3E40+and+not+%28typename+like+%27%25MISSED+GARBAGE%25%27%29&%24order=id+desc",
+   "https://data.brla.gov/resource/7ixm-mnvx.json?%24limit=50000&%24offset=150000&%24select=id%2Ccreatedate%2Ccloseddate%2Cparenttype%2Ctypename%2Ccomments%2Cdepartment%2Cdivision%2Cstatusdesc&%24where=createdate%3E%272019-01-01%27+and+length%28comments%29%3E40+and+not+%28typename+like+%27%25MISSED+GARBAGE%25%27%29&%24order=id+desc",
+   "https://data.brla.gov/resource/7ixm-mnvx.json?%24limit=50000&%24offset=200000&%24select=id%2Ccreatedate%2Ccloseddate%2Cparenttype%2Ctypename%2Ccomments%2Cdepartment%2Cdivision%2Cstatusdesc&%24where=createdate%3E%272019-01-01%27+and+length%28comments%29%3E40+and+not+%28typename+like+%27%25MISSED+GARBAGE%25%27%29&%24order=id+desc"
+  ],
+  "address_count": 6
+ },
+ "canada-access-to-information-summaries": {
+  "retrieved": "2026-12-30",
+  "rows": 206397,
+  "bytes": 12026987,
+  "sha256": "a49671d253e2a534a042b18f209abcd177ff52d9c24d0ffa0f3aae6df8951b61",
+  "addresses": [
+   "https://open.canada.ca/data/dataset/0797e893-751e-4695-8229-a5066e4fe43c/resource/19383ca2-b01a-487d-88f7-e1ffbc7d39c2/download/ati-all.csv"
+  ],
+  "address_count": 1
+ },
+ "census-industry-occupation-write-ins": {
+  "retrieved": "2026-12-30",
+  "rows": 31492,
+  "bytes": 528302,
+  "sha256": "dec41d7e8f46e4f61e1d3488e3b876756dbf37cd738d44674b1a05c89c795c29",
+  "addresses": [
+   "https://www2.census.gov/programs-surveys/demo/guidance/industry-occupation/pub-io-write-ins-acs2019.xlsx",
+   "https://www2.census.gov/programs-surveys/demo/guidance/industry-occupation/pub-io-write-ins-acs2009.xlsx",
+   "https://www2.census.gov/programs-surveys/demo/guidance/industry-occupation/pub-io-write-ins-acs2024.xlsx"
+  ],
+  "address_count": 3
+ },
+ "nyc-city-record": {
+  "retrieved": "2026-12-30",
+  "rows": 64371,
+  "bytes": 9670276,
+  "sha256": "cd6f585f24b870fc358eb41b568710350fff8ae4b41f4660630dee6e645df65b",
+  "addresses": [
+   "https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24limit=50000&%24offset=0&%24select=request_id%2Cstart_date%2Cagency_name%2Ctype_of_notice_description%2Ccategory_description%2Cshort_title%2Cselection_method_description%2Csection_name%2Cspecial_case_reason_description%2Cadditional_description_1&%24where=section_name+in%28%27Procurement%27%2C%27Contract+Award+Hearings%27%29+and+length%28additional_description_1%29%3E80&%24order=request_id",
+   "https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24limit=50000&%24offset=50000&%24select=request_id%2Cstart_date%2Cagency_name%2Ctype_of_notice_description%2Ccategory_description%2Cshort_title%2Cselection_method_description%2Csection_name%2Cspecial_case_reason_description%2Cadditional_description_1&%24where=section_name+in%28%27Procurement%27%2C%27Contract+Award+Hearings%27%29+and+length%28additional_description_1%29%3E80&%24order=request_id"
+  ],
+  "address_count": 2
+ },
+ "uk-parliament-petitions": {
+  "retrieved": "2026-12-30",
+  "rows": 46660,
+  "bytes": 11115897,
+  "sha256": "2bbb4db1e16d29ac9ac5f34551768821ee9e40eb7060a4a87af0662e09b47d1d",
+  "addresses": [
+   "https://petition.parliament.uk/petitions.json?state=rejected",
+   "https://petition.parliament.uk/petitions.json?state=rejected&page=2",
+   "https://petition.parliament.uk/petitions.json?state=rejected&page=3",
+   "https://petition.parliament.uk/petitions.json?state=rejected&page=4",
+   "https://petition.parliament.uk/petitions.json?state=rejected&page=5"
+  ],
+  "address_count": 1869
+ },
+ "uk-parliament-written-questions": {
+  "retrieved": "2026-12-30",
+  "rows": 32308,
+  "bytes": 1781863,
+  "sha256": "0747c4b57593b30cf02dfefb1f72ae7640d619d3dddfb057345860683b83a3d6",
+  "addresses": [
+   "https://questions-statements-api.parliament.uk/api/writtenquestions/questions?take=500&skip=0&tabledWhenFrom=2023-03-01&tabledWhenTo=2023-03-15",
+   "https://questions-statements-api.parliament.uk/api/writtenquestions/questions?take=500&skip=0&tabledWhenFrom=2023-03-16&tabledWhenTo=2023-03-28",
+   "https://questions-statements-api.parliament.uk/api/writtenquestions/questions?take=500&skip=0&tabledWhenFrom=2023-04-01&tabledWhenTo=2023-04-15",
+   "https://questions-statements-api.parliament.uk/api/writtenquestions/questions?take=500&skip=0&tabledWhenFrom=2023-04-16&tabledWhenTo=2023-04-28",
+   "https://questions-statements-api.parliament.uk/api/writtenquestions/questions?take=500&skip=0&tabledWhenFrom=2023-05-01&tabledWhenTo=2023-05-15"
+  ],
+  "address_count": 116
+ },
+ "us-sam-contract-opportunities": {
+  "retrieved": "2026-12-30",
+  "rows": 54335,
+  "bytes": 15267386,
+  "sha256": "bf49506d7e225fa20f1a41e0b2d78ca7c57b2bb74252486ffe5f7361f6184449",
+  "addresses": [
+   "https://sam.gov/api/prod/fileextractservices/v1/api/download/Contract%20Opportunities/datagov/ContractOpportunitiesFullCSV.csv?privacy=Public"
+  ],
+  "address_count": 1
+ },
+ "us-unified-agenda": {
+  "retrieved": "2026-12-30",
+  "rows": 118297,
+  "bytes": 24278589,
+  "sha256": "4bf303115aaaa596136eb10a119a7440fe1482e65e53c26174f7b6215452d1aa",
+  "addresses": [
+   "https://www.reginfo.gov/public/do/XMLViewFileAction?f=REGINFO_RIN_DATA_200904.xml",
+   "https://www.reginfo.gov/public/do/XMLViewFileAction?f=REGINFO_RIN_DATA_200910.xml",
+   "https://www.reginfo.gov/public/do/XMLViewFileAction?f=REGINFO_RIN_DATA_201004.xml",
+   "https://www.reginfo.gov/public/do/XMLViewFileAction?f=REGINFO_RIN_DATA_201010.xml",
+   "https://www.reginfo.gov/public/do/XMLViewFileAction?f=REGINFO_RIN_DATA_201104.xml"
+  ],
+  "address_count": 32
+ },
+ "usda-snap-quality-control": {
+  "retrieved": "2026-12-30",
+  "rows": 130058,
+  "bytes": 3105724,
+  "sha256": "10e978565c77e87df08f99f5c5005ae8985299fb308f20bd16c4975092a657c5",
+  "addresses": [
+   "https://snapqcdata.net/sites/default/files/2024-05/qcfy2022_csv.zip",
+   "https://snapqcdata.net/sites/default/files/2025-03/qcfy2023_csv.zip",
+   "https://snapqcdata.net/sites/default/files/2026-08/qcfy2024_csv.zip"
+  ],
+  "address_count": 3
+ }
+}

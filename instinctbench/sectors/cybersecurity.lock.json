@@ -1,0 +1,112 @@
+{
+ "cisa-kev": {
+  "retrieved": "2026-12-30",
+  "rows": 1874,
+  "bytes": 25491,
+  "sha256": "e50d67257bd7c8b5a60a793e5b790eb498ec6fc878aeb92ddcf47f6d390127ad",
+  "addresses": [
+   "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+  ],
+  "address_count": 1
+ },
+ "disa-stig-library": {
+  "retrieved": "2026-12-30",
+  "rows": 19869,
+  "bytes": 4865278,
+  "sha256": "fed9d7f329313aba4a306e387508377127db404a72771cccfb05e96250823606",
+  "addresses": [
+   "https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_SRG-STIG_Library_October_2026.zip"
+  ],
+  "address_count": 1
+ },
+ "github-advisory-database": {
+  "retrieved": "2026-12-30",
+  "rows": 39014,
+  "bytes": 20379009,
+  "sha256": "31db5038b220f8fde4043711bdf675d1b3c64a8a45ab990a9359495b7663ec86",
+  "addresses": [
+   "https://github.com/github/advisory-database.git"
+  ],
+  "address_count": 1
+ },
+ "hhs-breach-portal": {
+  "retrieved": "2026-12-30",
+  "rows": 8203,
+  "bytes": 429427,
+  "sha256": "667d822ee379a130804ec0353bece2b6543c392cfdb80825b815feb195765a84",
+  "addresses": [
+   "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+  ],
+  "address_count": 1
+ },
+ "mitre-attack": {
+  "retrieved": "2026-12-30",
+  "rows": 22645,
+  "bytes": 1462328,
+  "sha256": "82dfd265ab40c4967df87ba08627cca8c551ae146029441c821bdacd311e8922",
+  "addresses": [
+   "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json",
+   "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack.json",
+   "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack.json"
+  ],
+  "address_count": 3
+ },
+ "mitre-cwe": {
+  "retrieved": "2026-12-30",
+  "rows": 985,
+  "bytes": 63560,
+  "sha256": "a083c1cd3f5c6acb961ed6e80631dc75ba542324d17b8b9c5bd98e1d1ea3153b",
+  "addresses": [
+   "https://cwe.mitre.org/data/xml/cwec_latest.xml.zip"
+  ],
+  "address_count": 1
+ },
+ "nist-sp800-53": {
+  "retrieved": "2026-12-30",
+  "rows": 8655,
+  "bytes": 384376,
+  "sha256": "ccb6bc2a35e1eaf5819865ed657985a8adf5feb06740dbbdeb464026ada9fc8e",
+  "addresses": [
+   "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json"
+  ],
+  "address_count": 1
+ },
+ "nvd-cve": {
+  "retrieved": "2026-12-30",
+  "rows": 357685,
+  "bytes": 39757966,
+  "sha256": "bde3b248dec9fee77d8fd0cf9025a85b9e3512ae6f89ec82fa342eff3fdfb93a",
+  "addresses": [
+   "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2016.json.gz",
+   "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2017.json.gz",
+   "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2018.json.gz",
+   "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2019.json.gz",
+   "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2020.json.gz"
+  ],
+  "address_count": 11
+ },
+ "red-hat-security-data": {
+  "retrieved": "2026-12-30",
+  "rows": 65052,
+  "bytes": 2373180,
+  "sha256": "cbd223142386cdd8c6fcd1ceb175410f841afd84a2f0e9612e0a59243b44cbb1",
+  "addresses": [
+   "https://access.redhat.com/hydra/rest/securitydata/cve.json?after=2014-01-01&per_page=5000&page=1",
+   "https://access.redhat.com/hydra/rest/securitydata/cve.json?after=2014-01-01&per_page=5000&page=2",
+   "https://access.redhat.com/hydra/rest/securitydata/cve.json?after=2014-01-01&per_page=5000&page=3",
+   "https://access.redhat.com/hydra/rest/securitydata/cve.json?after=2014-01-01&per_page=5000&page=4",
+   "https://access.redhat.com/hydra/rest/securitydata/cve.json?after=2014-01-01&per_page=5000&page=5"
+  ],
+  "address_count": 14
+ },
+ "splunk-security-content": {
+  "retrieved": "2026-12-30",
+  "rows": 2267,
+  "bytes": 404121,
+  "sha256": "bdba71e6e80a110ae13444eaa2b3007e6067e0841b4fc185c160a1436a4cc9e0",
+  "addresses": [
+   "https://github.com/splunk/security_content.git"
+  ],
+  "address_count": 1
+ }
+}

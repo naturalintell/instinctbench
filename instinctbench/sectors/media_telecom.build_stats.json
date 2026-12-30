@@ -1,0 +1,463 @@
+{
+ "next_hop_for_address": {
+  "family": "next_hop_for_address",
+  "candidates": 36975,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 18587,
+   "validation": 2551,
+   "test": 2862
+  },
+  "labels": {
+   "B": 4079,
+   "E": 4057,
+   "F": 4030,
+   "C": 3982,
+   "D": 3958,
+   "A": 3894
+  },
+  "natural_labels": {
+   "E": 6265,
+   "B": 6244,
+   "F": 6173,
+   "D": 6166,
+   "A": 6073,
+   "C": 6054
+  }
+ },
+ "phone_number_type": {
+  "family": "phone_number_type",
+  "candidates": 12963,
+  "conflicts_dropped": 3,
+  "items": 8370,
+  "splits": {
+   "train": 6690,
+   "test": 803,
+   "validation": 877
+  },
+  "labels": {
+   "fixedLine": 1896,
+   "mobile": 1896,
+   "premiumRate": 1178,
+   "voip": 940,
+   "tollFree": 813,
+   "uan": 632,
+   "personalNumber": 497,
+   "sharedCost": 357,
+   "pager": 161
+  },
+  "natural_labels": {
+   "mobile": 4399,
+   "fixedLine": 3980,
+   "premiumRate": 1178,
+   "voip": 940,
+   "tollFree": 813,
+   "uan": 632,
+   "personalNumber": 497,
+   "sharedCost": 357,
+   "pager": 161
+  }
+ },
+ "broadband_funding_outcome": {
+  "family": "broadband_funding_outcome",
+  "candidates": 39893,
+  "conflicts_dropped": 30,
+  "items": 24000,
+  "splits": {
+   "train": 19018,
+   "validation": 2483,
+   "test": 2499
+  },
+  "labels": {
+   "2": 16000,
+   "1": 5938,
+   "0": 2062
+  },
+  "natural_labels": {
+   "0": 0.02,
+   "1": 0.165,
+   "2": 0.815
+  }
+ },
+ "funding_request_adds_up": {
+  "family": "funding_request_adds_up",
+  "candidates": 23754,
+  "conflicts_dropped": 0,
+  "items": 21632,
+  "splits": {
+   "train": 17132,
+   "test": 2219,
+   "validation": 2281
+  },
+  "labels": {
+   "no": 11649,
+   "yes": 9983
+  },
+  "natural_labels": {
+   "no": 11649,
+   "yes": 9983
+  }
+ },
+ "network_equipment_type": {
+  "family": "network_equipment_type",
+  "candidates": 8964,
+  "conflicts_dropped": 0,
+  "items": 5517,
+  "splits": {
+   "train": 4497,
+   "validation": 597,
+   "test": 423
+  },
+  "labels": {
+   "cabling": 627,
+   "switch": 627,
+   "ups": 627,
+   "installation": 627,
+   "licence": 627,
+   "access_point": 627,
+   "firewall": 369,
+   "connectors": 297,
+   "racks": 284,
+   "module": 241,
+   "transceiver": 209,
+   "fees": 143,
+   "wireless_controller": 69,
+   "antenna": 65,
+   "router": 40,
+   "caching": 38
+  },
+  "natural_labels": {
+   "switch": 1924,
+   "licence": 1559,
+   "access_point": 1067,
+   "cabling": 1064,
+   "ups": 941,
+   "installation": 654,
+   "firewall": 369,
+   "connectors": 297,
+   "racks": 284,
+   "module": 241,
+   "transceiver": 209,
+   "fees": 143,
+   "wireless_controller": 69,
+   "antenna": 65,
+   "router": 40,
+   "caching": 38
+  }
+ },
+ "call_time_allowed": {
+  "family": "call_time_allowed",
+  "candidates": 24649,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19574,
+   "test": 2240,
+   "validation": 2186
+  },
+  "labels": {
+   "yes": 12113,
+   "no": 11887
+  },
+  "natural_labels": {
+   "yes": 12428,
+   "no": 12221
+  }
+ },
+ "caller_number_reported_again": {
+  "family": "caller_number_reported_again",
+  "candidates": 153374,
+  "conflicts_dropped": 12,
+  "items": 19282,
+  "splits": {
+   "validation": 1945,
+   "train": 15482,
+   "test": 1855
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 7042
+  },
+  "natural_labels": {
+   "no": 145223,
+   "yes": 7042
+  }
+ },
+ "real_impossible_caller_id": {
+  "family": "real_impossible_caller_id",
+  "candidates": 934,
+  "conflicts_dropped": 0,
+  "items": 934,
+  "splits": {
+   "test": 109,
+   "train": 727,
+   "validation": 98
+  },
+  "labels": {
+   "yes": 700,
+   "no": 234
+  },
+  "natural_labels": {
+   "yes": 700,
+   "no": 234
+  }
+ },
+ "political_ad_report_on_time": {
+  "family": "political_ad_report_on_time",
+  "candidates": 40592,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19292,
+   "validation": 1918,
+   "test": 2790
+  },
+  "labels": {
+   "in_time": 12422,
+   "late": 6065,
+   "not_due": 5513
+  },
+  "natural_labels": {
+   "in_time": 20272,
+   "late": 9937,
+   "not_due": 8889
+  }
+ },
+ "real_ad_running_total": {
+  "family": "real_ad_running_total",
+  "candidates": 556,
+  "conflicts_dropped": 0,
+  "items": 547,
+  "splits": {
+   "train": 480,
+   "validation": 31,
+   "test": 36
+  },
+  "labels": {
+   "no": 398,
+   "yes": 149
+  },
+  "natural_labels": {
+   "no": 398,
+   "yes": 149
+  }
+ },
+ "route_origin_validity": {
+  "family": "route_origin_validity",
+  "candidates": 70696,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "validation": 2629,
+   "test": 2833,
+   "train": 18538
+  },
+  "labels": {
+   "invalid": 11959,
+   "valid": 6031,
+   "not_found": 6010
+  },
+  "natural_labels": {
+   "invalid": 35203,
+   "not_found": 17813,
+   "valid": 17680
+  }
+ },
+ "copyright_renewed": {
+  "family": "copyright_renewed",
+  "candidates": 58353,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19243,
+   "validation": 2336,
+   "test": 2421
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 11760
+  },
+  "natural_labels": {
+   "no": 38930,
+   "yes": 19233
+  }
+ },
+ "museum_object_class": {
+  "family": "museum_object_class",
+  "candidates": 40017,
+  "conflicts_dropped": 0,
+  "items": 14687,
+  "splits": {
+   "train": 11623,
+   "test": 1521,
+   "validation": 1543
+  },
+  "labels": {
+   "drawing": 1530,
+   "print": 1530,
+   "photograph": 1530,
+   "design": 1530,
+   "illustrated_book": 1530,
+   "architecture": 1530,
+   "sculpture": 1408,
+   "painting": 1287,
+   "video": 761,
+   "multiple": 700,
+   "installation": 510,
+   "periodical": 316,
+   "audio": 298,
+   "ephemera": 109,
+   "notebook": 65,
+   "film": 53
+  },
+  "natural_labels": {
+   "print": 9147,
+   "drawing": 7070,
+   "illustrated_book": 4628,
+   "design": 4596,
+   "photograph": 3486,
+   "architecture": 2083,
+   "sculpture": 1408,
+   "painting": 1287,
+   "video": 761,
+   "multiple": 700,
+   "installation": 510,
+   "periodical": 316,
+   "audio": 298,
+   "ephemera": 109,
+   "notebook": 65,
+   "film": 53
+  }
+ },
+ "news_code_for_definition": {
+  "family": "news_code_for_definition",
+  "candidates": 6251,
+  "conflicts_dropped": 0,
+  "items": 5923,
+  "splits": {
+   "test": 600,
+   "train": 4671,
+   "validation": 652
+  },
+  "labels": {
+   "B": 1030,
+   "A": 1023,
+   "D": 1021,
+   "C": 1019,
+   "E": 977,
+   "F": 853
+  },
+  "natural_labels": {
+   "B": 1030,
+   "A": 1023,
+   "D": 1021,
+   "C": 1019,
+   "E": 977,
+   "F": 853
+  }
+ },
+ "news_headline": {
+  "family": "news_headline",
+  "candidates": 10100,
+  "conflicts_dropped": 0,
+  "items": 10100,
+  "splits": {
+   "train": 8086,
+   "test": 1002,
+   "validation": 1012
+  },
+  "labels": {
+   "E": 2057,
+   "C": 2048,
+   "B": 2001,
+   "A": 1998,
+   "D": 1996
+  },
+  "natural_labels": {
+   "E": 2057,
+   "C": 2048,
+   "B": 2001,
+   "A": 1998,
+   "D": 1996
+  }
+ },
+ "statement_in_news_story": {
+  "family": "statement_in_news_story",
+  "candidates": 7345,
+  "conflicts_dropped": 0,
+  "items": 7345,
+  "splits": {
+   "test": 731,
+   "train": 5870,
+   "validation": 744
+  },
+  "labels": {
+   "supported": 2965,
+   "different": 2332,
+   "not_said": 2048
+  },
+  "natural_labels": {
+   "supported": 2965,
+   "different": 2332,
+   "not_said": 2048
+  }
+ },
+ "story_filed_under_topic": {
+  "family": "story_filed_under_topic",
+  "candidates": 21219,
+  "conflicts_dropped": 0,
+  "items": 21219,
+  "splits": {
+   "test": 2021,
+   "train": 17023,
+   "validation": 2175
+  },
+  "labels": {
+   "no": 10781,
+   "yes": 10438
+  },
+  "natural_labels": {
+   "no": 10781,
+   "yes": 10438
+  }
+ },
+ "broadcast_complaint_upheld": {
+  "family": "broadcast_complaint_upheld",
+  "candidates": 2557,
+  "conflicts_dropped": 0,
+  "items": 1572,
+  "splits": {
+   "train": 1232,
+   "validation": 171,
+   "test": 169
+  },
+  "labels": {
+   "no": 1179,
+   "yes": 393
+  },
+  "natural_labels": {
+   "no": 2163,
+   "yes": 393
+  }
+ },
+ "complaint_raises_standard": {
+  "family": "complaint_raises_standard",
+  "candidates": 6150,
+  "conflicts_dropped": 0,
+  "items": 6150,
+  "splits": {
+   "train": 4838,
+   "validation": 626,
+   "test": 686
+  },
+  "labels": {
+   "no": 3210,
+   "yes": 2940
+  },
+  "natural_labels": {
+   "no": 3210,
+   "yes": 2940
+  }
+ }
+}

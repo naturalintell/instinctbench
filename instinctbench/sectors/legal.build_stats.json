@@ -1,0 +1,550 @@
+{
+ "civil_case_ending": {
+  "family": "civil_case_ending",
+  "candidates": 89555,
+  "conflicts_dropped": 261,
+  "items": 22000,
+  "splits": {
+   "validation": 2166,
+   "train": 17605,
+   "test": 2229
+  },
+  "labels": {
+   "agreed": 8800,
+   "decided": 5879,
+   "elsewhere": 3606,
+   "dismissed": 2012,
+   "default": 1703
+  },
+  "natural_labels": {
+   "agreed": 43640,
+   "decided": 17997,
+   "elsewhere": 10920,
+   "dismissed": 5972,
+   "default": 5248
+  }
+ },
+ "civil_judgment_winner": {
+  "family": "civil_judgment_winner",
+  "candidates": 49240,
+  "conflicts_dropped": 11,
+  "items": 16000,
+  "splits": {
+   "train": 12801,
+   "validation": 1566,
+   "test": 1633
+  },
+  "labels": {
+   "no": 8160,
+   "yes": 7840
+  },
+  "natural_labels": {
+   "no": 39837,
+   "yes": 8852
+  }
+ },
+ "civil_case_duration": {
+  "family": "civil_case_duration",
+  "candidates": 56320,
+  "conflicts_dropped": 267,
+  "items": 20000,
+  "splits": {
+   "train": 15931,
+   "test": 2048,
+   "validation": 2021
+  },
+  "labels": {
+   "2": 4825,
+   "3": 4635,
+   "0": 4440,
+   "1": 3369,
+   "4": 2731
+  },
+  "natural_labels": {
+   "2": 12931,
+   "3": 12244,
+   "0": 11962,
+   "1": 8987,
+   "4": 7340
+  }
+ },
+ "appeal_deadline": {
+  "family": "appeal_deadline",
+  "candidates": 35104,
+  "conflicts_dropped": 0,
+  "items": 14000,
+  "splits": {
+   "train": 11219,
+   "test": 1362,
+   "validation": 1419
+  },
+  "labels": {
+   "C": 2436,
+   "E": 2418,
+   "D": 2410,
+   "B": 2383,
+   "A": 2356,
+   "F": 1997
+  },
+  "natural_labels": {
+   "D": 6166,
+   "B": 6086,
+   "C": 6017,
+   "E": 5971,
+   "A": 5952,
+   "F": 4911
+  }
+ },
+ "sentence_vs_guideline_range": {
+  "family": "sentence_vs_guideline_range",
+  "candidates": 93345,
+  "conflicts_dropped": 6795,
+  "items": 20000,
+  "splits": {
+   "train": 15989,
+   "test": 2028,
+   "validation": 1983
+  },
+  "labels": {
+   "within": 7324,
+   "government": 6733,
+   "below": 5220,
+   "above": 723
+  },
+  "natural_labels": {
+   "within": 11608,
+   "government": 10704,
+   "below": 8179,
+   "above": 1115
+  }
+ },
+ "contract_clause_heading": {
+  "family": "contract_clause_heading",
+  "candidates": 5420,
+  "conflicts_dropped": 0,
+  "items": 5371,
+  "splits": {
+   "test": 464,
+   "train": 4122,
+   "validation": 785
+  },
+  "labels": {
+   "C": 939,
+   "D": 921,
+   "F": 910,
+   "E": 877,
+   "A": 865,
+   "B": 859
+  },
+  "natural_labels": {
+   "C": 939,
+   "D": 921,
+   "F": 910,
+   "E": 877,
+   "A": 865,
+   "B": 859
+  }
+ },
+ "contract_silent_change": {
+  "family": "contract_silent_change",
+  "candidates": 4863,
+  "conflicts_dropped": 0,
+  "items": 4843,
+  "splits": {
+   "train": 3907,
+   "test": 404,
+   "validation": 532
+  },
+  "labels": {
+   "no": 2433,
+   "yes": 2410
+  },
+  "natural_labels": {
+   "no": 2433,
+   "yes": 2410
+  }
+ },
+ "guideline_range": {
+  "family": "guideline_range",
+  "candidates": 42689,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "validation": 1635,
+   "train": 12830,
+   "test": 1535
+  },
+  "labels": {
+   "E": 3252,
+   "D": 3245,
+   "C": 3205,
+   "A": 3200,
+   "B": 3098
+  },
+  "natural_labels": {
+   "E": 7698,
+   "D": 7691,
+   "C": 7664,
+   "A": 7544,
+   "B": 7515
+  }
+ },
+ "trademark_class": {
+  "family": "trademark_class",
+  "candidates": 82082,
+  "conflicts_dropped": 71,
+  "items": 18000,
+  "splits": {
+   "train": 14325,
+   "test": 1849,
+   "validation": 1826
+  },
+  "labels": {
+   "9": 1668,
+   "35": 1652,
+   "25": 1630,
+   "41": 1519,
+   "42": 1063,
+   "3": 839,
+   "5": 716,
+   "36": 658,
+   "28": 645,
+   "16": 586,
+   "21": 576,
+   "11": 454,
+   "20": 452,
+   "10": 429,
+   "44": 423,
+   "30": 404,
+   "12": 320,
+   "7": 306,
+   "18": 270,
+   "43": 261,
+   "14": 247,
+   "37": 245,
+   "29": 209,
+   "45": 206,
+   "1": 203,
+   "32": 176,
+   "24": 163,
+   "6": 163,
+   "8": 152,
+   "33": 152,
+   "39": 149,
+   "38": 140,
+   "31": 134,
+   "19": 119,
+   "40": 105,
+   "26": 102,
+   "17": 80,
+   "34": 75,
+   "2": 68,
+   "27": 65,
+   "4": 56,
+   "22": 52,
+   "13": 35,
+   "15": 26,
+   "23": 7
+  },
+  "natural_labels": {
+   "9": 7718,
+   "25": 6311,
+   "35": 6154,
+   "41": 5747,
+   "42": 3998,
+   "3": 3071,
+   "5": 2659,
+   "28": 2541,
+   "36": 2507,
+   "16": 2301,
+   "21": 2211,
+   "20": 1731,
+   "11": 1668,
+   "10": 1533,
+   "44": 1517,
+   "30": 1476,
+   "7": 1225,
+   "12": 1220,
+   "43": 1030,
+   "18": 999,
+   "37": 972,
+   "14": 863,
+   "29": 779,
+   "1": 750,
+   "45": 737,
+   "24": 651,
+   "6": 631,
+   "32": 618,
+   "39": 602,
+   "8": 556,
+   "38": 540,
+   "33": 526,
+   "19": 458,
+   "31": 450,
+   "26": 441,
+   "40": 439,
+   "34": 319,
+   "17": 311,
+   "2": 220,
+   "4": 201,
+   "22": 192,
+   "27": 192,
+   "13": 155,
+   "15": 126,
+   "23": 30
+  }
+ },
+ "trademark_disclaimer": {
+  "family": "trademark_disclaimer",
+  "candidates": 7257,
+  "conflicts_dropped": 0,
+  "items": 7246,
+  "splits": {
+   "train": 5816,
+   "test": 704,
+   "validation": 726
+  },
+  "labels": {
+   "A": 1854,
+   "C": 1846,
+   "B": 1806,
+   "D": 1496,
+   "E": 244
+  },
+  "natural_labels": {
+   "A": 1854,
+   "C": 1846,
+   "B": 1806,
+   "D": 1496,
+   "E": 244
+  }
+ },
+ "trademark_maintenance_window": {
+  "family": "trademark_maintenance_window",
+  "candidates": 23983,
+  "conflicts_dropped": 0,
+  "items": 14000,
+  "splits": {
+   "train": 11228,
+   "test": 1393,
+   "validation": 1379
+  },
+  "labels": {
+   "none": 2404,
+   "renew": 2367,
+   "use": 2351,
+   "use_grace": 2337,
+   "expired": 2296,
+   "renew_grace": 2245
+  },
+  "natural_labels": {
+   "use": 4101,
+   "none": 4064,
+   "use_grace": 4057,
+   "renew": 3980,
+   "expired": 3950,
+   "renew_grace": 3831
+  }
+ },
+ "patent_claim_parent": {
+  "family": "patent_claim_parent",
+  "candidates": 19838,
+  "conflicts_dropped": 0,
+  "items": 14000,
+  "splits": {
+   "validation": 1422,
+   "test": 1407,
+   "train": 11171
+  },
+  "labels": {
+   "B": 3219,
+   "A": 3176,
+   "C": 3154,
+   "D": 2410,
+   "E": 2041
+  },
+  "natural_labels": {
+   "B": 4524,
+   "C": 4505,
+   "A": 4426,
+   "D": 3474,
+   "E": 2905
+  }
+ },
+ "employment_claim_type": {
+  "family": "employment_claim_type",
+  "candidates": 4308,
+  "conflicts_dropped": 0,
+  "items": 4308,
+  "splits": {
+   "train": 3496,
+   "test": 389,
+   "validation": 423
+  },
+  "labels": {
+   "E": 911,
+   "C": 878,
+   "A": 846,
+   "D": 840,
+   "B": 833
+  },
+  "natural_labels": {
+   "E": 911,
+   "C": 878,
+   "A": 846,
+   "D": 840,
+   "B": 833
+  }
+ },
+ "eu_corrigendum_reading": {
+  "family": "eu_corrigendum_reading",
+  "candidates": 1841,
+  "conflicts_dropped": 0,
+  "items": 1837,
+  "splits": {
+   "train": 1512,
+   "validation": 178,
+   "test": 147
+  },
+  "labels": {
+   "A": 925,
+   "B": 912
+  },
+  "natural_labels": {
+   "A": 925,
+   "B": 912
+  }
+ },
+ "opinion_role": {
+  "family": "opinion_role",
+  "candidates": 6058,
+  "conflicts_dropped": 0,
+  "items": 6032,
+  "splits": {
+   "train": 4823,
+   "test": 604,
+   "validation": 605
+  },
+  "labels": {
+   "majority": 2827,
+   "dissent": 2299,
+   "concurrence": 906
+  },
+  "natural_labels": {
+   "majority": 0.5,
+   "dissent": 0.34,
+   "concurrence": 0.16
+  }
+ },
+ "cited_authority": {
+  "family": "cited_authority",
+  "candidates": 3395,
+  "conflicts_dropped": 0,
+  "items": 3389,
+  "splits": {
+   "train": 2723,
+   "test": 342,
+   "validation": 324
+  },
+  "labels": {
+   "A": 769,
+   "B": 741,
+   "C": 741,
+   "D": 731,
+   "E": 407
+  },
+  "natural_labels": {
+   "A": 769,
+   "B": 741,
+   "C": 741,
+   "D": 731,
+   "E": 407
+  }
+ },
+ "case_citation_check": {
+  "family": "case_citation_check",
+  "candidates": 2447,
+  "conflicts_dropped": 0,
+  "items": 2447,
+  "splits": {
+   "validation": 231,
+   "train": 1957,
+   "test": 259
+  },
+  "labels": {
+   "yes": 1253,
+   "no": 1194
+  },
+  "natural_labels": {
+   "yes": 1253,
+   "no": 1194
+  }
+ },
+ "veterans_appeal_granted": {
+  "family": "veterans_appeal_granted",
+  "candidates": 2442,
+  "conflicts_dropped": 0,
+  "items": 2442,
+  "splits": {
+   "train": 1942,
+   "validation": 245,
+   "test": 255
+  },
+  "labels": {
+   "yes": 1233,
+   "no": 1209
+  },
+  "natural_labels": {
+   "yes": 1233,
+   "no": 1209
+  }
+ },
+ "immigration_petition_type": {
+  "family": "immigration_petition_type",
+  "candidates": 2301,
+  "conflicts_dropped": 0,
+  "items": 2283,
+  "splits": {
+   "test": 235,
+   "train": 1802,
+   "validation": 246
+  },
+  "labels": {
+   "B": 476,
+   "C": 470,
+   "A": 454,
+   "E": 450,
+   "D": 433
+  },
+  "natural_labels": {
+   "B": 476,
+   "C": 470,
+   "A": 454,
+   "E": 450,
+   "D": 433
+  }
+ },
+ "claim_presented_date": {
+  "family": "claim_presented_date",
+  "candidates": 1778,
+  "conflicts_dropped": 0,
+  "items": 1778,
+  "splits": {
+   "train": 1414,
+   "validation": 191,
+   "test": 173
+  },
+  "labels": {
+   "C": 471,
+   "B": 449,
+   "D": 442,
+   "A": 416
+  },
+  "natural_labels": {
+   "C": 471,
+   "B": 449,
+   "D": 442,
+   "A": 416
+  }
+ }
+}

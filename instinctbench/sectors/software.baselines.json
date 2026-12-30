@@ -1,0 +1,233 @@
+{
+ "commit_later_reverted": {
+  "test_n": 1500,
+  "majority": 0.5187,
+  "words": 0.624
+ },
+ "commit_introduced_bug": {
+  "test_n": 1500,
+  "majority": 0.5207,
+  "words": 0.662
+ },
+ "fix_belongs_on_stable": {
+  "test_n": 1500,
+  "majority": 0.5167,
+  "words": 0.7467
+ },
+ "commit_change_type": {
+  "test_n": 1500,
+  "majority": 0.2847,
+  "words": 0.7193
+ },
+ "diff_matches_message": {
+  "test_n": 1257,
+  "majority": 0.5076,
+  "words": 0.5115
+ },
+ "which_version_is_fixed": {
+  "test_n": 230,
+  "majority": 0.5174,
+  "words": 0.5435
+ },
+ "commit_that_caused_bug": {
+  "test_n": 1500,
+  "majority": 0.18,
+  "overlap": 0.402
+ },
+ "function_description": {
+  "test_n": 1500,
+  "majority": 0.1827,
+  "overlap": 0.5287
+ },
+ "function_was_altered": {
+  "test_n": 1500,
+  "majority": 0.5107,
+  "words": 0.4967
+ },
+ "exception_to_raise": {
+  "test_n": 413,
+  "majority": 0.4286,
+  "words": 0.6804
+ },
+ "log_level": {
+  "test_n": 1500,
+  "majority": 0.3027,
+  "words": 0.5533
+ },
+ "log_line_source": {
+  "test_n": 1500,
+  "majority": 0.174,
+  "overlap": 0.3907
+ },
+ "test_file_for_change": {
+  "test_n": 1329,
+  "majority": 0.1859,
+  "overlap": 0.4515
+ },
+ "flaky_test_or_not": {
+  "test_n": 266,
+  "majority": 0.5075,
+  "words": 0.7256
+ },
+ "workflow_starts": {
+  "test_n": 837,
+  "majority": 0.5114,
+  "words": 0.6201
+ },
+ "sql_query_result": {
+  "test_n": 890,
+  "majority": 0.2045,
+  "overlap": 0.191
+ },
+ "sql_queries_agree": {
+  "test_n": 829,
+  "majority": 0.5344,
+  "words": 0.7817
+ },
+ "migration_before_or_after_deploy": {
+  "test_n": 1250,
+  "majority": 0.5152,
+  "words": 0.908
+ },
+ "licence_of_notice": {
+  "test_n": 477,
+  "majority": 0.2013,
+  "overlap": 0.3564
+ },
+ "licence_category": {
+  "test_n": 284,
+  "majority": 0.2993,
+  "words": 0.7359
+ },
+ "licences_fit_together": {
+  "test_n": 745,
+  "majority": 0.5154,
+  "words": 0.8966
+ },
+ "next_version_number": {
+  "test_n": 1500,
+  "majority": 0.522,
+  "words": 0.8667
+ },
+ "version_installed": {
+  "test_n": 798,
+  "majority": 0.2293,
+  "overlap": 0.1867
+ },
+ "system_past_support": {
+  "test_n": 800,
+  "majority": 0.205,
+  "overlap": 0.1975
+ },
+ "command_for_task": {
+  "test_n": 1500,
+  "majority": 0.2073,
+  "overlap": 0.4487
+ },
+ "command_does_what_is_asked": {
+  "test_n": 1500,
+  "majority": 0.502,
+  "words": 0.5
+ },
+ "api_operation_for_task": {
+  "test_n": 1059,
+  "majority": 0.1813,
+  "overlap": 0.4504
+ },
+ "api_error_status": {
+  "test_n": 278,
+  "majority": 0.3777,
+  "words": 0.8813
+ },
+ "program_output": {
+  "test_n": 1086,
+  "majority": 0.1952,
+  "overlap": 0.1639
+ },
+ "tests_catch_the_bug": {
+  "test_n": 809,
+  "majority": 0.5043,
+  "words": 0.7355,
+  "numbers": 0.7367
+ },
+ "file_survives_commands": {
+  "test_n": 849,
+  "majority": 0.543,
+  "words": 0.5183
+ },
+ "change_is_on_branch": {
+  "test_n": 788,
+  "majority": 0.5102,
+  "words": 0.6726
+ },
+ "cron_next_run": {
+  "test_n": 625,
+  "majority": 0.192,
+  "overlap": 0.1312
+ },
+ "change_inside_window": {
+  "test_n": 607,
+  "majority": 0.5354,
+  "words": 0.5239,
+  "numbers": 0.5881
+ },
+ "firewall_lets_through": {
+  "test_n": 606,
+  "majority": 0.5033,
+  "words": 0.6073,
+  "numbers": 0.5033
+ },
+ "team_that_must_review": {
+  "test_n": 308,
+  "majority": 0.2273,
+  "overlap": 0.211
+ },
+ "real_typo_in_text": {
+  "test_n": 550,
+  "majority": 0.5
+ },
+ "release_that_has_the_change": {
+  "test_n": 659,
+  "majority": 0.2079,
+  "overlap": 0.2079
+ },
+ "real_bug_still_in_code": {
+  "test_n": 4000,
+  "majority": 0.5098
+ },
+ "issue_priority": {
+  "test_n": 258,
+  "majority": 0.4302,
+  "words": 0.5
+ },
+ "faulty_file": {
+  "test_n": 336,
+  "majority": 0.2083,
+  "overlap": 0.3333
+ },
+ "issue_type": {
+  "test_n": 1037,
+  "majority": 0.323,
+  "words": 0.8332
+ },
+ "issue_team": {
+  "test_n": 558,
+  "majority": 0.1201,
+  "words": 0.6953
+ },
+ "issue_component": {
+  "test_n": 1500,
+  "majority": 0.1907,
+  "overlap": 0.5027
+ },
+ "issue_outcome": {
+  "test_n": 930,
+  "majority": 0.4129,
+  "words": 0.6204
+ },
+ "pull_request_merged": {
+  "test_n": 864,
+  "majority": 0.544,
+  "words": 0.603
+ }
+}

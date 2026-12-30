@@ -1,0 +1,242 @@
+{
+ "arxiv-metadata": {
+  "address_count": 42,
+  "addresses": [
+   "https://oaipmh.arxiv.org/oai?verb=ListRecords&metadataPrefix=arXivRaw&from=2026-12-01&until=2026-12-01",
+   "https://oaipmh.arxiv.org/oai?verb=ListRecords&metadataPrefix=arXivRaw&from=2026-12-02&until=2026-12-02",
+   "https://oaipmh.arxiv.org/oai?verb=ListRecords&metadataPrefix=arXivRaw&from=2026-12-03&until=2026-12-03",
+   "https://oaipmh.arxiv.org/oai?verb=ListRecords&metadataPrefix=arXivRaw&from=2026-12-08&until=2026-12-08",
+   "https://oaipmh.arxiv.org/oai?verb=ListRecords&metadataPrefix=arXivRaw&from=2026-12-09&until=2026-12-09"
+  ],
+  "bytes": 13267214,
+  "retrieved": "2026-12-30",
+  "rows": 28434,
+  "sha256": "66e04a4f520793c2cac10d3735705e6ae227bf61c54bb7073b788bb5e5a009bd"
+ },
+ "cipo-patent-applications": {
+  "address_count": 3,
+  "addresses": [
+   "https://opic-cipo.ca/cipo/client_downloads/Patent_CSV_2024_10_11/PT_main_2000001_to_4000000_2024-10-11.zip",
+   "https://opic-cipo.ca/cipo/client_downloads/Patent_CSV_2024_10_11/PT_abstract_2000001_to_4000000_2024-10-11.zip",
+   "https://opic-cipo.ca/cipo/client_downloads/Patent_CSV_2024_10_11/PT_IPC_classification_2000001_to_4000000_2024-10-11.zip"
+  ],
+  "bytes": 23256034,
+  "retrieved": "2026-12-30",
+  "rows": 98052,
+  "sha256": "dccd778d4a61085f49d9e07e761ba6b96eed2bd0e3d8a300b652c2711c03445b"
+ },
+ "cipo-patent-claims": {
+  "address_count": 2,
+  "addresses": [
+   "https://opic-cipo.ca/cipo/client_downloads/Patent_CSV_2024_05_22/PT_claim_2800001_to_2850000_2024-05-27.zip",
+   "https://opic-cipo.ca/cipo/client_downloads/Patent_CSV_2024_05_22/PT_claim_2850001_to_2900000_2024-05-27.zip"
+  ],
+  "bytes": 29349712,
+  "retrieved": "2026-12-30",
+  "rows": 30907,
+  "sha256": "1bcc3a532e4620ecb0a25bb23149a4c246b61285058bd58e3b6d4b5d8ba2a36e"
+ },
+ "gbif-point-countries": {
+  "address_count": 3433,
+  "addresses": [
+   "https://api.gbif.org/v1/geocode/reverse?lat=3.33333&lng=-113.417",
+   "https://api.gbif.org/v1/geocode/reverse?lat=3.33333&lng=113.417",
+   "https://api.gbif.org/v1/geocode/reverse?lat=43.3333&lng=-5.18333",
+   "https://api.gbif.org/v1/geocode/reverse?lat=43.3333&lng=5.18333",
+   "https://api.gbif.org/v1/geocode/reverse?lat=12.1433&lng=-109.225"
+  ],
+  "bytes": 13470,
+  "retrieved": "2026-12-30",
+  "rows": 3308,
+  "sha256": "4ddef1cb1cffa834621540ab8a4a47233cb94244833a841fd15ba33a44e27c18"
+ },
+ "gbif-published-coordinates": {
+  "address_count": 3448,
+  "addresses": [
+   "https://api.gbif.org/v1/occurrence/6184369522/verbatim",
+   "https://api.gbif.org/v1/occurrence/1061292076/verbatim",
+   "https://api.gbif.org/v1/occurrence/6512743663/verbatim",
+   "https://api.gbif.org/v1/occurrence/1826060925/verbatim",
+   "https://api.gbif.org/v1/occurrence/3991065059/verbatim"
+  ],
+  "bytes": 45298,
+  "retrieved": "2026-12-30",
+  "rows": 3308,
+  "sha256": "50d6a69852685c124f02ad4765d6b84049c7a6fb89d08d22dd6811db23f9de8b"
+ },
+ "gbif-specimens": {
+  "address_count": 245,
+  "addresses": [
+   "https://api.gbif.org/v1/occurrence/search?basisOfRecord=PRESERVED_SPECIMEN&license=CC0_1_0&limit=300&issue=PRESUMED_NEGATED_LONGITUDE&country=US",
+   "https://api.gbif.org/v1/occurrence/search?basisOfRecord=PRESERVED_SPECIMEN&license=CC0_1_0&limit=300&issue=PRESUMED_NEGATED_LONGITUDE&country=MX",
+   "https://api.gbif.org/v1/occurrence/search?basisOfRecord=PRESERVED_SPECIMEN&license=CC0_1_0&limit=300&issue=PRESUMED_NEGATED_LONGITUDE&country=CA",
+   "https://api.gbif.org/v1/occurrence/search?basisOfRecord=PRESERVED_SPECIMEN&license=CC0_1_0&limit=300&issue=PRESUMED_NEGATED_LONGITUDE&country=BR",
+   "https://api.gbif.org/v1/occurrence/search?basisOfRecord=PRESERVED_SPECIMEN&license=CC0_1_0&limit=300&issue=PRESUMED_NEGATED_LONGITUDE&country=PE"
+  ],
+  "bytes": 1896698,
+  "retrieved": "2026-12-30",
+  "rows": 45406,
+  "sha256": "17b2e29fc8912b42ed3b3be8233bd93ea3351eed39a1011e3ec0440191998bc6"
+ },
+ "journal-correction-notices": {
+  "address_count": 16848,
+  "addresses": [
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Author%20Correction%22%20AND%20PUB_TYPE%3A%22Published%20Erratum%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=%2A",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Author%20Correction%22%20AND%20PUB_TYPE%3A%22Published%20Erratum%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=AoIIQEVMWSg1MjMyNjU2MA%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Author%20Correction%22%20AND%20PUB_TYPE%3A%22Published%20Erratum%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=AoIIQCdnSCg1MDAxNzIxNQ%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Author%20Correction%22%20AND%20PUB_TYPE%3A%22Published%20Erratum%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=AoIIQBNhsyg1MDA2NjM0MQ%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Author%20Correction%22%20AND%20PUB_TYPE%3A%22Published%20Erratum%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=AoIIQAFTlCg0NjkyMTU5Nw%3D%3D"
+  ],
+  "bytes": 5240320,
+  "retrieved": "2026-12-30",
+  "rows": 16779,
+  "sha256": "adaa0e5b09d1958b7fe068b2b63c05338104bb367eb2d56f4d3264422f87a1d4"
+ },
+ "journal-retraction-notices": {
+  "address_count": 8702,
+  "addresses": [
+   "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=%2A",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=AoIIQCbVnCg1NjAxOTUwNg%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=AoIIQAr5hyg1NDkxMjE1Nw%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=AoIIP/BWTSg1MzYxMzYwOQ%3D%3D"
+  ],
+  "bytes": 1424248,
+  "retrieved": "2026-12-30",
+  "rows": 6730,
+  "sha256": "cb9aa26e19f338de596b260834c96ea42a8680bfc0c98f147b9f0869b33b5215"
+ },
+ "mesh-tree-2016": {
+  "address_count": 1,
+  "addresses": [
+   "https://nlmpubs.nlm.nih.gov/projects/mesh/.meshtrees/mtrees2016.bin"
+  ],
+  "bytes": 493385,
+  "retrieved": "2026-12-30",
+  "rows": 56323,
+  "sha256": "d668761eeb4a6713b4ed5c7d52c0ae59c064e4ea67c93e37b06d40031fe8d879"
+ },
+ "nih-reporter-projects": {
+  "address_count": 1,
+  "addresses": [
+   "https://api.reporter.nih.gov/v2/projects/search"
+  ],
+  "bytes": 56632054,
+  "retrieved": "2026-12-30",
+  "rows": 74157,
+  "sha256": "17b265769d4647fe33d964521c9c836a71c1f7a05097c2027730f71dca26a30f"
+ },
+ "nserc-awards": {
+  "address_count": 4,
+  "addresses": [
+   "https://www.nserc-crsng.gc.ca/opendata/NSERC_FY2025_Expenditures.csv",
+   "https://www.nserc-crsng.gc.ca/opendata/NSERC_FY2022_Expenditures.csv",
+   "https://www.nserc-crsng.gc.ca/opendata/nserc_grt_fyr2018_award.csv",
+   "https://www.nserc-crsng.gc.ca/opendata/nserc_grt_fyr2014_award.csv"
+  ],
+  "bytes": 34004077,
+  "retrieved": "2026-12-30",
+  "rows": 84293,
+  "sha256": "c68b18a384f5a9eec923705ff27259bd699cd56db298dc6a969a3fb9b0c256b1"
+ },
+ "open-peer-review-reports": {
+  "address_count": 13581,
+  "addresses": [
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22F1000Res%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=%2A",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22F1000Res%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=AoIIP72pNig1MjA0MTc5NA%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22F1000Res%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=AoIIP4DtZyg1MDUwMDMxNQ%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22F1000Res%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=AoIIP1TI5yg0NTg3MzE2NQ%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%22F1000Res%22%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=lite&cursorMark=AoIIPzCkSCg0MTM3NzI0Mw%3D%3D"
+  ],
+  "bytes": 13616399,
+  "retrieved": "2026-12-30",
+  "rows": 16836,
+  "sha256": "fc6d741570505c3f25783dd69bca8cfc1b8b167bb43a83649e9903c906cd19e2"
+ },
+ "pdb-entries": {
+  "address_count": 1,
+  "addresses": [
+   "https://files.wwpdb.org/pub/pdb/derived_data/index/entries.idx"
+  ],
+  "bytes": 6757147,
+  "retrieved": "2026-12-30",
+  "rows": 264990,
+  "sha256": "a1bd2e55b060605c5ab43f9368bce3762b5f5f9444fdbd1daac0c0239052ad9e"
+ },
+ "percentage-sentences": {
+  "address_count": 17000,
+  "addresses": [
+   "https://pmc-oa-opendata.s3.amazonaws.com/PMC2905354.1/PMC2905354.1.txt",
+   "https://pmc-oa-opendata.s3.amazonaws.com/PMC4661958.1/PMC4661958.1.txt",
+   "https://pmc-oa-opendata.s3.amazonaws.com/PMC4378926.1/PMC4378926.1.txt",
+   "https://pmc-oa-opendata.s3.amazonaws.com/PMC3680242.1/PMC3680242.1.txt",
+   "https://pmc-oa-opendata.s3.amazonaws.com/PMC9444398.1/PMC9444398.1.txt"
+  ],
+  "bytes": 285340,
+  "retrieved": "2026-12-30",
+  "rows": 1767,
+  "sha256": "b111f263b76fa74eaf906f6c3b08c0d3231e10f6945c478627d1ceb9feea8db1"
+ },
+ "pubmed-records-cc-by": {
+  "address_count": 60,
+  "addresses": [
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20AND%20FIRST_PDATE%3A%5B2008-01-01%20TO%202013-12-31%5D%20AND%20SRC%3AMED%20AND%20HAS_ABSTRACT%3AY%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=core&cursorMark=%2A",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20AND%20FIRST_PDATE%3A%5B2008-01-01%20TO%202013-12-31%5D%20AND%20SRC%3AMED%20AND%20HAS_ABSTRACT%3AY%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=core&cursorMark=AoIIPrYxPSgzMTk0MzMyMA%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20AND%20FIRST_PDATE%3A%5B2014-01-01%20TO%202015-12-31%5D%20AND%20SRC%3AMED%20AND%20HAS_ABSTRACT%3AY%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=core&cursorMark=%2A",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20AND%20FIRST_PDATE%3A%5B2014-01-01%20TO%202015-12-31%5D%20AND%20SRC%3AMED%20AND%20HAS_ABSTRACT%3AY%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=core&cursorMark=AoIIPtYHEygzNDM1MTY3NQ%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20AND%20FIRST_PDATE%3A%5B2016-01-01%20TO%202017-12-31%5D%20AND%20SRC%3AMED%20AND%20HAS_ABSTRACT%3AY%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=core&cursorMark=%2A"
+  ],
+  "bytes": 30374932,
+  "retrieved": "2026-12-30",
+  "rows": 52945,
+  "sha256": "67adee59a471e63e171c26f5d9817993cf796c6efbf9f90b8d53012ca11c8bae"
+ },
+ "reported-test-statistics": {
+  "address_count": 6315,
+  "addresses": [
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%28%22Front%20Psychol%22%20OR%20%22PLoS%20One%22%20OR%20%22Sci%20Rep%22%20OR%20%22Front%20Hum%20Neurosci%22%20OR%20%22BMC%20Psychol%22%20OR%20%22R%20Soc%20Open%20Sci%22%29%20AND%20%22ANOVA%22%20AND%20%22participants%22%20AND%20PUB_YEAR%3A2012%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=420&resultType=lite&cursorMark=%2A",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%28%22Front%20Psychol%22%20OR%20%22PLoS%20One%22%20OR%20%22Sci%20Rep%22%20OR%20%22Front%20Hum%20Neurosci%22%20OR%20%22BMC%20Psychol%22%20OR%20%22R%20Soc%20Open%20Sci%22%29%20AND%20%22ANOVA%22%20AND%20%22participants%22%20AND%20PUB_YEAR%3A2013%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=420&resultType=lite&cursorMark=%2A",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%28%22Front%20Psychol%22%20OR%20%22PLoS%20One%22%20OR%20%22Sci%20Rep%22%20OR%20%22Front%20Hum%20Neurosci%22%20OR%20%22BMC%20Psychol%22%20OR%20%22R%20Soc%20Open%20Sci%22%29%20AND%20%22ANOVA%22%20AND%20%22participants%22%20AND%20PUB_YEAR%3A2014%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=420&resultType=lite&cursorMark=%2A",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%28%22Front%20Psychol%22%20OR%20%22PLoS%20One%22%20OR%20%22Sci%20Rep%22%20OR%20%22Front%20Hum%20Neurosci%22%20OR%20%22BMC%20Psychol%22%20OR%20%22R%20Soc%20Open%20Sci%22%29%20AND%20%22ANOVA%22%20AND%20%22participants%22%20AND%20PUB_YEAR%3A2015%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=420&resultType=lite&cursorMark=%2A",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=JOURNAL%3A%28%22Front%20Psychol%22%20OR%20%22PLoS%20One%22%20OR%20%22Sci%20Rep%22%20OR%20%22Front%20Hum%20Neurosci%22%20OR%20%22BMC%20Psychol%22%20OR%20%22R%20Soc%20Open%20Sci%22%29%20AND%20%22ANOVA%22%20AND%20%22participants%22%20AND%20PUB_YEAR%3A2016%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=420&resultType=lite&cursorMark=%2A"
+  ],
+  "bytes": 4553062,
+  "retrieved": "2026-12-30",
+  "rows": 64758,
+  "sha256": "0b2fb2664c7f4c411831af93a62e402c64c2e31e6afb4eb107a766fca5e85d0b"
+ },
+ "retracted-and-control-papers": {
+  "address_count": 137,
+  "addresses": [
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Retracted%20Publication%22%20AND%20HAS_ABSTRACT%3AY%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=core&cursorMark=%2A",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Retracted%20Publication%22%20AND%20HAS_ABSTRACT%3AY%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=core&cursorMark=AoIIP50RhSg0OTkzMDEzNw%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Retracted%20Publication%22%20AND%20HAS_ABSTRACT%3AY%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=core&cursorMark=AoIIP4UGxig0NzAzNjY5OA%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Retracted%20Publication%22%20AND%20HAS_ABSTRACT%3AY%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=core&cursorMark=AoIIP4IpXyg0NjYwMzg2MA%3D%3D",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PUB_TYPE%3A%22Retracted%20Publication%22%20AND%20HAS_ABSTRACT%3AY%20AND%20LICENSE%3A%22cc%20by%22%20AND%20OPEN_ACCESS%3AY&format=json&pageSize=1000&resultType=core&cursorMark=AoIIP39L6yg0NjMxNzcyMA%3D%3D"
+  ],
+  "bytes": 16809715,
+  "retrieved": "2026-12-30",
+  "rows": 28270,
+  "sha256": "9965d00a105d9cf0427fd5415ee5d70202d32064d9b71dc10558ac1de9afb7d5"
+ },
+ "retraction-watch-records": {
+  "address_count": 1,
+  "addresses": [
+   "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv"
+  ],
+  "bytes": 5121085,
+  "retrieved": "2026-12-30",
+  "rows": 75037,
+  "sha256": "5871045853b167561bed5700f0bfdd3842000eb6ac4cca586237cbf7c728a3bc"
+ },
+ "ror-organisations": {
+  "address_count": 1,
+  "addresses": [
+   "https://zenodo.org/api/records/18985120/files/v2.4-2026-03-12-ror-data.zip/content"
+  ],
+  "bytes": 5880590,
+  "retrieved": "2026-12-30",
+  "rows": 120341,
+  "sha256": "9a18a9f9fff9233b5f99b37c49acb8e1c69c4822ee9a66d78136234f069a1284"
+ }
+}

@@ -1,0 +1,618 @@
+{
+ "payment_account_code": {
+  "family": "payment_account_code",
+  "candidates": 19764,
+  "conflicts_dropped": 0,
+  "items": 19754,
+  "splits": {
+   "train": 16145,
+   "test": 2213,
+   "validation": 1396
+  },
+  "labels": {
+   "C": 4007,
+   "D": 3985,
+   "A": 3978,
+   "E": 3905,
+   "B": 3879
+  },
+  "natural_labels": {
+   "C": 4007,
+   "D": 3985,
+   "A": 3978,
+   "E": 3905,
+   "B": 3879
+  }
+ },
+ "capital_or_operating": {
+  "family": "capital_or_operating",
+  "candidates": 21156,
+  "conflicts_dropped": 0,
+  "items": 5364,
+  "splits": {
+   "train": 4321,
+   "test": 589,
+   "validation": 454
+  },
+  "labels": {
+   "no": 4023,
+   "yes": 1341
+  },
+  "natural_labels": {
+   "no": 19380,
+   "yes": 1341
+  }
+ },
+ "journal_entry_account": {
+  "family": "journal_entry_account",
+  "candidates": 3379,
+  "conflicts_dropped": 0,
+  "items": 3379,
+  "splits": {
+   "train": 2667,
+   "test": 384,
+   "validation": 328
+  },
+  "labels": {
+   "A": 717,
+   "B": 676,
+   "E": 674,
+   "D": 671,
+   "C": 641
+  },
+  "natural_labels": {
+   "A": 717,
+   "B": 676,
+   "E": 674,
+   "D": 671,
+   "C": 641
+  }
+ },
+ "po_invoice_mismatch": {
+  "family": "po_invoice_mismatch",
+  "candidates": 14071,
+  "conflicts_dropped": 0,
+  "items": 13704,
+  "splits": {
+   "train": 10932,
+   "validation": 1412,
+   "test": 1360
+  },
+  "labels": {
+   "item": 2870,
+   "price": 2779,
+   "quantity": 2707,
+   "extension": 2705,
+   "match": 2643
+  },
+  "natural_labels": {
+   "item": 2870,
+   "price": 2779,
+   "quantity": 2707,
+   "extension": 2705,
+   "match": 2643
+  }
+ },
+ "duplicate_payment": {
+  "family": "duplicate_payment",
+  "candidates": 12855,
+  "conflicts_dropped": 0,
+  "items": 12855,
+  "splits": {
+   "test": 1556,
+   "train": 10259,
+   "validation": 1040
+  },
+  "labels": {
+   "yes": 6758,
+   "no": 6097
+  },
+  "natural_labels": {
+   "yes": 6758,
+   "no": 6097
+  }
+ },
+ "split_purchase": {
+  "family": "split_purchase",
+  "candidates": 18114,
+  "conflicts_dropped": 0,
+  "items": 15357,
+  "splits": {
+   "train": 12941,
+   "validation": 1603,
+   "test": 813
+  },
+  "labels": {
+   "no": 8160,
+   "yes": 7197
+  },
+  "natural_labels": {
+   "no": 10917,
+   "yes": 7197
+  }
+ },
+ "card_merchant_category": {
+  "family": "card_merchant_category",
+  "candidates": 37008,
+  "conflicts_dropped": 0,
+  "items": 15631,
+  "splits": {
+   "train": 12583,
+   "test": 1534,
+   "validation": 1514
+  },
+  "labels": {
+   "meals": 777,
+   "membership": 777,
+   "software": 777,
+   "clothing": 777,
+   "education": 777,
+   "lodging": 777,
+   "travel": 777,
+   "building": 755,
+   "fuel": 727,
+   "parking": 704,
+   "government": 632,
+   "events": 567,
+   "auto": 561,
+   "printing": 528,
+   "medical": 474,
+   "groceries": 469,
+   "office": 466,
+   "sports": 429,
+   "health": 420,
+   "trades": 394,
+   "books": 311,
+   "garden": 303,
+   "telecom": 277,
+   "airline": 265,
+   "furniture": 259,
+   "general": 252,
+   "advertising": 220,
+   "animals": 210,
+   "toys": 189,
+   "utilities": 154,
+   "rental": 118,
+   "car_rental": 106,
+   "music": 91,
+   "pharmacy": 87,
+   "dealer": 86,
+   "insurance": 84,
+   "courier": 54
+  },
+  "natural_labels": {
+   "meals": 14423,
+   "membership": 2944,
+   "lodging": 2386,
+   "education": 2370,
+   "software": 2251,
+   "travel": 1482,
+   "clothing": 922,
+   "building": 755,
+   "fuel": 727,
+   "parking": 704,
+   "government": 632,
+   "events": 567,
+   "auto": 561,
+   "printing": 528,
+   "medical": 474,
+   "groceries": 469,
+   "office": 466,
+   "sports": 429,
+   "health": 420,
+   "trades": 394,
+   "books": 311,
+   "garden": 303,
+   "telecom": 277,
+   "airline": 265,
+   "furniture": 259,
+   "general": 252,
+   "advertising": 220,
+   "animals": 210,
+   "toys": 189,
+   "utilities": 154,
+   "rental": 118,
+   "car_rental": 106,
+   "music": 91,
+   "pharmacy": 87,
+   "dealer": 86,
+   "insurance": 84,
+   "courier": 54
+  }
+ },
+ "payment_application": {
+  "family": "payment_application",
+  "candidates": 14611,
+  "conflicts_dropped": 0,
+  "items": 14611,
+  "splits": {
+   "test": 1429,
+   "train": 11592,
+   "validation": 1590
+  },
+  "labels": {
+   "A": 3002,
+   "C": 2948,
+   "E": 2943,
+   "D": 2901,
+   "B": 2817
+  },
+  "natural_labels": {
+   "A": 3002,
+   "C": 2948,
+   "E": 2943,
+   "D": 2901,
+   "B": 2817
+  }
+ },
+ "audit_finding_part": {
+  "family": "audit_finding_part",
+  "candidates": 32933,
+  "conflicts_dropped": 7,
+  "items": 20000,
+  "splits": {
+   "train": 15848,
+   "test": 2207,
+   "validation": 1945
+  },
+  "labels": {
+   "recommendation": 4487,
+   "cause": 4108,
+   "condition": 4044,
+   "effect": 3807,
+   "criteria": 3554
+  },
+  "natural_labels": {
+   "recommendation": 6798,
+   "cause": 6067,
+   "condition": 6054,
+   "effect": 5699,
+   "criteria": 5283
+  }
+ },
+ "audit_finding_recommendation": {
+  "family": "audit_finding_recommendation",
+  "candidates": 34988,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "train": 15687,
+   "test": 2291,
+   "validation": 2022
+  },
+  "labels": {
+   "A": 5048,
+   "C": 5003,
+   "B": 4981,
+   "D": 4968
+  },
+  "natural_labels": {
+   "A": 8581,
+   "D": 8543,
+   "C": 8486,
+   "B": 8415
+  }
+ },
+ "audit_finding_repeats": {
+  "family": "audit_finding_repeats",
+  "candidates": 46817,
+  "conflicts_dropped": 55,
+  "items": 20000,
+  "splits": {
+   "train": 15969,
+   "test": 2032,
+   "validation": 1999
+  },
+  "labels": {
+   "no": 10200,
+   "yes": 9800
+  },
+  "natural_labels": {
+   "no": 30772,
+   "yes": 14500
+  }
+ },
+ "real_type_a_threshold": {
+  "family": "real_type_a_threshold",
+  "candidates": 11796,
+  "conflicts_dropped": 0,
+  "items": 5000,
+  "splits": {
+   "train": 4013,
+   "test": 486,
+   "validation": 501
+  },
+  "labels": {
+   "no": 2500,
+   "yes": 2500
+  },
+  "natural_labels": {
+   "yes": 0.9938,
+   "no": 0.0062
+  }
+ },
+ "real_low_risk_claim": {
+  "family": "real_low_risk_claim",
+  "candidates": 6541,
+  "conflicts_dropped": 0,
+  "items": 5000,
+  "splits": {
+   "train": 4024,
+   "validation": 491,
+   "test": 485
+  },
+  "labels": {
+   "yes": 2507,
+   "no": 2493
+  },
+  "natural_labels": {
+   "yes": 0.9842,
+   "no": 0.0158
+  }
+ },
+ "exempt_return_form": {
+  "family": "exempt_return_form",
+  "candidates": 33858,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "train": 12834,
+   "test": 1586,
+   "validation": 1580
+  },
+  "labels": {
+   "990": 8000,
+   "990-EZ": 4321,
+   "990-N": 2044,
+   "990-PF": 1635
+  },
+  "natural_labels": {
+   "990": 17307,
+   "990-EZ": 8871,
+   "990-N": 4179,
+   "990-PF": 3501
+  }
+ },
+ "uk_tax_topic": {
+  "family": "uk_tax_topic",
+  "candidates": 17584,
+  "conflicts_dropped": 2,
+  "items": 16621,
+  "splits": {
+   "test": 1446,
+   "validation": 1642,
+   "train": 13533
+  },
+  "labels": {
+   "vat": 2304,
+   "cgt": 2304,
+   "employment": 2304,
+   "iht": 2304,
+   "bim": 1765,
+   "ni": 1390,
+   "ct": 1288,
+   "sdlt": 768,
+   "cis": 751,
+   "ca": 580,
+   "nmw": 462,
+   "pensions": 401
+  },
+  "natural_labels": {
+   "iht": 2899,
+   "employment": 2419,
+   "vat": 2397,
+   "cgt": 2390,
+   "bim": 1765,
+   "ni": 1390,
+   "ct": 1288,
+   "sdlt": 768,
+   "cis": 751,
+   "ca": 580,
+   "nmw": 462,
+   "pensions": 401
+  }
+ },
+ "income_tax_on_wages": {
+  "family": "income_tax_on_wages",
+  "candidates": 6957,
+  "conflicts_dropped": 0,
+  "items": 6951,
+  "splits": {
+   "train": 5510,
+   "test": 706,
+   "validation": 735
+  },
+  "labels": {
+   "A": 1464,
+   "D": 1455,
+   "B": 1410,
+   "C": 1371,
+   "E": 1251
+  },
+  "natural_labels": {
+   "A": 1464,
+   "D": 1455,
+   "B": 1410,
+   "C": 1371,
+   "E": 1251
+  }
+ },
+ "depreciation_deduction": {
+  "family": "depreciation_deduction",
+  "candidates": 7168,
+  "conflicts_dropped": 0,
+  "items": 7167,
+  "splits": {
+   "validation": 867,
+   "train": 5605,
+   "test": 695
+  },
+  "labels": {
+   "C": 1512,
+   "D": 1445,
+   "E": 1433,
+   "B": 1395,
+   "A": 1382
+  },
+  "natural_labels": {
+   "C": 1512,
+   "D": 1445,
+   "E": 1433,
+   "B": 1395,
+   "A": 1382
+  }
+ },
+ "federal_withholding": {
+  "family": "federal_withholding",
+  "candidates": 5927,
+  "conflicts_dropped": 0,
+  "items": 5925,
+  "splits": {
+   "test": 605,
+   "train": 4695,
+   "validation": 625
+  },
+  "labels": {
+   "A": 1237,
+   "E": 1200,
+   "C": 1184,
+   "D": 1161,
+   "B": 1143
+  },
+  "natural_labels": {
+   "A": 1237,
+   "E": 1200,
+   "C": 1184,
+   "D": 1161,
+   "B": 1143
+  }
+ },
+ "payroll_tax_check": {
+  "family": "payroll_tax_check",
+  "candidates": 19348,
+  "conflicts_dropped": 0,
+  "items": 12000,
+  "splits": {
+   "train": 9472,
+   "validation": 1262,
+   "test": 1266
+  },
+  "labels": {
+   "yes": 6030,
+   "no": 5970
+  },
+  "natural_labels": {
+   "yes": 9694,
+   "no": 9645
+  }
+ },
+ "invoice_line_check": {
+  "family": "invoice_line_check",
+  "candidates": 38201,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "validation": 1996,
+   "train": 16098,
+   "test": 1906
+  },
+  "labels": {
+   "no": 10114,
+   "yes": 9886
+  },
+  "natural_labels": {
+   "no": 19112,
+   "yes": 18749
+  }
+ },
+ "invoice_paid_late": {
+  "family": "invoice_paid_late",
+  "candidates": 63986,
+  "conflicts_dropped": 7,
+  "items": 10838,
+  "splits": {
+   "validation": 1111,
+   "train": 8538,
+   "test": 1189
+  },
+  "labels": {
+   "no": 5419,
+   "yes": 5419
+  },
+  "natural_labels": {
+   "no": 52453,
+   "yes": 5419
+  }
+ },
+ "type_a_program_count": {
+  "family": "type_a_program_count",
+  "candidates": 23455,
+  "conflicts_dropped": 0,
+  "items": 12000,
+  "splits": {
+   "validation": 1228,
+   "train": 9541,
+   "test": 1231
+  },
+  "labels": {
+   "1": 3693,
+   "0": 3693,
+   "2": 2327,
+   "3": 1468,
+   "4": 819
+  },
+  "natural_labels": {
+   "1": 8494,
+   "0": 7105,
+   "2": 4016,
+   "3": 2462,
+   "4": 1378
+  }
+ },
+ "ruling_subject": {
+  "family": "ruling_subject",
+  "candidates": 2575,
+  "conflicts_dropped": 0,
+  "items": 2326,
+  "splits": {
+   "train": 1839,
+   "test": 259,
+   "validation": 228
+  },
+  "labels": {
+   "B": 587,
+   "C": 586,
+   "A": 584,
+   "D": 569
+  },
+  "natural_labels": {
+   "B": 587,
+   "C": 586,
+   "A": 584,
+   "D": 569
+  }
+ },
+ "questioned_cost_amount": {
+  "family": "questioned_cost_amount",
+  "candidates": 1682,
+  "conflicts_dropped": 0,
+  "items": 1680,
+  "splits": {
+   "train": 1358,
+   "validation": 194,
+   "test": 128
+  },
+  "labels": {
+   "B": 438,
+   "D": 432,
+   "C": 405,
+   "A": 405
+  },
+  "natural_labels": {
+   "B": 438,
+   "D": 432,
+   "C": 405,
+   "A": 405
+  }
+ }
+}

@@ -1,0 +1,484 @@
+{
+ "listing_answers_question": {
+  "family": "listing_answers_question",
+  "candidates": 20846,
+  "conflicts_dropped": 0,
+  "items": 20834,
+  "splits": {
+   "validation": 2205,
+   "train": 16723,
+   "test": 1906
+  },
+  "labels": {
+   "not_stated": 10713,
+   "right": 5117,
+   "wrong": 5004
+  },
+  "natural_labels": {
+   "not_stated": 10713,
+   "right": 5117,
+   "wrong": 5004
+  }
+ },
+ "grocery_shelf_category": {
+  "family": "grocery_shelf_category",
+  "candidates": 112053,
+  "conflicts_dropped": 26,
+  "items": 24000,
+  "splits": {
+   "train": 19679,
+   "test": 2270,
+   "validation": 2051
+  },
+  "labels": {
+   "candy": 1671,
+   "popcorn_peanuts_seeds_related_snacks": 1604,
+   "cheese": 1332,
+   "ice_cream_frozen_yogurt": 984,
+   "cookies_biscuits": 958,
+   "chips_pretzels_snacks": 899,
+   "pickles_olives_peppers_relishes": 763,
+   "breads_buns": 715,
+   "chocolate": 698,
+   "fruit_vegetable_juice_nectars_fruit_drinks": 691,
+   "cakes_cupcakes_snack_cakes": 674,
+   "seasoning_mixes_salts_marinades_tenderizers": 662,
+   "cereal": 587,
+   "snack_energy_granola_bars": 579,
+   "soda": 552,
+   "dips_salsa": 520,
+   "yogurt": 504,
+   "ketchup_mustard_bbq_cheese_sauce": 502,
+   "pasta_by_shape_type": 467,
+   "salad_dressing_mayonnaise": 425,
+   "water": 407,
+   "frozen_dinners_entrees": 394,
+   "frozen_appetizers_hors_d_oeuvres": 372,
+   "pepperoni_salami_cold_cuts": 362,
+   "sausages_hotdogs_brats": 350,
+   "crackers_biscotti": 332,
+   "canned_vegetables": 324,
+   "powdered_drinks": 322,
+   "milk": 311,
+   "baking_decorations_dessert_toppings": 309,
+   "vegetable_cooking_oils": 297,
+   "frozen_vegetables": 274,
+   "cake_cookie_cupcake_mixes": 274,
+   "pizza": 267,
+   "prepared_pasta_pizza_sauces": 265,
+   "frozen_fish_seafood": 263,
+   "jam_jelly_fruit_spreads": 255,
+   "canned_bottled_beans": 243,
+   "nut_seed_butters": 226,
+   "croissants_sweet_rolls_muffins_other_pastries": 213,
+   "tomatoes": 206,
+   "canned_fruit": 200,
+   "canned_soup": 177,
+   "iced_bottle_tea": 171,
+   "syrups_molasses": 150,
+   "energy_protein_muscle_recovery_drinks": 149,
+   "butter_spread": 141,
+   "rice": 133,
+   "chewing_gum_mints": 120,
+   "granulated_brown_powdered_sugar": 119,
+   "tea_bags": 113,
+   "cream": 110,
+   "canned_seafood": 108,
+   "flours_corn_meal": 94,
+   "puddings_custards": 82,
+   "honey": 80
+  },
+  "natural_labels": {
+   "candy": 7611,
+   "popcorn_peanuts_seeds_related_snacks": 7330,
+   "cheese": 6146,
+   "ice_cream_frozen_yogurt": 4565,
+   "cookies_biscuits": 4524,
+   "chips_pretzels_snacks": 4252,
+   "breads_buns": 3516,
+   "pickles_olives_peppers_relishes": 3501,
+   "chocolate": 3409,
+   "cakes_cupcakes_snack_cakes": 3139,
+   "fruit_vegetable_juice_nectars_fruit_drinks": 3132,
+   "seasoning_mixes_salts_marinades_tenderizers": 2865,
+   "snack_energy_granola_bars": 2790,
+   "cereal": 2759,
+   "soda": 2570,
+   "dips_salsa": 2408,
+   "ketchup_mustard_bbq_cheese_sauce": 2341,
+   "yogurt": 2308,
+   "pasta_by_shape_type": 2290,
+   "salad_dressing_mayonnaise": 2044,
+   "water": 1908,
+   "frozen_dinners_entrees": 1881,
+   "pepperoni_salami_cold_cuts": 1700,
+   "frozen_appetizers_hors_d_oeuvres": 1639,
+   "sausages_hotdogs_brats": 1602,
+   "milk": 1506,
+   "powdered_drinks": 1503,
+   "canned_vegetables": 1467,
+   "crackers_biscotti": 1425,
+   "vegetable_cooking_oils": 1390,
+   "frozen_vegetables": 1380,
+   "baking_decorations_dessert_toppings": 1379,
+   "prepared_pasta_pizza_sauces": 1273,
+   "pizza": 1230,
+   "cake_cookie_cupcake_mixes": 1199,
+   "jam_jelly_fruit_spreads": 1179,
+   "frozen_fish_seafood": 1170,
+   "canned_bottled_beans": 1057,
+   "tomatoes": 1017,
+   "canned_fruit": 991,
+   "croissants_sweet_rolls_muffins_other_pastries": 972,
+   "nut_seed_butters": 932,
+   "canned_soup": 773,
+   "iced_bottle_tea": 749,
+   "energy_protein_muscle_recovery_drinks": 660,
+   "syrups_molasses": 648,
+   "butter_spread": 634,
+   "rice": 633,
+   "granulated_brown_powdered_sugar": 576,
+   "cream": 569,
+   "chewing_gum_mints": 542,
+   "tea_bags": 525,
+   "canned_seafood": 471,
+   "puddings_custards": 449,
+   "flours_corn_meal": 447,
+   "honey": 406
+  }
+ },
+ "same_product_listing": {
+  "family": "same_product_listing",
+  "candidates": 72918,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 18993,
+   "validation": 2279,
+   "test": 2728
+  },
+  "labels": {
+   "yes": 12240,
+   "no": 11760
+  },
+  "natural_labels": {
+   "yes": 36402,
+   "no": 34817
+  }
+ },
+ "electronics_shelf": {
+  "family": "electronics_shelf",
+  "candidates": 29761,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "validation": 2496,
+   "train": 19297,
+   "test": 2207
+  },
+  "labels": {
+   "E": 4169,
+   "D": 4093,
+   "A": 4092,
+   "C": 4089,
+   "B": 4072,
+   "F": 3485
+  },
+  "natural_labels": {
+   "E": 5037,
+   "A": 5005,
+   "D": 4976,
+   "C": 4943,
+   "B": 4906,
+   "F": 4258
+  }
+ },
+ "real_net_contents_mismatch": {
+  "family": "real_net_contents_mismatch",
+  "candidates": 2386,
+  "conflicts_dropped": 0,
+  "items": 2370,
+  "splits": {
+   "train": 1950,
+   "validation": 199,
+   "test": 221
+  },
+  "labels": {
+   "yes": 1185,
+   "no": 1185
+  },
+  "natural_labels": {
+   "yes": 0.9962,
+   "no": 0.0038
+  }
+ },
+ "allergen_statement_names": {
+  "family": "allergen_statement_names",
+  "candidates": 6016,
+  "conflicts_dropped": 0,
+  "items": 5882,
+  "splits": {
+   "validation": 399,
+   "train": 5013,
+   "test": 470
+  },
+  "labels": {
+   "no": 2941,
+   "yes": 2941
+  },
+  "natural_labels": {
+   "no": 0.762,
+   "yes": 0.238
+  }
+ },
+ "fuel_runs_out_next_week": {
+  "family": "fuel_runs_out_next_week",
+  "candidates": 54000,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "train": 15647,
+   "validation": 2176,
+   "test": 2177
+  },
+  "labels": {
+   "no": 10200,
+   "yes": 9800
+  },
+  "natural_labels": {
+   "no": 41274,
+   "yes": 12248
+  }
+ },
+ "fuel_stock_out_length": {
+  "family": "fuel_stock_out_length",
+  "candidates": 34181,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "train": 15720,
+   "validation": 2161,
+   "test": 2119
+  },
+  "labels": {
+   "2": 5962,
+   "0": 5270,
+   "1": 4795,
+   "3": 3973
+  },
+  "natural_labels": {
+   "2": 10245,
+   "0": 9070,
+   "1": 8153,
+   "3": 6713
+  }
+ },
+ "delivery_matches_order": {
+  "family": "delivery_matches_order",
+  "candidates": 9931,
+  "conflicts_dropped": 0,
+  "items": 9931,
+  "splits": {
+   "train": 7931,
+   "validation": 964,
+   "test": 1036
+  },
+  "labels": {
+   "ok": 4916,
+   "quantity": 1729,
+   "item": 1648,
+   "missing": 1638
+  },
+  "natural_labels": {
+   "ok": 4916,
+   "quantity": 1729,
+   "item": 1648,
+   "missing": 1638
+  }
+ },
+ "order_line_later_credited": {
+  "family": "order_line_later_credited",
+  "candidates": 25824,
+  "conflicts_dropped": 3,
+  "items": 14000,
+  "splits": {
+   "train": 11022,
+   "validation": 1428,
+   "test": 1550
+  },
+  "labels": {
+   "no": 7140,
+   "yes": 6860
+  },
+  "natural_labels": {
+   "no": 0.976,
+   "yes": 0.024
+  }
+ },
+ "was_price_allowed": {
+  "family": "was_price_allowed",
+  "candidates": 5635,
+  "conflicts_dropped": 0,
+  "items": 4540,
+  "splits": {
+   "train": 3594,
+   "validation": 469,
+   "test": 477
+  },
+  "labels": {
+   "no": 2270,
+   "yes": 2270
+  },
+  "natural_labels": {
+   "no": 3337,
+   "yes": 2270
+  }
+ },
+ "sale_still_on_next_month": {
+  "family": "sale_still_on_next_month",
+  "candidates": 15925,
+  "conflicts_dropped": 12,
+  "items": 14496,
+  "splits": {
+   "train": 11378,
+   "test": 1924,
+   "validation": 1194
+  },
+  "labels": {
+   "yes": 7248,
+   "no": 7248
+  },
+  "natural_labels": {
+   "yes": 8591,
+   "no": 7248
+  }
+ },
+ "cheapest_shop_for_quantity": {
+  "family": "cheapest_shop_for_quantity",
+  "candidates": 9282,
+  "conflicts_dropped": 0,
+  "items": 8139,
+  "splits": {
+   "train": 6522,
+   "test": 913,
+   "validation": 704
+  },
+  "labels": {
+   "C": 2536,
+   "A": 2484,
+   "B": 2376,
+   "D": 653,
+   "E": 79,
+   "F": 10,
+   "G": 1
+  },
+  "natural_labels": {
+   "C": 2536,
+   "A": 2484,
+   "B": 2376,
+   "D": 653,
+   "E": 79,
+   "F": 10,
+   "G": 1
+  }
+ },
+ "retailer_gone_in_three_years": {
+  "family": "retailer_gone_in_three_years",
+  "candidates": 81618,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "train": 16032,
+   "test": 1991,
+   "validation": 1977
+  },
+  "labels": {
+   "no": 10200,
+   "yes": 9800
+  },
+  "natural_labels": {
+   "no": 45222,
+   "yes": 36395
+  }
+ },
+ "return_request_decision": {
+  "family": "return_request_decision",
+  "candidates": 9880,
+  "conflicts_dropped": 0,
+  "items": 9880,
+  "splits": {
+   "train": 7733,
+   "validation": 1055,
+   "test": 1092
+  },
+  "labels": {
+   "late": 2697,
+   "full": 2434,
+   "not_bought": 2418,
+   "part": 2331
+  },
+  "natural_labels": {
+   "late": 2697,
+   "full": 2434,
+   "not_bought": 2418,
+   "part": 2331
+  }
+ },
+ "fresh_item_runs_out_tomorrow": {
+  "family": "fresh_item_runs_out_tomorrow",
+  "candidates": 35780,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "test": 2578,
+   "train": 15534,
+   "validation": 1888
+  },
+  "labels": {
+   "no": 10200,
+   "yes": 9800
+  },
+  "natural_labels": {
+   "no": 22227,
+   "yes": 13553
+  }
+ },
+ "retail_barcode_check_digit": {
+  "family": "retail_barcode_check_digit",
+  "candidates": 22179,
+  "conflicts_dropped": 0,
+  "items": 12000,
+  "splits": {
+   "train": 9570,
+   "test": 1160,
+   "validation": 1270
+  },
+  "labels": {
+   "no": 6056,
+   "yes": 5944
+  },
+  "natural_labels": {
+   "no": 11140,
+   "yes": 11039
+  }
+ },
+ "real_retail_barcode_check_digit": {
+  "family": "real_retail_barcode_check_digit",
+  "candidates": 1582,
+  "conflicts_dropped": 0,
+  "items": 1582,
+  "splits": {
+   "validation": 138,
+   "train": 1275,
+   "test": 169
+  },
+  "labels": {
+   "yes": 791,
+   "no": 791
+  },
+  "natural_labels": {
+   "yes": 0.9983,
+   "no": 0.0017
+  }
+ }
+}

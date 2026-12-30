@@ -1,0 +1,158 @@
+{
+ "bts-on-time-flights": {
+  "retrieved": "2026-12-30",
+  "rows": 200931,
+  "bytes": 6790769,
+  "sha256": "a657234b79d375ae0b202f7ffa0473408a74188a0103c41485db4d295240b51a",
+  "addresses": [
+   "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_12.zip",
+   "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_6.zip",
+   "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_10.zip"
+  ],
+  "address_count": 3
+ },
+ "dbt-uk-tariff-codes": {
+  "retrieved": "2026-12-30",
+  "rows": 25985,
+  "bytes": 542838,
+  "sha256": "cf5111abbf7e2bf0674c9dff680d15cb92846289d687f629980cd94912e2a17e",
+  "addresses": [
+   "https://data.api.trade.gov.uk/v1/datasets/uk-tariff-2021-01-01/versions/latest/tables/commodities-report/data?format=csv"
+  ],
+  "address_count": 1
+ },
+ "dbt-uk-tariff-measures": {
+  "retrieved": "2026-12-30",
+  "rows": 946305,
+  "bytes": 1533392,
+  "sha256": "ee8c33a39870fe37d7ee02cfb02dc9ece25e1c59842f16d48f771c0d0c81860e",
+  "addresses": [
+   "https://data.api.trade.gov.uk/v1/datasets/uk-tariff-2021-01-01/versions/latest/tables/measures-on-declarable-commodities/data?format=csv"
+  ],
+  "address_count": 1
+ },
+ "dvsa-mot-defect-list": {
+  "retrieved": "2026-12-30",
+  "rows": 21198,
+  "bytes": 155392,
+  "sha256": "4324a33c8c1c101e96249c0ae0826f3d64e074f5e98872cd2d406d481f3148dc",
+  "addresses": [
+   "https://edh-dvsa-data-gov-uk-files-prod.s3.eu-west-1.amazonaws.com/lookup.zip"
+  ],
+  "address_count": 1
+ },
+ "dvsa-mot-test-pairs": {
+  "retrieved": "2026-12-30",
+  "rows": 60000,
+  "bytes": 2510005,
+  "sha256": "b47f199d59c954e5ff2d05268f3be9433f55998bf9febfb0d027d27fc3afcd60",
+  "addresses": [
+   "https://edh-dvsa-data-gov-uk-files-prod.s3.eu-west-1.amazonaws.com/MOT+testing+data+results+(2024).zip",
+   "https://edh-dvsa-data-gov-uk-files-prod.s3.eu-west-1.amazonaws.com/MOT+Testing+data+failure+item+(2024).zip"
+  ],
+  "address_count": 2
+ },
+ "ecfr-title-49": {
+  "retrieved": "2026-12-30",
+  "rows": 4381,
+  "bytes": 116299,
+  "sha256": "08b3cac6434b802961ece3e52dc748a13702eb8c1a30016306236653c4923e0c",
+  "addresses": [
+   "https://www.govinfo.gov/bulkdata/ECFR/title-49/ECFR-title49.xml"
+  ],
+  "address_count": 1
+ },
+ "fmcsa-truck-inspections": {
+  "retrieved": "2026-12-30",
+  "rows": 116327,
+  "bytes": 2404163,
+  "sha256": "0f56c4659fdaadc9446710705e12519bf45a0666a87b29aea468b7af487375b2",
+  "addresses": [
+   "https://data.transportation.gov/resource/rbkj-cgst.csv?%24select=unique_id%2Cdot_number%2Creport_state%2Cinsp_date%2Cinsp_level_id%2Ctime_weight%2Cdriver_oos_total%2Cvehicle_oos_total%2Chazmat_oos_total%2Coos_total%2Cunit_type_desc%2Cunit_type_desc2%2Cvh_maint_insp%2Cbasic_viol%2Cvh_maint_viol&%24where=dot_number+like+%27%2537%27+or+dot_number+like+%27%2581%27&%24limit=1000000&%24order=unique_id",
+   "https://data.transportation.gov/resource/8mt8-2mdr.csv?%24select=unique_id%2Cviol_code%2Cbasic_desc%2Coos_indicator%2Coos_weight%2Cseverity_weight%2Ctime_weight%2Ctotal_severity_wght%2Csection_desc%2Cgroup_desc%2Cviol_unit&%24where=dot_number+like+%27%2537%27+or+dot_number+like+%27%2581%27&%24limit=3000000&%24order=unique_id"
+  ],
+  "address_count": 2
+ },
+ "fra-rail-accidents": {
+  "retrieved": "2026-12-30",
+  "rows": 92243,
+  "bytes": 9587745,
+  "sha256": "0cef441e9451b7d22f6f135073899fd2aab5f4edbcc28ba3749e8bbfcb00cf18",
+  "addresses": [
+   "https://data.transportation.gov/resource/85tf-25kj.csv?%24select=reportkey%2Creportingrailroadcode%2Caccidentnumber%2Cdate%2Ctime%2Caccidenttype%2Cstateabbr%2Ccountyname%2Ctracktype%2Ctrackclass%2Cequipmenttype%2Ctrainspeed%2Cmaximumspeed%2Cmethodofoperation%2Cweathercondition%2Cvisibility%2Cequipmentdamagecost%2Ctrackdamagecost%2Ctotaldamagecost%2Cprimaryaccidentcausecode%2Cprimaryaccidentcause%2Ctotalpersonskilled%2Ctotalpersonsinjured%2Cmaintenancerailroadcode%2Cmaintenanceaccidentnumber%2Cotherrailroadcode%2Cotheraccidentnumber%2Cnarrative&%24where=year%3E%3D%271996%27&%24limit=200000&%24order=%3Aid"
+  ],
+  "address_count": 1
+ },
+ "hmrc-advance-tariff-rulings": {
+  "retrieved": "2026-12-30",
+  "rows": 6311,
+  "bytes": 1503382,
+  "sha256": "12a37cbddadf8e79b3624ec56e6cf3f1d9d08dbfbf7960be85c3f8dd9ddff525",
+  "addresses": [
+   "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/search?enableTrackingConsent=true&page=1",
+   "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/search?enableTrackingConsent=true&page=2",
+   "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/search?enableTrackingConsent=true&page=3",
+   "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/search?enableTrackingConsent=true&page=4",
+   "https://www.tax.service.gov.uk/search-for-advance-tariff-rulings/search?enableTrackingConsent=true&page=5"
+  ],
+  "address_count": 6565
+ },
+ "iem-airport-forecasts": {
+  "retrieved": "2026-12-30",
+  "rows": 21429,
+  "bytes": 1603821,
+  "sha256": "edeb8423ca8bc33be2a8587e3ad1210e86253198880bb63e5c4f4cfb649e9a31",
+  "addresses": [
+   "https://mesonet.agron.iastate.edu/cgi-bin/request/taf.py?station=KATL&sts=2025-11-15T00:00Z&ets=2026-03-01T00:00Z&fmt=csv",
+   "https://mesonet.agron.iastate.edu/cgi-bin/request/taf.py?station=KATL&sts=2026-07-01T00:00Z&ets=2026-12-15T00:00Z&fmt=csv",
+   "https://mesonet.agron.iastate.edu/cgi-bin/request/taf.py?station=KBOS&sts=2025-11-15T00:00Z&ets=2026-03-01T00:00Z&fmt=csv",
+   "https://mesonet.agron.iastate.edu/cgi-bin/request/taf.py?station=KBOS&sts=2026-07-01T00:00Z&ets=2026-12-15T00:00Z&fmt=csv",
+   "https://mesonet.agron.iastate.edu/cgi-bin/request/taf.py?station=KBUF&sts=2025-11-15T00:00Z&ets=2026-03-01T00:00Z&fmt=csv"
+  ],
+  "address_count": 104
+ },
+ "iem-airport-observations": {
+  "retrieved": "2026-12-30",
+  "rows": 339875,
+  "bytes": 8587477,
+  "sha256": "38953a3f649e0e7afe5065a2e2a225f12202f7a9c90727ad1fdf71fac181bb67",
+  "addresses": [
+   "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=ATL&data=metar&data=vsby&data=skyc1&data=skyc2&data=skyc3&data=skyc4&data=skyl1&data=skyl2&data=skyl3&data=skyl4&sts=2025-11-15T00:00Z&ets=2026-03-01T00:00Z&tz=UTC&format=onlycomma&missing=empty&report_type=3",
+   "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=ATL&data=metar&data=vsby&data=skyc1&data=skyc2&data=skyc3&data=skyc4&data=skyl1&data=skyl2&data=skyl3&data=skyl4&sts=2026-07-01T00:00Z&ets=2026-12-15T00:00Z&tz=UTC&format=onlycomma&missing=empty&report_type=3",
+   "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=BOS&data=metar&data=vsby&data=skyc1&data=skyc2&data=skyc3&data=skyc4&data=skyl1&data=skyl2&data=skyl3&data=skyl4&sts=2025-11-15T00:00Z&ets=2026-03-01T00:00Z&tz=UTC&format=onlycomma&missing=empty&report_type=3",
+   "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=BOS&data=metar&data=vsby&data=skyc1&data=skyc2&data=skyc3&data=skyc4&data=skyl1&data=skyl2&data=skyl3&data=skyl4&sts=2026-07-01T00:00Z&ets=2026-12-15T00:00Z&tz=UTC&format=onlycomma&missing=empty&report_type=3",
+   "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=BUF&data=metar&data=vsby&data=skyc1&data=skyc2&data=skyc3&data=skyc4&data=skyl1&data=skyl2&data=skyl3&data=skyl4&sts=2025-11-15T00:00Z&ets=2026-03-01T00:00Z&tz=UTC&format=onlycomma&missing=empty&report_type=3"
+  ],
+  "address_count": 104
+ },
+ "nhtsa-recall-campaigns": {
+  "retrieved": "2026-12-30",
+  "rows": 15541,
+  "bytes": 2801639,
+  "sha256": "a1b9d57adf4a8ca3bd887f090efe7d02ffa0b433ab58c40ceea137f6cc360382",
+  "addresses": [
+   "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip"
+  ],
+  "address_count": 1
+ },
+ "ntsb-aviation-accidents": {
+  "retrieved": "2026-12-30",
+  "rows": 28760,
+  "bytes": 36988399,
+  "sha256": "dbb831fb44dfc93f699836815b4ade5baaf944b2247c8dd165811e4e84fa7314",
+  "addresses": [
+   "https://data.ntsb.gov/avdata/FileDirectory/DownloadFile?fileID=avall.zip"
+  ],
+  "address_count": 1
+ },
+ "tc-vehicle-recalls": {
+  "retrieved": "2026-12-30",
+  "rows": 18071,
+  "bytes": 2186371,
+  "sha256": "9df90c0ea3eaf61c4d38ae9cf3b4fdc32d62871b335e399e45090db1094b4929",
+  "addresses": [
+   "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+  ],
+  "address_count": 1
+ }
+}

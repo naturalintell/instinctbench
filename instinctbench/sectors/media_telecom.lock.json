@@ -1,0 +1,166 @@
+{
+ "fcc-consumer-complaints": {
+  "retrieved": "2026-12-30",
+  "rows": 180719,
+  "bytes": 4892437,
+  "sha256": "b3615c1107fdafd7dc428d0cd14aed4c3e05453f6668161472116901eb7df27c",
+  "addresses": [
+   "https://opendata.fcc.gov/resource/3xyp-aqkj.csv?$select=id%2Cticket_created%2Cdate_created%2Cissue_time%2Cmethod%2Ccaller_id_number%2Ctype_of_call_or_messge%2Cstate&$where=issue%3D%27Unwanted%20Calls%27%20and%20caller_id_number%20%21%3D%20%27%27%20and%20ticket_created%20%3E%20%272024-01-01%27&$order=%3Aid&$limit=50000&$offset=0",
+   "https://opendata.fcc.gov/resource/3xyp-aqkj.csv?$select=id%2Cticket_created%2Cdate_created%2Cissue_time%2Cmethod%2Ccaller_id_number%2Ctype_of_call_or_messge%2Cstate&$where=issue%3D%27Unwanted%20Calls%27%20and%20caller_id_number%20%21%3D%20%27%27%20and%20ticket_created%20%3E%20%272024-01-01%27&$order=%3Aid&$limit=50000&$offset=50000",
+   "https://opendata.fcc.gov/resource/3xyp-aqkj.csv?$select=id%2Cticket_created%2Cdate_created%2Cissue_time%2Cmethod%2Ccaller_id_number%2Ctype_of_call_or_messge%2Cstate&$where=issue%3D%27Unwanted%20Calls%27%20and%20caller_id_number%20%21%3D%20%27%27%20and%20ticket_created%20%3E%20%272024-01-01%27&$order=%3Aid&$limit=50000&$offset=100000",
+   "https://opendata.fcc.gov/resource/3xyp-aqkj.csv?$select=id%2Cticket_created%2Cdate_created%2Cissue_time%2Cmethod%2Ccaller_id_number%2Ctype_of_call_or_messge%2Cstate&$where=issue%3D%27Unwanted%20Calls%27%20and%20caller_id_number%20%21%3D%20%27%27%20and%20ticket_created%20%3E%20%272024-01-01%27&$order=%3Aid&$limit=50000&$offset=150000"
+  ],
+  "address_count": 4
+ },
+ "fec-independent-expenditures": {
+  "retrieved": "2026-12-30",
+  "rows": 313089,
+  "bytes": 6282430,
+  "sha256": "1bd11596501e4ff50992d77ed0b4ead51d5f3458a280a99ba269ec6424fcc5d3",
+  "addresses": [
+   "https://www.fec.gov/files/bulk-downloads/2018/independent_expenditure_2018.csv",
+   "https://www.fec.gov/files/bulk-downloads/2020/independent_expenditure_2020.csv",
+   "https://www.fec.gov/files/bulk-downloads/2022/independent_expenditure_2022.csv",
+   "https://www.fec.gov/files/bulk-downloads/2024/independent_expenditure_2024.csv",
+   "https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv"
+  ],
+  "address_count": 5
+ },
+ "global-voices-stories": {
+  "retrieved": "2026-12-30",
+  "rows": 13600,
+  "bytes": 13382799,
+  "sha256": "8842f8d401caed92b65f9745bec805eba8b5e943bede034809d4ad7f3b9bd4b9",
+  "addresses": [
+   "https://globalvoices.org/wp-json/wp/v2/categories?per_page=100&page=1&_fields=id,name,parent",
+   "https://globalvoices.org/wp-json/wp/v2/categories?per_page=100&page=2&_fields=id,name,parent",
+   "https://globalvoices.org/wp-json/wp/v2/categories?per_page=100&page=3&_fields=id,name,parent",
+   "https://globalvoices.org/wp-json/wp/v2/categories?per_page=100&page=4&_fields=id,name,parent",
+   "https://globalvoices.org/wp-json/wp/v2/posts?per_page=100&page=1&_fields=id,date,link,title,excerpt,content,categories"
+  ],
+  "address_count": 140
+ },
+ "iptc-media-topics": {
+  "retrieved": "2026-12-30",
+  "rows": 1394,
+  "bytes": 495827,
+  "sha256": "107f36f2a50f28360b500e3b2285c8a9ffcb3d7707ade0d87cf3805ac050d6fd",
+  "addresses": [
+   "https://cv.iptc.org/newscodes/mediatopic/?format=json&lang=x-all"
+  ],
+  "address_count": 1
+ },
+ "ipverse-as-ip-blocks": {
+  "retrieved": "2026-12-30",
+  "rows": 142715,
+  "bytes": 839257,
+  "sha256": "821d7713a504b8ebea98647333254bb06a8bf881e67bce1e075d50900087094c",
+  "addresses": [
+   "https://api.github.com/repos/ipverse/as-ip-blocks/releases/latest",
+   "https://api.github.com/repos/ipverse/as-ip-blocks/releases/assets/962323622"
+  ],
+  "address_count": 2
+ },
+ "libphonenumber-metadata": {
+  "retrieved": "2026-12-30",
+  "rows": 33892,
+  "bytes": 222935,
+  "sha256": "41316cff7e0e9cc6a82b61119a33bf6443f8dfc976328a5c10ba0b492887a72d",
+  "addresses": [
+   "https://raw.githubusercontent.com/google/libphonenumber/master/resources/PhoneNumberMetadata.xml",
+   "https://raw.githubusercontent.com/google/libphonenumber/master/resources/timezones/map_data.txt",
+   "https://raw.githubusercontent.com/google/libphonenumber/master/resources/geocoding/en/1.txt"
+  ],
+  "address_count": 3
+ },
+ "moma-collection": {
+  "retrieved": "2026-12-30",
+  "rows": 152385,
+  "bytes": 4429569,
+  "sha256": "25e755111135c05deeee6a576e8e0f672d58e22fd6043b8cc235d6cd43dbe877",
+  "addresses": [
+   "https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv"
+  ],
+  "address_count": 1
+ },
+ "nypl-copyright-entries": {
+  "retrieved": "2026-12-30",
+  "rows": 131728,
+  "bytes": 12977229,
+  "sha256": "f1aebeebb88d695c678f1bbec6b5a9caafb9257ba4343384109cf489f2e1d705",
+  "addresses": [
+   "https://raw.githubusercontent.com/NYPL/catalog_of_copyright_entries_project/master/xml/1950/1950_v4_n1.xml",
+   "https://raw.githubusercontent.com/NYPL/catalog_of_copyright_entries_project/master/xml/1950/1950_v4_n2.xml",
+   "https://raw.githubusercontent.com/NYPL/catalog_of_copyright_entries_project/master/xml/1953/1953_v7_n1.xml",
+   "https://raw.githubusercontent.com/NYPL/catalog_of_copyright_entries_project/master/xml/1953/1953_v7_n2.xml",
+   "https://raw.githubusercontent.com/NYPL/catalog_of_copyright_entries_project/master/xml/1954/1954_v8_n1.xml"
+  ],
+  "address_count": 8
+ },
+ "nypl-copyright-renewals": {
+  "retrieved": "2026-12-30",
+  "rows": 113907,
+  "bytes": 1119664,
+  "sha256": "11975983a16a709f5bffb0024c2568fbf99ddcd0851fc9a4c8d3f5178628dfe8",
+  "addresses": [
+   "https://api.github.com/repos/NYPL/cce-renewals/git/trees/master?recursive=1",
+   "https://raw.githubusercontent.com/NYPL/cce-renewals/master/data/1950-14A.tsv",
+   "https://raw.githubusercontent.com/NYPL/cce-renewals/master/data/1951-1A.tsv",
+   "https://raw.githubusercontent.com/NYPL/cce-renewals/master/data/1952-1A.tsv",
+   "https://raw.githubusercontent.com/NYPL/cce-renewals/master/data/1953-1A.tsv"
+  ],
+  "address_count": 48
+ },
+ "nz-broadcasting-standards-decisions": {
+  "retrieved": "2026-12-30",
+  "rows": 4277,
+  "bytes": 13515528,
+  "sha256": "5b247b88af29fd1f876ab95fcffc4dbbc5f391c22800259ed88d47ec4978a16b",
+  "addresses": [
+   "https://www.bsa.govt.nz/decisions/all-decisions/",
+   "https://www.bsa.govt.nz/decisions/all-decisions/?start=10",
+   "https://www.bsa.govt.nz/decisions/all-decisions/?start=0",
+   "https://www.bsa.govt.nz/decisions/all-decisions/?start=20",
+   "https://www.bsa.govt.nz/decisions/all-decisions/?start=30"
+  ],
+  "address_count": 4776
+ },
+ "usac-e-rate-funding-requests": {
+  "retrieved": "2026-12-30",
+  "rows": 75084,
+  "bytes": 6271045,
+  "sha256": "b190da0701314bd4a860117d5522534cc3c3ac34c31068fa97e8b14cc6fb09c8",
+  "addresses": [
+   "https://opendata.usac.org/resource/qdmp-ygft.csv?$select=funding_request_number%2Cform_version%2Cfunding_year%2Cstate%2Corganization_entity_type_name%2Cform_471_service_type_name%2Ccontract_type_name%2Cbid_count%2Cis_based_on_state_master_contract%2Cestablishing_form_470%2Cwas_fcc_form_470_posted%2Caward_date%2Cservice_start_date%2Ccontract_expiration_date%2Cis_certified_in_window%2Cnarrative%2Cmonths_of_service%2Ctotal_monthly_recurring_cost%2Ctotal_monthly_recurring_ineligible_costs%2Ctotal_monthly_recurring_eligible_costs%2Ctotal_pre_discount_eligible_recurring_costs%2Ctotal_one_time_costs%2Ctotal_ineligible_one_time_costs%2Ctotal_pre_discount_eligible_one_time_costs%2Ctotal_pre_discount_costs%2Cdis_pct%2Cfunding_commitment_request%2Cform_471_frn_status_name%2Cfcdl_letter_date&$where=form_version%3D%27Original%27%20and%20%28funding_request_number%20like%20%27%251%27%20or%20funding_request_number%20like%20%27%254%27%20or%20funding_request_number%20like%20%27%257%27%29&$order=%3Aid&$limit=50000&$offset=0",
+   "https://opendata.usac.org/resource/qdmp-ygft.csv?$select=funding_request_number%2Cform_version%2Cfunding_year%2Cstate%2Corganization_entity_type_name%2Cform_471_service_type_name%2Ccontract_type_name%2Cbid_count%2Cis_based_on_state_master_contract%2Cestablishing_form_470%2Cwas_fcc_form_470_posted%2Caward_date%2Cservice_start_date%2Ccontract_expiration_date%2Cis_certified_in_window%2Cnarrative%2Cmonths_of_service%2Ctotal_monthly_recurring_cost%2Ctotal_monthly_recurring_ineligible_costs%2Ctotal_monthly_recurring_eligible_costs%2Ctotal_pre_discount_eligible_recurring_costs%2Ctotal_one_time_costs%2Ctotal_ineligible_one_time_costs%2Ctotal_pre_discount_eligible_one_time_costs%2Ctotal_pre_discount_costs%2Cdis_pct%2Cfunding_commitment_request%2Cform_471_frn_status_name%2Cfcdl_letter_date&$where=form_version%3D%27Original%27%20and%20%28funding_request_number%20like%20%27%251%27%20or%20funding_request_number%20like%20%27%254%27%20or%20funding_request_number%20like%20%27%257%27%29&$order=%3Aid&$limit=50000&$offset=50000",
+   "https://opendata.usac.org/resource/qdmp-ygft.csv?$select=funding_request_number%2Cform_version%2Cfunding_year%2Cstate%2Corganization_entity_type_name%2Cform_471_service_type_name%2Ccontract_type_name%2Cbid_count%2Cis_based_on_state_master_contract%2Cestablishing_form_470%2Cwas_fcc_form_470_posted%2Caward_date%2Cservice_start_date%2Ccontract_expiration_date%2Cis_certified_in_window%2Cnarrative%2Cmonths_of_service%2Ctotal_monthly_recurring_cost%2Ctotal_monthly_recurring_ineligible_costs%2Ctotal_monthly_recurring_eligible_costs%2Ctotal_pre_discount_eligible_recurring_costs%2Ctotal_one_time_costs%2Ctotal_ineligible_one_time_costs%2Ctotal_pre_discount_eligible_one_time_costs%2Ctotal_pre_discount_costs%2Cdis_pct%2Cfunding_commitment_request%2Cform_471_frn_status_name%2Cfcdl_letter_date&$where=form_version%3D%27Original%27%20and%20%28funding_request_number%20like%20%27%251%27%20or%20funding_request_number%20like%20%27%254%27%20or%20funding_request_number%20like%20%27%257%27%29&$order=%3Aid&$limit=50000&$offset=100000",
+   "https://opendata.usac.org/resource/qdmp-ygft.csv?$select=funding_request_number%2Cform_version%2Cfunding_year%2Cstate%2Corganization_entity_type_name%2Cform_471_service_type_name%2Ccontract_type_name%2Cbid_count%2Cis_based_on_state_master_contract%2Cestablishing_form_470%2Cwas_fcc_form_470_posted%2Caward_date%2Cservice_start_date%2Ccontract_expiration_date%2Cis_certified_in_window%2Cnarrative%2Cmonths_of_service%2Ctotal_monthly_recurring_cost%2Ctotal_monthly_recurring_ineligible_costs%2Ctotal_monthly_recurring_eligible_costs%2Ctotal_pre_discount_eligible_recurring_costs%2Ctotal_one_time_costs%2Ctotal_ineligible_one_time_costs%2Ctotal_pre_discount_eligible_one_time_costs%2Ctotal_pre_discount_costs%2Cdis_pct%2Cfunding_commitment_request%2Cform_471_frn_status_name%2Cfcdl_letter_date&$where=form_version%3D%27Original%27%20and%20%28funding_request_number%20like%20%27%251%27%20or%20funding_request_number%20like%20%27%254%27%20or%20funding_request_number%20like%20%27%257%27%29&$order=%3Aid&$limit=50000&$offset=150000",
+   "https://opendata.usac.org/resource/qdmp-ygft.csv?$select=funding_request_number%2Cform_471_frn_status_name%2Cfunding_commitment_request%2Cfcdl_letter_date%2Cfcdl_comment_frn&$where=form_version%3D%27Current%27%20and%20%28funding_request_number%20like%20%27%251%27%20or%20funding_request_number%20like%20%27%254%27%20or%20funding_request_number%20like%20%27%257%27%29&$order=%3Aid&$limit=50000&$offset=0"
+  ],
+  "address_count": 8
+ },
+ "usac-e-rate-line-items": {
+  "retrieved": "2026-12-30",
+  "rows": 405139,
+  "bytes": 8149484,
+  "sha256": "8b7db99b48b2fd0d6b21e03a9f691d4828267b620b2b9f607541b18a19653f8f",
+  "addresses": [
+   "https://opendata.usac.org/resource/hbj5-2bpj.csv?$select=form_471_line_item_number%2Cfunding_year%2Cstate%2Capplicant_type%2Cform_471_function_name%2Cform_471_product_name%2Cform_471_manufacturer_name%2Cmodel_of_equipment%2Ctotal_one_time_cost%2Cone_time_quantity%2Ctotal_monthly_cost%2Cmonthly_quantity%2Cform_471_unit_name&$where=form_version%3D%27Current%27%20and%20model_of_equipment%20is%20not%20null%20and%20%28funding_request_number%20like%20%27%255%27%20or%20funding_request_number%20like%20%27%250%27%20or%20funding_request_number%20like%20%27%252%27%29&$order=%3Aid&$limit=50000&$offset=0",
+   "https://opendata.usac.org/resource/hbj5-2bpj.csv?$select=form_471_line_item_number%2Cfunding_year%2Cstate%2Capplicant_type%2Cform_471_function_name%2Cform_471_product_name%2Cform_471_manufacturer_name%2Cmodel_of_equipment%2Ctotal_one_time_cost%2Cone_time_quantity%2Ctotal_monthly_cost%2Cmonthly_quantity%2Cform_471_unit_name&$where=form_version%3D%27Current%27%20and%20model_of_equipment%20is%20not%20null%20and%20%28funding_request_number%20like%20%27%255%27%20or%20funding_request_number%20like%20%27%250%27%20or%20funding_request_number%20like%20%27%252%27%29&$order=%3Aid&$limit=50000&$offset=50000",
+   "https://opendata.usac.org/resource/hbj5-2bpj.csv?$select=form_471_line_item_number%2Cfunding_year%2Cstate%2Capplicant_type%2Cform_471_function_name%2Cform_471_product_name%2Cform_471_manufacturer_name%2Cmodel_of_equipment%2Ctotal_one_time_cost%2Cone_time_quantity%2Ctotal_monthly_cost%2Cmonthly_quantity%2Cform_471_unit_name&$where=form_version%3D%27Current%27%20and%20model_of_equipment%20is%20not%20null%20and%20%28funding_request_number%20like%20%27%255%27%20or%20funding_request_number%20like%20%27%250%27%20or%20funding_request_number%20like%20%27%252%27%29&$order=%3Aid&$limit=50000&$offset=100000",
+   "https://opendata.usac.org/resource/hbj5-2bpj.csv?$select=form_471_line_item_number%2Cfunding_year%2Cstate%2Capplicant_type%2Cform_471_function_name%2Cform_471_product_name%2Cform_471_manufacturer_name%2Cmodel_of_equipment%2Ctotal_one_time_cost%2Cone_time_quantity%2Ctotal_monthly_cost%2Cmonthly_quantity%2Cform_471_unit_name&$where=form_version%3D%27Current%27%20and%20model_of_equipment%20is%20not%20null%20and%20%28funding_request_number%20like%20%27%255%27%20or%20funding_request_number%20like%20%27%250%27%20or%20funding_request_number%20like%20%27%252%27%29&$order=%3Aid&$limit=50000&$offset=150000",
+   "https://opendata.usac.org/resource/hbj5-2bpj.csv?$select=form_471_line_item_number%2Cfunding_year%2Cstate%2Capplicant_type%2Cform_471_function_name%2Cform_471_product_name%2Cform_471_manufacturer_name%2Cmodel_of_equipment%2Ctotal_one_time_cost%2Cone_time_quantity%2Ctotal_monthly_cost%2Cmonthly_quantity%2Cform_471_unit_name&$where=form_version%3D%27Current%27%20and%20model_of_equipment%20is%20not%20null%20and%20%28funding_request_number%20like%20%27%255%27%20or%20funding_request_number%20like%20%27%250%27%20or%20funding_request_number%20like%20%27%252%27%29&$order=%3Aid&$limit=50000&$offset=200000"
+  ],
+  "address_count": 9
+ },
+ "wikinews-english": {
+  "retrieved": "2026-12-30",
+  "rows": 21210,
+  "bytes": 14995834,
+  "sha256": "c7710dae5ecccbdea3605d138b7e752125d97d86c639e3d7a89f2a0b36ad5e9f",
+  "addresses": [
+   "https://dumps.wikimedia.org/enwikinews/latest/enwikinews-latest-pages-articles-multistream.xml.bz2"
+  ],
+  "address_count": 1
+ }
+}

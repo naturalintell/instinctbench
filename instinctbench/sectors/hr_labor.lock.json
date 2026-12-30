@@ -1,0 +1,164 @@
+{
+ "canada-job-bank-postings": {
+  "retrieved": "2026-12-30",
+  "rows": 282721,
+  "bytes": 4782714,
+  "sha256": "ace1399b0665aef03ea323c0896b0f355641f5a8341c438c74588fa43fa13a7b",
+  "addresses": [
+   "https://open.canada.ca/data/api/3/action/package_show?id=ea639e28-c0fc-48bf-b5dd-b8899bd43072",
+   "https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072/resource/7b7bb8c9-c02f-4dea-9825-8240f38f5eef/download/job-bank-open-data-all-job-postings-en-nov2024.csv",
+   "https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072/resource/0fe94681-d725-43de-a73e-866c0d0544ac/download/job-bank-open-data-all-job-postings-en-dec2024.csv",
+   "https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072/resource/64ad36fe-1a23-4c97-b0b1-2fa2e11e6a5f/download/job-bank-open-data-all-job-postings-en-jan2025.csv",
+   "https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072/resource/08b47070-5389-49a9-b511-779616f287dd/download/job-bank-open-data-all-job-postings-en-feb2025.csv"
+  ],
+  "address_count": 14
+ },
+ "canada-minimum-wages": {
+  "retrieved": "2026-12-30",
+  "rows": 597,
+  "bytes": 4576,
+  "sha256": "0c9e7c96a0ecee816a58a814847c0cdfa375b4692218823c6d16a62bed6a5b14",
+  "addresses": [
+   "https://open.canada.ca/data/dataset/390ee890-59bb-4f34-a37c-9732781ef8a0/resource/2ddfbfd4-8347-467d-b6d5-797c5421f4fb/download/wages_general-2.csv"
+  ],
+  "address_count": 1
+ },
+ "canada-noc-2021": {
+  "retrieved": "2026-12-30",
+  "rows": 44037,
+  "bytes": 518653,
+  "sha256": "c88aa15c09a9ea42e52032f589ef4d29b8c3dd028c2835b42914bfe7f84b8d92",
+  "addresses": [
+   "https://www.statcan.gc.ca/en/subjects/standard/noc/2021/indexV1/noc-2021-v1.0-elements.csv"
+  ],
+  "address_count": 1
+ },
+ "dol-h2a-job-orders": {
+  "retrieved": "2026-12-30",
+  "rows": 26813,
+  "bytes": 3963299,
+  "sha256": "522162afe003f602c4ed402e0b0eecc6b36f002fcb65f2f7bc2e15f12437febe",
+  "addresses": [
+   "https://api.seasonaljobs.dol.gov/datahub-search/sjCaseData/zip/jo/2024-03-01",
+   "https://api.seasonaljobs.dol.gov/datahub-search/sjCaseData/zip/jo/2024-11-15",
+   "https://api.seasonaljobs.dol.gov/datahub-search/sjCaseData/zip/jo/2025-01-10",
+   "https://api.seasonaljobs.dol.gov/datahub-search/sjCaseData/zip/jo/2025-02-10",
+   "https://api.seasonaljobs.dol.gov/datahub-search/sjCaseData/zip/jo/2025-03-10"
+  ],
+  "address_count": 10
+ },
+ "esco-occupations": {
+  "retrieved": "2026-12-30",
+  "rows": 113739,
+  "bytes": 1234596,
+  "sha256": "2269c63864d8592846913772a7721ce4968355c528a5e3d4dba69fce2aab19c5",
+  "addresses": [
+   "https://ec.europa.eu/esco/api/search?text=&type=occupation&language=en&limit=10&offset=0&full=true",
+   "https://ec.europa.eu/esco/api/search?text=&type=occupation&language=en&limit=10&offset=1&full=true",
+   "https://ec.europa.eu/esco/api/search?text=&type=occupation&language=en&limit=10&offset=2&full=true",
+   "https://ec.europa.eu/esco/api/search?text=&type=occupation&language=en&limit=10&offset=3&full=true",
+   "https://ec.europa.eu/esco/api/search?text=&type=occupation&language=en&limit=10&offset=4&full=true"
+  ],
+  "address_count": 335
+ },
+ "fra-employee-injuries": {
+  "retrieved": "2026-12-30",
+  "rows": 57555,
+  "bytes": 2236354,
+  "sha256": "d531cbdd3776c40cfccd14456f6b343456a92af2a5213c4488fcdb3995ec96c9",
+  "addresses": [
+   "https://data.transportation.gov/resource/rash-pd2d.json?$select=reportkey,date,employeejobdescription,injuryillness,fatality,actionsbeforeinjury,generallocationofperson,specificlocationofperson,event,tools,injurycause,daysawayfromwork,daysrestrictedactivity,narrative&$where=typeofpersoncode='A'%20and%20date%20between%20'2012-01-01'%20and%20'2012-12-31T23:59:59'&$order=reportkey&$limit=20000",
+   "https://data.transportation.gov/resource/rash-pd2d.json?$select=reportkey,date,employeejobdescription,injuryillness,fatality,actionsbeforeinjury,generallocationofperson,specificlocationofperson,event,tools,injurycause,daysawayfromwork,daysrestrictedactivity,narrative&$where=typeofpersoncode='A'%20and%20date%20between%20'2013-01-01'%20and%20'2013-12-31T23:59:59'&$order=reportkey&$limit=20000",
+   "https://data.transportation.gov/resource/rash-pd2d.json?$select=reportkey,date,employeejobdescription,injuryillness,fatality,actionsbeforeinjury,generallocationofperson,specificlocationofperson,event,tools,injurycause,daysawayfromwork,daysrestrictedactivity,narrative&$where=typeofpersoncode='A'%20and%20date%20between%20'2014-01-01'%20and%20'2014-12-31T23:59:59'&$order=reportkey&$limit=20000",
+   "https://data.transportation.gov/resource/rash-pd2d.json?$select=reportkey,date,employeejobdescription,injuryillness,fatality,actionsbeforeinjury,generallocationofperson,specificlocationofperson,event,tools,injurycause,daysawayfromwork,daysrestrictedactivity,narrative&$where=typeofpersoncode='A'%20and%20date%20between%20'2015-01-01'%20and%20'2015-12-31T23:59:59'&$order=reportkey&$limit=20000",
+   "https://data.transportation.gov/resource/rash-pd2d.json?$select=reportkey,date,employeejobdescription,injuryillness,fatality,actionsbeforeinjury,generallocationofperson,specificlocationofperson,event,tools,injurycause,daysawayfromwork,daysrestrictedactivity,narrative&$where=typeofpersoncode='A'%20and%20date%20between%20'2016-01-01'%20and%20'2016-12-31T23:59:59'&$order=reportkey&$limit=20000"
+  ],
+  "address_count": 15
+ },
+ "nlrb-election-tallies": {
+  "retrieved": "2026-12-30",
+  "rows": 25749,
+  "bytes": 3453111,
+  "sha256": "418fbd857c277266161c846fa6664662c4d29eeec7814779ca2799a1ef7b6f46",
+  "addresses": [
+   "https://www.nlrb.gov/reports/graphs-data/recent-election-results?date_start=01/01/2012&date_end=04/30/2012",
+   "https://www.nlrb.gov/nlrb-downloads/start-download/recent_election_results/recent_election_results_data___0e3eb8c4779958d88ae7d25843152248c25613a816278bbd82c7cf12c4ef20ce/fc25b317-5928-4923-a9b1-ed6db9c37b6c",
+   "https://www.nlrb.gov/nlrb-downloads/progress/793330",
+   "https://www.nlrb.gov/sites/default/files/downloads/recent_election_results__all_dates_--20261230131112.csv",
+   "https://www.nlrb.gov/reports/graphs-data/recent-election-results?date_start=05/01/2012&date_end=08/31/2012"
+  ],
+  "address_count": 186
+ },
+ "onet-database": {
+  "retrieved": "2026-12-30",
+  "rows": 18838,
+  "bytes": 729523,
+  "sha256": "98811d7b7b2be6d9ae4ff94cbc36bbc258899a264967091110115e745301b894",
+  "addresses": [
+   "https://www.onetcenter.org/dl_files/database/db_31_1_text.zip"
+  ],
+  "address_count": 1
+ },
+ "opm-general-schedule": {
+  "retrieved": "2026-12-30",
+  "rows": 25950,
+  "bytes": 183156,
+  "sha256": "3858542c2bad2f74123fd48ec6013f00a3f01f32c8b0ea4a7dff041568748d66",
+  "addresses": [
+   "https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/2024/general-schedule",
+   "https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/xml/2024/AK.xml",
+   "https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/xml/2024/AL.xml",
+   "https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/xml/2024/AQ.xml",
+   "https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/xml/2024/ATL.xml"
+  ],
+  "address_count": 180
+ },
+ "skills-england-standards": {
+  "retrieved": "2026-12-30",
+  "rows": 2116,
+  "bytes": 2929589,
+  "sha256": "7de64f195ed8ccc0049b7553dab3eda00b0156a37c0cc8c8d262e1b6e7960f24",
+  "addresses": [
+   "https://skillsengland.education.gov.uk/api/apprenticeshipstandards"
+  ],
+  "address_count": 1
+ },
+ "uk-gender-pay-gap": {
+  "retrieved": "2026-12-30",
+  "rows": 94224,
+  "bytes": 4241447,
+  "sha256": "02d80996bc135676830fedde0dab5f99fe51f8f7848a17bc1b9654bfa8deae4c",
+  "addresses": [
+   "https://gender-pay-gap.service.gov.uk/viewing/download-data/2017",
+   "https://gender-pay-gap.service.gov.uk/viewing/download-data/2018",
+   "https://gender-pay-gap.service.gov.uk/viewing/download-data/2019",
+   "https://gender-pay-gap.service.gov.uk/viewing/download-data/2020",
+   "https://gender-pay-gap.service.gov.uk/viewing/download-data/2021"
+  ],
+  "address_count": 9
+ },
+ "uk-soc2020-coding-index": {
+  "retrieved": "2026-12-30",
+  "rows": 32670,
+  "bytes": 492401,
+  "sha256": "7fd9ed41e06ca84a900fdcedafb4e88ef23cd96e40a4142e7ceb674256a56a7c",
+  "addresses": [
+   "https://www.ons.gov.uk/file?uri=methodology/classificationsandstandards/standardoccupationalclassificationsoc/soc2020/soc2020volume2codingrulesandconventions/soc2020volume2thecodingindexexcel20260827v4.xlsx"
+  ],
+  "address_count": 1
+ },
+ "usajobs-announcements": {
+  "retrieved": "2026-12-30",
+  "rows": 108000,
+  "bytes": 74956018,
+  "sha256": "e2bc57f3f36e2ecd1a3e7ba6982c03d3567933f4309f6c6b0ede38a62e1856d7",
+  "addresses": [
+   "https://huggingface.co/datasets/abigailhaddad/usajobs-scraping/resolve/main/data/2018_03.parquet",
+   "https://huggingface.co/datasets/abigailhaddad/usajobs-scraping/resolve/main/data/2019_05.parquet",
+   "https://huggingface.co/datasets/abigailhaddad/usajobs-scraping/resolve/main/data/2020_09.parquet",
+   "https://huggingface.co/datasets/abigailhaddad/usajobs-scraping/resolve/main/data/2021_10.parquet",
+   "https://huggingface.co/datasets/abigailhaddad/usajobs-scraping/resolve/main/data/2022_06.parquet"
+  ],
+  "address_count": 12
+ }
+}

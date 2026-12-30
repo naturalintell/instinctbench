@@ -1,6 +1,6 @@
 """The names people read: models, areas, kinds of work and kinds of decision. The site, the figures, the dataset card and the README all use these."""
 import re
-CLAIM = "The largest open benchmark of System One models"
+CLAIM = "The broadest open benchmark of System One models for professional work"      # by kinds of decision; compare.basis() gives the counts
 SITE = "https://natural.inc/instinctbench/"; GIT = "https://github.com/naturalintell/instinctbench"; HUB = "https://huggingface.co/datasets/naturalinc/instinctbench"
 MODELS = {   # id: (name, how it answers)
     "claude-sonnet-5.6 (thinking)": ("Claude Sonnet 5.6", "thinking"), "claude-haiku-5.5 (thinking)": ("Claude Haiku 5.5", "thinking"), "claude-haiku-5.5 (no thinking)": ("Claude Haiku 5.5", "no thinking"),
@@ -12,7 +12,7 @@ WORK = {   # what a decision takes: (name, one real question of that kind)
     "compute": ("Arithmetic", "Do total assets equal liabilities plus equity?"), "verify": ("Checking a source", "Does the statement agree with the passage?"), "forecast": ("Predicting", "Did this bank fail within two years?"),
     "classify": ("Sorting", "Which product is this consumer complaint about?"), "match": ("Matching names", "Under which tariff heading does this product fall?"), "read": ("Reading a text", "Were any people killed or injured in this event?"),
 }
-VERDICTS = ("reasoning pays", "fast is enough", "hard for both", "no clear gap")
+VERDICTS = ("reasoning pays", "fast is enough", "hard for both", "no clear gap", "reasoning hurts")
 ORIGINS = {"publisher_field": ("A field the publisher filled in", "A tag on a figure in a filing, a statutory code, a form field."), "injected_error": ("An error put in by code", "Code changed one recorded value in a published text, or left it as it was."), "arithmetic": ("Arithmetic", "Code worked it out from the content shown, under the rule in the question."), "later_record": ("A later record", "A bank closed, a loan was written off, a later filing changed a figure.")}
 def model(m, sep=", "): n, how = MODELS[m]; return n + sep + how
 CLEARER = {"filing_which_figure_is_wrong": "Which figure in a filing is wrong", "real_nonprofit_return_error": "Real nonprofit return errors", "real_balance_sheet_mismatch": "Real balance sheet mismatches", "real_filing_error_term": "Real filing errors", "real_cfr_amendment_error": "Real rule amendment errors"}
@@ -20,4 +20,4 @@ def nice(s):
     """bank_balance_sheet_check -> Bank balance sheet check"""
     if s in CLEARER: return CLEARER[s]
     s = s.replace("_", " "); s = s[0].upper() + s[1:]
-    s = re.sub(r"\b(cot|lei|sec|cfr|xbrl|doj|fcm|bdc|sba|mp)\b", lambda m: m.group().upper(), s, flags=re.I); return re.sub(r"\bfed\b", "Fed", s)
+    s = re.sub(r"\b(cot|lei|sec|cfr|xbrl|doj|fcm|bdc|sba|mp|api|cvss|cve|cwe|eu|ipc|nih|nserc|nyc|sql|uk|us|fda|fcc|epa|osha|hs|id)\b", lambda m: m.group().upper(), s, flags=re.I); return re.sub(r"\bfed\b", "Fed", s)

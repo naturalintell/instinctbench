@@ -1,0 +1,500 @@
+{
+ "spec_division": {
+  "family": "spec_division",
+  "candidates": 21389,
+  "conflicts_dropped": 8,
+  "items": 15303,
+  "splits": {
+   "train": 12312,
+   "test": 1319,
+   "validation": 1672
+  },
+  "labels": {
+   "23": 978,
+   "32": 978,
+   "35": 978,
+   "31": 978,
+   "33": 978,
+   "26": 978,
+   "09": 978,
+   "08": 974,
+   "07": 924,
+   "03": 882,
+   "02": 866,
+   "22": 640,
+   "46": 569,
+   "21": 532,
+   "28": 447,
+   "11": 396,
+   "34": 336,
+   "05": 326,
+   "12": 254,
+   "10": 235,
+   "27": 218,
+   "25": 212,
+   "06": 210,
+   "14": 165,
+   "04": 152,
+   "48": 119
+  },
+  "natural_labels": {
+   "23": 2772,
+   "33": 2121,
+   "32": 1742,
+   "31": 1671,
+   "26": 1669,
+   "35": 1178,
+   "09": 1012,
+   "08": 974,
+   "07": 924,
+   "03": 882,
+   "02": 866,
+   "22": 640,
+   "46": 569,
+   "21": 532,
+   "28": 447,
+   "11": 396,
+   "34": 336,
+   "05": 326,
+   "12": 254,
+   "10": 235,
+   "27": 218,
+   "25": 212,
+   "06": 210,
+   "14": 165,
+   "04": 152,
+   "48": 119
+  }
+ },
+ "spec_dual_units_check": {
+  "family": "spec_dual_units_check",
+  "candidates": 5261,
+  "conflicts_dropped": 0,
+  "items": 4939,
+  "splits": {
+   "train": 3977,
+   "test": 509,
+   "validation": 453
+  },
+  "labels": {
+   "no": 2510,
+   "yes": 2429
+  },
+  "natural_labels": {
+   "no": 2510,
+   "yes": 2429
+  }
+ },
+ "real_spec_unit_mismatch": {
+  "family": "real_spec_unit_mismatch",
+  "candidates": 152,
+  "conflicts_dropped": 0,
+  "items": 152,
+  "splits": {
+   "train": 122,
+   "test": 17,
+   "validation": 13
+  },
+  "labels": {
+   "yes": 76,
+   "no": 76
+  },
+  "natural_labels": {
+   "no": 76,
+   "yes": 76
+  }
+ },
+ "standard_for_title": {
+  "family": "standard_for_title",
+  "candidates": 4083,
+  "conflicts_dropped": 0,
+  "items": 4077,
+  "splits": {
+   "train": 3289,
+   "test": 406,
+   "validation": 382
+  },
+  "labels": {
+   "F": 729,
+   "B": 711,
+   "C": 690,
+   "A": 671,
+   "D": 667,
+   "E": 609
+  },
+  "natural_labels": {
+   "F": 729,
+   "B": 711,
+   "C": 690,
+   "A": 671,
+   "D": 667,
+   "E": 609
+  }
+ },
+ "irish_planning_refused": {
+  "family": "irish_planning_refused",
+  "candidates": 75079,
+  "conflicts_dropped": 21,
+  "items": 24000,
+  "splits": {
+   "train": 19183,
+   "test": 2424,
+   "validation": 2393
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 11760
+  },
+  "natural_labels": {
+   "yes": 0.127,
+   "no": 0.873
+  }
+ },
+ "irish_planning_appeal": {
+  "family": "irish_planning_appeal",
+  "candidates": 11519,
+  "conflicts_dropped": 0,
+  "items": 11456,
+  "splits": {
+   "train": 9116,
+   "validation": 1144,
+   "test": 1196
+  },
+  "labels": {
+   "yes": 6448,
+   "no": 5008
+  },
+  "natural_labels": {
+   "yes": 6448,
+   "no": 5008
+  }
+ },
+ "calgary_discretionary_use": {
+  "family": "calgary_discretionary_use",
+  "candidates": 91099,
+  "conflicts_dropped": 424,
+  "items": 18290,
+  "splits": {
+   "train": 13614,
+   "test": 2760,
+   "validation": 1916
+  },
+  "labels": {
+   "yes": 12240,
+   "no": 6050
+  },
+  "natural_labels": {
+   "yes": 33066,
+   "no": 6050
+  }
+ },
+ "la_permit_type": {
+  "family": "la_permit_type",
+  "candidates": 334675,
+  "conflicts_dropped": 177,
+  "items": 24000,
+  "splits": {
+   "train": 18764,
+   "test": 2810,
+   "validation": 2426
+  },
+  "labels": {
+   "Bldg-Alter/Repair": 5333,
+   "Bldg-Addition": 5333,
+   "Bldg-New": 4032,
+   "Grading": 2310,
+   "Bldg-Demolition": 1784,
+   "Swimming-Pool/Spa": 1737,
+   "Nonbldg-New": 1619,
+   "Sign": 1557,
+   "Nonbldg-Alter/Repair": 295
+  },
+  "natural_labels": {
+   "Bldg-Alter/Repair": 79707,
+   "Bldg-Addition": 30565,
+   "Bldg-New": 20588,
+   "Grading": 11677,
+   "Bldg-Demolition": 8920,
+   "Swimming-Pool/Spa": 8874,
+   "Nonbldg-New": 8204,
+   "Sign": 7756,
+   "Nonbldg-Alter/Repair": 1507
+  }
+ },
+ "sf_permit_expires": {
+  "family": "sf_permit_expires",
+  "candidates": 55604,
+  "conflicts_dropped": 4,
+  "items": 9628,
+  "splits": {
+   "validation": 974,
+   "train": 7703,
+   "test": 951
+  },
+  "labels": {
+   "no": 7221,
+   "yes": 2407
+  },
+  "natural_labels": {
+   "no": 45665,
+   "yes": 2407
+  }
+ },
+ "nyc_construction_violation_class": {
+  "family": "nyc_construction_violation_class",
+  "candidates": 32786,
+  "conflicts_dropped": 4,
+  "items": 24000,
+  "splits": {
+   "train": 19105,
+   "validation": 2410,
+   "test": 2485
+  },
+  "labels": {
+   "1": 9525,
+   "2": 7773,
+   "0": 6702
+  },
+  "natural_labels": {
+   "0": 0.04,
+   "1": 0.53,
+   "2": 0.43
+  }
+ },
+ "rental_building_audit_tier": {
+  "family": "rental_building_audit_tier",
+  "candidates": 7020,
+  "conflicts_dropped": 0,
+  "items": 6056,
+  "splits": {
+   "train": 4824,
+   "validation": 612,
+   "test": 620
+  },
+  "labels": {
+   "2": 3150,
+   "1": 1778,
+   "3": 1050,
+   "0": 78
+  },
+  "natural_labels": {
+   "0": 0.013,
+   "1": 0.288,
+   "2": 0.525,
+   "3": 0.174
+  }
+ },
+ "house_sale_price_band": {
+  "family": "house_sale_price_band",
+  "candidates": 132618,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19133,
+   "validation": 2384,
+   "test": 2483
+  },
+  "labels": {
+   "D": 4845,
+   "C": 4838,
+   "E": 4802,
+   "B": 4773,
+   "A": 4742
+  },
+  "natural_labels": {
+   "D": 26777,
+   "A": 26670,
+   "C": 26666,
+   "E": 26523,
+   "B": 25981
+  }
+ },
+ "energy_report_adds_up": {
+  "family": "energy_report_adds_up",
+  "candidates": 78648,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19395,
+   "validation": 2340,
+   "test": 2265
+  },
+  "labels": {
+   "yes": 12240,
+   "no": 11760
+  },
+  "natural_labels": {
+   "yes": 39628,
+   "no": 38597
+  }
+ },
+ "nyc_housing_violation_class": {
+  "family": "nyc_housing_violation_class",
+  "candidates": 28352,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19541,
+   "validation": 2243,
+   "test": 2216
+  },
+  "labels": {
+   "1": 11657,
+   "2": 7536,
+   "0": 4807
+  },
+  "natural_labels": {
+   "1": 13828,
+   "2": 8851,
+   "0": 5673
+  }
+ },
+ "la_inspection_result": {
+  "family": "la_inspection_result",
+  "candidates": 26974,
+  "conflicts_dropped": 2,
+  "items": 18238,
+  "splits": {
+   "train": 14304,
+   "validation": 1781,
+   "test": 2153
+  },
+  "labels": {
+   "yes": 12240,
+   "no": 5998
+  },
+  "natural_labels": {
+   "yes": 17643,
+   "no": 5998
+  }
+ },
+ "bridge_falls_to_poor": {
+  "family": "bridge_falls_to_poor",
+  "candidates": 68091,
+  "conflicts_dropped": 2,
+  "items": 15804,
+  "splits": {
+   "train": 12694,
+   "test": 1542,
+   "validation": 1568
+  },
+  "labels": {
+   "no": 11853,
+   "yes": 3951
+  },
+  "natural_labels": {
+   "no": 63950,
+   "yes": 3951
+  }
+ },
+ "dam_hazard_class": {
+  "family": "dam_hazard_class",
+  "candidates": 45361,
+  "conflicts_dropped": 1,
+  "items": 24000,
+  "splits": {
+   "train": 19185,
+   "test": 2450,
+   "validation": 2365
+  },
+  "labels": {
+   "0": 15439,
+   "2": 5376,
+   "1": 3185
+  },
+  "natural_labels": {
+   "0": 29005,
+   "2": 10255,
+   "1": 6079
+  }
+ },
+ "works_tender_trade": {
+  "family": "works_tender_trade",
+  "candidates": 17587,
+  "conflicts_dropped": 0,
+  "items": 15442,
+  "splits": {
+   "validation": 1433,
+   "train": 12019,
+   "test": 1990
+  },
+  "labels": {
+   "electric": 1828,
+   "roads": 1828,
+   "heating": 1623,
+   "clear": 1439,
+   "landscape": 1388,
+   "joinery": 1176,
+   "roof": 888,
+   "pipes": 886,
+   "fire": 820,
+   "water": 807,
+   "asbestos": 525,
+   "lifts": 457,
+   "fences": 450,
+   "paint": 442,
+   "bridges": 352,
+   "floors": 345,
+   "insulation": 188
+  },
+  "natural_labels": {
+   "roads": 2740,
+   "electric": 2136,
+   "heating": 1623,
+   "clear": 1439,
+   "landscape": 1388,
+   "joinery": 1176,
+   "roof": 888,
+   "pipes": 886,
+   "fire": 820,
+   "water": 807,
+   "asbestos": 525,
+   "lifts": 457,
+   "fences": 450,
+   "paint": 442,
+   "bridges": 352,
+   "floors": 345,
+   "insulation": 188
+  }
+ },
+ "spec_cited_standard_listed": {
+  "family": "spec_cited_standard_listed",
+  "candidates": 5079,
+  "conflicts_dropped": 0,
+  "items": 5035,
+  "splits": {
+   "train": 4014,
+   "validation": 501,
+   "test": 520
+  },
+  "labels": {
+   "yes": 2579,
+   "no": 2456
+  },
+  "natural_labels": {
+   "yes": 2579,
+   "no": 2456
+  }
+ },
+ "bridge_summary_checks": {
+  "family": "bridge_summary_checks",
+  "candidates": 32798,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19201,
+   "validation": 2398,
+   "test": 2401
+  },
+  "labels": {
+   "no": 11121,
+   "yes": 10763,
+   "unknown": 2116
+  },
+  "natural_labels": {
+   "no": 15266,
+   "yes": 14648,
+   "unknown": 2879
+  }
+ }
+}

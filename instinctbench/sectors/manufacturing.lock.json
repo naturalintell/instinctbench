@@ -1,0 +1,123 @@
+{
+ "census-naics-index": {
+  "retrieved": "2026-12-30",
+  "rows": 10164,
+  "bytes": 131634,
+  "sha256": "5c96a678f9e860492a0f28098de5258dc8551a65cfabbe7ded56c0fecb947623",
+  "addresses": [
+   "https://www.census.gov/naics/2022NAICS/2-6%20digit_2022_Codes.xlsx",
+   "https://www.census.gov/naics/2022NAICS/2022_NAICS_Index_File.xlsx"
+  ],
+  "address_count": 2
+ },
+ "cfr-product-rules": {
+  "retrieved": "2026-12-30",
+  "rows": 342,
+  "bytes": 2892,
+  "sha256": "c04f97741ee730abd47845437dad1e06a43f7cb986120bab685c23bcfcab1231",
+  "addresses": [
+   "https://www.govinfo.gov/content/pkg/CFR-2026-title10-vol3/xml/CFR-2026-title10-vol3-sec430-32.xml",
+   "https://www.govinfo.gov/content/pkg/CFR-2024-title40-vol37/xml/CFR-2024-title40-vol37-part1068.xml"
+  ],
+  "address_count": 2
+ },
+ "cpsc-recalls": {
+  "retrieved": "2026-12-30",
+  "rows": 10144,
+  "bytes": 4309091,
+  "sha256": "94d588091e9ffcd60c9d228444aa014a932fb8a16256b4a3296f85a42f96e4be",
+  "addresses": [
+   "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=1970-01-01"
+  ],
+  "address_count": 1
+ },
+ "ec-safety-gate-alerts": {
+  "retrieved": "2026-12-30",
+  "rows": 26749,
+  "bytes": 2878237,
+  "sha256": "deaa5c4ad31693685809d03153b050470402dc13f140049a16b050678d3cc66f",
+  "addresses": [
+   "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/list/xml/en",
+   "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000337?language=en&search=WEB_REPORT%7C:%7C10000337,",
+   "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,",
+   "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000335?language=en&search=WEB_REPORT%7C:%7C10000335,",
+   "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000334?language=en&search=WEB_REPORT%7C:%7C10000334,"
+  ],
+  "address_count": 462
+ },
+ "epa-energy-star-barcodes": {
+  "retrieved": "2026-12-30",
+  "rows": 40427,
+  "bytes": 300656,
+  "sha256": "7f122096160af8fb62dbe921c0a88dbab0c1d2ffc6967680858a9928526a7413",
+  "addresses": [
+   "https://data.energystar.gov/resource/8edu-y555.csv?$limit=100000"
+  ],
+  "address_count": 1
+ },
+ "epa-energy-star-refrigeration": {
+  "retrieved": "2026-12-30",
+  "rows": 5704,
+  "bytes": 88936,
+  "sha256": "d1b49ae258ebcd3c8d33871ac0d73caa4bd09efea71743686e99b0ebefec1d2e",
+  "addresses": [
+   "https://data.energystar.gov/resource/p5st-her9.csv?$limit=100000",
+   "https://data.energystar.gov/resource/8t9c-g3tn.csv?$limit=100000"
+  ],
+  "address_count": 2
+ },
+ "eu-clp-annex-vi": {
+  "retrieved": "2026-12-30",
+  "rows": 4372,
+  "bytes": 239984,
+  "sha256": "507c6a4397969c5d405f7f58ec9b1cb06733c85734a4bd03b3d0f4fe668f9927",
+  "addresses": [
+   "https://publications.europa.eu/resource/celex/02008R1272-20250201"
+  ],
+  "address_count": 1
+ },
+ "faa-service-difficulty-reports": {
+  "retrieved": "2026-12-30",
+  "rows": 51012,
+  "bytes": 4745876,
+  "sha256": "d8313d04fbdc8eae74553ec6832601d8f2fdd78087a5a006aa28e8764fede0f7",
+  "addresses": [
+   "https://sdrs.faa.gov/Query.aspx"
+  ],
+  "address_count": 1
+ },
+ "fed-industrial-production": {
+  "retrieved": "2026-12-30",
+  "rows": 760,
+  "bytes": 2070668,
+  "sha256": "49cf5a54e61903c1f52737c31d846c934fd0762976b3cc29c89f3a8e07ddf42b",
+  "addresses": [
+   "https://www.federalreserve.gov/datadownload/Output.aspx?rel=G17&filetype=zip"
+  ],
+  "address_count": 1
+ },
+ "uci-secom": {
+  "retrieved": "2026-12-30",
+  "rows": 428,
+  "bytes": 1854873,
+  "sha256": "eeaa7bda616439089a9ae270946ab914682e86517920a3883f11681bcd366621",
+  "addresses": [
+   "https://archive.ics.uci.edu/static/public/179/secom.zip"
+  ],
+  "address_count": 1
+ },
+ "uk-opss-product-safety": {
+  "retrieved": "2026-12-30",
+  "rows": 3938,
+  "bytes": 1198120,
+  "sha256": "cce4d802bb58203499e4fc5bde6c4eb84cad87384d2176934daf1f3ee140817c",
+  "addresses": [
+   "https://www.gov.uk/api/search.json?filter_format=product_safety_alert_report_recall&count=500&start=0&order=public_timestamp&fields=title,link,public_timestamp,product_category,product_risk_level,product_alert_type,product_measure_type,indexable_content",
+   "https://www.gov.uk/api/search.json?filter_format=product_safety_alert_report_recall&count=500&start=500&order=public_timestamp&fields=title,link,public_timestamp,product_category,product_risk_level,product_alert_type,product_measure_type,indexable_content",
+   "https://www.gov.uk/api/search.json?filter_format=product_safety_alert_report_recall&count=500&start=1000&order=public_timestamp&fields=title,link,public_timestamp,product_category,product_risk_level,product_alert_type,product_measure_type,indexable_content",
+   "https://www.gov.uk/api/search.json?filter_format=product_safety_alert_report_recall&count=500&start=1500&order=public_timestamp&fields=title,link,public_timestamp,product_category,product_risk_level,product_alert_type,product_measure_type,indexable_content",
+   "https://www.gov.uk/api/search.json?filter_format=product_safety_alert_report_recall&count=500&start=2000&order=public_timestamp&fields=title,link,public_timestamp,product_category,product_risk_level,product_alert_type,product_measure_type,indexable_content"
+  ],
+  "address_count": 8
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "instinctbench-education-cases": {
+  "retrieved": "2026-12-30",
+  "rows": 21000,
+  "bytes": 24027,
+  "sha256": "b9fe4a113286cfb1718bf4040c621e4fc014e2a3b84a9e78a61983cd3fb8d55b",
+  "addresses": [],
+  "address_count": 0
+ },
+ "nces-ipeds-colleges": {
+  "retrieved": "2026-12-30",
+  "rows": 112605,
+  "bytes": 5737646,
+  "sha256": "129fc2f4aefd0ae634d63eafcde307eaf93c8bab108adf0f70da69623fd2961d",
+  "addresses": [
+   "https://nces.ed.gov/ipeds/datacenter/data/HD2009.zip",
+   "https://nces.ed.gov/ipeds/datacenter/data/EF2009A.zip",
+   "https://nces.ed.gov/ipeds/datacenter/data/HD2010.zip",
+   "https://nces.ed.gov/ipeds/datacenter/data/EF2010A.zip",
+   "https://nces.ed.gov/ipeds/datacenter/data/HD2011.zip"
+  ],
+  "address_count": 31
+ },
+ "nces-ipeds-finance": {
+  "retrieved": "2026-12-30",
+  "rows": 91164,
+  "bytes": 36446576,
+  "sha256": "6536708a68f26a5703a6ebac7a1c57326a2e35219e3e66fd5e31c953f4f055b7",
+  "addresses": [
+   "https://nces.ed.gov/ipeds/datacenter/data/F0910_F1A.zip",
+   "https://nces.ed.gov/ipeds/datacenter/data/F0910_F2.zip",
+   "https://nces.ed.gov/ipeds/datacenter/data/F0910_F3.zip",
+   "https://nces.ed.gov/ipeds/datacenter/data/F1011_F1A.zip",
+   "https://nces.ed.gov/ipeds/datacenter/data/F1011_F2.zip"
+  ],
+  "address_count": 42
+ },
+ "nces-program-codes": {
+  "retrieved": "2026-12-30",
+  "rows": 4116,
+  "bytes": 342240,
+  "sha256": "10e617bea9f80fefbb1ed5eda2f450be8bb96f0452b6d9b91fd0553facd0ed6e",
+  "addresses": [
+   "https://nces.ed.gov/ipeds/cipcode/Files/CIPCode2020.csv",
+   "https://nces.ed.gov/sites/default/files/national-forum-education-statistics-nfes/document/2025/11/SCEDv13File_508.xlsx"
+  ],
+  "address_count": 2
+ },
+ "nces-public-schools": {
+  "retrieved": "2026-12-30",
+  "rows": 510974,
+  "bytes": 4287786,
+  "sha256": "de35db8a1ae6512141809a3235060244ff7a2c97c6345644648a1fe28eeda356",
+  "addresses": [
+   "https://nces.ed.gov/ccd/data/zip/ccd_sch_052_2122_l_1a_071722.zip",
+   "https://nces.ed.gov/ccd/data/zip/ccd_sch_059_2122_l_1a_071722.zip",
+   "https://nces.ed.gov/ccd/data/zip/ccd_sch_029_2122_w_1a_071722.zip",
+   "https://nces.ed.gov/ccd/data/zip/ccd_sch_052_2223_l_1a_083023.zip",
+   "https://nces.ed.gov/ccd/data/zip/ccd_sch_059_2223_l_1a_083023.zip"
+  ],
+  "address_count": 13
+ },
+ "no-curriculum-register": {
+  "retrieved": "2026-12-30",
+  "rows": 40237,
+  "bytes": 1086096,
+  "sha256": "c89bd12b83adb9ed00c5e5608f8af1b9657a4590c6239ca60bd0c62bef3c1714",
+  "addresses": [
+   "https://data.udir.no/kl06/v201906/dump/json"
+  ],
+  "address_count": 1
+ },
+ "open-university-learning-analytics": {
+  "retrieved": "2026-12-30",
+  "rows": 32593,
+  "bytes": 2870678,
+  "sha256": "8df9d3936a924925e572e2d981d1b36d40e8e5a1f32c092727a915da807dac74",
+  "addresses": [
+   "https://archive.ics.uci.edu/static/public/349/open+university+learning+analytics+dataset.zip"
+  ],
+  "address_count": 1
+ },
+ "oregon-college-courses": {
+  "retrieved": "2026-12-30",
+  "rows": 30366,
+  "bytes": 2889277,
+  "sha256": "6331c4fc607dd7e41e8cad633dcd2ef8cd50c98ff1982a15faab4200c1ab6cd6",
+  "addresses": [
+   "https://data.oregon.gov/resource/4yhv-tzjd.csv?$limit=60000&$order=:id"
+  ],
+  "address_count": 1
+ },
+ "uk-learning-aims": {
+  "retrieved": "2026-12-30",
+  "rows": 139135,
+  "bytes": 2411395,
+  "sha256": "7f43fcda98562d1d7b11da9af68df576259ccdcd5b29b8195bd5dfdca5f201d0",
+  "addresses": [
+   "https://submit-learner-data.service.gov.uk/find-a-learning-aim/DownloadData/GetDownloadFileAsync?fileName=published%2F012%2FLearningDelivery_V012_CSV.Zip"
+  ],
+  "address_count": 1
+ },
+ "uk-ofsted-school-inspections": {
+  "retrieved": "2026-12-30",
+  "rows": 110631,
+  "bytes": 1257477,
+  "sha256": "3cdf396ff1e4c9609712b926e2a3b8503db154b2562951bbbf529ff89ace7360",
+  "addresses": [
+   "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
+   "https://assets.publishing.service.gov.uk/media/5a757ca240f0b6397f35ece5/Management_information_-_schools_-_1_Sept_2005_to_31_August_2015.xlsx",
+   "https://assets.publishing.service.gov.uk/media/5f5891b18fa8f51061921e7c/Management_information_-_state-funded_schools_-_all_inspections_-_year_to_date_published_by_31_August_2020.csv",
+   "https://assets.publishing.service.gov.uk/media/5f6b4b76d3bf7f72337b6ef7/Management_information_-_state-funded_schools_1_September_2015_to_31_August_2019.csv",
+   "https://assets.publishing.service.gov.uk/media/6141a83c8fa8f503ba3dc8e1/Management_information_-_state-funded_schools_-_all_inspections_-_year_to_date_published_by_31_Aug_2021.csv"
+  ],
+  "address_count": 8
+ },
+ "uk-schools-adjudicator": {
+  "retrieved": "2026-12-30",
+  "rows": 2336,
+  "bytes": 12601138,
+  "sha256": "24e0f782f24d746d07eb1a67c417178291ae2e792c9cfd49c642a3ecbf73718c",
+  "addresses": [
+   "https://www.gov.uk/api/search.json?filter_organisations=office-of-the-schools-adjudicator&filter_format=decision&count=500&start=0&fields=title,link,public_timestamp,indexable_content&order=-public_timestamp",
+   "https://www.gov.uk/api/search.json?filter_organisations=office-of-the-schools-adjudicator&filter_format=decision&count=500&start=500&fields=title,link,public_timestamp,indexable_content&order=-public_timestamp",
+   "https://www.gov.uk/api/search.json?filter_organisations=office-of-the-schools-adjudicator&filter_format=decision&count=500&start=1000&fields=title,link,public_timestamp,indexable_content&order=-public_timestamp",
+   "https://www.gov.uk/api/search.json?filter_organisations=office-of-the-schools-adjudicator&filter_format=decision&count=500&start=1500&fields=title,link,public_timestamp,indexable_content&order=-public_timestamp",
+   "https://www.gov.uk/api/search.json?filter_organisations=office-of-the-schools-adjudicator&filter_format=decision&count=500&start=2000&fields=title,link,public_timestamp,indexable_content&order=-public_timestamp"
+  ],
+  "address_count": 4699
+ },
+ "wwc-study-findings": {
+  "retrieved": "2026-12-30",
+  "rows": 14718,
+  "bytes": 912516,
+  "sha256": "e9da73a3ac5b328b0da5233d73a6571d747c819c404d6ae229cf0d23d3558a12",
+  "addresses": [
+   "https://ies.ed.gov/ncee/WWC/StudyFindings/AllDataExport"
+  ],
+  "address_count": 1
+ }
+}

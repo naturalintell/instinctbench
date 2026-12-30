@@ -8,15 +8,19 @@ import hashlib, html, random, re
 from dataclasses import dataclass, field
 
 HUB = "https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/"
-def test_files():
-    """The full test items, as SQL. A fresh clone holds only the evaluation set, so the first use downloads them (about 25 MB)."""
-    import os, sys, urllib.request
-    P = ("items/test/part-0.parquet", "real_errors/test/part-0.parquet")
+def shard(part, sector):
+    """Each sector has its own file. Finance keeps the name it had when it was the only one, so older copies of this code still find it."""
+    return "%s/%s.parquet" % (part, "part-0" if sector == "finance" else sector)
+def released(*parts):
+    """Released files, as SQL: released("items/validation"). A fresh clone holds only the evaluation set, so the first use downloads them."""
+    import json, os, sys, urllib.request
+    P = [p for p in json.load(open("data/release_stats.json"))["files"] if os.path.dirname(p) in parts]
     for p in P:
         d = "data/release/" + p
         if os.path.exists(d): continue
         print("downloading %s from Hugging Face" % p, file=sys.stderr); os.makedirs(os.path.dirname(d), exist_ok=True); urllib.request.urlretrieve(HUB + p, d + ".part"); os.replace(d + ".part", d)
-    return "read_parquet([%s])" % ",".join("'data/release/%s'" % p for p in P)
+    return "read_parquet([%s], union_by_name=true)" % ",".join("'data/release/%s'" % p for p in P)
+def test_files(): return released("items/test", "real_errors/test")
 
 ORIGINS = {
     "publisher_field": "A structured field the publisher filled in (an XBRL tag, a statutory code, a form field).",
@@ -42,6 +46,7 @@ class Family:
     cap: int = 24000; balance: float = 3.0   # largest class at most `balance` x the smallest-but-one share
     real: bool = False         # errors that were in the published record, kept in their own config
     decision: str = ""         # the workflow step this stands for
+    natural: dict = None       # share of each answer in the source, when the generator itself samples; otherwise the build counts it
 
 def family(name, vertical, type, origin, demand, question, options, label_source, tables, **kw):
     assert origin in ORIGINS and demand in DEMANDS and type in ("choice", "noul", "score"), name
@@ -60,6 +65,8 @@ class Cand:
     source_id: str = ""
     url: str = ""
     evidence: dict = field(default_factory=dict)   # what the label was read from; never shown to a model
+    doc: str = ""              # the published document, when `group` is something else (an issuer, a person): no document may sit in two splits
+    date: str = ""             # when the record that settles the answer was published, YYYY-MM-DD, YYYY-MM or YYYY; items newer than a model's training data are scored apart
 
 def h(*a):
     return int(hashlib.sha256("|".join(map(str, a)).encode()).hexdigest()[:15], 16)

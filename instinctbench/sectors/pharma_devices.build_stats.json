@@ -1,0 +1,510 @@
+{
+ "device_risk_class": {
+  "family": "device_risk_class",
+  "candidates": 6543,
+  "conflicts_dropped": 0,
+  "items": 6541,
+  "splits": {
+   "train": 5319,
+   "test": 580,
+   "validation": 642
+  },
+  "labels": {
+   "2": 3650,
+   "1": 2362,
+   "3": 529
+  },
+  "natural_labels": {
+   "2": 3650,
+   "1": 2362,
+   "3": 529
+  }
+ },
+ "device_review_panel": {
+  "family": "device_review_panel",
+  "candidates": 6156,
+  "conflicts_dropped": 0,
+  "items": 6154,
+  "splits": {
+   "train": 5008,
+   "test": 536,
+   "validation": 610
+  },
+  "labels": {
+   "gastroenterology_urology": 562,
+   "general_plastic_surgery": 550,
+   "clinical_chemistry": 528,
+   "microbiology": 513,
+   "hematology": 378,
+   "cardiovascular": 348,
+   "dental": 327,
+   "general_hospital": 321,
+   "ophthalmic": 310,
+   "immunology": 289,
+   "clinical_toxicology": 268,
+   "orthopedic": 267,
+   "obstetrics_gynecology": 255,
+   "ear_nose_throat": 235,
+   "anesthesiology": 230,
+   "neurology": 229,
+   "physical_medicine": 216,
+   "radiology": 200,
+   "pathology": 128
+  },
+  "natural_labels": {
+   "gastroenterology_urology": 562,
+   "general_plastic_surgery": 550,
+   "clinical_chemistry": 528,
+   "microbiology": 513,
+   "hematology": 378,
+   "cardiovascular": 348,
+   "dental": 327,
+   "general_hospital": 321,
+   "ophthalmic": 310,
+   "immunology": 289,
+   "clinical_toxicology": 268,
+   "orthopedic": 267,
+   "obstetrics_gynecology": 255,
+   "ear_nose_throat": 235,
+   "anesthesiology": 230,
+   "neurology": 229,
+   "physical_medicine": 216,
+   "radiology": 200,
+   "pathology": 128
+  }
+ },
+ "recall_record_answer": {
+  "family": "recall_record_answer",
+  "candidates": 12584,
+  "conflicts_dropped": 0,
+  "items": 12584,
+  "splits": {
+   "train": 10100,
+   "test": 1216,
+   "validation": 1268
+  },
+  "labels": {
+   "B": 2554,
+   "E": 2548,
+   "A": 2527,
+   "D": 2523,
+   "C": 2432
+  },
+  "natural_labels": {
+   "B": 2554,
+   "E": 2548,
+   "A": 2527,
+   "D": 2523,
+   "C": 2432
+  }
+ },
+ "device_incident_outcome": {
+  "family": "device_incident_outcome",
+  "candidates": 117765,
+  "conflicts_dropped": 55,
+  "items": 16000,
+  "splits": {
+   "train": 12868,
+   "validation": 1554,
+   "test": 1578
+  },
+  "labels": {
+   "Malfunction": 9354,
+   "Injury": 6264,
+   "Death": 382
+  },
+  "natural_labels": {
+   "Malfunction": 65322,
+   "Injury": 44395,
+   "Death": 2552
+  }
+ },
+ "device_problem_code": {
+  "family": "device_problem_code",
+  "candidates": 28914,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "train": 15995,
+   "test": 1998,
+   "validation": 2007
+  },
+  "labels": {
+   "E": 4162,
+   "A": 3992,
+   "B": 3975,
+   "C": 3940,
+   "D": 3931
+  },
+  "natural_labels": {
+   "E": 5769,
+   "A": 5566,
+   "D": 5502,
+   "B": 5501,
+   "C": 5458
+  }
+ },
+ "incident_report_on_time": {
+  "family": "incident_report_on_time",
+  "candidates": 35628,
+  "conflicts_dropped": 0,
+  "items": 6444,
+  "splits": {
+   "validation": 660,
+   "train": 5160,
+   "test": 624
+  },
+  "labels": {
+   "yes": 3222,
+   "no": 3222
+  },
+  "natural_labels": {
+   "yes": 0.8824,
+   "no": 0.1176
+  }
+ },
+ "real_recall_device_identifier": {
+  "family": "real_recall_device_identifier",
+  "candidates": 234,
+  "conflicts_dropped": 0,
+  "items": 94,
+  "splits": {
+   "validation": 11,
+   "train": 77,
+   "test": 6
+  },
+  "labels": {
+   "no": 47,
+   "yes": 47
+  },
+  "natural_labels": {
+   "yes": 187,
+   "no": 47
+  }
+ },
+ "new_drug_application_type": {
+  "family": "new_drug_application_type",
+  "candidates": 3556,
+  "conflicts_dropped": 0,
+  "items": 2783,
+  "splits": {
+   "train": 2276,
+   "validation": 223,
+   "test": 284
+  },
+  "labels": {
+   "new_molecule": 885,
+   "new_form": 885,
+   "new_formulation": 631,
+   "new_combination": 295,
+   "new_salt": 87
+  },
+  "natural_labels": {
+   "new_molecule": 1420,
+   "new_form": 1122,
+   "new_formulation": 631,
+   "new_combination": 295,
+   "new_salt": 87
+  }
+ },
+ "drug_protection_in_force": {
+  "family": "drug_protection_in_force",
+  "candidates": 4997,
+  "conflicts_dropped": 0,
+  "items": 4997,
+  "splits": {
+   "test": 447,
+   "train": 3899,
+   "validation": 651
+  },
+  "labels": {
+   "A": 1127,
+   "C": 1074,
+   "D": 1063,
+   "B": 1060,
+   "E": 673
+  },
+  "natural_labels": {
+   "A": 1127,
+   "C": 1074,
+   "D": 1063,
+   "B": 1060,
+   "E": 673
+  }
+ },
+ "paediatric_study_waived": {
+  "family": "paediatric_study_waived",
+  "candidates": 2240,
+  "conflicts_dropped": 2,
+  "items": 1965,
+  "splits": {
+   "train": 1587,
+   "test": 194,
+   "validation": 184
+  },
+  "labels": {
+   "yes": 1179,
+   "no": 786
+  },
+  "natural_labels": {
+   "yes": 1394,
+   "no": 786
+  }
+ },
+ "orphan_designation_dropped": {
+  "family": "orphan_designation_dropped",
+  "candidates": 2535,
+  "conflicts_dropped": 1,
+  "items": 2529,
+  "splits": {
+   "train": 2040,
+   "test": 244,
+   "validation": 245
+  },
+  "labels": {
+   "no": 1513,
+   "yes": 1016
+  },
+  "natural_labels": {
+   "no": 1513,
+   "yes": 1016
+  }
+ },
+ "pack_total_active_ingredient": {
+  "family": "pack_total_active_ingredient",
+  "candidates": 12355,
+  "conflicts_dropped": 0,
+  "items": 12288,
+  "splits": {
+   "train": 9586,
+   "test": 1458,
+   "validation": 1244
+  },
+  "labels": {
+   "C": 2562,
+   "E": 2455,
+   "B": 2437,
+   "A": 2430,
+   "D": 2404
+  },
+  "natural_labels": {
+   "C": 2562,
+   "E": 2455,
+   "B": 2437,
+   "A": 2430,
+   "D": 2404
+  }
+ },
+ "standard_drug_name_match": {
+  "family": "standard_drug_name_match",
+  "candidates": 11832,
+  "conflicts_dropped": 1,
+  "items": 11765,
+  "splits": {
+   "test": 1365,
+   "train": 9119,
+   "validation": 1281
+  },
+  "labels": {
+   "C": 2191,
+   "A": 2089,
+   "B": 2066,
+   "D": 2058,
+   "E": 1726,
+   "F": 1635
+  },
+  "natural_labels": {
+   "C": 2191,
+   "A": 2089,
+   "B": 2066,
+   "D": 2058,
+   "E": 1726,
+   "F": 1635
+  }
+ },
+ "canada_drug_schedule": {
+  "family": "canada_drug_schedule",
+  "candidates": 11410,
+  "conflicts_dropped": 0,
+  "items": 5931,
+  "splits": {
+   "train": 4681,
+   "test": 545,
+   "validation": 705
+  },
+  "labels": {
+   "prescription": 2460,
+   "otc": 1590,
+   "biologic": 730,
+   "ethical": 615,
+   "controlled": 536
+  },
+  "natural_labels": {
+   "prescription": 7294,
+   "otc": 1590,
+   "biologic": 730,
+   "ethical": 615,
+   "controlled": 536
+  }
+ },
+ "device_type_for_clearance": {
+  "family": "device_type_for_clearance",
+  "candidates": 35490,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "test": 2528,
+   "train": 19043,
+   "validation": 2429
+  },
+  "labels": {
+   "C": 4053,
+   "B": 4022,
+   "F": 3995,
+   "A": 3991,
+   "E": 3975,
+   "D": 3964
+  },
+  "natural_labels": {
+   "B": 5668,
+   "C": 5617,
+   "E": 5585,
+   "D": 5576,
+   "F": 5509,
+   "A": 5484
+  }
+ },
+ "device_cleared_within_90_days": {
+  "family": "device_cleared_within_90_days",
+  "candidates": 50887,
+  "conflicts_dropped": 26,
+  "items": 16000,
+  "splits": {
+   "train": 12808,
+   "validation": 1571,
+   "test": 1621
+  },
+  "labels": {
+   "no": 8160,
+   "yes": 7840
+  },
+  "natural_labels": {
+   "no": 32264,
+   "yes": 18108
+  }
+ },
+ "cleared_device_later_recalled": {
+  "family": "cleared_device_later_recalled",
+  "candidates": 55314,
+  "conflicts_dropped": 4,
+  "items": 9674,
+  "splits": {
+   "validation": 961,
+   "train": 7731,
+   "test": 982
+  },
+  "labels": {
+   "no": 4837,
+   "yes": 4837
+  },
+  "natural_labels": {
+   "no": 50035,
+   "yes": 4837
+  }
+ },
+ "drug_label_section": {
+  "family": "drug_label_section",
+  "candidates": 38677,
+  "conflicts_dropped": 12,
+  "items": 20000,
+  "splits": {
+   "train": 16173,
+   "validation": 1839,
+   "test": 1988
+  },
+  "labels": {
+   "dosage_and_administration": 1664,
+   "description": 1646,
+   "adverse_reactions": 1632,
+   "how_supplied": 1367,
+   "pregnancy": 1365,
+   "information_for_patients": 1364,
+   "drug_interactions": 1277,
+   "indications_and_usage": 1230,
+   "warnings_and_cautions": 1226,
+   "pharmacokinetics": 1225,
+   "overdosage": 1100,
+   "clinical_studies": 1077,
+   "carcinogenesis_and_mutagenesis_and_impairment_of_fertility": 1050,
+   "pediatric_use": 737,
+   "geriatric_use": 701,
+   "mechanism_of_action": 636,
+   "contraindications": 541,
+   "drug_abuse_and_dependence": 162
+  },
+  "natural_labels": {
+   "description": 2818,
+   "dosage_and_administration": 2771,
+   "adverse_reactions": 2686,
+   "pregnancy": 2289,
+   "information_for_patients": 2254,
+   "how_supplied": 2249,
+   "drug_interactions": 2108,
+   "pharmacokinetics": 2093,
+   "indications_and_usage": 2090,
+   "warnings_and_cautions": 2044,
+   "clinical_studies": 1912,
+   "carcinogenesis_and_mutagenesis_and_impairment_of_fertility": 1761,
+   "overdosage": 1746,
+   "pediatric_use": 1272,
+   "geriatric_use": 1190,
+   "mechanism_of_action": 1048,
+   "contraindications": 946,
+   "drug_abuse_and_dependence": 290
+  }
+ },
+ "device_recall_cause": {
+  "family": "device_recall_cause",
+  "candidates": 13115,
+  "conflicts_dropped": 1,
+  "items": 6592,
+  "splits": {
+   "train": 5296,
+   "validation": 688,
+   "test": 608
+  },
+  "labels": {
+   "device": 2043,
+   "software": 2043,
+   "labeling": 1590,
+   "packaging": 681,
+   "no_authorization": 235
+  },
+  "natural_labels": {
+   "device": 7927,
+   "software": 2676,
+   "labeling": 1590,
+   "packaging": 681,
+   "no_authorization": 235
+  }
+ },
+ "claim_vs_medicines_alert": {
+  "family": "claim_vs_medicines_alert",
+  "candidates": 4077,
+  "conflicts_dropped": 1,
+  "items": 4070,
+  "splits": {
+   "train": 3234,
+   "test": 417,
+   "validation": 419
+  },
+  "labels": {
+   "no": 2055,
+   "yes": 2015
+  },
+  "natural_labels": {
+   "no": 2055,
+   "yes": 2015
+  }
+ }
+}

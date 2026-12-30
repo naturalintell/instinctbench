@@ -1,28 +1,210 @@
 {
- "items": 1380137,
- "real_errors": 5577,
+ "items": 6012613,
+ "real_errors": 56019,
+ "names_replaced_in": 46469,
  "dropped_for_real_errors": 1319,
- "dropped_for_shared_documents": 60204,
- "families": 92,
- "verticals": 24,
+ "dropped_for_shared_documents": 210518,
+ "families": 495,
+ "verticals": 132,
+ "sectors": [
+  [
+   "accounting",
+   24,
+   260651
+  ],
+  [
+   "agriculture-food",
+   18,
+   210231
+  ],
+  [
+   "construction-real-estate",
+   20,
+   283583
+  ],
+  [
+   "cybersecurity",
+   22,
+   247409
+  ],
+  [
+   "education",
+   19,
+   188754
+  ],
+  [
+   "energy-environment",
+   19,
+   262820
+  ],
+  [
+   "finance",
+   92,
+   1385546
+  ],
+  [
+   "healthcare",
+   20,
+   227352
+  ],
+  [
+   "hr-labor",
+   19,
+   221365
+  ],
+  [
+   "insurance",
+   22,
+   366453
+  ],
+  [
+   "legal",
+   20,
+   182089
+  ],
+  [
+   "manufacturing",
+   19,
+   157667
+  ],
+  [
+   "media-telecom",
+   19,
+   252919
+  ],
+  [
+   "office-support",
+   19,
+   224755
+  ],
+  [
+   "pharma-devices",
+   20,
+   190322
+  ],
+  [
+   "public-administration",
+   19,
+   247419
+  ],
+  [
+   "retail-wholesale",
+   18,
+   227002
+  ],
+  [
+   "science-research",
+   20,
+   251672
+  ],
+  [
+   "software",
+   46,
+   425543
+  ],
+  [
+   "transport-logistics",
+   20,
+   255080
+  ]
+ ],
  "splits": {
-  "train": 1090251,
-  "test": 150281,
-  "validation": 139605
+  "test": 650967,
+  "validation": 599348,
+  "train": 4762298
  },
  "origins": {
-  "arithmetic": 226523,
-  "later_record": 77732,
-  "injected_error": 360364,
-  "publisher_field": 721095
+  "injected_error": 941465,
+  "arithmetic": 1023099,
+  "later_record": 1230691,
+  "publisher_field": 2873377
  },
  "types": {
-  "choice": 699921,
-  "noul": 627753,
-  "score": 52463
+  "score": 577605,
+  "choice": 3345114,
+  "noul": 2089894
  },
- "source_documents": 815969,
- "eval_items": 3663,
+ "source_documents": 3425083,
+ "eval_items": 19783,
+ "files": [
+  "items/test/accounting.parquet",
+  "items/test/agriculture-food.parquet",
+  "items/test/construction-real-estate.parquet",
+  "items/test/cybersecurity.parquet",
+  "items/test/education.parquet",
+  "items/test/energy-environment.parquet",
+  "items/test/healthcare.parquet",
+  "items/test/hr-labor.parquet",
+  "items/test/insurance.parquet",
+  "items/test/legal.parquet",
+  "items/test/manufacturing.parquet",
+  "items/test/media-telecom.parquet",
+  "items/test/office-support.parquet",
+  "items/test/part-0.parquet",
+  "items/test/pharma-devices.parquet",
+  "items/test/public-administration.parquet",
+  "items/test/retail-wholesale.parquet",
+  "items/test/science-research.parquet",
+  "items/test/software.parquet",
+  "items/test/transport-logistics.parquet",
+  "items/train/accounting.parquet",
+  "items/train/agriculture-food.parquet",
+  "items/train/construction-real-estate.parquet",
+  "items/train/cybersecurity.parquet",
+  "items/train/education.parquet",
+  "items/train/energy-environment.parquet",
+  "items/train/healthcare.parquet",
+  "items/train/hr-labor.parquet",
+  "items/train/insurance.parquet",
+  "items/train/legal.parquet",
+  "items/train/manufacturing.parquet",
+  "items/train/media-telecom.parquet",
+  "items/train/office-support.parquet",
+  "items/train/part-0.parquet",
+  "items/train/pharma-devices.parquet",
+  "items/train/public-administration.parquet",
+  "items/train/retail-wholesale.parquet",
+  "items/train/science-research.parquet",
+  "items/train/software.parquet",
+  "items/train/transport-logistics.parquet",
+  "items/validation/accounting.parquet",
+  "items/validation/agriculture-food.parquet",
+  "items/validation/construction-real-estate.parquet",
+  "items/validation/cybersecurity.parquet",
+  "items/validation/education.parquet",
+  "items/validation/energy-environment.parquet",
+  "items/validation/healthcare.parquet",
+  "items/validation/hr-labor.parquet",
+  "items/validation/insurance.parquet",
+  "items/validation/legal.parquet",
+  "items/validation/manufacturing.parquet",
+  "items/validation/media-telecom.parquet",
+  "items/validation/office-support.parquet",
+  "items/validation/part-0.parquet",
+  "items/validation/pharma-devices.parquet",
+  "items/validation/public-administration.parquet",
+  "items/validation/retail-wholesale.parquet",
+  "items/validation/science-research.parquet",
+  "items/validation/software.parquet",
+  "items/validation/transport-logistics.parquet",
+  "real_errors/test/accounting.parquet",
+  "real_errors/test/construction-real-estate.parquet",
+  "real_errors/test/education.parquet",
+  "real_errors/test/energy-environment.parquet",
+  "real_errors/test/healthcare.parquet",
+  "real_errors/test/hr-labor.parquet",
+  "real_errors/test/insurance.parquet",
+  "real_errors/test/legal.parquet",
+  "real_errors/test/manufacturing.parquet",
+  "real_errors/test/media-telecom.parquet",
+  "real_errors/test/office-support.parquet",
+  "real_errors/test/part-0.parquet",
+  "real_errors/test/pharma-devices.parquet",
+  "real_errors/test/public-administration.parquet",
+  "real_errors/test/retail-wholesale.parquet",
+  "real_errors/test/science-research.parquet",
+  "real_errors/test/software.parquet"
+ ],
  "checks": {
   "ids used twice": 0,
   "split keys in two splits": 0,
@@ -31,6 +213,8 @@
   "training items from a later filing that settles a real-error item": 0,
   "labels not among the options": 0,
   "same content and options in train and test": 0,
+  "published test items lost or added under an old kind": 0,
+  "numbers changed while names were replaced": 0,
   "label word in the id": 0
  }
 }

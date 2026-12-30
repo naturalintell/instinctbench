@@ -1,5 +1,5 @@
 """python -m unittest  -- no network, no model calls. The release checks need data/release (python -m instinctbench.build, then finalize)."""
-import json, os, random, unittest
+import json, os, random, re, unittest
 from instinctbench import families  # noqa: F401
 from instinctbench.core import DEMANDS, FAMILIES, NUM, ORIGINS, VAL, clean, split_of, swap_number
 from instinctbench import score as S
@@ -12,19 +12,68 @@ class Core(unittest.TestCase):
     def test_html_codes_are_not_numbers(self): self.assertEqual(clean("the fund&#8217;s 5&nbsp;days"), "the fund\u2019s 5 days")
     def test_numbers(self):
         self.assertEqual([m.group() for m in NUM.finditer("(3) On 5 May it paid $2,000.")], ["5", "$2,000"]); self.assertEqual(VAL("$5.00"), VAL("$5"))
+class Sectors(unittest.TestCase):
+    def test_names_after_a_title_are_seen(self):
+        from instinctbench.private import titled
+        for s in ("conducted by Dr. Miller in 2009", "PI: Smith, Mary J Project", "Mr New complained to the station", "Prof. de Jong agreed"): self.assertTrue(titled(s), s)
+        for s in ("Thank you Mr Speaker", "sent to the Dr. The knee was bruised", "a Dr. Pepper bottle", "with improved A1C. One study"): self.assertFalse(titled(s), s)
+    def test_every_family_has_a_sector_and_declared_sources(self):
+        from instinctbench.sources import SECTORS, SOURCES, area_name, licences, sector_of
+        L = licences()
+        for f in FAMILIES.values():
+            s = sector_of(f.vertical); self.assertTrue(area_name(f.vertical), f.name)
+            if ".sectors." in f.fn.__module__: self.assertIn(s, SECTORS, f.name); self.assertEqual(f.fn.__module__.split(".")[-1], s.replace("-", "_"), "%s stands in another sector's file" % f.name); [self.assertIn(t, SOURCES, f.name) for t in f.tables]
+            [self.assertIn(t, L, f.name) for t in f.tables]
+    def test_licences_allow_reuse(self):
+        from instinctbench.check import bad_licence
+        from instinctbench.sources import SOURCES
+        for s in SOURCES.values(): self.assertFalse(bad_licence(s.licence), s.key); self.assertTrue(s.licence_url.startswith("http") and s.home.startswith("http"), s.key)
+    def test_a_licence_that_forbids_use_is_caught(self):
+        from instinctbench.check import bad_licence
+        for s in ("CC BY-NC 4.0", "for non-commercial purposes only", "CC BY-ND 4.0", "licence not stated", "commercial use forbidden, non-commercial use allowed"): self.assertTrue(bad_licence(s), s)
+        for s in ("CC BY 4.0", "may be reproduced for non-commercial and commercial purposes", "free for commercial and non-commercial use"): self.assertFalse(bad_licence(s), s)
+    def test_credit_a_licence_asks_for_is_printed(self):
+        from instinctbench.datacard import NOTICES, notices
+        from instinctbench.sources import SOURCES
+        for x in SOURCES.values():
+            if re.search(r"(?i)copyright notice|acknowledg|CVE terms|Government Licence - |NLOD|CC BY(?!-SA)|Licence Ouverte|Apache|rxnorm|(?<!no )attribution", x.licence): self.assertNotEqual(notices({x.key: (x.publisher, x.licence, x.licence_url)}), NOTICES, x.key)
+    def test_share_alike_kinds_are_named(self):
+        from instinctbench.datacard import alike
+        L = {"a": ["x", "CC BY-SA 4.0 (older posts: CC BY-SA 2.5 or 3.0)", "u"], "b": ["y", "CC BY 4.0", "u"]}; t = alike([{"family": "from_posts", "sources": ["a"]}, {"family": "other", "sources": ["b"]}], L)
+        self.assertIn("`from_posts`", t); self.assertNotIn("`other`", t); self.assertEqual(alike([{"family": "other", "sources": ["b"]}], L), "")
+    def test_fetching_names_no_person(self):
+        from instinctbench.sources import AGENT
+        self.assertNotIn("@", AGENT)
 class Score(unittest.TestCase):
     def test_wilson(self): a, b = S.wilson(38, 40); self.assertAlmostEqual(a, .835, 2); self.assertAlmostEqual(b, .986, 2)
     def test_perfect_calibration(self): self.assertAlmostEqual(S.ece([rec(.8, i < 8) for i in range(10)]), 0, 6)
     def test_auroc(self): self.assertEqual(S.auroc([rec(.9, True), rec(.6, False)]), 1.0); self.assertEqual(S.auroc([rec(.7, True), rec(.7, False)]), .5)
     def test_threshold_never_splits_a_tie(self): self.assertIsNone(S.threshold([rec(.9, i > 0) for i in range(10)], .05)); t = S.threshold([rec(.9, True)] * 9 + [rec(.6, False)], .05); self.assertEqual((t["threshold"], t["coverage"]), (.9, .9))
+    def test_exact_bound(self): self.assertAlmostEqual(S.upper_bound(0, 59), .0495, 3); self.assertAlmostEqual(S.upper_bound(0, 40), .0722, 3); self.assertEqual(S.upper_bound(3, 3), 1.0)
+    def test_a_threshold_is_judged_on_other_items(self):
+        fit = [rec(.95, True)] * 200 + [rec(.6, False)] * 50
+        self.assertEqual(S.tested(fit, [rec(.96, True)] * 100, .05)["verdict"], "holds"); self.assertEqual(S.tested(fit, [rec(.96, i % 2 == 0) for i in range(100)], .05)["verdict"], "breaks"); self.assertEqual(S.tested(fit, [rec(.96, True)] * 40, .05)["verdict"], "not shown")
+        self.assertEqual(S.tested([rec(.9, False)] * 60, [rec(.9, True)] * 60, .05)["verdict"], "no safe threshold")
     def test_signflip(self): self.assertEqual(S.signflip([], "a"), 1.0); self.assertLess(S.signflip([1] * 12, "a"), .001); self.assertGreater(S.signflip([1, -1] * 20, "a"), .5)
 @unittest.skipUnless(os.path.exists("data/release/items"), "no local build")
+class Models(unittest.TestCase):
+    def test_a_scale_is_sent_in_its_own_order(self):
+        import httpx
+        from instinctbench.models import call
+        it = {"type": "score", "state": "s", "question": "q", "options": '{"less": "Less", "same": "The same", "more": "More"}'}; seen = []
+        def answer(r):
+            b = json.loads(r.content); q = b["questions"]; q = q[0] if isinstance(q, list) else q["q"]; seen.append(q.get("criteria") or [x["description"] for x in q["levels"]]); u = {"input_tokens": 1}
+            return httpx.Response(200, json={"usage": u, "answers": {"q": {"probabilities": {"0": .1, "1": .2, "2": .7}}}} if "typesafe" in str(r.url) else {"usage": u, "answers": [{"type": "score", "probabilities": [{"value": i, "probability": p} for i, p in enumerate((.1, .2, .7))]}]})
+        with httpx.Client(transport=httpx.MockTransport(answer)) as cl:
+            for m in ("jev-1.16.0", "gpt-6-luna (one step)"): self.assertEqual(call(cl, m, it, "k")["probs"], {"less": .1, "same": .2, "more": .7})
+        self.assertEqual(seen, [["Less", "The same", "More"]] * 2)
 class Release(unittest.TestCase):
     def test_stats(self):
         s = json.load(open("data/release_stats.json")); self.assertGreater(s["items"], 1_000_000); self.assertFalse(any(s["checks"].values()))
     def test_sources_have_licences(self):
         import duckdb
-        L = json.load(open("instinctbench/licences.json")); self.assertEqual([], [x for (s,) in duckdb.execute("select distinct source from read_parquet(['data/release/items/*/*.parquet','data/release/real_errors/test/*.parquet'])").fetchall() for x in s.split(",") if x not in L])
+        from instinctbench.sources import licences
+        L = licences(); self.assertEqual([], [x for (s,) in duckdb.execute("select distinct source from read_parquet(['data/release/items/*/*.parquet','data/release/real_errors/test/*.parquet'])").fetchall() for x in s.split(",") if x not in L])
     def test_prompt_never_shows_evidence_or_label_field(self):
         from instinctbench.models import prompt
         from instinctbench.run import load

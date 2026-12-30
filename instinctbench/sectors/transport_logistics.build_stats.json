@@ -1,0 +1,620 @@
+{
+ "recall_same_defect_two_countries": {
+  "family": "recall_same_defect_two_countries",
+  "candidates": 3218,
+  "conflicts_dropped": 0,
+  "items": 2662,
+  "splits": {
+   "train": 2161,
+   "validation": 250,
+   "test": 251
+  },
+  "labels": {
+   "no": 1331,
+   "yes": 1331
+  },
+  "natural_labels": {
+   "yes": 0.5,
+   "no": 0.5
+  }
+ },
+ "recall_covers_vehicle": {
+  "family": "recall_covers_vehicle",
+  "candidates": 14580,
+  "conflicts_dropped": 0,
+  "items": 14304,
+  "splits": {
+   "train": 11548,
+   "validation": 1381,
+   "test": 1375
+  },
+  "labels": {
+   "no": 7152,
+   "yes": 7152
+  },
+  "natural_labels": {
+   "yes": 0.5,
+   "no": 0.5
+  }
+ },
+ "truck_out_of_service": {
+  "family": "truck_out_of_service",
+  "candidates": 51289,
+  "conflicts_dropped": 453,
+  "items": 24000,
+  "splits": {
+   "train": 19302,
+   "test": 2390,
+   "validation": 2308
+  },
+  "labels": {
+   "yes": 12240,
+   "no": 11760
+  },
+  "natural_labels": {
+   "yes": 14032,
+   "no": 13056
+  }
+ },
+ "carrier_maintenance_measure": {
+  "family": "carrier_maintenance_measure",
+  "candidates": 5359,
+  "conflicts_dropped": 0,
+  "items": 5359,
+  "splits": {
+   "train": 4285,
+   "test": 566,
+   "validation": 508
+  },
+  "labels": {
+   "D": 1135,
+   "C": 1109,
+   "B": 1100,
+   "A": 1100,
+   "E": 915
+  },
+  "natural_labels": {
+   "D": 1135,
+   "C": 1109,
+   "A": 1100,
+   "B": 1100,
+   "E": 915
+  }
+ },
+ "driver_hours_limit": {
+  "family": "driver_hours_limit",
+  "candidates": 9200,
+  "conflicts_dropped": 0,
+  "items": 9000,
+  "splits": {
+   "train": 7213,
+   "test": 907,
+   "validation": 880
+  },
+  "labels": {
+   "fourteen": 2257,
+   "break": 2251,
+   "none": 2249,
+   "eleven": 2243
+  },
+  "natural_labels": {
+   "none": 0.25,
+   "eleven": 0.25,
+   "fourteen": 0.25,
+   "break": 0.25
+  }
+ },
+ "rail_accident_cause": {
+  "family": "rail_accident_cause",
+  "candidates": 42745,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19301,
+   "test": 2371,
+   "validation": 2328
+  },
+  "labels": {
+   "H3": 2580,
+   "M3": 2548,
+   "H7": 2498,
+   "T1": 2441,
+   "T2": 2324,
+   "H0": 1485,
+   "T3": 1466,
+   "H5": 1329,
+   "H6": 1270,
+   "S0": 729,
+   "E3": 587,
+   "E6": 564,
+   "M1": 559,
+   "E4": 521,
+   "H2": 483,
+   "E0": 415,
+   "H4": 412,
+   "E5": 396,
+   "M2": 387,
+   "E7": 370,
+   "E2": 278,
+   "T0": 268,
+   "E8": 90
+  },
+  "natural_labels": {
+   "H3": 8043,
+   "M3": 4045,
+   "H7": 3955,
+   "T1": 3868,
+   "T2": 3771,
+   "H0": 2417,
+   "T3": 2354,
+   "H5": 2164,
+   "H6": 2043,
+   "S0": 1131,
+   "E3": 936,
+   "M1": 906,
+   "E6": 906,
+   "E4": 803,
+   "H2": 769,
+   "E0": 645,
+   "H4": 638,
+   "M2": 610,
+   "E5": 607,
+   "E7": 597,
+   "E2": 473,
+   "T0": 448,
+   "E8": 141
+  }
+ },
+ "mot_worst_defect": {
+  "family": "mot_worst_defect",
+  "candidates": 10612,
+  "conflicts_dropped": 0,
+  "items": 6666,
+  "splits": {
+   "train": 5578,
+   "test": 608,
+   "validation": 480
+  },
+  "labels": {
+   "2": 2436,
+   "0": 1847,
+   "1": 1218,
+   "3": 1165
+  },
+  "natural_labels": {
+   "2": 4654,
+   "0": 1847,
+   "1": 1218,
+   "3": 1165
+  }
+ },
+ "mot_fails_next_year": {
+  "family": "mot_fails_next_year",
+  "candidates": 56551,
+  "conflicts_dropped": 0,
+  "items": 22467,
+  "splits": {
+   "train": 16563,
+   "test": 3688,
+   "validation": 2216
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 10227
+  },
+  "natural_labels": {
+   "no": 23362,
+   "yes": 10227
+  }
+ },
+ "aviation_accident_event": {
+  "family": "aviation_accident_event",
+  "candidates": 11254,
+  "conflicts_dropped": 5,
+  "items": 7488,
+  "splits": {
+   "train": 6005,
+   "test": 714,
+   "validation": 769
+  },
+  "labels": {
+   "120": 736,
+   "230": 736,
+   "240": 736,
+   "341": 736,
+   "090": 736,
+   "342": 556,
+   "300": 456,
+   "330": 351,
+   "192": 336,
+   "096": 291,
+   "094": 259,
+   "200": 247,
+   "191": 222,
+   "095": 220,
+   "360": 132,
+   "337": 130,
+   "901": 101,
+   "370": 92,
+   "193": 88,
+   "150": 81,
+   "270": 61,
+   "310": 52,
+   "080": 42,
+   "110": 41,
+   "401": 25,
+   "250": 25
+  },
+  "natural_labels": {
+   "230": 2507,
+   "240": 1590,
+   "090": 1205,
+   "341": 1091,
+   "120": 964,
+   "342": 556,
+   "300": 456,
+   "330": 351,
+   "192": 336,
+   "096": 291,
+   "094": 259,
+   "200": 247,
+   "191": 222,
+   "095": 220,
+   "360": 132,
+   "337": 130,
+   "901": 101,
+   "370": 92,
+   "193": 88,
+   "150": 81,
+   "270": 61,
+   "310": 52,
+   "080": 42,
+   "110": 41,
+   "401": 25,
+   "250": 25
+  }
+ },
+ "aviation_probable_cause": {
+  "family": "aviation_probable_cause",
+  "candidates": 7551,
+  "conflicts_dropped": 0,
+  "items": 7519,
+  "splits": {
+   "train": 6199,
+   "validation": 654,
+   "test": 666
+  },
+  "labels": {
+   "A": 1603,
+   "B": 1494,
+   "D": 1482,
+   "E": 1474,
+   "C": 1466
+  },
+  "natural_labels": {
+   "A": 1603,
+   "B": 1494,
+   "D": 1482,
+   "E": 1474,
+   "C": 1466
+  }
+ },
+ "flight_times_wrong_entry": {
+  "family": "flight_times_wrong_entry",
+  "candidates": 33114,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "validation": 2029,
+   "test": 1975,
+   "train": 15996
+  },
+  "labels": {
+   "arr": 4067,
+   "none": 4015,
+   "elapsed": 3991,
+   "off": 3977,
+   "delay": 3950
+  },
+  "natural_labels": {
+   "none": 0.2,
+   "delay": 0.2,
+   "off": 0.2,
+   "arr": 0.2,
+   "elapsed": 0.2
+  }
+ },
+ "shipping_paper_matches_table": {
+  "family": "shipping_paper_matches_table",
+  "candidates": 10504,
+  "conflicts_dropped": 0,
+  "items": 9422,
+  "splits": {
+   "train": 7522,
+   "validation": 1010,
+   "test": 890
+  },
+  "labels": {
+   "no": 4711,
+   "yes": 4711
+  },
+  "natural_labels": {
+   "yes": 0.5,
+   "no": 0.5
+  }
+ },
+ "dangerous_goods_segregation": {
+  "family": "dangerous_goods_segregation",
+  "candidates": 12000,
+  "conflicts_dropped": 0,
+  "items": 11849,
+  "splits": {
+   "train": 9384,
+   "validation": 1260,
+   "test": 1205
+  },
+  "labels": {
+   "free": 3956,
+   "apart": 3956,
+   "no": 3937
+  },
+  "natural_labels": {
+   "free": 0.3333333333333333,
+   "apart": 0.3333333333333333,
+   "no": 0.3333333333333333
+  }
+ },
+ "flight_arrives_late": {
+  "family": "flight_arrives_late",
+  "candidates": 72062,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19081,
+   "validation": 2451,
+   "test": 2468
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 11760
+  },
+  "natural_labels": {
+   "no": 52473,
+   "yes": 18046
+  }
+ },
+ "import_duty_due": {
+  "family": "import_duty_due",
+  "candidates": 15499,
+  "conflicts_dropped": 0,
+  "items": 15499,
+  "splits": {
+   "train": 12190,
+   "validation": 1887,
+   "test": 1422
+  },
+  "labels": {
+   "A": 3309,
+   "D": 3299,
+   "B": 3257,
+   "C": 3195,
+   "E": 2439
+  },
+  "natural_labels": {
+   "A": 3309,
+   "D": 3299,
+   "B": 3257,
+   "C": 3195,
+   "E": 2439
+  }
+ },
+ "alternate_airport_needed": {
+  "family": "alternate_airport_needed",
+  "candidates": 23232,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "validation": 1707,
+   "train": 12789,
+   "test": 1504
+  },
+  "labels": {
+   "no": 8160,
+   "yes": 7840
+  },
+  "natural_labels": {
+   "no": 12816,
+   "yes": 10137
+  }
+ },
+ "tariff_ruling_chapter": {
+  "family": "tariff_ruling_chapter",
+  "candidates": 6057,
+  "conflicts_dropped": 0,
+  "items": 4586,
+  "splits": {
+   "train": 3700,
+   "validation": 435,
+   "test": 451
+  },
+  "labels": {
+   "85": 184,
+   "21": 184,
+   "90": 184,
+   "84": 184,
+   "63": 184,
+   "20": 184,
+   "39": 184,
+   "33": 184,
+   "19": 184,
+   "95": 184,
+   "73": 184,
+   "94": 178,
+   "97": 152,
+   "96": 149,
+   "61": 140,
+   "16": 139,
+   "42": 137,
+   "62": 117,
+   "87": 112,
+   "38": 89,
+   "76": 86,
+   "22": 85,
+   "48": 74,
+   "18": 71,
+   "82": 66,
+   "02": 63,
+   "34": 63,
+   "32": 61,
+   "64": 61,
+   "49": 56,
+   "83": 56,
+   "44": 54,
+   "40": 52,
+   "72": 49,
+   "70": 46,
+   "69": 41,
+   "88": 35,
+   "03": 34,
+   "17": 32,
+   "30": 30,
+   "05": 30,
+   "56": 28,
+   "71": 26,
+   "23": 23,
+   "24": 22,
+   "12": 21,
+   "35": 20,
+   "29": 18,
+   "08": 14,
+   "07": 11,
+   "09": 11,
+   "04": 10
+  },
+  "natural_labels": {
+   "85": 661,
+   "39": 483,
+   "95": 337,
+   "84": 329,
+   "21": 316,
+   "33": 218,
+   "73": 213,
+   "20": 207,
+   "90": 204,
+   "63": 201,
+   "19": 200,
+   "94": 178,
+   "97": 152,
+   "96": 149,
+   "61": 140,
+   "16": 139,
+   "42": 137,
+   "62": 117,
+   "87": 112,
+   "38": 89,
+   "76": 86,
+   "22": 85,
+   "48": 74,
+   "18": 71,
+   "82": 66,
+   "34": 63,
+   "02": 63,
+   "64": 61,
+   "32": 61,
+   "49": 56,
+   "83": 56,
+   "44": 54,
+   "40": 52,
+   "72": 49,
+   "70": 46,
+   "69": 41,
+   "88": 35,
+   "03": 34,
+   "17": 32,
+   "05": 30,
+   "30": 30,
+   "56": 28,
+   "71": 26,
+   "23": 23,
+   "24": 22,
+   "12": 21,
+   "35": 20,
+   "29": 18,
+   "08": 14,
+   "09": 11,
+   "07": 11,
+   "04": 10
+  }
+ },
+ "tariff_ruling_code": {
+  "family": "tariff_ruling_code",
+  "candidates": 5914,
+  "conflicts_dropped": 0,
+  "items": 5843,
+  "splits": {
+   "validation": 562,
+   "train": 4685,
+   "test": 596
+  },
+  "labels": {
+   "A": 1032,
+   "C": 1027,
+   "B": 1022,
+   "D": 948,
+   "E": 934,
+   "F": 880
+  },
+  "natural_labels": {
+   "A": 1032,
+   "C": 1027,
+   "B": 1022,
+   "D": 948,
+   "E": 934,
+   "F": 880
+  }
+ },
+ "customs_entry_missing_fact": {
+  "family": "customs_entry_missing_fact",
+  "candidates": 11903,
+  "conflicts_dropped": 0,
+  "items": 11903,
+  "splits": {
+   "train": 9281,
+   "validation": 1499,
+   "test": 1123
+  },
+  "labels": {
+   "A": 2417,
+   "D": 2402,
+   "B": 2398,
+   "C": 2349,
+   "E": 2337
+  },
+  "natural_labels": {
+   "A": 2417,
+   "D": 2402,
+   "B": 2398,
+   "C": 2349,
+   "E": 2337
+  }
+ },
+ "arrival_weather_turns_low": {
+  "family": "arrival_weather_turns_low",
+  "candidates": 62137,
+  "conflicts_dropped": 0,
+  "items": 12900,
+  "splits": {
+   "train": 10250,
+   "validation": 1356,
+   "test": 1294
+  },
+  "labels": {
+   "no": 7740,
+   "yes": 5160
+  },
+  "natural_labels": {
+   "no": 53296,
+   "yes": 5160
+  }
+ }
+}

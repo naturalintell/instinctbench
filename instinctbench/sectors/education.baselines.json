@@ -1,0 +1,102 @@
+{
+ "england_next_inspection_grade": {
+  "test_n": 1500,
+  "majority": 0.5013,
+  "words": 0.518,
+  "numbers": 0.504
+ },
+ "qualification_subject_area": {
+  "test_n": 1500,
+  "majority": 0.066,
+  "words": 0.6467
+ },
+ "real_qualification_credit_mismatch": {
+  "test_n": 2624,
+  "majority": 0.75
+ },
+ "program_code_for_description": {
+  "test_n": 394,
+  "majority": 0.1929,
+  "overlap": 0.6091
+ },
+ "course_equivalent_at_other_college": {
+  "test_n": 310,
+  "majority": 0.2194,
+  "overlap": 0.7484
+ },
+ "course_funding_type": {
+  "test_n": 1443,
+  "majority": 0.2793,
+  "words": 0.8427
+ },
+ "curriculum_aim_year": {
+  "test_n": 300,
+  "majority": 0.3233,
+  "words": 0.2167
+ },
+ "curriculum_aim_builds_on": {
+  "test_n": 1334,
+  "majority": 0.2121,
+  "overlap": 0.4918
+ },
+ "pupil_mistake": {
+  "test_n": 1214,
+  "majority": 0.2158,
+  "overlap": 0.2018
+ },
+ "coursework_reaches_pass": {
+  "test_n": 1199,
+  "majority": 0.4595,
+  "words": 0.5179,
+  "numbers": 0.5363
+ },
+ "learner_course_result": {
+  "test_n": 1500,
+  "majority": 0.4633,
+  "words": 0.4573,
+  "numbers": 0.5753
+ },
+ "college_closes_within_three_years": {
+  "test_n": 1500,
+  "majority": 0.7553,
+  "words": 0.788,
+  "numbers": 0.8147
+ },
+ "enrolment_table_adds_up": {
+  "test_n": 1500,
+  "majority": 0.514,
+  "words": 0.5253,
+  "numbers": 0.5493
+ },
+ "real_college_figure_corrected": {
+  "test_n": 2716,
+  "majority": 0.5
+ },
+ "aid_return_on_withdrawal": {
+  "test_n": 639,
+  "majority": 0.23,
+  "overlap": 0.2285
+ },
+ "study_evidence_tier": {
+  "test_n": 513,
+  "majority": 0.4561,
+  "words": 0.8889,
+  "numbers": 0.924
+ },
+ "effect_size_from_scores": {
+  "test_n": 604,
+  "majority": 0.2119,
+  "overlap": 0.1805
+ },
+ "us_school_closes_next_year": {
+  "test_n": 1179,
+  "majority": 0.7549,
+  "words": 0.7286,
+  "numbers": 0.7947
+ },
+ "school_admissions_decision": {
+  "test_n": 183,
+  "majority": 0.5956,
+  "words": 0.7486
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "denied_claim_overturned": {
+  "test_n": 1500,
+  "majority": 0.5133,
+  "words": 0.6247
+ },
+ "denied_claim_treatment_type": {
+  "test_n": 1500,
+  "majority": 0.2093,
+  "words": 0.9333
+ },
+ "appeal_reasoning_direction": {
+  "test_n": 1500,
+  "majority": 0.5,
+  "words": 0.8753
+ },
+ "medicare_claim_improper": {
+  "test_n": 1500,
+  "majority": 0.5373,
+  "words": 0.6227
+ },
+ "billing_code_description": {
+  "test_n": 572,
+  "majority": 0.2448,
+  "overlap": 0.715
+ },
+ "member_cost_share": {
+  "test_n": 1500,
+  "majority": 0.2127,
+  "overlap": 0.194
+ },
+ "plan_benefit_statement": {
+  "test_n": 1500,
+  "majority": 0.516,
+  "words": 0.6213,
+  "numbers": 0.5493
+ },
+ "work_injury_nature": {
+  "test_n": 1500,
+  "majority": 0.152,
+  "words": 0.858
+ },
+ "comp_weekly_benefit": {
+  "test_n": 1500,
+  "majority": 0.2027,
+  "overlap": 0.2013
+ },
+ "flood_claim_paid": {
+  "test_n": 1500,
+  "majority": 0.5153,
+  "words": 0.67,
+  "numbers": 0.722
+ },
+ "flood_building_payment": {
+  "test_n": 1500,
+  "majority": 0.2113,
+  "overlap": 0.2113
+ },
+ "flood_claim_dates_conflict": {
+  "test_n": 3000,
+  "majority": 0.5
+ },
+ "vehicle_movement_before_crash": {
+  "test_n": 1500,
+  "majority": 0.4147,
+  "words": 0.7747
+ },
+ "crash_form_check": {
+  "test_n": 377,
+  "majority": 0.5279,
+  "words": 0.4907
+ },
+ "crash_worst_injury": {
+  "test_n": 1213,
+  "majority": 0.3133,
+  "words": 0.5144,
+  "numbers": 0.3833
+ },
+ "household_premium": {
+  "test_n": 1197,
+  "majority": 0.2172,
+  "overlap": 0.2172
+ },
+ "flood_building_rating_era": {
+  "test_n": 1500,
+  "majority": 0.5033,
+  "words": 0.8753,
+  "numbers": 0.8727
+ },
+ "policy_wording_meaning": {
+  "test_n": 647,
+  "majority": 0.5116,
+  "words": 0.5518
+ },
+ "insurance_complaint_moved_insurer": {
+  "test_n": 1500,
+  "majority": 0.5087,
+  "words": 0.632,
+  "numbers": 0.4967
+ },
+ "premium_rebate_owed": {
+  "test_n": 500,
+  "majority": 0.236,
+  "overlap": 0.458
+ },
+ "plan_cost_lookup": {
+  "test_n": 1500,
+  "majority": 0.2167,
+  "overlap": 0.146
+ },
+ "work_injury_cause": {
+  "test_n": 1500,
+  "majority": 0.1013,
+  "words": 0.784
+ }
+}

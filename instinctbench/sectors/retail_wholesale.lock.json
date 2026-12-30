@@ -1,0 +1,116 @@
+{
+ "amazon-berkeley-objects": {
+  "retrieved": "2026-12-30",
+  "rows": 61176,
+  "bytes": 6335362,
+  "sha256": "b245eebc9161c837b87f3811c9830dbc044316d9f99f6a86050b9925bbeda0bc",
+  "addresses": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/archives/abo-listings.tar"
+  ],
+  "address_count": 1
+ },
+ "bestbuy-open-data-set": {
+  "retrieved": "2026-12-30",
+  "rows": 51646,
+  "bytes": 3001022,
+  "sha256": "c12fa87510965b5fb26874275f3348eb14c782c98cc147d1ae4775f7426fc58c",
+  "addresses": [
+   "https://raw.githubusercontent.com/BestBuyAPIs/open-data-set/master/products.json.gz"
+  ],
+  "address_count": 1
+ },
+ "dingdong-fresh-stock": {
+  "retrieved": "2026-12-30",
+  "rows": 867665,
+  "bytes": 1981686,
+  "sha256": "d988f849aad9583a71036559ea596de1abc4fd4ed72534ea08369eb3ae3efba0",
+  "addresses": [
+   "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K/resolve/c374e85975c82816c495acfa904cc55ab14a47d3/data/train.parquet",
+   "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K/resolve/c374e85975c82816c495acfa904cc55ab14a47d3/data/eval.parquet"
+  ],
+  "address_count": 2
+ },
+ "fns-snap-retailers": {
+  "retrieved": "2026-12-30",
+  "rows": 703441,
+  "bytes": 15652256,
+  "sha256": "a5aa48470a7ef469150670a0aaaff9ae8608f5cab2456560585382f5cde5fd44",
+  "addresses": [
+   "https://www.fns.usda.gov/sites/default/files/resource-files/snap-retailer-locator-data2005-2025.zip"
+  ],
+  "address_count": 1
+ },
+ "french-fuel-prices": {
+  "retrieved": "2026-12-30",
+  "rows": 70852,
+  "bytes": 5630256,
+  "sha256": "7ed0c316bcee6194ea998a687f4302cacb3295c3723068cb142678326162b346",
+  "addresses": [
+   "https://donnees.roulez-eco.fr/opendata/annee/2025",
+   "https://donnees.roulez-eco.fr/opendata/annee/2026"
+  ],
+  "address_count": 2
+ },
+ "hk-online-price-watch": {
+  "retrieved": "2026-12-30",
+  "rows": 159249,
+  "bytes": 595657,
+  "sha256": "6be91982717ef41748f107c007b780608b786e1cce404d29eacfd2334c78f57f",
+  "addresses": [
+   "https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=https%3A%2F%2Fonline-price-watch.consumer.org.hk%2Fopw%2Fopendata%2Fpricewatch_en.csv&start=20250101&end=20251231",
+   "https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=https%3A%2F%2Fonline-price-watch.consumer.org.hk%2Fopw%2Fopendata%2Fpricewatch_en.csv&start=20260101&end=20261229",
+   "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fonline-price-watch.consumer.org.hk%2Fopw%2Fopendata%2Fpricewatch_en.csv&time=20250101-1016",
+   "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fonline-price-watch.consumer.org.hk%2Fopw%2Fopendata%2Fpricewatch_en.csv&time=20250201-1001",
+   "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fonline-price-watch.consumer.org.hk%2Fopw%2Fopendata%2Fpricewatch_en.csv&time=20250301-1012"
+  ],
+  "address_count": 26
+ },
+ "malaysia-pricecatcher": {
+  "retrieved": "2026-12-30",
+  "rows": 3476138,
+  "bytes": 15416565,
+  "sha256": "050cb33305c63d5d726a083a8a946f7ae3894f8ac283cd0ae1387783471756a6",
+  "addresses": [
+   "https://storage.data.gov.my/pricecatcher/pricecatcher_2026-06.parquet",
+   "https://storage.data.gov.my/pricecatcher/pricecatcher_2026-07.parquet",
+   "https://storage.data.gov.my/pricecatcher/pricecatcher_2026-08.parquet",
+   "https://storage.data.gov.my/pricecatcher/pricecatcher_2026-09.parquet",
+   "https://storage.data.gov.my/pricecatcher/pricecatcher_2026-10.parquet"
+  ],
+  "address_count": 8
+ },
+ "ons-price-quotes": {
+  "retrieved": "2026-12-30",
+  "rows": 1089222,
+  "bytes": 6483952,
+  "sha256": "b94bc30e5b8157678cf886e637c78c9d4a8db0a14808bda7830ecb1e2b988c03",
+  "addresses": [
+   "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/consumerpriceindicescpiandretailpricesindexrpiitemindicesandpricequotes",
+   "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/consumerpriceindicescpiandretailpricesindexrpiitemindicesandpricequotes/pricequotesapril2026/upload-pricequotes202604.csv",
+   "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/consumerpriceindicescpiandretailpricesindexrpiitemindicesandpricequotes/pricequotesaugust2026/upload-pricequotes202608.csv",
+   "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/consumerpriceindicescpiandretailpricesindexrpiitemindicesandpricequotes/pricequotesfebruary2026/upload-pricequotes202602.csv",
+   "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/consumerpriceindicescpiandretailpricesindexrpiitemindicesandpricequotes/pricequotesjanuary2026/upload-pricequotes202601.csv"
+  ],
+  "address_count": 12
+ },
+ "uci-online-retail": {
+  "retrieved": "2026-12-30",
+  "rows": 1044848,
+  "bytes": 6222138,
+  "sha256": "093bd2fe24a3369f4f011306ddbe5abf95f8db3e91101394db49f4749bd3dd07",
+  "addresses": [
+   "https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip"
+  ],
+  "address_count": 1
+ },
+ "usda-branded-foods": {
+  "retrieved": "2026-12-30",
+  "rows": 465522,
+  "bytes": 60514459,
+  "sha256": "f73d40e5bdffebfd63d7032a09930b479817405fc8262a970d37a1dc3470a114",
+  "addresses": [
+   "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_branded_food_csv_2026-10-29.zip"
+  ],
+  "address_count": 1
+ }
+}

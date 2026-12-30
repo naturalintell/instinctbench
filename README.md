@@ -10,11 +10,11 @@
   <a href="https://x.com/naturalintelinc"><img alt="Natural Intelligence on X" src="https://img.shields.io/badge/X-000000?logo=x&logoColor=white"></a>
 </p>
 
-<h2 align="center">The largest open benchmark of System One models</h2>
+<h2 align="center">The broadest open benchmark of System One models for professional work</h2>
 
 <p align="center">
-  1.4 million decisions of 92 kinds. See which you can trust to a model that answers in one step.<br>
-  Finance comes first.
+  6 million decisions of 495 kinds. See which you can trust to a model that answers in one step.<br>
+  20 sectors, from finance, law and healthcare to software, construction and logistics.
 </p>
 
 <h3 align="center"><a href="https://natural.inc/instinctbench/leaderboard/"><ins>See the leaderboard</ins></a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/naturalinc/instinctbench"><ins>Get the dataset</ins></a></h3>
@@ -35,13 +35,13 @@
 
 ### Where reasoning helps
 
-The same models, with reasoning off and on, on 92 kinds of decision. Arithmetic goes from 75% to 98% right. Sorting, matching and reading barely move.
+The same models, with reasoning off and on, on 495 kinds of decision. Arithmetic goes from 63% to 98% right. Sorting, matching and reading change by 5 points or less.
 
-[All 92 kinds →](https://natural.inc/instinctbench/decisions/)
+[All 495 kinds →](https://natural.inc/instinctbench/decisions/)
 
 </td>
 <td width="50%">
-  <a href="https://natural.inc/instinctbench/decisions/"><img src="data/release/assets/reasoning.png" alt="Share right with reasoning off and on. Arithmetic: 75% to 98%. Checking a source: 92% to 99%. Predicting: 61% to 68%. Sorting: 79% to 82%. Matching names: 86% to 88%. Reading a text: 97% to 98%." width="100%"></a>
+  <a href="https://natural.inc/instinctbench/decisions/"><img src="data/release/assets/reasoning.png" alt="Share right with reasoning off and on. Arithmetic: 63% to 98%. Checking a source: 84% to 96%. Predicting: 54% to 59%. Sorting: 74% to 79%. Matching names: 87% to 90%. Reading a text: 94% to 97%." width="100%"></a>
 </td>
 </tr>
 <tr>
@@ -63,13 +63,13 @@ Choose a decision, a model and the error you can live with. Get the probability 
 
 ### Fast first, then slow
 
-Let a fast model answer everything, and send on only what it is least sure of. With 30% sent on, Jev 1.16 and Claude Sonnet 5.6 together are 91.8% right. Sonnet alone is 92.7% right, at 2.5 times the price.
+Let a fast model answer everything, and send on only what it is least sure of. With 30% sent on, Jev 1.16 and Claude Sonnet 5.6 together are 86.1% right. Sonnet alone is 89.1% right, at 2.7 times the price.
 
 [Mix two models →](https://natural.inc/instinctbench/leaderboard/#cascade)
 
 </td>
 <td width="50%">
-  <a href="https://natural.inc/instinctbench/leaderboard/#cascade"><img src="data/release/assets/cascade.png" alt="With 30% of answers sent on to the slow model, 91.8% are right, at $0.94 per 1,000." width="100%"></a>
+  <a href="https://natural.inc/instinctbench/leaderboard/#cascade"><img src="data/release/assets/cascade.png" alt="With 30% of answers sent on to the slow model, 86.1% are right, at $1.01 per 1,000." width="100%"></a>
 </td>
 </tr>
 <tr>
@@ -92,14 +92,14 @@ Each answer comes from a field the publisher filled in, from arithmetic, from an
 
 | Model | Right (95% interval) | Response time | Price per 1,000 |
 |---|---|---|---|
-| Claude Sonnet 5.6, thinking | **92.7%** (91.8 to 93.5) | 1,127 ms | $2.35 |
-| GPT-6.2 Sol, high reasoning | **92.3%** (91.4 to 93.1) | 840 ms | $1.26 |
-| GPT-6 Luna, reasoning | **89.5%** (88.5 to 90.5) | 839 ms | $0.10 |
-| Claude Haiku 5.5, thinking | **89.4%** (88.3 to 90.3) | 1,193 ms | $0.16 |
-| Jev 1.16, one step | **85.5%** (84.3 to 86.6) | 71 ms | $0.011 |
-| GPT-6 Luna, one step | **81.0%** (79.7 to 82.2) | 130 ms | $0.032 |
+| Claude Sonnet 5.6, thinking | **89.1%** (88.6 to 89.5) | 1,286 ms | $2.75 |
+| GPT-6.2 Sol, high reasoning | **88.6%** (88.1 to 89.0) | 1,050 ms | $1.59 |
+| GPT-6 Luna, reasoning | **84.8%** (84.3 to 85.3) | 1,045 ms | $0.14 |
+| Claude Haiku 5.5, thinking | **84.6%** (84.0 to 85.1) | 1,334 ms | $0.19 |
+| Jev 1.16, one step | **78.2%** (77.6 to 78.8) | 73 ms | $0.012 |
+| GPT-6 Luna, one step | **71.3%** (70.7 to 71.9) | 127 ms | $0.035 |
 
-3,663 test items, the same for every model. Jev 1.16 is shown at its introductory price, which doubles on January 1, 2027. [Every model, with calibration →](https://natural.inc/instinctbench/leaderboard/)
+19,783 test items, the same for every model. Jev 1.16 is shown at its introductory price, which doubles on January 1, 2027. [Every model, with calibration →](https://natural.inc/instinctbench/leaderboard/)
 
 ## Quick start
 
@@ -136,9 +136,9 @@ python -m instinctbench card answers.jsonl --name my-model
 
 ## Know before you use it
 
-- **No expert panel has read the items.** Code checked every one. The `real_errors` set holds published records that do not add up or that misstate a rule, and AI systems reviewed part of it.
+- **No expert panel has read the items**, in any sector. Code checked every one. The `real_errors` set holds published records that do not add up or that misstate a rule, and AI systems reviewed part of it.
 - **Classes are balanced.** Check a threshold on your own data before you rely on it.
-- **"Largest" counts released decisions**, training items included, among open benchmarks of System One models. [The others, with their sizes →](https://natural.inc/instinctbench/#compare)
+- **"Broadest" counts kinds of decision** from professional work. Other collections have more rows or more general tasks. [All of them, with their sizes →](https://natural.inc/instinctbench/#compare)
 
 ## Rebuild it
 
@@ -146,7 +146,8 @@ Only the evaluation set is in git. `scripts/build_all.sh` fetches the source row
 
 | Path | Holds |
 |---|---|
-| `instinctbench/families/` | one generator for each kind of decision |
+| `instinctbench/families/`, `instinctbench/sectors/` | one generator for each kind of decision: finance, and the 19 other sectors |
+| `docs/research/` | a note for each sector: its sources, what was left out, and its limits |
 | `instinctbench/score.py` | every metric, and the rules for the verdicts |
 | `core/` | the source files of the two real-error sets that were collected separately |
 | `results/runs/`, `results/wide/` | every answer of every leaderboard model, and more items per kind |
@@ -164,7 +165,7 @@ InstinctBench is free and open source.
 
 - **Code:** [Apache 2.0](LICENSE).
 - **Our questions, labels and model results:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use them for anything, with credit.
-- **Source records:** they keep [their publishers' terms](https://huggingface.co/datasets/naturalinc/instinctbench/blob/main/docs/licences.md). One kind, `pension_funding_status`, comes from Public Plans Data and is for non-commercial use only, with credit. Leave it out of any commercial use.
+- **Source records:** they keep [their publishers' terms](https://huggingface.co/datasets/naturalinc/instinctbench/blob/main/docs/licences.md). One kind, `pension_funding_status`, comes from Public Plans Data and is for non-commercial use only, with credit. Leave it out of any commercial use. Five kinds are built from Stack Exchange posts, and their items stay under [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/): `support_request_queue`, `support_request_moved`, `support_request_closed`, `support_same_question` and `support_reply_match`.
 
 Corrections to any license are welcome.
 

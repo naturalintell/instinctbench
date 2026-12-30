@@ -1,0 +1,533 @@
+{
+ "england_next_inspection_grade": {
+  "family": "england_next_inspection_grade",
+  "candidates": 56616,
+  "conflicts_dropped": 1152,
+  "items": 24000,
+  "splits": {
+   "validation": 2283,
+   "train": 19335,
+   "test": 2382
+  },
+  "labels": {
+   "2": 12000,
+   "3": 7752,
+   "1": 2640,
+   "4": 1608
+  },
+  "natural_labels": {
+   "2": 27512,
+   "3": 16424,
+   "1": 5557,
+   "4": 3510
+  }
+ },
+ "qualification_subject_area": {
+  "family": "qualification_subject_area",
+  "candidates": 70455,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19280,
+   "test": 2383,
+   "validation": 2337
+  },
+  "labels": {
+   "engineering": 1608,
+   "building_and_construction": 1608,
+   "health_and_social_care": 1608,
+   "manufacturing_technologies": 1608,
+   "foundations_for_learning_and_life": 1463,
+   "business_management": 1434,
+   "crafts_creative_arts_and_design": 1370,
+   "sport_leisure_and_recreation": 1205,
+   "performing_arts": 885,
+   "transportation_operations_and_maintenance": 872,
+   "public_services": 809,
+   "service_enterprises": 730,
+   "teaching_and_lecturing": 632,
+   "digital_technology_practitioners": 598,
+   "media_and_communication": 575,
+   "hospitality_and_catering": 550,
+   "horticulture_and_forestry": 521,
+   "animal_care_and_veterinary_science": 514,
+   "nursing_and_subjects_and_vocations_allied_to_medicine": 502,
+   "accounting_and_finance": 479,
+   "preparation_for_work": 456,
+   "science": 449,
+   "child_development_and_well_being": 391,
+   "other_languages_literature_and_culture": 389,
+   "administration": 358,
+   "agriculture": 302,
+   "marketing_and_sales": 280,
+   "environmental_conservation": 229,
+   "travel_and_tourism": 218,
+   "warehousing_and_distribution": 209,
+   "direct_learning_support": 206,
+   "digital_technology_users": 190,
+   "retailing_and_wholesaling": 189,
+   "law_and_legal_services": 145,
+   "languages_literature_and_culture_of_the_british_isles": 103,
+   "sociology_and_social_policy": 59,
+   "mathematics_and_statistics": 46,
+   "medicine_and_dentistry": 44,
+   "publishing_and_information_services": 43,
+   "history": 21,
+   "urban_rural_and_regional_planning": 21,
+   "theology_and_religious_studies": 20,
+   "architecture": 17,
+   "geography": 13,
+   "economics": 11,
+   "philosophy": 7,
+   "politics": 7,
+   "archaeology_and_archaeological_sciences": 4,
+   "anthropology": 2
+  },
+  "natural_labels": {
+   "building_and_construction": 6700,
+   "engineering": 5591,
+   "health_and_social_care": 5157,
+   "manufacturing_technologies": 4642,
+   "foundations_for_learning_and_life": 4015,
+   "business_management": 3992,
+   "crafts_creative_arts_and_design": 3766,
+   "sport_leisure_and_recreation": 3384,
+   "transportation_operations_and_maintenance": 2415,
+   "performing_arts": 2383,
+   "public_services": 2170,
+   "service_enterprises": 1991,
+   "teaching_and_lecturing": 1711,
+   "digital_technology_practitioners": 1632,
+   "media_and_communication": 1557,
+   "hospitality_and_catering": 1479,
+   "horticulture_and_forestry": 1441,
+   "animal_care_and_veterinary_science": 1402,
+   "nursing_and_subjects_and_vocations_allied_to_medicine": 1359,
+   "accounting_and_finance": 1358,
+   "preparation_for_work": 1257,
+   "science": 1245,
+   "child_development_and_well_being": 1094,
+   "other_languages_literature_and_culture": 1091,
+   "administration": 983,
+   "agriculture": 795,
+   "marketing_and_sales": 737,
+   "environmental_conservation": 642,
+   "warehousing_and_distribution": 613,
+   "travel_and_tourism": 575,
+   "digital_technology_users": 559,
+   "retailing_and_wholesaling": 557,
+   "direct_learning_support": 536,
+   "law_and_legal_services": 381,
+   "languages_literature_and_culture_of_the_british_isles": 314,
+   "sociology_and_social_policy": 179,
+   "mathematics_and_statistics": 138,
+   "medicine_and_dentistry": 133,
+   "publishing_and_information_services": 127,
+   "history": 69,
+   "theology_and_religious_studies": 57,
+   "urban_rural_and_regional_planning": 49,
+   "architecture": 44,
+   "geography": 28,
+   "economics": 27,
+   "politics": 24,
+   "philosophy": 19,
+   "archaeology_and_archaeological_sciences": 15,
+   "anthropology": 7
+  }
+ },
+ "real_qualification_credit_mismatch": {
+  "family": "real_qualification_credit_mismatch",
+  "candidates": 14173,
+  "conflicts_dropped": 0,
+  "items": 2624,
+  "splits": {
+   "train": 2131,
+   "test": 229,
+   "validation": 264
+  },
+  "labels": {
+   "yes": 1968,
+   "no": 656
+  },
+  "natural_labels": {
+   "yes": 13517,
+   "no": 656
+  }
+ },
+ "program_code_for_description": {
+  "family": "program_code_for_description",
+  "candidates": 2828,
+  "conflicts_dropped": 0,
+  "items": 2825,
+  "splits": {
+   "train": 2140,
+   "validation": 291,
+   "test": 394
+  },
+  "labels": {
+   "D": 491,
+   "B": 482,
+   "E": 472,
+   "F": 464,
+   "A": 459,
+   "C": 457
+  },
+  "natural_labels": {
+   "D": 491,
+   "B": 482,
+   "E": 472,
+   "F": 464,
+   "A": 459,
+   "C": 457
+  }
+ },
+ "course_equivalent_at_other_college": {
+  "family": "course_equivalent_at_other_college",
+  "candidates": 4690,
+  "conflicts_dropped": 1,
+  "items": 4654,
+  "splits": {
+   "train": 3882,
+   "validation": 462,
+   "test": 310
+  },
+  "labels": {
+   "D": 971,
+   "B": 961,
+   "C": 920,
+   "A": 915,
+   "E": 887
+  },
+  "natural_labels": {
+   "D": 971,
+   "B": 961,
+   "C": 920,
+   "A": 915,
+   "E": 887
+  }
+ },
+ "course_funding_type": {
+  "family": "course_funding_type",
+  "candidates": 20482,
+  "conflicts_dropped": 0,
+  "items": 14491,
+  "splits": {
+   "train": 11592,
+   "validation": 1456,
+   "test": 1443
+  },
+  "labels": {
+   "transfer": 4104,
+   "career": 4104,
+   "upgrade": 2328,
+   "apprentice": 1475,
+   "interest": 1368,
+   "basic": 861,
+   "remedial": 251
+  },
+  "natural_labels": {
+   "career": 7641,
+   "transfer": 6327,
+   "upgrade": 2328,
+   "apprentice": 1475,
+   "interest": 1368,
+   "basic": 861,
+   "remedial": 251
+  }
+ },
+ "pupil_mistake": {
+  "family": "pupil_mistake",
+  "candidates": 12478,
+  "conflicts_dropped": 0,
+  "items": 12000,
+  "splits": {
+   "train": 9606,
+   "test": 1214,
+   "validation": 1180
+  },
+  "labels": {
+   "D": 2506,
+   "B": 2485,
+   "C": 2462,
+   "A": 2391,
+   "E": 2008,
+   "F": 148
+  },
+  "natural_labels": {
+   "D": 2580,
+   "B": 2576,
+   "C": 2563,
+   "A": 2512,
+   "E": 2095,
+   "F": 152
+  }
+ },
+ "coursework_reaches_pass": {
+  "family": "coursework_reaches_pass",
+  "candidates": 12000,
+  "conflicts_dropped": 0,
+  "items": 12000,
+  "splits": {
+   "train": 9595,
+   "test": 1199,
+   "validation": 1206
+  },
+  "labels": {
+   "unknown": 5642,
+   "yes": 3235,
+   "no": 3123
+  },
+  "natural_labels": {
+   "unknown": 5642,
+   "yes": 3235,
+   "no": 3123
+  }
+ },
+ "learner_course_result": {
+  "family": "learner_course_result",
+  "candidates": 23930,
+  "conflicts_dropped": 17,
+  "items": 23869,
+  "splits": {
+   "validation": 2430,
+   "train": 19035,
+   "test": 2404
+  },
+  "labels": {
+   "pass": 11157,
+   "fail": 6213,
+   "withdrawn": 3883,
+   "distinction": 2616
+  },
+  "natural_labels": {
+   "pass": 11157,
+   "fail": 6213,
+   "withdrawn": 3883,
+   "distinction": 2616
+  }
+ },
+ "curriculum_aim_year": {
+  "family": "curriculum_aim_year",
+  "candidates": 3479,
+  "conflicts_dropped": 0,
+  "items": 3295,
+  "splits": {
+   "train": 2674,
+   "validation": 321,
+   "test": 300
+  },
+  "labels": {
+   "3": 762,
+   "4": 762,
+   "2": 728,
+   "1": 373,
+   "7": 254,
+   "5": 234,
+   "6": 182
+  },
+  "natural_labels": {
+   "4": 888,
+   "3": 820,
+   "2": 728,
+   "1": 373,
+   "7": 254,
+   "5": 234,
+   "6": 182
+  }
+ },
+ "curriculum_aim_builds_on": {
+  "family": "curriculum_aim_builds_on",
+  "candidates": 9069,
+  "conflicts_dropped": 0,
+  "items": 9042,
+  "splits": {
+   "train": 6694,
+   "validation": 1014,
+   "test": 1334
+  },
+  "labels": {
+   "B": 1859,
+   "C": 1843,
+   "E": 1796,
+   "A": 1776,
+   "D": 1768
+  },
+  "natural_labels": {
+   "B": 1859,
+   "C": 1843,
+   "E": 1796,
+   "A": 1776,
+   "D": 1768
+  }
+ },
+ "aid_return_on_withdrawal": {
+  "family": "aid_return_on_withdrawal",
+  "candidates": 6487,
+  "conflicts_dropped": 0,
+  "items": 6000,
+  "splits": {
+   "train": 4756,
+   "test": 639,
+   "validation": 605
+  },
+  "labels": {
+   "D": 1325,
+   "B": 1298,
+   "A": 1295,
+   "C": 1233,
+   "E": 849
+  },
+  "natural_labels": {
+   "D": 1433,
+   "B": 1403,
+   "A": 1396,
+   "C": 1356,
+   "E": 899
+  }
+ },
+ "study_evidence_tier": {
+  "family": "study_evidence_tier",
+  "candidates": 8065,
+  "conflicts_dropped": 0,
+  "items": 4504,
+  "splits": {
+   "train": 3624,
+   "test": 513,
+   "validation": 367
+  },
+  "labels": {
+   "none": 1898,
+   "3": 1232,
+   "1": 949,
+   "2": 425
+  },
+  "natural_labels": {
+   "none": 5370,
+   "3": 1232,
+   "1": 949,
+   "2": 425
+  }
+ },
+ "effect_size_from_scores": {
+  "family": "effect_size_from_scores",
+  "candidates": 6040,
+  "conflicts_dropped": 0,
+  "items": 6040,
+  "splits": {
+   "train": 4910,
+   "validation": 526,
+   "test": 604
+  },
+  "labels": {
+   "D": 1250,
+   "A": 1232,
+   "E": 1209,
+   "C": 1184,
+   "B": 1165
+  },
+  "natural_labels": {
+   "D": 1250,
+   "A": 1232,
+   "E": 1209,
+   "C": 1184,
+   "B": 1165
+  }
+ },
+ "college_closes_within_three_years": {
+  "family": "college_closes_within_three_years",
+  "candidates": 15690,
+  "conflicts_dropped": 0,
+  "items": 14236,
+  "splits": {
+   "train": 11307,
+   "validation": 1418,
+   "test": 1511
+  },
+  "labels": {
+   "no": 10677,
+   "yes": 3559
+  },
+  "natural_labels": {
+   "yes": 0.066,
+   "no": 0.934
+  }
+ },
+ "enrolment_table_adds_up": {
+  "family": "enrolment_table_adds_up",
+  "candidates": 27520,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19072,
+   "test": 2675,
+   "validation": 2253
+  },
+  "labels": {
+   "no": 12065,
+   "yes": 11935
+  },
+  "natural_labels": {
+   "no": 13801,
+   "yes": 13719
+  }
+ },
+ "real_college_figure_corrected": {
+  "family": "real_college_figure_corrected",
+  "candidates": 10269,
+  "conflicts_dropped": 0,
+  "items": 2716,
+  "splits": {
+   "train": 2127,
+   "test": 287,
+   "validation": 302
+  },
+  "labels": {
+   "no": 1358,
+   "yes": 1358
+  },
+  "natural_labels": {
+   "yes": 0.008,
+   "no": 0.992
+  }
+ },
+ "school_admissions_decision": {
+  "family": "school_admissions_decision",
+  "candidates": 1877,
+  "conflicts_dropped": 0,
+  "items": 1839,
+  "splits": {
+   "train": 1469,
+   "validation": 187,
+   "test": 183
+  },
+  "labels": {
+   "all": 1056,
+   "none": 450,
+   "part": 333
+  },
+  "natural_labels": {
+   "all": 1056,
+   "none": 450,
+   "part": 333
+  }
+ },
+ "us_school_closes_next_year": {
+  "family": "us_school_closes_next_year",
+  "candidates": 25808,
+  "conflicts_dropped": 0,
+  "items": 12272,
+  "splits": {
+   "train": 9870,
+   "test": 1179,
+   "validation": 1223
+  },
+  "labels": {
+   "no": 9204,
+   "yes": 3068
+  },
+  "natural_labels": {
+   "yes": 0.008,
+   "no": 0.992
+  }
+ }
+}

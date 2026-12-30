@@ -1,0 +1,197 @@
+{
+ "ca-dmhc-independent-medical-review": {
+  "retrieved": "2026-12-30",
+  "rows": 42749,
+  "bytes": 14106229,
+  "sha256": "3e558a27dbe3b8d63e0ffe4afc046683fdf3435354e0f28099035d62cadf2f80",
+  "addresses": [
+   "https://data.chhs.ca.gov/dataset/b79b3447-4c10-4ae6-84e2-1076f83bb24e/resource/3340c5d7-4054-4d03-90e0-5f44290ed095/download/independent-medical-review-imr-determinations-trends.csv"
+  ],
+  "address_count": 1
+ },
+ "cms-cert-claim-reviews": {
+  "retrieved": "2026-12-30",
+  "rows": 955747,
+  "bytes": 2386577,
+  "sha256": "277d170c8c6895413627e23e8666847b9f1b4686c7f3cecd33316d0532c305ee",
+  "addresses": [
+   "https://data.cms.gov/data.json",
+   "https://data.cms.gov/sites/default/files/2021-01/Nov14%20PartAPartB%20Public%20Data.csv",
+   "https://data.cms.gov/sites/default/files/2021-01/Nov15%20PartAPartB%20Public%20Data.csv",
+   "https://data.cms.gov/sites/default/files/2021-01/Nov16%20PartAPartB%20Public%20Data_0.csv",
+   "https://data.cms.gov/sites/default/files/2021-01/Nov17%20PartAPartB%20Public%20Data_0.csv"
+  ],
+  "address_count": 14
+ },
+ "cms-hcpcs-level-ii": {
+  "retrieved": "2026-12-30",
+  "rows": 8929,
+  "bytes": 341181,
+  "sha256": "0f539434c185dd907fcb5910a1056cdef2d43463360120658d996470e7156b18",
+  "addresses": [
+   "https://www.cms.gov/files/zip/january-2027-alpha-numeric-hcpcs-file.zip"
+  ],
+  "address_count": 1
+ },
+ "cms-marketplace-benefits": {
+  "retrieved": "2026-12-30",
+  "rows": 328074,
+  "bytes": 358186,
+  "sha256": "9089d64c3eaf522e1d82dcaeca4efbf3b9e37d8aa4f2bf21530da8fc95fecdc5",
+  "addresses": [
+   "https://download.cms.gov/marketplace-puf/2025/benefits-and-cost-sharing-puf.zip",
+   "https://download.cms.gov/marketplace-puf/2026/benefits-and-cost-sharing-puf.zip",
+   "https://download.cms.gov/marketplace-puf/2027/benefits-and-cost-sharing-puf.zip"
+  ],
+  "address_count": 3
+ },
+ "cms-marketplace-plans": {
+  "retrieved": "2026-12-30",
+  "rows": 163930,
+  "bytes": 1516861,
+  "sha256": "3589dbf7c5a7689bfb68ae5dc044bf765ed597eeac20b6ab5d563c9287958c18",
+  "addresses": [
+   "https://download.cms.gov/marketplace-puf/2021/plan-attributes-puf.zip",
+   "https://download.cms.gov/marketplace-puf/2022/plan-attributes-puf.zip",
+   "https://download.cms.gov/marketplace-puf/2023/plan-attributes-puf.zip",
+   "https://download.cms.gov/marketplace-puf/2024/plan-attributes-puf.zip",
+   "https://download.cms.gov/marketplace-puf/2025/plan-attributes-puf.zip"
+  ],
+  "address_count": 7
+ },
+ "cms-marketplace-rates": {
+  "retrieved": "2026-12-30",
+  "rows": 9455,
+  "bytes": 3239652,
+  "sha256": "b4d0add96ae4f8821e3b71b5657b8527b05e88daf2c5b114a1962da354cb1994",
+  "addresses": [
+   "https://download.cms.gov/marketplace-puf/2025/rate-puf.zip",
+   "https://download.cms.gov/marketplace-puf/2026/rate-puf.zip",
+   "https://download.cms.gov/marketplace-puf/2027/rate-puf.zip"
+  ],
+  "address_count": 3
+ },
+ "cms-medical-loss-ratio-rebates": {
+  "retrieved": "2026-12-30",
+  "rows": 76919,
+  "bytes": 6704803,
+  "sha256": "118c37809b083ba6e387c1d643b9cd287fb3faa242190050ba965dbe01b372ee",
+  "addresses": [
+   "https://www.cms.gov/cciio/resources/data-resources/downloads/mlr_datafilespuf_20151118.zip",
+   "https://www.cms.gov/cciio/resources/data-resources/downloads/mlr_datafilespuf_20161019.zip",
+   "https://www.cms.gov/cciio/resources/data-resources/downloads/mlr_datafilespuf_20171019.zip",
+   "https://www.cms.gov/cciio/resources/data-resources/downloads/mlr_datafilespuf_20181205.zip",
+   "https://www.cms.gov/cciio/resources/data-resources/downloads/public-use-file-2018.zip"
+  ],
+  "address_count": 11
+ },
+ "ct-insurance-complaints": {
+  "retrieved": "2026-12-30",
+  "rows": 94410,
+  "bytes": 1003730,
+  "sha256": "e268ad0f7bf6b96f336897c4f0a07b13ab2a861440b76a3044775204737c0dfa",
+  "addresses": [
+   "https://data.ct.gov/resource/t64r-mt64.csv?$limit=200000"
+  ],
+  "address_count": 1
+ },
+ "govinfo-insurance-regulations": {
+  "retrieved": "2026-12-30",
+  "rows": 2059,
+  "bytes": 1714643,
+  "sha256": "4dfe9621861de888e8f89e3d66250e8cbbfbb23f792f375fe131046abe955334",
+  "addresses": [
+   "https://www.govinfo.gov/bulkdata/ECFR/title-44/ECFR-title44.xml",
+   "https://www.govinfo.gov/bulkdata/ECFR/title-45/ECFR-title45.xml",
+   "https://www.govinfo.gov/bulkdata/ECFR/title-42/ECFR-title42.xml",
+   "https://www.govinfo.gov/bulkdata/ECFR/title-5/ECFR-title5.xml",
+   "https://www.govinfo.gov/bulkdata/ECFR/title-20/ECFR-title20.xml"
+  ],
+  "address_count": 6,
+  "recipe": "5fb5e89945ad"
+ },
+ "msha-mine-injury-reports": {
+  "retrieved": "2026-12-30",
+  "rows": 170508,
+  "bytes": 13952689,
+  "sha256": "6a8362331e2c5d99c9f4d7a5020380da5c9fd5c824e7e0c48d20296d91036e95",
+  "addresses": [
+   "https://arlweb.msha.gov/OpenGovernmentData/DataSets/Accidents.zip"
+  ],
+  "address_count": 1,
+  "recipe": "707db23cea51"
+ },
+ "nhtsa-crash-investigation-sampling": {
+  "retrieved": "2026-12-30",
+  "rows": 32306,
+  "bytes": 4019119,
+  "sha256": "1e1381621e7b8a070edbd67092d7d60e5fb6c3b8185a5c47488d99450cdc7a31",
+  "addresses": [
+   "https://static.nhtsa.gov/nhtsa/downloads/CISS/2017/CISS_2017_CSV_files.zip",
+   "https://static.nhtsa.gov/nhtsa/downloads/CISS/2018/CISS_2018_CSV_files.zip",
+   "https://static.nhtsa.gov/nhtsa/downloads/CISS/2019/CISS_2019_CSV_files.zip",
+   "https://static.nhtsa.gov/nhtsa/downloads/CISS/2020/CISS_2020_CSV_files.zip",
+   "https://static.nhtsa.gov/nhtsa/downloads/CISS/2021/CISS_2021_CSV_files.zip"
+  ],
+  "address_count": 9,
+  "recipe": "29e77cb3cc30"
+ },
+ "ny-wcb-assembled-claims": {
+  "retrieved": "2026-12-30",
+  "rows": 262367,
+  "bytes": 5011497,
+  "sha256": "fa841af6e03d460d0fec1042c792d1784379da87ca721a828eae883744a7ae82",
+  "addresses": [
+   "https://data.ny.gov/resource/jshw-gkgu.csv?%24select=claim_identifier%2Caccident_date%2Cassembly_date%2Cage_at_injury%2Cgender%2Caverage_weekly_wage%2Ccarrier_type%2Cclaim_injury_type%2Ccontroverted_date%2Ccurrent_claim_status%2Cfirst_appeal_date%2Cfirst_hearing_date%2Chearing_count%2Chighest_process%2Catty_rep_ind%2Cime4_count%2Cindustry_desc%2Cmedical_fee_region%2Coccupational_disease_ind%2Ccovid_19_indicator%2Cwcio_cause_of_injury_desc%2Cwcio_nature_of_injury_desc%2Cwcio_pob_desc%2Cppd_scheduled_loss_date%2Cc2_date%2Cc3_date%2Cancr_date&%24where=accident_date+between+%272015-01-01%27+and+%272015-12-31T23%3A59%3A59%27+and+claim_injury_type%3D%272.+NON-COMP%27+and+claim_identifier+%25+25+%3D+7&%24limit=20000",
+   "https://data.ny.gov/resource/jshw-gkgu.csv?%24select=claim_identifier%2Caccident_date%2Cassembly_date%2Cage_at_injury%2Cgender%2Caverage_weekly_wage%2Ccarrier_type%2Cclaim_injury_type%2Ccontroverted_date%2Ccurrent_claim_status%2Cfirst_appeal_date%2Cfirst_hearing_date%2Chearing_count%2Chighest_process%2Catty_rep_ind%2Cime4_count%2Cindustry_desc%2Cmedical_fee_region%2Coccupational_disease_ind%2Ccovid_19_indicator%2Cwcio_cause_of_injury_desc%2Cwcio_nature_of_injury_desc%2Cwcio_pob_desc%2Cppd_scheduled_loss_date%2Cc2_date%2Cc3_date%2Cancr_date&%24where=accident_date+between+%272015-01-01%27+and+%272015-12-31T23%3A59%3A59%27+and+claim_injury_type%3D%273.+MED+ONLY%27+and+claim_identifier+%25+5+%3D+3&%24limit=20000",
+   "https://data.ny.gov/resource/jshw-gkgu.csv?%24select=claim_identifier%2Caccident_date%2Cassembly_date%2Cage_at_injury%2Cgender%2Caverage_weekly_wage%2Ccarrier_type%2Cclaim_injury_type%2Ccontroverted_date%2Ccurrent_claim_status%2Cfirst_appeal_date%2Cfirst_hearing_date%2Chearing_count%2Chighest_process%2Catty_rep_ind%2Cime4_count%2Cindustry_desc%2Cmedical_fee_region%2Coccupational_disease_ind%2Ccovid_19_indicator%2Cwcio_cause_of_injury_desc%2Cwcio_nature_of_injury_desc%2Cwcio_pob_desc%2Cppd_scheduled_loss_date%2Cc2_date%2Cc3_date%2Cancr_date&%24where=accident_date+between+%272015-01-01%27+and+%272015-12-31T23%3A59%3A59%27+and+claim_injury_type%3D%274.+TEMPORARY%27+and+claim_identifier+%25+10+%3D+7&%24limit=20000",
+   "https://data.ny.gov/resource/jshw-gkgu.csv?%24select=claim_identifier%2Caccident_date%2Cassembly_date%2Cage_at_injury%2Cgender%2Caverage_weekly_wage%2Ccarrier_type%2Cclaim_injury_type%2Ccontroverted_date%2Ccurrent_claim_status%2Cfirst_appeal_date%2Cfirst_hearing_date%2Chearing_count%2Chighest_process%2Catty_rep_ind%2Cime4_count%2Cindustry_desc%2Cmedical_fee_region%2Coccupational_disease_ind%2Ccovid_19_indicator%2Cwcio_cause_of_injury_desc%2Cwcio_nature_of_injury_desc%2Cwcio_pob_desc%2Cppd_scheduled_loss_date%2Cc2_date%2Cc3_date%2Cancr_date&%24where=accident_date+between+%272015-01-01%27+and+%272015-12-31T23%3A59%3A59%27+and+claim_injury_type%3D%275.+PPD+SCH+LOSS%27+and+claim_identifier+%25+5+%3D+3&%24limit=20000",
+   "https://data.ny.gov/resource/jshw-gkgu.csv?%24select=claim_identifier%2Caccident_date%2Cassembly_date%2Cage_at_injury%2Cgender%2Caverage_weekly_wage%2Ccarrier_type%2Cclaim_injury_type%2Ccontroverted_date%2Ccurrent_claim_status%2Cfirst_appeal_date%2Cfirst_hearing_date%2Chearing_count%2Chighest_process%2Catty_rep_ind%2Cime4_count%2Cindustry_desc%2Cmedical_fee_region%2Coccupational_disease_ind%2Ccovid_19_indicator%2Cwcio_cause_of_injury_desc%2Cwcio_nature_of_injury_desc%2Cwcio_pob_desc%2Cppd_scheduled_loss_date%2Cc2_date%2Cc3_date%2Cancr_date&%24where=accident_date+between+%272015-01-01%27+and+%272015-12-31T23%3A59%3A59%27+and+claim_injury_type%3D%276.+PPD+NSL%27+and+claim_identifier+%25+2+%3D+1&%24limit=20000"
+  ],
+  "address_count": 84,
+  "recipe": "308758abc32b"
+ },
+ "openfema-nfip-claims": {
+  "retrieved": "2026-12-30",
+  "rows": 356000,
+  "bytes": 12802016,
+  "sha256": "829fa19edb4036f4c15fe96ab417700e30b7c9c7bee7be207c8b1a1f299b1d5b",
+  "addresses": [
+   "https://www.fema.gov/api/open/v3/NfipClaims?%24filter=yearOfLoss+eq+2004&%24top=1&%24count=true&%24select=id",
+   "https://www.fema.gov/api/open/v3/NfipClaims?%24filter=yearOfLoss+eq+2004&%24top=4000&%24skip=0&%24select=id%2CdateOfLoss%2CopenDate%2Cstate%2CnfipRatedCommunityNumber%2CcauseOfDamage%2CfloodEvent%2CratedFloodZone%2CoccupancyType%2CnumberOfFloorsInTheInsuredBuilding%2CbasementEnclosureCrawlspaceType%2CelevatedBuildingIndicator%2CfoundationType%2CoriginalConstructionDate%2CoriginalNBDate%2CpostFIRMConstructionIndicator%2CprimaryResidenceIndicator%2CtotalBuildingInsuranceCoverage%2CtotalContentsInsuranceCoverage%2CbuildingDeductibleCode%2CcontentsDeductibleCode%2CbuildingDamageAmount%2CcontentsDamageAmount%2CbuildingPropertyValue%2CcontentsPropertyValue%2CbuildingReplacementCost%2CreplacementCostBasis%2CnetBuildingPaymentAmount%2CnetContentsPaymentAmount%2CamountPaidOnBuildingClaim%2CamountPaidOnContentsClaim%2CnonPaymentReasonBuilding%2CnonPaymentReasonContents%2CwaterDepth%2CinteriorWaterDepth%2CexteriorWaterDepth%2CfloodWaterDuration%2CfloodCharacteristicsIndicator%2CcondominiumCoverageTypeCode%2CnumberOfUnits%2CdisasterAssistanceCoverageRequired",
+   "https://www.fema.gov/api/open/v3/NfipClaims?%24filter=yearOfLoss+eq+2004&%24top=4000&%24skip=19008&%24select=id%2CdateOfLoss%2CopenDate%2Cstate%2CnfipRatedCommunityNumber%2CcauseOfDamage%2CfloodEvent%2CratedFloodZone%2CoccupancyType%2CnumberOfFloorsInTheInsuredBuilding%2CbasementEnclosureCrawlspaceType%2CelevatedBuildingIndicator%2CfoundationType%2CoriginalConstructionDate%2CoriginalNBDate%2CpostFIRMConstructionIndicator%2CprimaryResidenceIndicator%2CtotalBuildingInsuranceCoverage%2CtotalContentsInsuranceCoverage%2CbuildingDeductibleCode%2CcontentsDeductibleCode%2CbuildingDamageAmount%2CcontentsDamageAmount%2CbuildingPropertyValue%2CcontentsPropertyValue%2CbuildingReplacementCost%2CreplacementCostBasis%2CnetBuildingPaymentAmount%2CnetContentsPaymentAmount%2CamountPaidOnBuildingClaim%2CamountPaidOnContentsClaim%2CnonPaymentReasonBuilding%2CnonPaymentReasonContents%2CwaterDepth%2CinteriorWaterDepth%2CexteriorWaterDepth%2CfloodWaterDuration%2CfloodCharacteristicsIndicator%2CcondominiumCoverageTypeCode%2CnumberOfUnits%2CdisasterAssistanceCoverageRequired",
+   "https://www.fema.gov/api/open/v3/NfipClaims?%24filter=yearOfLoss+eq+2004&%24top=4000&%24skip=38016&%24select=id%2CdateOfLoss%2CopenDate%2Cstate%2CnfipRatedCommunityNumber%2CcauseOfDamage%2CfloodEvent%2CratedFloodZone%2CoccupancyType%2CnumberOfFloorsInTheInsuredBuilding%2CbasementEnclosureCrawlspaceType%2CelevatedBuildingIndicator%2CfoundationType%2CoriginalConstructionDate%2CoriginalNBDate%2CpostFIRMConstructionIndicator%2CprimaryResidenceIndicator%2CtotalBuildingInsuranceCoverage%2CtotalContentsInsuranceCoverage%2CbuildingDeductibleCode%2CcontentsDeductibleCode%2CbuildingDamageAmount%2CcontentsDamageAmount%2CbuildingPropertyValue%2CcontentsPropertyValue%2CbuildingReplacementCost%2CreplacementCostBasis%2CnetBuildingPaymentAmount%2CnetContentsPaymentAmount%2CamountPaidOnBuildingClaim%2CamountPaidOnContentsClaim%2CnonPaymentReasonBuilding%2CnonPaymentReasonContents%2CwaterDepth%2CinteriorWaterDepth%2CexteriorWaterDepth%2CfloodWaterDuration%2CfloodCharacteristicsIndicator%2CcondominiumCoverageTypeCode%2CnumberOfUnits%2CdisasterAssistanceCoverageRequired",
+   "https://www.fema.gov/api/open/v3/NfipClaims?%24filter=yearOfLoss+eq+2004&%24top=4000&%24skip=57024&%24select=id%2CdateOfLoss%2CopenDate%2Cstate%2CnfipRatedCommunityNumber%2CcauseOfDamage%2CfloodEvent%2CratedFloodZone%2CoccupancyType%2CnumberOfFloorsInTheInsuredBuilding%2CbasementEnclosureCrawlspaceType%2CelevatedBuildingIndicator%2CfoundationType%2CoriginalConstructionDate%2CoriginalNBDate%2CpostFIRMConstructionIndicator%2CprimaryResidenceIndicator%2CtotalBuildingInsuranceCoverage%2CtotalContentsInsuranceCoverage%2CbuildingDeductibleCode%2CcontentsDeductibleCode%2CbuildingDamageAmount%2CcontentsDamageAmount%2CbuildingPropertyValue%2CcontentsPropertyValue%2CbuildingReplacementCost%2CreplacementCostBasis%2CnetBuildingPaymentAmount%2CnetContentsPaymentAmount%2CamountPaidOnBuildingClaim%2CamountPaidOnContentsClaim%2CnonPaymentReasonBuilding%2CnonPaymentReasonContents%2CwaterDepth%2CinteriorWaterDepth%2CexteriorWaterDepth%2CfloodWaterDuration%2CfloodCharacteristicsIndicator%2CcondominiumCoverageTypeCode%2CnumberOfUnits%2CdisasterAssistanceCoverageRequired"
+  ],
+  "address_count": 112,
+  "recipe": "97a7e7840399"
+ },
+ "openfema-nfip-communities": {
+  "retrieved": "2026-12-30",
+  "rows": 25144,
+  "bytes": 499775,
+  "sha256": "2610441958f213376f0b698559086085c04fee433889756a974e78101564a6bf",
+  "addresses": [
+   "https://www.fema.gov/api/open/v1/NfipCommunityStatusBook?%24top=5000&%24skip=0",
+   "https://www.fema.gov/api/open/v1/NfipCommunityStatusBook?%24top=5000&%24skip=5000",
+   "https://www.fema.gov/api/open/v1/NfipCommunityStatusBook?%24top=5000&%24skip=10000",
+   "https://www.fema.gov/api/open/v1/NfipCommunityStatusBook?%24top=5000&%24skip=15000",
+   "https://www.fema.gov/api/open/v1/NfipCommunityStatusBook?%24top=5000&%24skip=20000"
+  ],
+  "address_count": 6
+ },
+ "openfema-nfip-policies": {
+  "retrieved": "2026-12-30",
+  "rows": 72000,
+  "bytes": 1405945,
+  "sha256": "3bf316bd47ddf4b67c9f7b59dfed0926ca31399e47f938b28d23de4b6689810d",
+  "addresses": [
+   "https://www.fema.gov/api/open/v3/NfipPolicies?%24filter=id+gt+223300000&%24top=1500&%24select=id%2CpropertyState%2CpolicyEffectiveDate%2CpolicyTerminationDate%2CoriginalNBDate%2CoriginalConstructionDate%2CratedFloodZone%2CoccupancyType%2CnumberOfFloorsInInsuredBuilding%2CbasementEnclosureCrawlspaceType%2CelevatedBuildingIndicator%2CelevationDifference%2CfoundationType%2CpostFIRMConstructionIndicator%2CprimaryResidenceIndicator%2CrateMethod%2CtotalBuildingInsuranceCoverage%2CtotalContentsInsuranceCoverage%2CbuildingDeductibleCode%2CcontentsDeductibleCode%2CtotalInsurancePremiumOfThePolicy%2CiccPremium%2CreserveFundAssessment%2CfederalPolicyFee%2ChfiaaSurcharge%2CcommunityProbationSurcharge%2CpolicyCost%2CcrsClassCode%2CmandatoryPurchaseFlag%2CwaitingPeriodType%2CnfipRatedCommunityNumber%2CbuildingReplacementCost%2CpolicyCount%2CcancellationDateOfFloodPolicy%2CcondominiumCoverageTypeCode",
+   "https://www.fema.gov/api/open/v3/NfipPolicies?%24filter=id+gt+224856250&%24top=1500&%24select=id%2CpropertyState%2CpolicyEffectiveDate%2CpolicyTerminationDate%2CoriginalNBDate%2CoriginalConstructionDate%2CratedFloodZone%2CoccupancyType%2CnumberOfFloorsInInsuredBuilding%2CbasementEnclosureCrawlspaceType%2CelevatedBuildingIndicator%2CelevationDifference%2CfoundationType%2CpostFIRMConstructionIndicator%2CprimaryResidenceIndicator%2CrateMethod%2CtotalBuildingInsuranceCoverage%2CtotalContentsInsuranceCoverage%2CbuildingDeductibleCode%2CcontentsDeductibleCode%2CtotalInsurancePremiumOfThePolicy%2CiccPremium%2CreserveFundAssessment%2CfederalPolicyFee%2ChfiaaSurcharge%2CcommunityProbationSurcharge%2CpolicyCost%2CcrsClassCode%2CmandatoryPurchaseFlag%2CwaitingPeriodType%2CnfipRatedCommunityNumber%2CbuildingReplacementCost%2CpolicyCount%2CcancellationDateOfFloodPolicy%2CcondominiumCoverageTypeCode",
+   "https://www.fema.gov/api/open/v3/NfipPolicies?%24filter=id+gt+226412500&%24top=1500&%24select=id%2CpropertyState%2CpolicyEffectiveDate%2CpolicyTerminationDate%2CoriginalNBDate%2CoriginalConstructionDate%2CratedFloodZone%2CoccupancyType%2CnumberOfFloorsInInsuredBuilding%2CbasementEnclosureCrawlspaceType%2CelevatedBuildingIndicator%2CelevationDifference%2CfoundationType%2CpostFIRMConstructionIndicator%2CprimaryResidenceIndicator%2CrateMethod%2CtotalBuildingInsuranceCoverage%2CtotalContentsInsuranceCoverage%2CbuildingDeductibleCode%2CcontentsDeductibleCode%2CtotalInsurancePremiumOfThePolicy%2CiccPremium%2CreserveFundAssessment%2CfederalPolicyFee%2ChfiaaSurcharge%2CcommunityProbationSurcharge%2CpolicyCost%2CcrsClassCode%2CmandatoryPurchaseFlag%2CwaitingPeriodType%2CnfipRatedCommunityNumber%2CbuildingReplacementCost%2CpolicyCount%2CcancellationDateOfFloodPolicy%2CcondominiumCoverageTypeCode",
+   "https://www.fema.gov/api/open/v3/NfipPolicies?%24filter=id+gt+227968750&%24top=1500&%24select=id%2CpropertyState%2CpolicyEffectiveDate%2CpolicyTerminationDate%2CoriginalNBDate%2CoriginalConstructionDate%2CratedFloodZone%2CoccupancyType%2CnumberOfFloorsInInsuredBuilding%2CbasementEnclosureCrawlspaceType%2CelevatedBuildingIndicator%2CelevationDifference%2CfoundationType%2CpostFIRMConstructionIndicator%2CprimaryResidenceIndicator%2CrateMethod%2CtotalBuildingInsuranceCoverage%2CtotalContentsInsuranceCoverage%2CbuildingDeductibleCode%2CcontentsDeductibleCode%2CtotalInsurancePremiumOfThePolicy%2CiccPremium%2CreserveFundAssessment%2CfederalPolicyFee%2ChfiaaSurcharge%2CcommunityProbationSurcharge%2CpolicyCost%2CcrsClassCode%2CmandatoryPurchaseFlag%2CwaitingPeriodType%2CnfipRatedCommunityNumber%2CbuildingReplacementCost%2CpolicyCount%2CcancellationDateOfFloodPolicy%2CcondominiumCoverageTypeCode",
+   "https://www.fema.gov/api/open/v3/NfipPolicies?%24filter=id+gt+229525000&%24top=1500&%24select=id%2CpropertyState%2CpolicyEffectiveDate%2CpolicyTerminationDate%2CoriginalNBDate%2CoriginalConstructionDate%2CratedFloodZone%2CoccupancyType%2CnumberOfFloorsInInsuredBuilding%2CbasementEnclosureCrawlspaceType%2CelevatedBuildingIndicator%2CelevationDifference%2CfoundationType%2CpostFIRMConstructionIndicator%2CprimaryResidenceIndicator%2CrateMethod%2CtotalBuildingInsuranceCoverage%2CtotalContentsInsuranceCoverage%2CbuildingDeductibleCode%2CcontentsDeductibleCode%2CtotalInsurancePremiumOfThePolicy%2CiccPremium%2CreserveFundAssessment%2CfederalPolicyFee%2ChfiaaSurcharge%2CcommunityProbationSurcharge%2CpolicyCost%2CcrsClassCode%2CmandatoryPurchaseFlag%2CwaitingPeriodType%2CnfipRatedCommunityNumber%2CbuildingReplacementCost%2CpolicyCount%2CcancellationDateOfFloodPolicy%2CcondominiumCoverageTypeCode"
+  ],
+  "address_count": 48
+ }
+}

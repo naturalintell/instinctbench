@@ -5,10 +5,10 @@ type: dataset
 authors:
   - name: Natural Intelligence
     website: https://natural.inc
-version: 0.2.0
-date-released: 2026-12-28
+version: 0.3.0
+date-released: 2026-12-30
 url: https://natural.inc/instinctbench/
 repository-code: https://github.com/naturalintell/instinctbench
 repository: https://huggingface.co/datasets/naturalinc/instinctbench
 license-url: https://huggingface.co/datasets/naturalinc/instinctbench/blob/main/docs/licences.md
-keywords: [benchmark, finance, regulation, System One models, decision models, calibration]
+keywords: [benchmark, professional work, finance, regulation, System One models, decision models, calibration]

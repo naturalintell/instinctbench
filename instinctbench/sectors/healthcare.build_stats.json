@@ -1,0 +1,536 @@
+{
+ "diagnosis_code_lookup": {
+  "family": "diagnosis_code_lookup",
+  "candidates": 54565,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 18610,
+   "test": 3450,
+   "validation": 1940
+  },
+  "labels": {
+   "E": 4860,
+   "B": 4825,
+   "C": 4796,
+   "D": 4789,
+   "A": 4730
+  },
+  "natural_labels": {
+   "B": 11021,
+   "E": 10959,
+   "A": 10878,
+   "D": 10858,
+   "C": 10849
+  }
+ },
+ "diagnosis_severity_level": {
+  "family": "diagnosis_severity_level",
+  "candidates": 15223,
+  "conflicts_dropped": 0,
+  "items": 15218,
+  "splits": {
+   "validation": 1686,
+   "train": 11957,
+   "test": 1575
+  },
+  "labels": {
+   "none": 10167,
+   "CC": 4119,
+   "MCC": 932
+  },
+  "natural_labels": {
+   "none": 10167,
+   "CC": 4119,
+   "MCC": 932
+  }
+ },
+ "diagnosis_payment_category": {
+  "family": "diagnosis_payment_category",
+  "candidates": 13459,
+  "conflicts_dropped": 0,
+  "items": 11950,
+  "splits": {
+   "train": 9408,
+   "test": 1193,
+   "validation": 1349
+  },
+  "labels": {
+   "musculoskeletal": 1086,
+   "health_status": 1086,
+   "skin_breast": 1055,
+   "nervous": 848,
+   "injury_poisoning": 792,
+   "pregnancy": 788,
+   "eye": 683,
+   "digestive": 670,
+   "circulatory": 550,
+   "infectious": 474,
+   "newborn": 441,
+   "ear_nose_mouth": 418,
+   "kidney_urinary": 413,
+   "mental": 408,
+   "endocrine": 388,
+   "female_reproductive": 362,
+   "respiratory": 349,
+   "blood_cancers": 274,
+   "blood_immune": 258,
+   "male_reproductive": 219,
+   "substance_use": 159,
+   "liver_pancreas": 154,
+   "burns": 75
+  },
+  "natural_labels": {
+   "musculoskeletal": 1856,
+   "health_status": 1825,
+   "skin_breast": 1055,
+   "nervous": 848,
+   "injury_poisoning": 792,
+   "pregnancy": 788,
+   "eye": 683,
+   "digestive": 670,
+   "circulatory": 550,
+   "infectious": 474,
+   "newborn": 441,
+   "ear_nose_mouth": 418,
+   "kidney_urinary": 413,
+   "mental": 408,
+   "endocrine": 388,
+   "female_reproductive": 362,
+   "respiratory": 349,
+   "blood_cancers": 274,
+   "blood_immune": 258,
+   "male_reproductive": 219,
+   "substance_use": 159,
+   "liver_pancreas": 154,
+   "burns": 75
+  }
+ },
+ "principal_diagnosis_edit": {
+  "family": "principal_diagnosis_edit",
+  "candidates": 7135,
+  "conflicts_dropped": 0,
+  "items": 6054,
+  "splits": {
+   "train": 4782,
+   "validation": 692,
+   "test": 580
+  },
+  "labels": {
+   "accept": 2430,
+   "unacceptable": 2430,
+   "external_cause": 810,
+   "manifestation": 384
+  },
+  "natural_labels": {
+   "accept": 3490,
+   "unacceptable": 2451,
+   "external_cause": 810,
+   "manifestation": 384
+  }
+ },
+ "diagnosis_age_conflict": {
+  "family": "diagnosis_age_conflict",
+  "candidates": 5063,
+  "conflicts_dropped": 0,
+  "items": 5040,
+  "splits": {
+   "train": 4131,
+   "validation": 432,
+   "test": 477
+  },
+  "labels": {
+   "no": 3418,
+   "yes": 1622
+  },
+  "natural_labels": {
+   "no": 3418,
+   "yes": 1622
+  }
+ },
+ "diagnosis_codes_together": {
+  "family": "diagnosis_codes_together",
+  "candidates": 8233,
+  "conflicts_dropped": 0,
+  "items": 7546,
+  "splits": {
+   "train": 5629,
+   "validation": 958,
+   "test": 959
+  },
+  "labels": {
+   "not_stated": 3588,
+   "not_together": 2651,
+   "both_allowed": 1307
+  },
+  "natural_labels": {
+   "not_stated": 3588,
+   "not_together": 2651,
+   "both_allowed": 1307
+  }
+ },
+ "procedure_code_from_table": {
+  "family": "procedure_code_from_table",
+  "candidates": 43748,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "validation": 2428,
+   "train": 18795,
+   "test": 2777
+  },
+  "labels": {
+   "B": 5233,
+   "C": 5208,
+   "D": 5136,
+   "A": 5099,
+   "E": 1713,
+   "F": 1611
+  },
+  "natural_labels": {
+   "C": 9522,
+   "B": 9494,
+   "D": 9348,
+   "A": 9311,
+   "E": 3038,
+   "F": 2979
+  }
+ },
+ "transfer_stay_payment": {
+  "family": "transfer_stay_payment",
+  "candidates": 7517,
+  "conflicts_dropped": 0,
+  "items": 7517,
+  "splits": {
+   "train": 6183,
+   "validation": 804,
+   "test": 530
+  },
+  "labels": {
+   "B": 1581,
+   "C": 1538,
+   "A": 1518,
+   "D": 1512,
+   "E": 1368
+  },
+  "natural_labels": {
+   "B": 1581,
+   "C": 1538,
+   "A": 1518,
+   "D": 1512,
+   "E": 1368
+  }
+ },
+ "readmission_measures_counted": {
+  "family": "readmission_measures_counted",
+  "candidates": 22942,
+  "conflicts_dropped": 0,
+  "items": 22942,
+  "splits": {
+   "train": 18399,
+   "test": 2180,
+   "validation": 2363
+  },
+  "labels": {
+   "2": 5246,
+   "1": 5019,
+   "3": 4430,
+   "0": 3726,
+   "4": 2863,
+   "5": 1338,
+   "6": 320
+  },
+  "natural_labels": {
+   "2": 5246,
+   "1": 5019,
+   "3": 4430,
+   "0": 3726,
+   "4": 2863,
+   "5": 1338,
+   "6": 320
+  }
+ },
+ "readmission_penalty_next_year": {
+  "family": "readmission_penalty_next_year",
+  "candidates": 11755,
+  "conflicts_dropped": 0,
+  "items": 11755,
+  "splits": {
+   "train": 9413,
+   "test": 1127,
+   "validation": 1215
+  },
+  "labels": {
+   "same": 5614,
+   "lower": 3118,
+   "higher": 3023
+  },
+  "natural_labels": {
+   "same": 5614,
+   "lower": 3118,
+   "higher": 3023
+  }
+ },
+ "real_hospital_report_error": {
+  "family": "real_hospital_report_error",
+  "candidates": 1263,
+  "conflicts_dropped": 0,
+  "items": 1110,
+  "splits": {
+   "train": 883,
+   "test": 105,
+   "validation": 122
+  },
+  "labels": {
+   "assets": 464,
+   "none": 464,
+   "bed_days": 116,
+   "discharges": 66
+  },
+  "natural_labels": {
+   "none": 574,
+   "assets": 507,
+   "bed_days": 116,
+   "discharges": 66
+  }
+ },
+ "outbreak_cause": {
+  "family": "outbreak_cause",
+  "candidates": 8038,
+  "conflicts_dropped": 0,
+  "items": 4840,
+  "splits": {
+   "validation": 479,
+   "test": 461,
+   "train": 3900
+  },
+  "labels": {
+   "salmonella": 402,
+   "stec": 402,
+   "cryptosporidium": 402,
+   "legionella": 402,
+   "scombroid": 402,
+   "norovirus": 402,
+   "campylobacter": 398,
+   "clostridium_perfringens": 372,
+   "ciguatera": 334,
+   "giardia": 210,
+   "staphylococcus": 198,
+   "shigella": 191,
+   "vibrio": 154,
+   "pseudomonas": 134,
+   "bacillus_cereus": 100,
+   "cyclospora": 98,
+   "listeria": 93,
+   "hepatitis_a": 78,
+   "botulism": 65,
+   "rotavirus": 3
+  },
+  "natural_labels": {
+   "salmonella": 1870,
+   "norovirus": 1497,
+   "legionella": 794,
+   "stec": 508,
+   "cryptosporidium": 471,
+   "scombroid": 455,
+   "campylobacter": 398,
+   "clostridium_perfringens": 372,
+   "ciguatera": 334,
+   "giardia": 210,
+   "staphylococcus": 198,
+   "shigella": 191,
+   "vibrio": 154,
+   "pseudomonas": 134,
+   "bacillus_cereus": 100,
+   "cyclospora": 98,
+   "listeria": 93,
+   "hepatitis_a": 78,
+   "botulism": 65,
+   "rotavirus": 3
+  }
+ },
+ "outbreak_over_two_weeks": {
+  "family": "outbreak_over_two_weeks",
+  "candidates": 7019,
+  "conflicts_dropped": 40,
+  "items": 6834,
+  "splits": {
+   "train": 5655,
+   "validation": 635,
+   "test": 544
+  },
+  "labels": {
+   "no": 3889,
+   "yes": 2945
+  },
+  "natural_labels": {
+   "no": 3889,
+   "yes": 2945
+  }
+ },
+ "citation_class": {
+  "family": "citation_class",
+  "candidates": 2410,
+  "conflicts_dropped": 0,
+  "items": 2406,
+  "splits": {
+   "validation": 229,
+   "train": 1946,
+   "test": 231
+  },
+  "labels": {
+   "B": 1714,
+   "A": 636,
+   "AA": 56
+  },
+  "natural_labels": {
+   "B": 1714,
+   "A": 636,
+   "AA": 56
+  }
+ },
+ "citation_statement_check": {
+  "family": "citation_statement_check",
+  "candidates": 7892,
+  "conflicts_dropped": 0,
+  "items": 6356,
+  "splits": {
+   "train": 5140,
+   "validation": 593,
+   "test": 623
+  },
+  "labels": {
+   "yes": 3329,
+   "no": 3027
+  },
+  "natural_labels": {
+   "yes": 4819,
+   "no": 3027
+  }
+ },
+ "citation_reduced_on_appeal": {
+  "family": "citation_reduced_on_appeal",
+  "candidates": 4570,
+  "conflicts_dropped": 1,
+  "items": 4568,
+  "splits": {
+   "train": 3562,
+   "validation": 564,
+   "test": 442
+  },
+  "labels": {
+   "less": 2707,
+   "same": 1532,
+   "more": 329
+  },
+  "natural_labels": {
+   "less": 2707,
+   "same": 1532,
+   "more": 329
+  }
+ },
+ "care_grade_next_inspection": {
+  "family": "care_grade_next_inspection",
+  "candidates": 14119,
+  "conflicts_dropped": 3,
+  "items": 13416,
+  "splits": {
+   "train": 10703,
+   "test": 1392,
+   "validation": 1321
+  },
+  "labels": {
+   "same": 8115,
+   "lower": 2705,
+   "higher": 2596
+  },
+  "natural_labels": {
+   "same": 8803,
+   "lower": 2705,
+   "higher": 2596
+  }
+ },
+ "nursing_hours_standard": {
+  "family": "nursing_hours_standard",
+  "candidates": 55506,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19199,
+   "test": 2427,
+   "validation": 2374
+  },
+  "labels": {
+   "both_met": 11550,
+   "both_short": 7609,
+   "total_short": 2466,
+   "aides_short": 2375
+  },
+  "natural_labels": {
+   "both_met": 26691,
+   "both_short": 17565,
+   "total_short": 5696,
+   "aides_short": 5554
+  }
+ },
+ "ambulance_call_outcome": {
+  "family": "ambulance_call_outcome",
+  "candidates": 128254,
+  "conflicts_dropped": 1377,
+  "items": 24000,
+  "splits": {
+   "train": 19168,
+   "test": 2401,
+   "validation": 2431
+  },
+  "labels": {
+   "transported": 6857,
+   "refused": 6857,
+   "unfounded": 4300,
+   "cancelled": 2319,
+   "gone": 1906,
+   "corrected": 1377,
+   "dead": 384
+  },
+  "natural_labels": {
+   "transported": 76125,
+   "refused": 21892,
+   "unfounded": 10936,
+   "cancelled": 5948,
+   "gone": 4908,
+   "corrected": 3535,
+   "dead": 988
+  }
+ },
+ "hospital_discharge_destination": {
+  "family": "hospital_discharge_destination",
+  "candidates": 59960,
+  "conflicts_dropped": 0,
+  "items": 17235,
+  "splits": {
+   "train": 14345,
+   "validation": 1239,
+   "test": 1651
+  },
+  "labels": {
+   "home_care": 3525,
+   "home": 3525,
+   "nursing_home": 3525,
+   "left_against_advice": 1845,
+   "died": 1783,
+   "rehabilitation": 1175,
+   "other_hospital": 1141,
+   "hospice": 716
+  },
+  "natural_labels": {
+   "home": 37053,
+   "home_care": 9458,
+   "nursing_home": 6787,
+   "left_against_advice": 1845,
+   "died": 1783,
+   "rehabilitation": 1175,
+   "other_hospital": 1141,
+   "hospice": 716
+  }
+ }
+}

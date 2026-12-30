@@ -1,0 +1,100 @@
+{
+ "referee_verdict": {
+  "test_n": 1500,
+  "majority": 0.5313,
+  "words": 0.7373
+ },
+ "preprint_subject": {
+  "test_n": 1500,
+  "majority": 0.0527,
+  "words": 0.678
+ },
+ "nih_institute": {
+  "test_n": 1500,
+  "majority": 0.1227,
+  "words": 0.6993
+ },
+ "nserc_evaluation_group": {
+  "test_n": 1500,
+  "majority": 0.1487,
+  "words": 0.7913
+ },
+ "patent_ipc_class": {
+  "test_n": 1500,
+  "majority": 0.052,
+  "words": 0.694
+ },
+ "patent_claim_reference": {
+  "test_n": 493,
+  "majority": 0.5071,
+  "words": 0.4726,
+  "numbers": 0.5416
+ },
+ "protein_structure_class": {
+  "test_n": 1500,
+  "majority": 0.112,
+  "words": 0.5427
+ },
+ "organisation_name_match": {
+  "test_n": 1500,
+  "majority": 0.1833,
+  "overlap": 0.3113
+ },
+ "study_type": {
+  "test_n": 1500,
+  "majority": 0.2,
+  "words": 0.838
+ },
+ "main_mesh_heading": {
+  "test_n": 1419,
+  "majority": 0.1776,
+  "overlap": 0.5215
+ },
+ "conclusion_agrees": {
+  "test_n": 509,
+  "majority": 0.5088,
+  "words": 0.5776
+ },
+ "real_specimen_coordinate_error": {
+  "test_n": 2022,
+  "majority": 0.2765
+ },
+ "paper_later_retracted": {
+  "test_n": 1500,
+  "majority": 0.5013,
+  "words": 0.6573
+ },
+ "percent_total_missing": {
+  "test_n": 147,
+  "majority": 0.449,
+  "words": 0.4082
+ },
+ "real_percent_error": {
+  "test_n": 236,
+  "majority": 0.5
+ },
+ "p_value_for_statistic": {
+  "test_n": 1500,
+  "majority": 0.258,
+  "overlap": 0.252
+ },
+ "real_p_value_too_small": {
+  "test_n": 834,
+  "majority": 0.5
+ },
+ "correction_by_publisher": {
+  "test_n": 419,
+  "majority": 0.5442,
+  "words": 0.6826
+ },
+ "real_corrected_wording": {
+  "test_n": 2580,
+  "majority": 0.5,
+  "overlap": 0.5039
+ },
+ "retraction_reason": {
+  "test_n": 148,
+  "majority": 0.3919,
+  "words": 0.9392
+ }
+}
