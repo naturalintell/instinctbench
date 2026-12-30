@@ -6,7 +6,7 @@ from .core import DEMANDS, FAMILIES, ORIGINS, shard
 from . import score as S
 from .models import M
 from . import compare
-from .names import CLAIM, GIT, HUB, MODELS, SITE, WORK
+from .names import CLAIM, GIT, HUB, MODELS, SITE, WORK, model
 from .sources import SECTORS, area_name, facts, licences, sector_of
 HEAD = """---
 pretty_name: InstinctBench
@@ -75,7 +75,7 @@ Claude Haiku 5.5 and GPT-6 Luna answered the same items with reasoning off and o
 | Hard for both | below 75%% with reasoning on |
 | No clear gap | everything else |
 
-## Leaderboard
+## How the models were scored
 
 %s test items, up to 40 per family, chosen by hash. A failed call counts as wrong. The threshold behind "usable at 5%% error" was chosen on these same items. Response times were measured from one machine and include the network. A model that states the same high probability for every answer has nothing usable.
 
@@ -188,21 +188,34 @@ def index():
                     "cheap_baseline": round(max(x for k, x in b.items() if k != "test_n"), 4) if b else None, "label_origin": f.origin, "label_source": f.label_source, "sources": sorted(src[f.name]), "noncommercial_only": "public-plans-database" in src[f.name]})
     board = []; scores = []
     for m, r in R.items():
-        s = S.summary(list(r.values()), m); board.append({"model": m, "mode": M[m][2], "accuracy": round(s["accuracy"], 4), "accuracy_low": round(s["ci"][0], 4), "accuracy_high": round(s["ci"][1], 4), "calibration_error": round(s["ece"], 4), "brier": round(s["brier"], 4), "actionable_at_5pct_error": round(s["cover_5"], 4), "median_ms": round(s["p50_ms"]) if s["p50_ms"] else None, "usd_per_1000": round(s["usd_per_1000"], 4), "items": len(r)})
+        s = S.summary(list(r.values()), m); board.append({"model": m, "mode": M[m][2], "accuracy": round(s["accuracy"], 4), "accuracy_low": round(s["ci"][0], 5), "accuracy_high": round(s["ci"][1], 5), "calibration_error": round(s["ece"], 4), "brier": round(s["brier"], 4), "actionable_at_5pct_error": round(s["cover_5"], 4), "median_ms": round(s["p50_ms"]) if s["p50_ms"] else None, "usd_per_1000": round(s["usd_per_1000"], 4), "items": len(r)})
         for f, x in S.by_family(list(r.values())).items(): k = sum(y["ok"] for y in x); lo, hi = S.wilson(k, len(x)); scores.append({"model": m, "mode": M[m][2], "family": f, "items": len(x), "right": k, "accuracy": round(k / len(x), 4), "accuracy_low": round(lo, 4), "accuracy_high": round(hi, 4)})
-    board.sort(key=lambda z: -z["accuracy"]); os.makedirs("data/release/index", exist_ok=True); dump("families", fam); dump("leaderboard", board); dump("scores", scores)
+    # System One models first, as everywhere
+    board.sort(key=lambda z: (z["mode"] != "fast", -z["accuracy"])); os.makedirs("data/release/index", exist_ok=True); dump("families", fam); dump("leaderboard", board); dump("scores", scores)
     return fam, board, sorted({x for v in src.values() for x in v}), L
 
 def main():
     st = json.load(open("data/release_stats.json")); fam, board, src, L = index(); total = st["items"] + st["real_errors"]; o = [head(fam)]; a = o.append; run = [f for f in fam if f["verdict"]]; sec = {}; [sec.setdefault(f["sector"], []).append(f) for f in fam]; by = lambda k: sorted((f for f in fam if f["verdict"] == k), key=lambda f: -f["gap"])
-    D = {k: v for k in DEMANDS for v in [[f for f in run if f["demand"] == k]] if v}; avg = lambda k, c: sum(f[c] for f in D[k]) / len(D[k]); off, on = "accuracy_reasoning_off", "accuracy_reasoning_on"; B = {m["model"]: m for m in board}; top, jev = board[0], B["jev-1.16.0"]
+    D = {k: v for k in DEMANDS for v in [[f for f in run if f["demand"] == k]] if v}; avg = lambda k, c: sum(f[c] for f in D[k]) / len(D[k]); off, on = "accuracy_reasoning_off", "accuracy_reasoning_on"; B = {m["model"]: m for m in board}; fast, slow = ([m for m in board if m["mode"] == k] for k in ("fast", "slow")); top, one = slow[0], fast[0]; from . import page; site = page.Site("build/none"); assert site.one["name"] == one["model"]
     a('<h1 align="center">InstinctBench</h1>\n')
-    a('<p align="center">\n%s\n</p>\n' % "\n".join((badge(GIT, "GitHub stars", "github/stars/naturalintell/instinctbench?style=flat&label=stars&logo=github&color=2a6fdb"), badge(GIT + "/releases", "Latest release", "github/v/release/naturalintell/instinctbench?label=release&color=e8622c"), badge(GIT + "/blob/main/pyproject.toml", "Python 3.10 or newer", "badge/Python-3.10%2B-0e9aa7?logo=python&logoColor=white"), badge(GIT + "/blob/main/LICENSE", "Code: Apache 2.0", "badge/code-Apache%202.0-2da44e"), badge("#licenses", "Data: CC BY 4.0", "badge/data-CC%20BY%204.0-7a52cc"), badge("https://x.com/naturalintelinc", "Natural Intelligence on X", "badge/X-000000?logo=x&logoColor=white"))))
-    a('<p align="center">\n<b>%s</b><br>\n%.1f million decisions of %d kinds. See which you can trust to a model that answers in one step.%s\n</p>\n' % (CLAIM, total / 1e6, len(fam), "<br>\n%d sectors, from %s to %s." % (len(sec), title("finance").lower(), title(list(sec)[-1]).lower()) if len(sec) > 1 else "<br>\nFinance comes first."))
-    a('<p align="center">\n<a href="%s">Website</a> · <a href="%sleaderboard/">Leaderboard</a> · <a href="%sdecisions/">Decisions</a> · <a href="%s">GitHub</a> · <a href="#score-your-model">Score your model</a>\n</p>\n' % (SITE, SITE, SITE, GIT))
     a('<p align="center">\n%s\n</p>\n' % MAKER)
-    a('<p align="center">\n<a href="%s">%s</a>\n</p>\n' % (SITE, img("banner", "One of the decisions: did a US bank with these figures fail within two years? Jev 1.16 says yes, 65%, in 84 ms, and is right.", "720")))
-    a("System One models, also called decision models, answer in one step with a probability. TypeSafe's Jev was the first. InstinctBench shows which decisions you can trust to them, and where it pays to let a model reason first.\n")
+    a('<p align="center">\n<b>%s</b>\n</p>\n' % CLAIM)
+    a('<p align="center">\nSystem One models answer in one step, without reasoning first.<br>\n<b>%s</b>\n</p>\n' % site.winner("of them"))
+    a('<p align="center">\n<a href="%s">Website</a> · <a href="%sleaderboard/">Leaderboard</a> · <a href="%sdecisions/">Decisions</a> · <a href="%s">GitHub</a> · <a href="#score-your-model">Score your model</a>\n</p>\n' % (SITE, SITE, SITE, GIT))
+    C = "labelColor=0b0c1a&color=3a2bff"; a('<p align="center">\n%s\n</p>\n' % "\n".join((badge(GIT, "GitHub stars", "github/stars/naturalintell/instinctbench?style=flat&label=stars&logo=github&" + C), badge(GIT + "/releases", "Latest release", "github/v/release/naturalintell/instinctbench?label=release&" + C), badge(GIT + "/blob/main/LICENSE", "Code: Apache 2.0", "badge/code-Apache%202.0-3a2bff?labelColor=0b0c1a"), badge("#licenses", "Data: CC BY 4.0", "badge/data-CC%20BY%204.0-3a2bff?labelColor=0b0c1a"))))
+    a('<p align="center">\n<a href="%sleaderboard/">%s</a>\n</p>\n' % (SITE, img("banner", "System One ranking. " + ". ".join("%d: %s, %.1f%% right" % (i, model(m["model"]), 100 * m["accuracy"]) for i, m in enumerate(fast, 1)) + ".", "880")))
+    a("%s test items, %d kinds of decision and %d sectors, from finance, law and healthcare to software, construction and logistics. Every model answers the same items. Jev 1.16 is shown at its introductory price, which doubles on January 1, 2027.\n" % (n(st["eval_items"]), len(run), len(site.at)))
+    COLS = "| Model | How it answers | Right (95% interval) | Usable at 5% error | Calibration error | Response time | Price per 1,000 |\n|---|---|---|---|---|---|---|\n"
+    rows = lambda g: COLS + "\n".join("| %s | %s | **%.1f%%** (%.1f to %.1f) | %s | %.3f | %s ms | $%s |" % (*MODELS[m["model"]], 100 * m["accuracy"], 100 * m["accuracy_low"], 100 * m["accuracy_high"], P(m["actionable_at_5pct_error"]), m["calibration_error"], n(m["median_ms"]) if m["median_ms"] else "-", ("%.2f" if m["usd_per_1000"] >= .095 else "%.3f") % m["usd_per_1000"]) for m in g) + "\n"
+    s = sorted(((site.on(k, site.one)[0] / len(v), title(k).lower()) for k, v in site.at.items()), reverse=True); assert one["model"] == "jev-1.16.0" and len(site.first) == len(site.at)
+    a(details("The ranking as a table, with intervals and calibration", rows(fast) + """
+- **Usable at 5%% error** is the share of answers you could act on without a review while at most 5%% of them are wrong, going by the model's own probability. At 0%%, no cutoff gets there.
+- **Calibration error** is how far stated probabilities are from the real hit rate. Lower is better.
+- **Two kinds of model are here.** Jev and one-step GPT-6 Luna are decision models: they are built to answer this way and return their own probabilities. The others are general models with reasoning off or at its lowest setting, asked to state a probability, which is a weaker signal.""" % ()))
+    a(details("Models that reason first, for reference", rows(slow) + "\n%s is %.0f points ahead of Jev 1.16, at %d times the price and %.0f times the response time." % (model(top["model"]), 100 * (top["accuracy"] - one["accuracy"]), round(top["usd_per_1000"] / one["usd_per_1000"], -1), top["median_ms"] / one["median_ms"])))
+    a("## Jev 1.16 leads in all %d sectors\n\nIt does best in %s (%s right) and worst in %s (%s). Its lead over the next model is beyond chance in %d of them.\n" % (len(s), s[0][1], P(s[0][0]), s[-1][1], P(s[-1][0]), len(site.clear)))
+    a('<p align="center">\n<a href="%s#sectors">%s</a>\n</p>\n' % (SITE, img("sectors", "Share right for each System One model in each of %d sectors. Jev 1.16 is best in every one: " % len(s) + ", ".join("%s %s" % (k, P(v)) for v, k in s) + ".", "880")))
+    if os.path.exists("results/open/README.md"): a("Open-weight decision models have only been run on the finance items of version 0.2.0. They have [their own table](https://github.com/naturalintell/instinctbench/blob/main/results/open/README.md).\n")
     a("""## Quick start
 
 ```python
@@ -219,7 +232,7 @@ print(test[0]["state"], test[0]["question"], test[0]["options"], test[0]["label"
 | `real_errors` | %s | Testing on published records that do not add up or misstate a rule |
 | `families` | %d | One row per kind of decision: what it is, how hard it is, where its answers come from |
 | `leaderboard`, `scores` | %d, %s | Results by model, and by model and kind of decision |
-""" % (n(st["eval_items"]), n(st["items"]), *(n(st["splits"][k]) for k in ("train", "validation", "test")), n(st["real_errors"]), len(fam), len(board), n(sum(1 for _ in open("data/release/index/scores.jsonl")))) + ("Every sector is also a config of its own: `load_dataset(\"naturalinc/instinctbench\", \"%s\")`.\n" % list(sec)[-1] if len(sec) > 1 else ""))
+""" % (n(st["eval_items"]), n(st["items"]), *(n(st["splits"][k]) for k in ("train", "validation", "test")), n(st["real_errors"]), len(fam), len(board), n(sum(1 for _ in open("data/release/index/scores.jsonl")))) + ("\nEvery sector is also a config of its own: `load_dataset(\"naturalinc/instinctbench\", \"%s\")`.\n" % list(sec)[-1] if len(sec) > 1 else ""))
     a(details("Load one kind of decision, or use pandas or DuckDB", """```python
 import duckdb
 
@@ -252,16 +265,8 @@ The model returns an option and a probability. Here code worked out the answer f
     a('<p align="center">\n' + img("reasoning", "Average accuracy with reasoning off and on. " + "; ".join("%s: %s to %s" % (WORK[k][0], P(avg(k, off)), P(avg(k, on))) for k in D), "620") + "\n</p>\n")
     a("Open a group to see its decisions. The two figures are accuracy with reasoning off and on.\n")
     for k, t, why in [v for v in VERDICTS if by(v[0])]: a(details("%s: %d kinds" % (t, len(by(k))) + " (%s)" % why, "| Kind | The step it stands for | Off | On |\n|---|---|---|---|\n" + "\n".join("| `%s` | %s | %s | %s |" % (f["family"], f["decision"], P(f[off]), P(f[on])) for f in by(k))))
-    a("## Leaderboard\n\n%s answers the most decisions right, %.1f%%. Jev 1.16 gets %.1f%% at about 1/%d of the price, in %d ms. That is its introductory price, which doubles on January 1, 2027.\n" % ("Claude Sonnet 5.6 with thinking" if top["model"].startswith("claude-sonnet-5.6") else top["model"], 100 * top["accuracy"], 100 * jev["accuracy"], round(top["usd_per_1000"] / jev["usd_per_1000"], -1), jev["median_ms"]))
-    a("| Model | How it answers | Right (95% interval) | Usable at 5% error | Calibration error | Response time | Price per 1,000 |\n|---|---|---|---|---|---|---|")
-    for m in board: a("| %s | %s | **%.1f%%** (%.1f to %.1f) | %s | %.3f | %s ms | $%s |" % (*MODELS[m["model"]], 100 * m["accuracy"], 100 * m["accuracy_low"], 100 * m["accuracy_high"], P(m["actionable_at_5pct_error"]), m["calibration_error"], n(m["median_ms"]) if m["median_ms"] else "-", ("%.2f" if m["usd_per_1000"] >= .095 else "%.3f") % m["usd_per_1000"]))
-    if os.path.exists("results/open/README.md"): a("\nOpen-weight decision models, run on the finance items of version 0.2.0, have [their own table](https://github.com/naturalintell/instinctbench/blob/main/results/open/README.md).")
     c = S.cascade(S.runs()["jev-1.16.0"], S.runs()["claude-sonnet-5.6 (thinking)"], "jev-1.16.0", "claude-sonnet-5.6 (thinking)")[6]
-    a("""
-- **Usable at 5%% error** is the share of answers you could act on without a review while at most 5%% of them are wrong, going by the model's own probability.
-- **Calibration error** is how far stated probabilities are from the real hit rate. Lower is better. Jev and one-step GPT-6 Luna return their own probabilities; the other models were asked to state one, which is a weaker signal.
-- **Mixing two models works.** Let Jev 1.16 answer first and send the %s it is least sure of to Sonnet 5.6: accuracy is %.1f%%, for $%.2f per 1,000.
-""" % (P(c["sent_on"]), 100 * c["accuracy"], c["usd_per_1000"]))
+    a("## System One first, then reasoning\n\nLet Jev 1.16 answer everything, and send the %s it is least sure of to Claude Sonnet 5.6. Together they are **%.1f%% right, for $%.2f per 1,000**. Sonnet alone is %.1f%% right, for $%.2f. [Mix two models](%sleaderboard/#cascade)\n" % (P(c["sent_on"]), 100 * c["accuracy"], c["usd_per_1000"], 100 * B["claude-sonnet-5.6 (thinking)"]["accuracy"], B["claude-sonnet-5.6 (thinking)"]["usd_per_1000"], SITE))
     a("""## Score your model
 
 ```bash
@@ -285,9 +290,9 @@ Three small files answer most questions without loading the items. Each is JSON 
 
 | To find out | Read |
 |---|---|
-| Can a fast model take this decision? | [`index/families.jsonl`](%(h)s/resolve/main/index/families.jsonl): match `decision` or `question`, then read `verdict` |
+| Can a System One model take this decision? | [`index/families.jsonl`](%(h)s/resolve/main/index/families.jsonl): match `decision` or `question`, then read `verdict` |
 | Which model is best for it? | [`index/scores.jsonl`](%(h)s/resolve/main/index/scores.jsonl): filter on `family`, compare `accuracy_low` |
-| What does each model cost, and how fast is it? | [`index/leaderboard.jsonl`](%(h)s/resolve/main/index/leaderboard.jsonl) |
+| Which System One model is best, and what does it cost? | [`index/leaderboard.jsonl`](%(h)s/resolve/main/index/leaderboard.jsonl) |
 | What probability can I act on? | Run `python -m instinctbench threshold jev-1.16.0 claim_vs_prospectus --max-error 0.05` in the [repo](%(g)s) |
 
 Follow these rules when you use or quote the benchmark:

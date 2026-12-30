@@ -11,8 +11,9 @@ A benchmark that shows which decisions in professional work a fast model can tak
 | a report card for a model on the leaderboard | `python -m instinctbench card <model>` |
 | a report card for their own model | `python -m instinctbench export > items.jsonl`, answer every item, then `python -m instinctbench card answers.jsonl --name <name>` |
 | to see what a new checkpoint broke | `python -m instinctbench compare <old> <new>` (each a model or an answers file) |
+| to know which System One model is best | `python -m instinctbench leaderboard` (System One models first; `--sector` for one field) |
 | to understand one failure | `python -m instinctbench show <item-id>` |
-| fast against slow, per family | `python -m instinctbench leaderboard` |
+| where reasoning helps, per family | `python -m instinctbench leaderboard` (end of the output) |
 
 An answers file has one line per item: `{"id": "...", "probs": {"<option key>": 0.9, ...}, "ms": 71}`. Give a probability for every option. An item without an answer counts as wrong.
 

@@ -14,7 +14,7 @@ Claude Haiku 5.5 and GPT-6 Luna answered the same items with reasoning off and o
 | Hard for both | below 75% with reasoning on |
 | No clear gap | everything else |
 
-## Leaderboard
+## How the models were scored
 
 19,783 test items, up to 40 per family, chosen by hash. A failed call counts as wrong. The threshold behind "usable at 5% error" was chosen on these same items. Response times were measured from one machine and include the network. A model that states the same high probability for every answer has nothing usable.
 

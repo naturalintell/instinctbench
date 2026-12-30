@@ -134,18 +134,16 @@ configs:
 <h1 align="center">InstinctBench</h1>
 
 <p align="center">
-<a href="https://github.com/naturalintell/instinctbench"><img alt="GitHub stars" src="https://img.shields.io/github/stars/naturalintell/instinctbench?style=flat&label=stars&logo=github&color=2a6fdb" style="display:inline;margin:0 2px"></a>
-<a href="https://github.com/naturalintell/instinctbench/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/naturalintell/instinctbench?label=release&color=e8622c" style="display:inline;margin:0 2px"></a>
-<a href="https://github.com/naturalintell/instinctbench/blob/main/pyproject.toml"><img alt="Python 3.10 or newer" src="https://img.shields.io/badge/Python-3.10%2B-0e9aa7?logo=python&logoColor=white" style="display:inline;margin:0 2px"></a>
-<a href="https://github.com/naturalintell/instinctbench/blob/main/LICENSE"><img alt="Code: Apache 2.0" src="https://img.shields.io/badge/code-Apache%202.0-2da44e" style="display:inline;margin:0 2px"></a>
-<a href="#licenses"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-7a52cc" style="display:inline;margin:0 2px"></a>
-<a href="https://x.com/naturalintelinc"><img alt="Natural Intelligence on X" src="https://img.shields.io/badge/X-000000?logo=x&logoColor=white" style="display:inline;margin:0 2px"></a>
+<a href="https://natural.inc"><img class="block dark:hidden mx-auto" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/maker-light.png" alt="A work of Natural Intelligence" width="260"><img class="hidden dark:block mx-auto" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/maker-dark.png" alt="A work of Natural Intelligence" width="260"></a>
 </p>
 
 <p align="center">
-<b>The broadest open benchmark of System One models for professional work</b><br>
-6.1 million decisions of 495 kinds. See which you can trust to a model that answers in one step.<br>
-20 sectors, from finance to transport, customs & logistics.
+<b>The broadest open benchmark of System One models for professional work</b>
+</p>
+
+<p align="center">
+System One models answer in one step, without reasoning first.<br>
+<b>Jev 1.16 is the best of them: 78.2% right, and first in all 20 sectors.</b>
 </p>
 
 <p align="center">
@@ -153,14 +151,62 @@ configs:
 </p>
 
 <p align="center">
-<a href="https://natural.inc"><img class="block dark:hidden mx-auto" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/maker-light.png" alt="A work of Natural Intelligence" width="260"><img class="hidden dark:block mx-auto" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/maker-dark.png" alt="A work of Natural Intelligence" width="260"></a>
+<a href="https://github.com/naturalintell/instinctbench"><img alt="GitHub stars" src="https://img.shields.io/github/stars/naturalintell/instinctbench?style=flat&label=stars&logo=github&labelColor=0b0c1a&color=3a2bff" style="display:inline;margin:0 2px"></a>
+<a href="https://github.com/naturalintell/instinctbench/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/naturalintell/instinctbench?label=release&labelColor=0b0c1a&color=3a2bff" style="display:inline;margin:0 2px"></a>
+<a href="https://github.com/naturalintell/instinctbench/blob/main/LICENSE"><img alt="Code: Apache 2.0" src="https://img.shields.io/badge/code-Apache%202.0-3a2bff?labelColor=0b0c1a" style="display:inline;margin:0 2px"></a>
+<a href="#licenses"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-3a2bff?labelColor=0b0c1a" style="display:inline;margin:0 2px"></a>
 </p>
 
 <p align="center">
-<a href="https://natural.inc/instinctbench/"><img src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/banner.png" alt="One of the decisions: did a US bank with these figures fail within two years? Jev 1.16 says yes, 65%, in 84 ms, and is right." width="720"></a>
+<a href="https://natural.inc/instinctbench/leaderboard/"><img src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/banner.png" alt="System One ranking. 1: Jev 1.16, one step, 78.2% right. 2: GPT-6 Luna, no reasoning, 73.5% right. 3: Jev 1.14, one step, 72.6% right. 4: Gemini 3.5 Flash-Lite, minimal thinking, 72.5% right. 5: Jev 1.13, one step, 71.8% right. 6: GPT-6 Luna, one step, 71.3% right. 7: Claude Haiku 5.5, no thinking, 70.1% right. 8: Grok 4.3, no reasoning, 66.9% right." width="880"></a>
 </p>
 
-System One models, also called decision models, answer in one step with a probability. TypeSafe's Jev was the first. InstinctBench shows which decisions you can trust to them, and where it pays to let a model reason first.
+19,783 test items, 495 kinds of decision and 20 sectors, from finance, law and healthcare to software, construction and logistics. Every model answers the same items. Jev 1.16 is shown at its introductory price, which doubles on January 1, 2027.
+
+<details>
+<summary><b>The ranking as a table, with intervals and calibration</b></summary>
+
+| Model | How it answers | Right (95% interval) | Usable at 5% error | Calibration error | Response time | Price per 1,000 |
+|---|---|---|---|---|---|---|
+| Jev 1.16 | one step | **78.2%** (77.6 to 78.8) | 56% | 0.053 | 73 ms | $0.012 |
+| GPT-6 Luna | no reasoning | **73.5%** (72.9 to 74.1) | 0% | 0.184 | 573 ms | $0.044 |
+| Jev 1.14 | one step | **72.6%** (72.0 to 73.2) | 39% | 0.049 | 71 ms | $0.024 |
+| Gemini 3.5 Flash-Lite | minimal thinking | **72.5%** (71.8 to 73.1) | 0% | 0.191 | 524 ms | $0.14 |
+| Jev 1.13 | one step | **71.8%** (71.2 to 72.5) | 34% | 0.064 | 65 ms | $0.024 |
+| GPT-6 Luna | one step | **71.3%** (70.7 to 71.9) | 31% | 0.071 | 127 ms | $0.035 |
+| Claude Haiku 5.5 | no thinking | **70.1%** (69.5 to 70.8) | 0% | 0.113 | 592 ms | $0.080 |
+| Grok 4.3 | no reasoning | **66.9%** (66.2 to 67.5) | 0% | 0.166 | 545 ms | $0.70 |
+
+- **Usable at 5% error** is the share of answers you could act on without a review while at most 5% of them are wrong, going by the model's own probability. At 0%, no cutoff gets there.
+- **Calibration error** is how far stated probabilities are from the real hit rate. Lower is better.
+- **Two kinds of model are here.** Jev and one-step GPT-6 Luna are decision models: they are built to answer this way and return their own probabilities. The others are general models with reasoning off or at its lowest setting, asked to state a probability, which is a weaker signal.
+
+</details>
+
+<details>
+<summary><b>Models that reason first, for reference</b></summary>
+
+| Model | How it answers | Right (95% interval) | Usable at 5% error | Calibration error | Response time | Price per 1,000 |
+|---|---|---|---|---|---|---|
+| Claude Sonnet 5.6 | thinking | **89.1%** (88.6 to 89.5) | 85% | 0.025 | 1,286 ms | $2.75 |
+| GPT-6.2 Sol | high reasoning | **88.6%** (88.1 to 89.0) | 84% | 0.056 | 1,050 ms | $1.59 |
+| GPT-6.2 Sol | medium reasoning | **88.3%** (87.9 to 88.8) | 83% | 0.057 | 925 ms | $1.05 |
+| GPT-6 Luna | reasoning | **84.8%** (84.3 to 85.3) | 70% | 0.073 | 1,045 ms | $0.14 |
+| Claude Haiku 5.5 | thinking | **84.6%** (84.1 to 85.1) | 71% | 0.018 | 1,334 ms | $0.19 |
+
+Claude Sonnet 5.6, thinking is 11 points ahead of Jev 1.16, at 230 times the price and 18 times the response time.
+
+</details>
+
+## Jev 1.16 leads in all 20 sectors
+
+It does best in finance (86% right) and worst in healthcare (68%). Its lead over the next model is beyond chance in 11 of them.
+
+<p align="center">
+<a href="https://natural.inc/instinctbench/#sectors"><img src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/sectors.png" alt="Share right for each System One model in each of 20 sectors. Jev 1.16 is best in every one: finance 86%, cybersecurity 82%, customer service & office support 82%, insurance 82%, media, advertising & telecom 81%, science & research 80%, manufacturing & product safety 80%, software engineering 79%, medicines & medical devices 78%, transport, customs & logistics 78%, accounting, audit & tax 78%, hiring, workplace & labor 77%, agriculture, food & restaurants 76%, retail, wholesale & e-commerce 75%, education 72%, construction, engineering & real estate 71%, government & public services 71%, legal services & courts 70%, energy, utilities, mining & environment 70%, healthcare 68%." width="880"></a>
+</p>
+
+Open-weight decision models have only been run on the finance items of version 0.2.0. They have [their own table](https://github.com/naturalintell/instinctbench/blob/main/results/open/README.md).
 
 ## Quick start
 
@@ -178,6 +224,7 @@ print(test[0]["state"], test[0]["question"], test[0]["options"], test[0]["label"
 | `real_errors` | 56,019 | Testing on published records that do not add up or misstate a rule |
 | `families` | 495 | One row per kind of decision: what it is, how hard it is, where its answers come from |
 | `leaderboard`, `scores` | 13, 6,435 | Results by model, and by model and kind of decision |
+
 Every sector is also a config of its own: `load_dataset("naturalinc/instinctbench", "transport-logistics")`.
 
 <details>
@@ -759,31 +806,9 @@ Open a group to see its decisions. The two figures are accuracy with reasoning o
 
 </details>
 
-## Leaderboard
+## System One first, then reasoning
 
-Claude Sonnet 5.6 with thinking answers the most decisions right, 89.1%. Jev 1.16 gets 78.2% at about 1/230 of the price, in 73 ms. That is its introductory price, which doubles on January 1, 2027.
-
-| Model | How it answers | Right (95% interval) | Usable at 5% error | Calibration error | Response time | Price per 1,000 |
-|---|---|---|---|---|---|---|
-| Claude Sonnet 5.6 | thinking | **89.1%** (88.6 to 89.5) | 85% | 0.025 | 1,286 ms | $2.75 |
-| GPT-6.2 Sol | high reasoning | **88.6%** (88.1 to 89.0) | 84% | 0.056 | 1,050 ms | $1.59 |
-| GPT-6.2 Sol | medium reasoning | **88.3%** (87.9 to 88.8) | 83% | 0.057 | 925 ms | $1.05 |
-| GPT-6 Luna | reasoning | **84.8%** (84.3 to 85.3) | 70% | 0.073 | 1,045 ms | $0.14 |
-| Claude Haiku 5.5 | thinking | **84.6%** (84.0 to 85.1) | 71% | 0.018 | 1,334 ms | $0.19 |
-| Jev 1.16 | one step | **78.2%** (77.6 to 78.8) | 56% | 0.053 | 73 ms | $0.012 |
-| GPT-6 Luna | no reasoning | **73.5%** (72.9 to 74.1) | 0% | 0.184 | 573 ms | $0.044 |
-| Jev 1.14 | one step | **72.6%** (72.0 to 73.2) | 39% | 0.049 | 71 ms | $0.024 |
-| Gemini 3.5 Flash-Lite | minimal thinking | **72.5%** (71.8 to 73.1) | 0% | 0.191 | 524 ms | $0.14 |
-| Jev 1.13 | one step | **71.8%** (71.2 to 72.5) | 34% | 0.064 | 65 ms | $0.024 |
-| GPT-6 Luna | one step | **71.3%** (70.7 to 71.9) | 31% | 0.071 | 127 ms | $0.035 |
-| Claude Haiku 5.5 | no thinking | **70.1%** (69.5 to 70.8) | 0% | 0.113 | 592 ms | $0.080 |
-| Grok 4.3 | no reasoning | **66.9%** (66.2 to 67.5) | 0% | 0.166 | 545 ms | $0.70 |
-
-Open-weight decision models, run on the finance items of version 0.2.0, have [their own table](https://github.com/naturalintell/instinctbench/blob/main/results/open/README.md).
-
-- **Usable at 5% error** is the share of answers you could act on without a review while at most 5% of them are wrong, going by the model's own probability.
-- **Calibration error** is how far stated probabilities are from the real hit rate. Lower is better. Jev and one-step GPT-6 Luna return their own probabilities; the other models were asked to state one, which is a weaker signal.
-- **Mixing two models works.** Let Jev 1.16 answer first and send the 30% it is least sure of to Sonnet 5.6: accuracy is 86.1%, for $1.01 per 1,000.
+Let Jev 1.16 answer everything, and send the 30% it is least sure of to Claude Sonnet 5.6. Together they are **86.1% right, for $1.01 per 1,000**. Sonnet alone is 89.1% right, for $2.75. [Mix two models](https://natural.inc/instinctbench/leaderboard/#cascade)
 
 ## Score your model
 
@@ -808,9 +833,9 @@ Three small files answer most questions without loading the items. Each is JSON 
 
 | To find out | Read |
 |---|---|
-| Can a fast model take this decision? | [`index/families.jsonl`](https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/index/families.jsonl): match `decision` or `question`, then read `verdict` |
+| Can a System One model take this decision? | [`index/families.jsonl`](https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/index/families.jsonl): match `decision` or `question`, then read `verdict` |
 | Which model is best for it? | [`index/scores.jsonl`](https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/index/scores.jsonl): filter on `family`, compare `accuracy_low` |
-| What does each model cost, and how fast is it? | [`index/leaderboard.jsonl`](https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/index/leaderboard.jsonl) |
+| Which System One model is best, and what does it cost? | [`index/leaderboard.jsonl`](https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/index/leaderboard.jsonl) |
 | What probability can I act on? | Run `python -m instinctbench threshold jev-1.16.0 claim_vs_prospectus --max-error 0.05` in the [repo](https://github.com/naturalintell/instinctbench) |
 
 Follow these rules when you use or quote the benchmark:
