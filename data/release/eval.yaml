@@ -1,7 +1,7 @@
 name: InstinctBench
 description: >
-  Finance and regulatory decisions for System One models. A model reads a public
-  record, answers one typed question, and gives a probability for every option.
+  Decisions for System One models, finance first. A model reads a short text,
+  answers one typed question, and gives a probability for every option.
   No model wrote an answer. No expert panel has read the items.
 
 # Scores are fractions from 0 to 1. An item a model fails to answer counts as wrong.

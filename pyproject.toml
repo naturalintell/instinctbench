@@ -1,7 +1,7 @@
 [project]
 name = "instinctbench"
 version = "0.1.0"
-description = "A benchmark for fast decision models in finance and regulated work"
+description = "The largest open benchmark of System One models, also called decision models"
 requires-python = ">=3.10"
 license = "Apache-2.0"
 dependencies = ["duckdb", "httpx"]

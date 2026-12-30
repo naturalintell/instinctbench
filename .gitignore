@@ -10,3 +10,4 @@ results/runs/*.batch.json
 .env
 .DS_Store
 paper/tex/
+build/

@@ -1,0 +1,20 @@
+<section class="part wrap page narrow-top">
+  <p class="crumb"><a href="../">Decisions</a><span>[[area]]</span></p>
+  <h1>[[name]]</h1>
+  <p class="sub">[[decision]]. The model is asked: “[[question]]”</p>
+  <div class="split even">
+    <div><h2>[[verdict]]</h2><p>[[verdict-text]]</p>[[gap]]</div>
+    <div><h2>Set a threshold</h2>
+      <div class="row"><label>Model <select id="thr-model">[[models]]</select></label><label>Wrong answers allowed <select id="thr-error"><option value="0.01">1%</option><option value="0.05" selected>5%</option><option value="0.1">10%</option></select></label></div>
+      <p class="big" id="thr-out" aria-live="polite">Loading the answers.</p><p id="thr-note"></p></div>
+  </div>
+</section>
+<section class="part tint" id="items"><div class="wrap">
+  <div class="head"><h2>Read the items</h2><div class="row"><select id="item-show" aria-label="Which items"><option value="all">All items</option><option value="split">Fast models wrong, reasoning models right</option></select><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button></div></div>
+  <div id="item" class="split even item">[[item]]</div>
+</div></section>
+<section class="part wrap split even">
+  <div><h2>Scores</h2>[[scores]]</div>
+  <div><h2>Where the answers come from</h2><p>[[label-source]]</p>[[nc]]<p>[[count]] items in the dataset. The leaderboard uses [[n-eval]] of them, so a score can be off by several points.</p>
+  <h2 class="gap">Other decisions in this area</h2><ul class="plain">[[others]]</ul></div>
+</section>

@@ -32,4 +32,28 @@ class Release(unittest.TestCase):
     def test_injected_errors_change_the_value(self):
         import duckdb
         for f, e in duckdb.execute("select family,evidence from 'data/release/items/test/*.parquet' where family like 'claim_vs%' and label='no'").fetchall(): e = json.loads(e); self.assertNotEqual(e["published"], e["shown"], f)
+
+class Pages(unittest.TestCase):
+    def test_every_link_on_the_site_leads_somewhere(self):
+        import contextlib, io, re, tempfile
+        from pathlib import Path
+        from instinctbench import page
+        with tempfile.TemporaryDirectory() as t:
+            with contextlib.redirect_stdout(io.StringIO()): page.main(t + "/site")
+            root = Path(t, "site").resolve(); pages = sorted(root.rglob("*.html")); ids = {p: set(re.findall(r'\bid="([^"]+)"', p.read_text())) for p in pages}; self.assertGreater(len(pages), 100)
+            for p in pages:
+                h = p.read_text(); self.assertEqual(h.count("<h1"), 1, p); self.assertIsNone(re.search(r"\[\[[a-z-]+\]\]", h), p)
+                for u in set(re.findall(r'(?:href|src)="([^"]+)"', h)):
+                    if re.match(r"[a-z]+:", u): continue
+                    path, _, mark = u.partition("#"); q = (p.parent / path.partition("?")[0]).resolve() if path else p; q = q / "index.html" if q.is_dir() else q
+                    self.assertTrue(q.exists(), "%s links to %s" % (p.name, u))
+                    if mark: self.assertIn(mark, ids[q], "%s links to %s" % (p.name, u))
+    def test_readme_shows_the_leaderboard_as_it_is(self):
+        import re
+        from instinctbench.names import model
+        board = {model(m["model"]): m for m in map(json.loads, open("data/release/index/leaderboard.jsonl"))}
+        rows = re.findall(r"^\| (.+?) \| \*\*([\d.]+)%\*\* \(([\d.]+) to ([\d.]+)\) \| ([\d,]+) ms \| \$([\d.]+) \|$", open("README.md").read(), re.M); self.assertGreater(len(rows), 4)
+        for name, a, lo, hi, ms, usd in rows:
+            m = board[name]; self.assertEqual([a, lo, hi, ms], ["%.1f" % (100 * m["accuracy"]), "%.1f" % (100 * m["accuracy_low"]), "%.1f" % (100 * m["accuracy_high"]), format(m["median_ms"], ",")], name); self.assertAlmostEqual(float(usd), m["usd_per_1000"], delta=.0051 if float(usd) >= .1 else .00051)
+
 if __name__ == "__main__": unittest.main()

@@ -1,5 +1,5 @@
-"""python -m instinctbench.site -> site/data: everything the leaderboard and explorer page shows, read from the runs."""
-import glob, json, os, re, shutil
+"""python -m instinctbench.site -> site/data: every number the website shows, read from the runs. Then `python -m instinctbench.page` builds the site."""
+import glob, json, os, re
 import duckdb
 from . import families  # noqa: F401
 from .card import write
@@ -9,11 +9,11 @@ from .run import load, slug
 from . import score as S
 def main():
     R = S.runs(); G = S.gaps(); I = sorted(load(), key=lambda x: (x["family"], x["id"])); st = json.load(open("data/release_stats.json")); W = S.read("results/wide/jev-1.16.0.jsonl"); now = S.current(wide=True)
-    os.makedirs("site/data/items", exist_ok=True); os.makedirs("site/cards", exist_ok=True)
-    for f in glob.glob("site/data/items/*.json") + glob.glob("site/cards/*.html"): os.remove(f)
+    os.makedirs("site/data/items", exist_ok=True)
+    for f in glob.glob("site/data/items/*.json"): os.remove(f)
     L = json.load(open(os.path.join(os.path.dirname(__file__), "licences.json"))); nc = {x["family"] for x in I if any("Non-commercial" in L[s][1] for s in x["source"].split(","))}; models = []
     for m, r in R.items():
-        s = S.summary(list(r.values()), m); d, c = write(m, r); shutil.copy(d + "/card.html", "site/cards/%s.html" % slug(m)); pin, pout = M[m][4:]
+        s = S.summary(list(r.values()), m); _, c = write(m, r); pin, pout = M[m][4:]
         models.append({"name": m, "slug": slug(m), "mode": M[m][2], **{k: s[k] for k in ("n", "accuracy", "ci", "ece", "brier", "cover_5", "p50_ms", "p95_ms", "timed", "usd_per_1000")}, "calibration": c["calibration"],
                        "conf": [round(r[x["id"]]["conf"], 3) for x in I], "ok": "".join(str(int(r[x["id"]]["ok"])) for x in I), "nano": [round((r[x["id"]].get("tin", 0) * pin + r[x["id"]].get("tout", 0) * pout) * 1000) for x in I]})
     wide = {}
