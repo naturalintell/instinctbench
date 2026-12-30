@@ -1,10 +1,10 @@
-# Licences
+# Licenses
 
 [← Back to the dataset card](https://huggingface.co/datasets/naturalinc/instinctbench)
 
 InstinctBench is free and open source. The code is Apache 2.0, and the questions, labels and model results are CC BY 4.0. The rights in each source record stay with its publisher. The rows come from [naturalinc/open-financial-data](https://huggingface.co/datasets/naturalinc/open-financial-data) at one pinned revision. Values were changed only where `label_origin` is `injected_error`, and numbers may be reprinted in another format.
 
-One kind, `pension_funding_status`, may be used for non-commercial purposes only, with credit to Public Plans Data. Corrections to any licence are welcome: [open a discussion](https://huggingface.co/datasets/naturalinc/instinctbench/discussions).
+One kind, `pension_funding_status`, may be used for non-commercial purposes only, with credit to Public Plans Data. Corrections to any license are welcome: [open a discussion](https://huggingface.co/datasets/naturalinc/instinctbench/discussions).
 
 | Source | Publisher | Terms |
 |---|---|---|

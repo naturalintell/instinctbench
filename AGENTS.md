@@ -30,3 +30,4 @@ An answers file has one line per item: `{"id": "...", "probs": {"<option key>": 
 4. After changing a family: `python -m instinctbench.build <family>`, `python -m instinctbench.finalize`, `python -m instinctbench.baselines <family>`, `python -m unittest discover -s tests`. If a cheap baseline is far above the commonest answer in an injected-error family, look for a leak.
 5. Do not train on `eval` or `real_errors`.
 6. Keys come from the environment or `~/.env`. Never print, log or commit one. Model runs cost money: `instinctbench.run` stops at `--max-usd`.
+7. The website, the dataset card and the pictures take their names and their claim from `instinctbench/names.py`, and their numbers from the results. After a change: `python -m instinctbench.site` (needs the full data), `python -m instinctbench.page`, `python -m instinctbench.datacard`, `python scripts/figures.py`. The README is written by hand, and a test compares its leaderboard with the results.

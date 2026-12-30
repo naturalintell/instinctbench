@@ -1,0 +1,25 @@
+<section class="part wrap page">
+  <div class="head"><div><h1>Decision model leaderboard</h1><p class="sub">[[board-note]]</p></div>[[filter]]</div>
+  [[board]]
+  <p class="note">Choose a model for its report card. The interval says how far off a score can be with this many items. Usable at 5% error: how many answers you could act on without a review while at most 5% of them are wrong. Calibration error: how far the stated probabilities are from the truth, where 0 is perfect. [[price-note]]</p>
+</section>
+
+<section class="part tint" id="calibration"><div class="wrap split chart">
+  <div><h2>Can you believe the probability?</h2><p class="sub">On the dashed line, answers given at 80% are right 80% of the time. Below it, the model is too sure of itself.</p>
+  <label>Model <select id="cal-model"></select></label><p class="big" id="cal-out" aria-live="polite"></p></div>
+  <svg id="cal" role="img" aria-label="Stated probability against the share right, for the chosen model"></svg>
+</div></section>
+
+<section class="part wrap split chart" id="cascade">
+  <div><h2>Fast first, then slow</h2><p class="sub">Every answer starts with the fast model. The ones it is least sure of go on to the slow one.</p>
+  <div class="row"><label>Fast model <select id="cas-fast"></select></label><label>Slow model <select id="cas-slow"></select></label></div>
+  <label class="slide"><span id="cas-label">30% sent on to the slow model</span><input id="cas-share" type="range" min="0" max="100" value="30"></label>
+  <p class="big" id="cas-out" aria-live="polite"></p><p id="cas-note"></p></div>
+  <svg id="cas" role="img" aria-label="Accuracy against the share of answers sent to the slow model"></svg>
+</section>
+
+<section class="part tint" id="open"><div class="wrap">
+  <h2>Open-weight decision models</h2>
+  <p class="sub">The same 3,663 items, run by us on a laptop at full precision, so response times are left out.</p>
+  [[open]]
+</div></section>

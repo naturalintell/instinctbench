@@ -1,109 +1,49 @@
-"""Draw the dataset card's images, in a light and a dark version each.
+"""Take every picture from the built site, so the pictures and the page cannot disagree.
 
-    python scripts/figures.py [<figure> ...]        needs pillow and Google Chrome (set CHROME if it is somewhere unusual)
+    python scripts/figures.py [<picture> ...]        needs pillow and Google Chrome (set CHROME if it is somewhere unusual)
 
-Writes data/release/assets/<figure>-{light,dark}.png. Every number is read from data/release/index/*.jsonl, which
-`python -m instinctbench.datacard` writes. The look follows naturalinc/open-financial-data.
+Writes data/release/assets/*.png (the README and the dataset card), site/share.png (link previews) and
+.github/social-preview.png (the repository's own preview, uploaded by hand under Settings).
 """
-import base64, html, io, json, math, os, subprocess, sys, tempfile, urllib.request
+import functools, http.server, os, subprocess, sys, tempfile, threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from PIL import Image, ImageChops
-REL = Path(__file__).resolve().parent.parent / "data/release"; ASSETS = REL / "assets"; WIDTH, SCALE = 800, 2
-CHROME = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
-BANNER = "https://huggingface.co/spaces/naturalinc/README/resolve/main/banner.png"
-THEMES = {
-    "light": dict(ink="#1b1d20", ink2="#45484c", ink3="#666a6e", line="#e3e4e5", mute="#a9adb2", c1="#3a6ea5", c2="#c95f33", bg="#ffffff"),
-    "dark": dict(ink="#f3f4f6", ink2="#c9cdd3", ink3="#9aa1ab", line="#252c39", mute="#69717e", c1="#5b8fc9", c2="#d9713f", bg="#0b0f19"),
+from PIL import Image
+HERE = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(HERE)); os.chdir(HERE)
+from instinctbench import page  # noqa: E402
+CHROME = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"); A = "data/release/assets/"
+PANEL = """.frame { width: 640px; min-height: 440px; padding: 40px 44px; display: flex; flex-direction: column; justify-content: center; background: var(--tint); border-radius: 20px; font-size: 20px; }
+.frame h2 { font-size: 27px; } .frame h3 { font-size: 22px; } .frame .big { font-size: 29px; } .frame p { font-size: 19px; } .frame select { height: 50px; font-size: 19px; } .frame label { font-size: 18px; }"""
+DEEP = """.frame { position: relative; overflow: hidden; background: var(--deep); color: #fff; } .frame .wrap { width: auto; margin: 0; } .first { grid-template-columns: minmax(0, 1fr) 470px; gap: 56px; padding: 0; } .brand { font-weight: 700; font-size: 27px; letter-spacing: -.025em; margin-bottom: 30px; }
+.go, .case .end button { display: none; } .hero { background: none; } .lead { margin: 22px 0 34px; font-size: 21px; } .hero .maker { font-size: 19px; } .hero .maker img { width: 30px; height: 30px; } .case { box-shadow: none; }"""
+HERO = "const n = document.querySelector('.hero'); n.querySelector('h1').insertAdjacentHTML('beforebegin', '<div class=\"brand\">InstinctBench</div>');"
+def pick(sel, value): return "{ const e = document.querySelector('%s'); e.value = '%s'; (e.onchange || e.oninput).call(e); }" % (sel, value)
+def parts(*sels): return "const n = document.createElement('div'); n.append(%s);" % ", ".join("document.querySelector('%s')" % s for s in sels)
+SHOTS = {   # name: (file, page, ready when, what to frame as n, extra style, scale, exact size)
+    "banner": (A + "banner.png", "", "1", "const n = document.querySelector('#case'); const l = document.createElement('div'), r = document.createElement('div'); l.append(n.querySelector('.what'), n.querySelector('.facts')); r.append(n.querySelector('h2'), n.querySelector('.ask'), n.querySelector('.end p')); n.replaceChildren(l, r);", """.frame { width: 880px; padding: 26px 34px; background: var(--deep); border-radius: 16px; } .case { margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 52px; align-items: center; background: none; color: #fff; box-shadow: none; border-radius: 0; }
+.case .what, .case .facts dt, .case .ask li, .case p { color: #b9d3c8; } .case .what { font-size: 16px; } .case .facts { margin: 6px 0 0; min-height: 0; } .case .facts div { border-color: #ffffff26; padding: 4px 0; font-size: 17px; } .case .facts div:last-child { border: 0; } .case h2 { min-height: 0; font-size: 23px; } .case .ask { min-height: 0; margin: 14px 0 16px; } .case .ask li { font-size: 17px; } .case .ask li.top1, .case p b { color: #fff; } .case p b { display: block; font-size: 17px; font-weight: 650; } .case .ask i { background: linear-gradient(#7f9c90, #7f9c90) 0 / var(--v) 100% no-repeat #ffffff1f; } .case .ask .top1 i { background-image: linear-gradient(var(--mint), var(--mint)); }""", 2, None),
+    "share": ("site/share.png", "", "1", HERO, DEEP + ".frame { width: 1200px; height: 630px; padding: 0 60px; display: flex; align-items: center; }", 1, (1200, 630)),
+    "social": (".github/social-preview.png", "", "1", HERO, DEEP + ".frame { width: 1280px; height: 640px; padding: 0 84px; display: flex; align-items: center; }", 1, (1280, 640)),
+    "reasoning": (A + "reasoning.png", "", "1", parts("#reasoning .keys", "#reasoning .work"), PANEL + ".keys { margin: 0; font-size: 19px; } .work { margin-top: 20px; } .work > div { grid-template-columns: 185px 1fr 128px; gap: 20px; padding: 15px 0; } .work small { display: none; } .work b { font-size: 21px; } .to { font-size: 19px; }", 2, None),
+    "threshold": (A + "threshold.png", "decisions/tariff-heading/", "document.querySelector('#thr-out').textContent.startsWith('Act')", "const n = document.querySelector('#thr-out').parentElement; n.querySelector('h2').textContent = 'Which tariff heading does this product fall under?';", PANEL + ".frame .big + p { margin-top: 14px; color: var(--soft); }", 2, None),
+    "cascade": (A + "cascade.png", "leaderboard/", "document.querySelector('#cas-out').textContent.includes('right')", parts("#cas-label", "#cas-share", "#cas-out", "#cas"), PANEL + "#cas-label { font-weight: 600; } .frame input { margin: 10px 0 0; } .frame .big { margin-top: 8px; } .frame .big + svg { margin-top: 30px; } svg text { font-size: 20px; }", 2, None),
+    "evidence": (A + "evidence.png", "decisions/real-nonprofit-return-error/", "document.querySelector('#thr-out').textContent.startsWith('Act')", "for (let i = 0; i < 60 && !document.querySelector('#item pre').textContent.includes('$72,099'); i++) document.querySelector('#next').click(); if (!document.querySelector('#item pre').textContent.includes('$72,099')) throw 'item not found'; const n = document.createElement('div'); n.className = 'item'; n.append(document.querySelector('#item pre'), document.querySelector('#item .q'), document.querySelector('#item .opts'), document.querySelector('#item .ev'));", PANEL + ".item { margin: 0; }   .item .q { margin: 18px 0 0; font-size: 19px; line-height: 1.4; } .item pre { overflow: visible; max-height: none !important; font-size: 18px; padding: 14px 20px; line-height: 1.5; } .opts { margin: 12px 0; } .opts li { font-size: 19px; border: 0; padding: 5px 0; }", 2, None),
 }
-rows = lambda n: [json.loads(l) for l in open(REL / "index" / (n + ".jsonl"))]
-FAM, BOARD, STATS = rows("families"), rows("leaderboard"), json.load(open(REL.parent / "release_stats.json"))
-VERTICALS = {"public-finance": "Public finance, tax & spending", "company-filings": "Company filings & registries", "funds": "Funds & asset management", "enforcement-legal": "Enforcement, sanctions & courts", "regulation": "Laws, rules & rulemaking", "insurance": "Insurance", "esg-climate": "ESG, climate & environment", "banking": "Banking", "central-banks": "Central banks & monetary policy", "private-markets": "Private markets", "derivatives-commodities": "Derivatives, commodities & energy", "entities-ownership": "Entities, ownership & governance", "pensions": "Pensions & retirement", "venture-innovation": "Venture, startups & innovation", "politics-influence": "Politics, lobbying & public opinion", "public-markets": "Public markets & trading", "real-estate": "Real estate & housing", "trade-supply-chain": "Trade & supply chains", "credit": "Credit & lending", "research-text": "Research, news & financial text", "macro": "Macro & national statistics", "fixed-income": "Fixed income & securitization", "households-labor": "Households, labor & consumers", "crypto": "Crypto & digital assets"}
-KINDS = [("compute", "Arithmetic or a multi-step rule"), ("verify", "Checking a statement against its source"), ("classify", "Choosing the publisher’s category"), ("match", "Matching near-identical names or terms"), ("read", "Finding what the text says"), ("forecast", "Predicting what happened later")]
-
-def text(x, y, s, cls="", anchor="start", size=16, fill=None): return '<text x="%.1f" y="%.1f" class="%s" text-anchor="%s" style="font-size:%spx;%s">%s</text>' % (x, y, cls, anchor, size, "fill:%s" % fill if fill else "", html.escape(str(s)))
-def line(x1, y1, x2, y2, c, w=1, extra=""): return '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="%s" %s/>' % (x1, y1, x2, y2, c, w, extra)
-def dot(x, y, r, c, ring, o=1): return '<circle cx="%.1f" cy="%.1f" r="%s" fill="%s" stroke="%s" stroke-width="1.5" fill-opacity="%s"/>' % (x, y, r, c, ring, o)
-def svg(w, h, parts): return w, h, '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d">%s</svg>' % (w, h, w, h, "".join(parts))
-def legend(t, y, items):
-    out, x = [], 6
-    for label, c in items: out += [dot(x, y - 5, 6, t[c], "none"), text(x + 14, y, label, size=16, fill=t["ink2"])]; x += 44 + 7.8 * len(label)
-    return out
-
-def ink(box, colour, strength):
-    """A region of the organisation's banner as `colour` ink on nothing, as a data URI."""
-    if not hasattr(ink, "image"): ink.image = Image.open(io.BytesIO(urllib.request.urlopen(BANNER).read())).convert("L")
-    alpha = ImageChops.invert(ink.image.crop(box)).point(lambda v: 0 if v < 2 else min(255, round(v * strength)))
-    out = Image.new("RGBA", alpha.size, tuple(int(colour[i:i + 2], 16) for i in (1, 3, 5)) + (0,)); out.putalpha(alpha); buf = io.BytesIO(); out.save(buf, "PNG")
-    return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
-
-def hero(t):
-    h = 262; return WIDTH, h, f"""<div style="position:relative;width:{WIDTH}px;height:{h}px;text-align:center;color:{t['ink']}">
-      <img src="{ink((0, 214, 2256, 382), t['ink'], 1.7 if t is THEMES['dark'] else 1.25)}" style="position:absolute;left:0;bottom:0;width:{WIDTH}px;height:84px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)">
-      <img src="{ink((750, 92, 1512, 212), t['ink'], 1.18)}" style="position:absolute;left:277px;top:14px;width:246px">
-      <div class="serif" style="position:absolute;top:58px;width:100%;font-size:74px;font-weight:600;letter-spacing:-.5px;line-height:1.1">InstinctBench</div>
-      <div class="serif" style="position:absolute;top:145px;width:100%;font-size:28px;font-weight:500;color:{t['ink2']}">The largest open benchmark of System One models for finance</div></div>"""
-
-def stats(t):
-    tiles = [("{:,}".format(STATS["items"] + STATS["real_errors"]), "decisions"), (len(FAM), "kinds of decision"), ("{:,}".format(STATS["source_documents"]), "documents and entities"), (STATS["verticals"], "areas of finance"), (len(BOARD), "models scored"), (0, "answers written by a model")]
-    w, h, out = WIDTH / 3, 196, []
-    for i, (v, label) in enumerate(tiles):
-        x, y = w * (i % 3) + w / 2, 98 * (i // 3); out += [text(x, y + 50, v, "num", "middle", 46, t["ink"]), text(x, y + 78, label, "", "middle", 19, t["ink3"])]
-        if i % 3: out.append(line(w * (i % 3), y + 16, w * (i % 3), y + 82, t["line"]))
-    return svg(WIDTH, h, out + [line(40, 98, WIDTH - 40, 98, t["line"])])
-
-def reasoning(t):
-    left, right, top, step = 300, 660, 100, 40; x = lambda v: left + (v - .5) * 2 * (right - left); bottom = top + step * len(KINDS)
-    out = [text(0, 24, "Reasoning helps most with arithmetic", "serif title", size=27)] + legend(t, 57, [("Reasoning off", "c1"), ("Reasoning on", "c2")])
-    for v in (.5, .6, .7, .8, .9, 1): out += [line(x(v), top - 14, x(v), bottom - 8, t["line"]), text(x(v), bottom + 14, "%d%%" % (100 * v), "", "middle", 15, t["ink3"])]
-    for i, (k, label) in enumerate(KINDS):
-        g = [f for f in FAM if f["demand"] == k]; a, b = (sum(f[c] for f in g) / len(g) for c in ("accuracy_reasoning_off", "accuracy_reasoning_on")); y = top + step * i + 8
-        out += [text(left - 22, y + 5, label, "", "end", 16, t["ink"]), line(x(a), y, x(b), y, t["mute"], 3), dot(x(b), y, 7.5, t["c2"], t["bg"]), dot(x(a), y, 7.5, t["c1"], t["bg"]), text(right + 24, y + 5, "%.0f%% to %.0f%%" % (100 * a, 100 * b), "", size=16, fill=t["ink2"])]
-    return svg(WIDTH, bottom + 24, out)
-
-def kinds(t):
-    l, r, top, lo, low = 52, 14, 100, .2, .4; u = (WIDTH - l - r) / (1 - lo) * .8; right = l + u * (1 - lo); h = top + u * (1 - low); x = lambda v: l + (v - lo) * u; y = lambda v: h - (v - low) * u
-    n = {k: sum(f["verdict"] == k for f in FAM) for k in ("reasoning pays", "fast is enough")}; out = [text(0, 24, "All %d kinds of decision" % len(FAM), "serif title", size=27)]
-    out += legend(t, 57, [("Reasoning pays (%d)" % n["reasoning pays"], "c2"), ("Fast is enough (%d)" % n["fast is enough"], "c1"), ("Neither (%d)" % (len(FAM) - sum(n.values())), "mute")]) + [text(0, 84, "Right with reasoning", size=15, fill=t["ink3"])]
-    for v in (.4, .6, .8, 1): out += [line(l, y(v), right, y(v), t["line"]), text(l - 10, y(v) + 5, "%d%%" % (100 * v), "", "end", 15, t["ink3"])]
-    for v in (.2, .4, .6, .8, 1): out.append(text(x(v), h + 22, "%d%%" % (100 * v), "", "middle", 15, t["ink3"]))
-    out += [line(x(low), y(low), x(1), y(1), t["ink3"], 1.2, 'stroke-dasharray="4 5"'), text(right, h + 44, "Right without reasoning", "", "end", 15, t["ink3"]), text(x(.43) + 10, y(.43) + 4, "no difference", size=15, fill=t["ink3"])]
-    c = {"reasoning pays": "c2", "fast is enough": "c1"}
-    for f in sorted(FAM, key=lambda f: ("reasoning pays", "fast is enough").index(f["verdict"]) if f["verdict"] in c else -1): out.append(dot(x(f["accuracy_reasoning_off"]), y(f["accuracy_reasoning_on"]), 6.5, t[c.get(f["verdict"], "mute")], t["bg"], .9))
-    tx = right + 18
-    for i, (a, b) in enumerate((("Above the line,", "reasoning helps."), ("On the line,", "it adds nothing."))): out += [text(tx, y(.93) + 74 * i, a, size=16, fill=t["ink2"]), text(tx, y(.93) + 21 + 74 * i, b, size=16, fill=t["ink2"])]
-    return svg(WIDTH, h + 52, out)
-
-NAMES = {"claude-sonnet-5.6 (thinking)": ("Sonnet 5.6, thinking", 0, -14, "end"), "gpt-6.2-sol (reasoning, high)": ("GPT-6.2 Sol, high", 6, 25, "middle"), "gpt-6.2-sol (reasoning, medium)": ("GPT-6.2 Sol, medium", -12, -8, "end"), "gpt-6-luna (reasoning)": ("GPT-6 Luna, reasoning", -12, -6, "end"), "claude-haiku-5.5 (thinking)": ("Haiku 5.5, thinking", 13, 8, "start"), "jev-1.16.0": ("Jev 1.16", 13, 5, "start"), "jev-1.14.0": ("Jev 1.14", 0, -13, "middle"), "jev-1.13.0": ("Jev 1.13", 0, 23, "middle"), "gpt-6-luna (one step)": ("GPT-6 Luna, one step", 20, 24, "middle"), "gpt-6-luna (no reasoning)": ("GPT-6 Luna", 0, -13, "middle"), "claude-haiku-5.5 (no thinking)": ("Haiku 5.5", 0, 23, "middle"), "gemini-3.5-flash-lite (minimal)": ("Gemini 3.5 Flash-Lite", 13, 5, "start"), "grok-4.3 (no reasoning)": ("Grok 4.3", 0, -13, "middle")}
-def leaderboard(t):
-    l, right, top, h = 52, WIDTH - 24, 100, 440; lx = lambda v: l + 14 + (math.log10(v) + 2) / 2.5 * (right - l - 14); y = lambda v: h - (v - .74) / .21 * (h - top)
-    out = [text(0, 24, "Accuracy against price", "serif title", size=27)] + legend(t, 57, [("Fast: one step", "c1"), ("Slow: reasons first", "c2")]) + [text(0, 84, "Right answers", size=15, fill=t["ink3"])]
-    for v in (.75, .8, .85, .9, .95): out += [line(l, y(v), right, y(v), t["line"]), text(l - 10, y(v) + 5, "%d%%" % round(100 * v), "", "end", 15, t["ink3"])]
-    for v, s in ((.01, "$0.01"), (.1, "$0.10"), (1, "$1")): out.append(text(lx(v), h + 24, s, "", "middle", 15, t["ink3"]))
-    out.append(text(right, h + 46, "Price per 1,000 decisions, each step ten times the last", "", "end", 15, t["ink3"]))
-    for m in BOARD:
-        name, dx, dy, an = NAMES[m["model"]]; X, Y = lx(m["usd_per_1000"]), y(m["accuracy"]); out += [dot(X, Y, 7.5, t["c1" if m["mode"] == "fast" else "c2"], t["bg"]), text(X + dx, Y + dy, name, "", an, 15, t["ink"])]
-    return svg(WIDTH, h + 54, out)
-
-def contents(t):
-    g = {}
-    for f in FAM: a = g.setdefault(f["vertical"], [0, 0]); a[0] += f["items"]; a[1] += 1
-    order = sorted(g, key=lambda k: -g[k][0]); left, top, step, thick = 268, 46, 27, 13; unit = (WIDTH - left - 150) / g[order[0]][0]; out = [text(0, 24, "Decisions in 24 areas of finance", "serif title", size=27)]
-    for i, k in enumerate(order):
-        y = top + step * i + 12; end = left + unit * g[k][0]
-        out += [text(left - 16, y + 5, VERTICALS[k], "", "end", 16, t["ink"]), '<path d="M%.1f,%.1f H%.1f a4,4 0 0 1 4,4 v%.1f a4,4 0 0 1 -4,4 H%.1f Z" fill="%s"/>' % (left, y - thick / 2, end - 4, thick - 8, left, t["c1"]), text(end + 10, y + 5, "{:,} · {} kinds".format(*g[k]), "", size=15, fill=t["ink3"])]
-    return svg(WIDTH, top + step * len(order) + 4, out)
-
-FIGURES = {"hero": hero, "stats": stats, "reasoning": reasoning, "kinds": kinds, "leaderboard": leaderboard, "contents": contents}
-PAGE = """<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600&display=block" rel="stylesheet">
-<style>html,body{margin:0;background:transparent}svg{display:block}*{font-family:'Source Sans 3',sans-serif;font-variant-numeric:lining-nums}.serif,.num{font-family:'Cormorant Garamond',Georgia,serif}.title{font-weight:600;fill:%(ink)s}.num{font-weight:600}</style>%(body)s"""
-def render(name, theme, w, h, body):
-    dest = ASSETS / ("%s-%s.png" % (name, theme)); w, h = int(w), math.ceil(h)
-    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
-        page = Path(tmp) / "page.html"; page.write_text(PAGE % {"ink": THEMES[theme]["ink"], "body": body}, encoding="utf-8")
-        subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--user-data-dir=%s/profile" % tmp, "--default-background-color=00000000", "--force-device-scale-factor=%d" % SCALE, "--window-size=%d,%d" % (w, h), "--virtual-time-budget=8000", "--screenshot=%s/shot.png" % tmp, page.as_uri()], check=True, capture_output=True, timeout=120)
-        Image.open(Path(tmp) / "shot.png").crop((0, 0, w * SCALE, h * SCALE)).save(dest, optimize=True)
-    print("%-28s %4d KB" % (dest.name, dest.stat().st_size / 1024))
+for k, words, name, logo in (("light", "#55645d", "#12211b", "natural-intelligence"), ("dark", "#aab7b1", "#ffffff", "natural-intelligence-light")):   # Hugging Face can swap whole pictures by theme, not a logo inside a line
+    SHOTS["maker-" + k] = (A + "maker-%s.png" % k, "", "1", "const n = document.querySelector('.hero .maker'); n.querySelector('img').src = '%s.png';" % logo, ".frame { width: 300px; height: 32px; display: flex; justify-content: center; align-items: center; background: #ffffff01; } .frame .maker { color: %s; font-size: 18px; } .maker b { color: %s; } .maker img { width: 24px; height: 24px; }" % (words, name), 3, None)
+def take(name, tmp, port):
+    file, where, ready, frame, css, scale, size = SHOTS[name]; p = Path(tmp) / "site" / where / ("shot-%s.html" % name)
+    run = "addEventListener('load', () => { const t = setInterval(() => { if (!(%s) || ![...document.images].every((i) => i.complete && i.naturalWidth)) return; clearInterval(t); %s const f = document.createElement('div'); f.className = 'frame'; f.append(n); document.body.replaceChildren(f); document.body.classList.add('shot'); }, 40); });" % (ready, frame)
+    h = (Path(tmp) / "site" / where / "index.html").read_text(encoding="utf-8")
+    p.write_text(h.replace("</head>", "<style>%s html, body.shot { background: transparent; }</style></head>" % css).replace("</body>", "<script>%s</script></body>" % run), encoding="utf-8"); png = "%s/%s.png" % (tmp, name)
+    subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--default-background-color=00000000", "--force-device-scale-factor=%d" % scale, "--user-data-dir=%s/p-%s" % (tmp, name), "--window-size=1280,1400", "--virtual-time-budget=15000", "--screenshot=" + png, "http://127.0.0.1:%d/%sshot-%s.html" % (port, where, name)], check=True, capture_output=True, timeout=90)
+    im = Image.open(png).convert("RGBA"); im = im.crop((0, 0) + size) if size else im.crop(im.getchannel("A").getbbox()); want = size[0] if size else {"banner": 1760, "maker-light": 900, "maker-dark": 900}.get(name, 1280); assert im.width == want and (size or im.height < 2 * want), "%s was not ready: %s" % (name, im.size)
+    if size: im = im.convert("RGB")
+    Path(file).parent.mkdir(parents=True, exist_ok=True); im.save(file, optimize=True); print(file, im.size, os.path.getsize(file) // 1024, "KB")
+class Server(http.server.ThreadingHTTPServer): request_queue_size = 256
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
 if __name__ == "__main__":
-    ASSETS.mkdir(exist_ok=True); jobs = [(f, m, *FIGURES[f](THEMES[m])) for f in sys.argv[1:] or FIGURES for m in THEMES]
-    with ThreadPoolExecutor(4) as pool: list(pool.map(lambda j: render(*j), jobs))
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+        page.main(tmp + "/site"); s = Server(("127.0.0.1", 0), functools.partial(Quiet, directory=tmp + "/site")); threading.Thread(target=s.serve_forever, daemon=True).start()
+        with ThreadPoolExecutor(3) as pool: list(pool.map(lambda n: take(n, tmp, s.server_port), sys.argv[1:] or SHOTS))

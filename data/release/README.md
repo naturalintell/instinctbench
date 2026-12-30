@@ -3,7 +3,7 @@ pretty_name: InstinctBench
 language: [en]
 license: other
 license_name: mixed-public-sources
-license_link: https://huggingface.co/datasets/naturalinc/instinctbench#licences
+license_link: https://huggingface.co/datasets/naturalinc/instinctbench#licenses
 task_categories: [text-classification, zero-shot-classification, question-answering]
 tags: [finance, regulation, benchmark, calibration, system-one, decision-models, jev, llm-evaluation, compliance, system-1, system-2]
 size_categories: ["1M<n<10M"]
@@ -31,27 +31,36 @@ configs:
   - {split: train, path: index/scores.parquet}
 ---
 
+<h1 align="center">InstinctBench</h1>
+
 <p align="center">
-<a href="https://natural.inc/instinctbench/"><img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/hero-light.png" alt="InstinctBench, by Natural Intelligence. The largest open benchmark of System One models for finance" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/hero-dark.png" alt="InstinctBench, by Natural Intelligence. The largest open benchmark of System One models for finance" width="100%"></a>
+<a href="https://github.com/naturalintell/instinctbench"><img alt="GitHub stars" src="https://img.shields.io/github/stars/naturalintell/instinctbench?style=flat&label=stars&logo=github&color=2a6fdb" style="display:inline;margin:0 2px"></a>
+<a href="https://github.com/naturalintell/instinctbench/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/naturalintell/instinctbench?label=release&color=e8622c" style="display:inline;margin:0 2px"></a>
+<a href="https://github.com/naturalintell/instinctbench/blob/main/pyproject.toml"><img alt="Python 3.10 or newer" src="https://img.shields.io/badge/Python-3.10%2B-0e9aa7?logo=python&logoColor=white" style="display:inline;margin:0 2px"></a>
+<a href="https://github.com/naturalintell/instinctbench/blob/main/LICENSE"><img alt="Code: Apache 2.0" src="https://img.shields.io/badge/code-Apache%202.0-2da44e" style="display:inline;margin:0 2px"></a>
+<a href="#licenses"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-7a52cc" style="display:inline;margin:0 2px"></a>
+<a href="https://x.com/naturalintelinc"><img alt="Natural Intelligence on X" src="https://img.shields.io/badge/X-000000?logo=x&logoColor=white" style="display:inline;margin:0 2px"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/naturalintell/instinctbench"><img class="block dark:hidden mx-auto" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/star-light.png" alt="Star us on GitHub" width="340"><img class="hidden dark:block mx-auto" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/star-dark.png" alt="Star us on GitHub" width="340"></a>
+<b>The largest open benchmark of System One models</b><br>
+1.4 million decisions of 92 kinds. See which you can trust to a model that answers in one step.<br>
+Finance comes first.
 </p>
 
 <p align="center">
-<b>The largest open benchmark of System One models for finance.</b><br>
-1.4 million decisions of 92 kinds, from filings, rules, markets and courts,<br>
-each with an answer no model wrote. Free and open source.
+<a href="https://natural.inc/instinctbench/">Website</a> · <a href="https://natural.inc/instinctbench/leaderboard/">Leaderboard</a> · <a href="https://natural.inc/instinctbench/decisions/">Decisions</a> · <a href="https://github.com/naturalintell/instinctbench">GitHub</a> · <a href="#score-your-model">Score your model</a>
 </p>
 
 <p align="center">
-<a href="#quick-start">Quick start</a> · <a href="#when-reasoning-pays">When reasoning pays</a> · <a href="#leaderboard">Leaderboard</a> · <a href="#score-your-model">Score your model</a> · <a href="#for-ai-agents">For AI agents</a> · <a href="https://natural.inc/instinctbench/">Explore the decisions</a>
+<a href="https://natural.inc"><img class="block dark:hidden mx-auto" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/maker-light.png" alt="A work of Natural Intelligence" width="260"><img class="hidden dark:block mx-auto" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/maker-dark.png" alt="A work of Natural Intelligence" width="260"></a>
 </p>
 
-System One models, such as TypeSafe's Jev, answer in one step with a probability. InstinctBench shows, for finance and compliance decisions, how often they are right and where reasoning helps a model.
+<p align="center">
+<a href="https://natural.inc/instinctbench/"><img src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/banner.png" alt="One of the decisions: did a US bank with these figures fail within two years? Jev 1.16 says yes, 65%, in 84 ms, and is right." width="720"></a>
+</p>
 
-<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-light.png" alt="1,385,714 decisions, 92 kinds of decision, 815,969 documents and entities, 24 areas of finance, 13 models scored, 0 answers written by a model" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/stats-dark.png" alt="1,385,714 decisions, 92 kinds of decision, 815,969 documents and entities, 24 areas of finance, 13 models scored, 0 answers written by a model" width="100%">
+System One models, also called decision models, answer in one step with a probability. TypeSafe's Jev was the first. InstinctBench shows which decisions you can trust to them, and where it pays to let a model reason first.
 
 ## Quick start
 
@@ -104,13 +113,13 @@ print(families[families.verdict == "fast is enough"][["family", "decision"]])
 
 The model returns an option and a probability. Here code worked out the answer from the two amounts. Some decisions are yes or no, some pick one of several options, and some pick a level on a scale.
 
-## When reasoning pays
+## Where reasoning helps
 
 We asked two models, Claude Haiku 5.5 and GPT-6 Luna, the same questions with reasoning off and on. **In 28 of 92 kinds of decision, reasoning clearly helped. In 30, the fast answer was already right at least 90% of the time.**
 
-<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/reasoning-light.png" alt="Average accuracy with reasoning off and on. finding what the text says: 97% to 98%; choosing the publisher's category: 79% to 82%; matching near-identical names or terms: 86% to 88%; checking a statement against its source: 92% to 99%; arithmetic or a multi-step rule: 75% to 98%; predicting what happened later: 61% to 68%" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/reasoning-dark.png" alt="Average accuracy with reasoning off and on. finding what the text says: 97% to 98%; choosing the publisher's category: 79% to 82%; matching near-identical names or terms: 86% to 88%; checking a statement against its source: 92% to 99%; arithmetic or a multi-step rule: 75% to 98%; predicting what happened later: 61% to 68%" width="100%">
-
-<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/kinds-light.png" alt="Each kind of decision by accuracy without and with reasoning. Reasoning pays: 28, Fast is enough: 30, Hard for both: 12, No clear gap: 22" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/kinds-dark.png" alt="Each kind of decision by accuracy without and with reasoning. Reasoning pays: 28, Fast is enough: 30, Hard for both: 12, No clear gap: 22" width="100%">
+<p align="center">
+<img src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/reasoning.png" alt="Average accuracy with reasoning off and on. Reading a text: 97% to 98%; Sorting: 79% to 82%; Matching names: 86% to 88%; Checking a source: 92% to 99%; Arithmetic: 75% to 98%; Predicting: 61% to 68%" width="620">
+</p>
 
 Open a group to see its decisions. The two figures are accuracy with reasoning off and on.
 
@@ -240,29 +249,27 @@ Open a group to see its decisions. The two figures are accuracy with reasoning o
 
 ## Leaderboard
 
-Claude Sonnet 5.6 with thinking answers the most decisions right, 92.7%. Jev 1.16 gets 85.5% at about 1/210 of the price, in 71 ms. That is its introductory price, which doubles on 1 January 2027.
+Claude Sonnet 5.6 with thinking answers the most decisions right, 92.7%. Jev 1.16 gets 85.5% at about 1/210 of the price, in 71 ms. That is its introductory price, which doubles on January 1, 2027.
 
-<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/leaderboard-light.png" alt="Accuracy against price per 1,000 decisions. claude-sonnet-5.6 (thinking) 92.7%, $2.349; gpt-6.2-sol (reasoning, high) 92.3%, $1.259; gpt-6.2-sol (reasoning, medium) 92.2%, $0.924; gpt-6-luna (reasoning) 89.5%, $0.102; claude-haiku-5.5 (thinking) 89.4%, $0.162; jev-1.16.0 85.5%, $0.011; gpt-6-luna (no reasoning) 81.5%, $0.040; gpt-6-luna (one step) 81.0%, $0.032; gemini-3.5-flash-lite (minimal) 81.0%, $0.134; jev-1.14.0 80.7%, $0.022; claude-haiku-5.5 (no thinking) 79.2%, $0.076; jev-1.13.0 78.8%, $0.022; grok-4.3 (no reasoning) 75.6%, $0.659" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/leaderboard-dark.png" alt="Accuracy against price per 1,000 decisions. claude-sonnet-5.6 (thinking) 92.7%, $2.349; gpt-6.2-sol (reasoning, high) 92.3%, $1.259; gpt-6.2-sol (reasoning, medium) 92.2%, $0.924; gpt-6-luna (reasoning) 89.5%, $0.102; claude-haiku-5.5 (thinking) 89.4%, $0.162; jev-1.16.0 85.5%, $0.011; gpt-6-luna (no reasoning) 81.5%, $0.040; gpt-6-luna (one step) 81.0%, $0.032; gemini-3.5-flash-lite (minimal) 81.0%, $0.134; jev-1.14.0 80.7%, $0.022; claude-haiku-5.5 (no thinking) 79.2%, $0.076; jev-1.13.0 78.8%, $0.022; grok-4.3 (no reasoning) 75.6%, $0.659" width="100%">
-
-| Model | Mode | Accuracy (95% interval) | Calibration error | Safe to act on | Median ms | $ per 1,000 |
+| Model | How it answers | Right (95% interval) | Usable at 5% error | Calibration error | Response time | Price per 1,000 |
 |---|---|---|---|---|---|---|
-| claude-sonnet-5.6 (thinking) | slow | 92.7% (91.8 to 93.5) | 0.018 | 95% | 1127 | 2.349 |
-| gpt-6.2-sol (reasoning, high) | slow | 92.3% (91.4 to 93.1) | 0.049 | 94% | 840 | 1.259 |
-| gpt-6.2-sol (reasoning, medium) | slow | 92.2% (91.3 to 93.0) | 0.048 | 93% | 782 | 0.924 |
-| gpt-6-luna (reasoning) | slow | 89.5% (88.5 to 90.5) | 0.055 | 85% | 839 | 0.102 |
-| claude-haiku-5.5 (thinking) | slow | 89.4% (88.3 to 90.3) | 0.025 | 85% | 1193 | 0.162 |
-| jev-1.16.0 | fast | 85.5% (84.3 to 86.6) | 0.042 | 78% | 71 | 0.011 |
-| gpt-6-luna (no reasoning) | fast | 81.5% (80.2 to 82.7) | 0.130 | 19% | 550 | 0.040 |
-| gpt-6-luna (one step) | fast | 81.0% (79.7 to 82.2) | 0.055 | 60% | 130 | 0.032 |
-| gemini-3.5-flash-lite (minimal) | fast | 81.0% (79.7 to 82.2) | 0.137 | 0% | 499 | 0.134 |
-| jev-1.14.0 | fast | 80.7% (79.4 to 82.0) | 0.034 | 59% | 70 | 0.022 |
-| claude-haiku-5.5 (no thinking) | fast | 79.2% (77.8 to 80.5) | 0.068 | 0% | 605 | 0.076 |
-| jev-1.13.0 | fast | 78.8% (77.4 to 80.1) | 0.058 | 55% | 68 | 0.022 |
-| grok-4.3 (no reasoning) | fast | 75.6% (74.2 to 77.0) | 0.124 | 0% | 540 | 0.659 |
+| Claude Sonnet 5.6 | thinking | **92.7%** (91.8 to 93.5) | 95% | 0.018 | 1,127 ms | $2.35 |
+| GPT-6.2 Sol | high reasoning | **92.3%** (91.4 to 93.1) | 94% | 0.049 | 840 ms | $1.26 |
+| GPT-6.2 Sol | medium reasoning | **92.2%** (91.3 to 93.0) | 93% | 0.048 | 782 ms | $0.92 |
+| GPT-6 Luna | reasoning | **89.5%** (88.5 to 90.5) | 85% | 0.055 | 839 ms | $0.10 |
+| Claude Haiku 5.5 | thinking | **89.4%** (88.3 to 90.3) | 85% | 0.025 | 1,193 ms | $0.16 |
+| Jev 1.16 | one step | **85.5%** (84.3 to 86.6) | 78% | 0.042 | 71 ms | $0.011 |
+| GPT-6 Luna | no reasoning | **81.5%** (80.2 to 82.7) | 19% | 0.130 | 550 ms | $0.040 |
+| GPT-6 Luna | one step | **81.0%** (79.7 to 82.2) | 60% | 0.055 | 130 ms | $0.032 |
+| Gemini 3.5 Flash-Lite | minimal thinking | **81.0%** (79.7 to 82.2) | 0% | 0.137 | 499 ms | $0.13 |
+| Jev 1.14 | one step | **80.7%** (79.4 to 82.0) | 59% | 0.034 | 70 ms | $0.022 |
+| Claude Haiku 5.5 | no thinking | **79.2%** (77.8 to 80.5) | 0% | 0.068 | 605 ms | $0.076 |
+| Jev 1.13 | one step | **78.8%** (77.4 to 80.1) | 55% | 0.058 | 68 ms | $0.022 |
+| Grok 4.3 | no reasoning | **75.6%** (74.2 to 77.0) | 0% | 0.124 | 540 ms | $0.66 |
 
 Open-weight decision models, run on the same items, have [their own table](https://github.com/naturalintell/instinctbench/blob/main/results/open/README.md).
 
-- **Safe to act on** is the share of answers code can accept on the model's own probability while keeping errors at 5%.
+- **Usable at 5% error** is the share of answers you could act on without a review while at most 5% of them are wrong, going by the model's own probability.
 - **Calibration error** is how far stated probabilities are from the real hit rate. Lower is better. Jev and one-step GPT-6 Luna return their own probabilities; the other models were asked to state one, which is a weaker signal.
 - **Mixing two models works.** Let Jev 1.16 answer first and send the 30% it is least sure of to Sonnet 5.6: accuracy is 91.8%, for $0.94 per 1,000.
 
@@ -292,7 +299,7 @@ Three small files answer most questions without loading the items. Each is JSON 
 | Can a fast model take this decision? | [`index/families.jsonl`](https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/index/families.jsonl): match `decision` or `question`, then read `verdict` |
 | Which model is best for it? | [`index/scores.jsonl`](https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/index/scores.jsonl): filter on `family`, compare `accuracy_low` |
 | What does each model cost, and how fast is it? | [`index/leaderboard.jsonl`](https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/index/leaderboard.jsonl) |
-| What probability is safe to act on? | Run `python -m instinctbench threshold jev-1.16.0 claim_vs_prospectus --max-error 0.05` in the [repo](https://github.com/naturalintell/instinctbench) |
+| What probability can I act on? | Run `python -m instinctbench threshold jev-1.16.0 claim_vs_prospectus --max-error 0.05` in the [repo](https://github.com/naturalintell/instinctbench) |
 
 Follow these rules when you use or quote the benchmark:
 
@@ -316,7 +323,7 @@ Follow these rules when you use or quote the benchmark:
 | `label_origin` | where the answer came from, see below |
 | `evidence` | JSON string: what the label was read from |
 | `split`, `group` | the split, and the source document or entity; a group is only ever in one split |
-| `source`, `source_id`, `source_url` | the public record |
+| `source`, `source_id`, `source_url` | the source record |
 
 </details>
 
@@ -335,28 +342,59 @@ No model wrote or chose any answer. An AI agent wrote the code that builds the i
 
 ## What's inside
 
-<img class="block dark:hidden" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/contents-light.png" alt="Decisions by area of finance. public-finance 168,231; company-filings 120,601; enforcement-legal 76,632; regulation 74,061; insurance 70,498; funds 70,204; esg-climate 69,206; central-banks 67,435; banking 67,433; derivatives-commodities 58,318; entities-ownership 57,407; pensions 56,109; venture-innovation 52,065; private-markets 51,699; politics-influence 48,100; public-markets 47,159; real-estate 46,514; trade-supply-chain 35,467; credit 35,402; research-text 30,066; macro 25,421; fixed-income 24,295; households-labor 21,118; crypto 12,273" width="100%"><img class="hidden dark:block" src="https://huggingface.co/datasets/naturalinc/instinctbench/resolve/main/assets/contents-dark.png" alt="Decisions by area of finance. public-finance 168,231; company-filings 120,601; enforcement-legal 76,632; regulation 74,061; insurance 70,498; funds 70,204; esg-climate 69,206; central-banks 67,435; banking 67,433; derivatives-commodities 58,318; entities-ownership 57,407; pensions 56,109; venture-innovation 52,065; private-markets 51,699; politics-influence 48,100; public-markets 47,159; real-estate 46,514; trade-supply-chain 35,467; credit 35,402; research-text 30,066; macro 25,421; fixed-income 24,295; households-labor 21,118; crypto 12,273" width="100%">
-
 The records come from [Open Financial Data](https://huggingface.co/datasets/naturalinc/open-financial-data).
+
+<details>
+<summary><b>Decisions by area</b></summary>
+
+| Area | Kinds | Decisions |
+|---|---|---|
+| Public finance, tax & spending | 8 | 168,231 |
+| Company filings & registries | 9 | 120,601 |
+| Enforcement, sanctions & courts | 5 | 76,632 |
+| Laws, rules & rulemaking | 6 | 74,061 |
+| Insurance | 4 | 70,498 |
+| Funds & asset management | 5 | 70,204 |
+| ESG, climate & environment | 5 | 69,206 |
+| Central banks & monetary policy | 4 | 67,435 |
+| Banking | 4 | 67,433 |
+| Derivatives, commodities & energy | 3 | 58,318 |
+| Entities, ownership & governance | 3 | 57,407 |
+| Pensions & retirement | 4 | 56,109 |
+| Venture, startups & innovation | 4 | 52,065 |
+| Private markets | 3 | 51,699 |
+| Politics, lobbying & public opinion | 3 | 48,100 |
+| Public markets & trading | 2 | 47,159 |
+| Real estate & housing | 2 | 46,514 |
+| Trade & supply chains | 2 | 35,467 |
+| Credit & lending | 3 | 35,402 |
+| Research, news & financial text | 2 | 30,066 |
+| Macro & national statistics | 3 | 25,421 |
+| Fixed income & securitization | 3 | 24,295 |
+| Households, labor & consumers | 2 | 21,118 |
+| Crypto & digital assets | 3 | 12,273 |
+
+</details>
 
 ## Next to other benchmarks
 
 | Benchmark | Released size | Covers |
 |---|---|---|
-| **InstinctBench** | 1,385,714 decisions | finance and regulated work, 92 kinds |
-| [Muhakeme](https://huggingface.co/datasets/Sengil/muhakeme-tr-banking-decisions) | 1,126,177 questions | finance: Turkish banking, made for training; 3,642 are test questions |
-| [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance: 58,800 cases, each in three languages |
-| [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | financial risk, 31 tasks |
-| [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | finance; scores 27 models |
-| [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 records | general, with images |
-| [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | general, 122 languages |
-| [System1-Arena](https://arxiv.org/abs/2610.21244) | 92,125 questions | general, 105 tasks; also 138 interactive environments and 30 models |
-| [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | general, 16 categories |
-| [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | general, templated tasks |
+| **InstinctBench** | 1,385,714 decisions | Finance and regulated work, 92 kinds |
+| [Muhakeme](https://huggingface.co/datasets/Sengil/muhakeme-tr-banking-decisions) | 1,126,177 questions | Finance: Turkish banking, made for training; 3,642 are test questions |
+| [Social Routing Bench](https://huggingface.co/datasets/sonrayll/social-routing-bench) | 949,206 evaluation instances | General: which subreddit a post belongs to |
+| [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 records | General, with images |
+| [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | Finance: 58,800 cases, each in three languages |
+| [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | General, 122 languages |
+| [System1-Arena](https://arxiv.org/abs/2610.21244) | 92,125 questions | General, 105 tasks; also 138 interactive environments and 30 models |
+| [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | Financial risk, 31 tasks |
+| [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | General, 16 categories |
+| [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | Finance; scores 27 models |
+| [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | General, templated tasks |
 
-“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 28 December 2026. Ours has 1,385,714, of which 1,090,251 are for training. The next largest, Muhakeme, has 1,126,177, of which 1,100,127 are for training. Counting test items alone it is still the largest: 155,858, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
+This counts released decisions, among the benchmarks for System One models that we could find on December 29, 2026. InstinctBench has 1,385,714, of which 1,090,251 are for training. The next largest, Muhakeme, has 1,126,177, of which 1,100,127 are for training. Counting test items alone, Social Routing Bench and OmniDecisionBench are larger than our 155,858. Bigger collections made only for training are left out.
 
-System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field: public financial and regulatory records, with the origin of every answer stated.
+System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field at a time, starting with finance, and states the origin of every answer.
 
 ## Know before you use it
 
@@ -369,13 +407,13 @@ System1-Arena asks a similar question across general tasks, and covers more mode
 
 [How it was built and how verdicts were set](https://huggingface.co/datasets/naturalinc/instinctbench/blob/main/docs/method.md)
 
-## Licences
+## Licenses
 
 Our questions, answers and results are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and the [code](https://github.com/naturalintell/instinctbench) is Apache 2.0. Each source record keeps its publisher's terms.
 
 **One kind is for non-commercial use only:** `pension_funding_status`, with credit to Public Plans Data. Leave it out of commercial work.
 
-[Terms and credit for every source](https://huggingface.co/datasets/naturalinc/instinctbench/blob/main/docs/licences.md). See a licence we got wrong? [Tell us](https://huggingface.co/datasets/naturalinc/instinctbench/discussions).
+[Terms and credit for every source](https://huggingface.co/datasets/naturalinc/instinctbench/blob/main/docs/licences.md). See a license we got wrong? [Tell us](https://huggingface.co/datasets/naturalinc/instinctbench/discussions).
 
 <sub>Contains public sector information licensed under the Open Government Licence v3.0, and Parliamentary information licensed under the Open Parliament Licence v3.0. No agency listed endorses this dataset.</sub>
 
@@ -383,11 +421,11 @@ Our questions, answers and results are [CC BY 4.0](https://creativecommons.org/l
 
 ```bibtex
 @misc{instinctbench,
-  title  = {InstinctBench: an open benchmark of System One models for finance},
+  title  = {InstinctBench: an open benchmark of System One models},
   author = {{Natural Intelligence}},
   year   = {2026},
   url    = {https://huggingface.co/datasets/naturalinc/instinctbench}
 }
 ```
 
-<p align="center">Built by <a href="https://natural.inc">Natural Intelligence</a></p>
+A work of <a href="https://natural.inc">Natural Intelligence</a>: [website](https://natural.inc), [X](https://x.com/naturalintelinc), [GitHub](https://github.com/naturalintell), [Hugging Face](https://huggingface.co/naturalinc).

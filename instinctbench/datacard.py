@@ -1,17 +1,18 @@
 """python -m instinctbench.datacard -> the Hugging Face dataset card: README.md, docs/*.md and index/*.jsonl in data/release.
-Every number is read from the build and the runs. Then `python scripts/figures.py` draws the charts from index/."""
+Every number is read from the build and the runs. `python scripts/figures.py` takes the pictures."""
 import json, os
 from . import families  # noqa: F401
 from .core import DEMANDS, FAMILIES, ORIGINS
 from . import score as S
 from .models import M
 from . import compare
+from .names import AREAS, CLAIM, GIT, HUB, MODELS, SITE, WORK
 HEAD = """---
 pretty_name: InstinctBench
 language: [en]
 license: other
 license_name: mixed-public-sources
-license_link: https://huggingface.co/datasets/naturalinc/instinctbench#licences
+license_link: https://huggingface.co/datasets/naturalinc/instinctbench#licenses
 task_categories: [text-classification, zero-shot-classification, question-answering]
 tags: [finance, regulation, benchmark, calibration, system-one, decision-models, jev, llm-evaluation, compliance, system-1, system-2]
 size_categories: ["1M<n<10M"]
@@ -41,8 +42,8 @@ configs:
 """
 EVAL = """name: InstinctBench
 description: >
-  Finance and regulatory decisions for System One models. A model reads a public
-  record, answers one typed question, and gives a probability for every option.
+  Decisions for System One models, finance first. A model reads a short text,
+  answers one typed question, and gives a probability for every option.
   No model wrote an answer. No expert panel has read the items.
 
 # Scores are fractions from 0 to 1. An item a model fails to answer counts as wrong.
@@ -75,13 +76,13 @@ Claude Haiku 5.5 and GPT-6 Luna answered the same items with reasoning off and o
 
 ## Leaderboard
 
-%s test items, up to 40 per family, chosen by hash. A failed call counts as wrong. The threshold behind "safe to act on" was chosen on these same items. Response times were measured from one machine and include the network. A model that states the same high probability for every answer has nothing that is safe to act on.
+%s test items, up to 40 per family, chosen by hash. A failed call counts as wrong. The threshold behind "usable at 5%% error" was chosen on these same items. Response times were measured from one machine and include the network. A model that states the same high probability for every answer has nothing usable.
 
 The verdicts compare two chat models with reasoning off and on. They do not say that a System One model fails where reasoning pays: Jev 1.16 gets 90%% or more right in many of those families.
 
 GPT-6 Luna is listed three times. With reasoning on and off it is a chat model that writes its answer and a probability. "One step" is the same model name through OpenAI's Decisions API, which writes no text and returns a probability for every option. It refused 22 of the leaderboard items, and those count as wrong.
 
-Prices are the ones charged on 27 December 2026, or on 28 December for one-step GPT-6 Luna. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on 1 January 2027, which doubles its cost per 1,000 decisions.
+Prices are the ones charged on December 27, 2026, or on December 28 for one-step GPT-6 Luna. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on January 1, 2027, which doubles its cost per 1,000 decisions.
 
 ## The `real_errors` set
 
@@ -118,12 +119,12 @@ NOTICES = """- Contains public sector information licensed under the Open Govern
 - This product uses the Federal Emergency Management Agency's OpenFEMA API, but is not endorsed by FEMA.
 - Public Plans Data, non-commercial use only: © 2026 Trustees of Boston College, Center for Retirement Research; MissionSquare Research Institute, National Association of State Retirement Administrators, and the Government Finance Officers Association.
 - No agency listed here endorses this dataset."""
-HUB = "https://huggingface.co/datasets/naturalinc/instinctbench"; GIT = "https://github.com/naturalintell/instinctbench"; PAGE = "https://natural.inc/instinctbench/"
-PLAIN = {"compute": "arithmetic or a multi-step rule", "verify": "checking a statement against its source", "classify": "choosing the publisher's category", "match": "matching near-identical names or terms", "read": "finding what the text says", "forecast": "predicting what happened later"}
 VERDICTS = (("reasoning pays", "Reasoning pays", "accuracy rises 10 points or more"), ("fast is enough", "Fast is enough", "90% or more without reasoning"), ("hard for both", "Hard for both", "below 75% even with reasoning"), ("no clear gap", "No clear gap", "everything else"))
 P = lambda x: "%.0f%%" % (100 * x)
 n = lambda x: format(x, ",")
-def img(name, alt, cls="", width="100%"): return "".join('<img class="%s%s" src="%s/resolve/main/assets/%s-%s.png" alt="%s" width="%s">' % (c, cls, HUB, name, m, alt, width) for m, c in (("light", "block dark:hidden"), ("dark", "hidden dark:block")))
+def img(name, alt, width="100%"): return '<img src="%s/resolve/main/assets/%s.png" alt="%s" width="%s">' % (HUB, name, alt, width)
+MAKER = '<a href="https://natural.inc">%s</a>' % "".join('<img class="%s mx-auto" src="%s/resolve/main/assets/maker-%s.png" alt="A work of Natural Intelligence" width="260">' % (c, HUB, t) for t, c in (("light", "block dark:hidden"), ("dark", "hidden dark:block")))
+def badge(href, alt, path): return '<a href="%s"><img alt="%s" src="https://img.shields.io/%s" style="display:inline;margin:0 2px"></a>' % (href, alt, path)
 def details(title, inner): return "<details>\n<summary><b>%s</b></summary>\n\n%s\n\n</details>\n" % (title, inner)
 def dump(name, rows):
     with open("data/release/index/%s.jsonl" % name, "w") as f: f.writelines(json.dumps(r, ensure_ascii=False) + "\n" for r in rows)
@@ -132,8 +133,11 @@ def dump(name, rows):
 
 def index():
     """The three small tables an agent can read without the items: every family, the leaderboard, every model's score per family."""
+    L = json.load(open(os.path.join(os.path.dirname(__file__), "licences.json"))); read = lambda k: [json.loads(x) for x in open("data/release/index/%s.jsonl" % k)]
+    if not all(os.path.isdir("data/release/items/" + k) for k in ("train", "validation", "test")):
+        print("The full data is not here, so the released index/ is used as it is."); fam = read("families"); return fam, read("leaderboard"), sorted({x for f in fam for x in f["sources"]}), L
     import duckdb
-    base = json.load(open("data/baselines.json")); R = S.runs(); G = S.gaps(); L = json.load(open(os.path.join(os.path.dirname(__file__), "licences.json"))); cnt = {}; src = {}
+    base = json.load(open("data/baselines.json")); R = S.runs(); G = S.gaps(); cnt = {}; src = {}
     for f, s, k, x in duckdb.execute("select family,split,count(*),list(distinct source) from read_parquet(['data/release/items/*/*.parquet','data/release/real_errors/test/*.parquet']) group by 1,2").fetchall(): cnt.setdefault(f, {})[s] = k; src.setdefault(f, set()).update(z for y in x for z in y.split(","))
     fam = []
     for f in FAMILIES.values():
@@ -151,12 +155,13 @@ def index():
 def main():
     st = json.load(open("data/release_stats.json")); fam, board, src, L = index(); total = st["items"] + st["real_errors"]; o = [HEAD]; a = o.append; by = lambda k: sorted((f for f in fam if f["verdict"] == k), key=lambda f: -f["gap"])
     D = {k: [f for f in fam if f["demand"] == k] for k in DEMANDS}; avg = lambda k, c: sum(f[c] for f in D[k]) / len(D[k]); off, on = "accuracy_reasoning_off", "accuracy_reasoning_on"; B = {m["model"]: m for m in board}; top, jev = board[0], B["jev-1.16.0"]
-    title = "InstinctBench, by Natural Intelligence. The largest open benchmark of System One models for finance"
-    a('<p align="center">\n<a href="%s">%s</a>\n</p>\n\n<p align="center">\n<a href="%s">%s</a>\n</p>\n' % (PAGE or GIT, img("hero", title), GIT, img("star", "Star us on GitHub", " mx-auto", "340")))
-    a('<p align="center">\n<b>The largest open benchmark of System One models for finance.</b><br>\n1.4 million decisions of 92 kinds, from filings, rules, markets and courts,<br>\neach with an answer no model wrote. Free and open source.\n</p>\n')
-    a('<p align="center">\n<a href="#quick-start">Quick start</a> · <a href="#when-reasoning-pays">When reasoning pays</a> · <a href="#leaderboard">Leaderboard</a> · <a href="#score-your-model">Score your model</a> · <a href="#for-ai-agents">For AI agents</a>%s\n</p>\n' % (' · <a href="%s">Explore the decisions</a>' % PAGE if PAGE else ""))
-    a("System One models, such as TypeSafe's Jev, answer in one step with a probability. InstinctBench shows, for finance and compliance decisions, how often they are right and where reasoning helps a model.\n")
-    a(img("stats", "%s decisions, %d kinds of decision, %s documents and entities, %d areas of finance, %d models scored, 0 answers written by a model" % (n(total), len(fam), n(st["source_documents"]), st["verticals"], len(board))) + "\n")
+    a('<h1 align="center">InstinctBench</h1>\n')
+    a('<p align="center">\n%s\n</p>\n' % "\n".join((badge(GIT, "GitHub stars", "github/stars/naturalintell/instinctbench?style=flat&label=stars&logo=github&color=2a6fdb"), badge(GIT + "/releases", "Latest release", "github/v/release/naturalintell/instinctbench?label=release&color=e8622c"), badge(GIT + "/blob/main/pyproject.toml", "Python 3.10 or newer", "badge/Python-3.10%2B-0e9aa7?logo=python&logoColor=white"), badge(GIT + "/blob/main/LICENSE", "Code: Apache 2.0", "badge/code-Apache%202.0-2da44e"), badge("#licenses", "Data: CC BY 4.0", "badge/data-CC%20BY%204.0-7a52cc"), badge("https://x.com/naturalintelinc", "Natural Intelligence on X", "badge/X-000000?logo=x&logoColor=white"))))
+    a('<p align="center">\n<b>%s</b><br>\n%.1f million decisions of %d kinds. See which you can trust to a model that answers in one step.<br>\nFinance comes first.\n</p>\n' % (CLAIM, total / 1e6, len(fam)))
+    a('<p align="center">\n<a href="%s">Website</a> · <a href="%sleaderboard/">Leaderboard</a> · <a href="%sdecisions/">Decisions</a> · <a href="%s">GitHub</a> · <a href="#score-your-model">Score your model</a>\n</p>\n' % (SITE, SITE, SITE, GIT))
+    a('<p align="center">\n%s\n</p>\n' % MAKER)
+    a('<p align="center">\n<a href="%s">%s</a>\n</p>\n' % (SITE, img("banner", "One of the decisions: did a US bank with these figures fail within two years? Jev 1.16 says yes, 65%, in 84 ms, and is right.", "720")))
+    a("System One models, also called decision models, answer in one step with a probability. TypeSafe's Jev was the first. InstinctBench shows which decisions you can trust to them, and where it pays to let a model reason first.\n")
     a("""## Quick start
 
 ```python
@@ -202,20 +207,17 @@ print(families[families.verdict == "fast is enough"][["family", "decision"]])
 
 The model returns an option and a probability. Here code worked out the answer from the two amounts. Some decisions are yes or no, some pick one of several options, and some pick a level on a scale.
 """)
-    x = {f["family"]: f for f in fam}["auction_bid_to_cover"]
-    a("## When reasoning pays\n\nWe asked two models, Claude Haiku 5.5 and GPT-6 Luna, the same questions with reasoning off and on. **In %d of %d kinds of decision, reasoning clearly helped. In %d, the fast answer was already right at least 90%% of the time.**\n" % (len(by("reasoning pays")), len(fam), len(by("fast is enough"))))
-    a(img("reasoning", "Average accuracy with reasoning off and on. " + "; ".join("%s: %s to %s" % (PLAIN[k], P(avg(k, off)), P(avg(k, on))) for k in D)) + "\n")
-    a(img("kinds", "Each kind of decision by accuracy without and with reasoning. " + ", ".join("%s: %d" % (t, len(by(k))) for k, t, _ in VERDICTS)) + "\n")
+    a("## Where reasoning helps\n\nWe asked two models, Claude Haiku 5.5 and GPT-6 Luna, the same questions with reasoning off and on. **In %d of %d kinds of decision, reasoning clearly helped. In %d, the fast answer was already right at least 90%% of the time.**\n" % (len(by("reasoning pays")), len(fam), len(by("fast is enough"))))
+    a('<p align="center">\n' + img("reasoning", "Average accuracy with reasoning off and on. " + "; ".join("%s: %s to %s" % (WORK[k][0], P(avg(k, off)), P(avg(k, on))) for k in D), "620") + "\n</p>\n")
     a("Open a group to see its decisions. The two figures are accuracy with reasoning off and on.\n")
     for k, t, why in VERDICTS: a(details("%s: %d kinds" % (t, len(by(k))) + " (%s)" % why, "| Kind | The step it stands for | Off | On |\n|---|---|---|---|\n" + "\n".join("| `%s` | %s | %s | %s |" % (f["family"], f["decision"], P(f[off]), P(f[on])) for f in by(k))))
-    a("## Leaderboard\n\n%s answers the most decisions right, %.1f%%. Jev 1.16 gets %.1f%% at about 1/%d of the price, in %d ms. That is its introductory price, which doubles on 1 January 2027.\n" % ("Claude Sonnet 5.6 with thinking" if top["model"].startswith("claude-sonnet-5.6") else top["model"], 100 * top["accuracy"], 100 * jev["accuracy"], round(top["usd_per_1000"] / jev["usd_per_1000"], -1), jev["median_ms"]))
-    a(img("leaderboard", "Accuracy against price per 1,000 decisions. " + "; ".join("%s %.1f%%, $%.3f" % (m["model"], 100 * m["accuracy"], m["usd_per_1000"]) for m in board)) + "\n")
-    a("| Model | Mode | Accuracy (95% interval) | Calibration error | Safe to act on | Median ms | $ per 1,000 |\n|---|---|---|---|---|---|---|")
-    for m in board: a("| %s | %s | %.1f%% (%.1f to %.1f) | %.3f | %s | %s | %.3f |" % (m["model"], m["mode"], 100 * m["accuracy"], 100 * m["accuracy_low"], 100 * m["accuracy_high"], m["calibration_error"], P(m["actionable_at_5pct_error"]), m["median_ms"] or "-", m["usd_per_1000"]))
+    a("## Leaderboard\n\n%s answers the most decisions right, %.1f%%. Jev 1.16 gets %.1f%% at about 1/%d of the price, in %d ms. That is its introductory price, which doubles on January 1, 2027.\n" % ("Claude Sonnet 5.6 with thinking" if top["model"].startswith("claude-sonnet-5.6") else top["model"], 100 * top["accuracy"], 100 * jev["accuracy"], round(top["usd_per_1000"] / jev["usd_per_1000"], -1), jev["median_ms"]))
+    a("| Model | How it answers | Right (95% interval) | Usable at 5% error | Calibration error | Response time | Price per 1,000 |\n|---|---|---|---|---|---|---|")
+    for m in board: a("| %s | %s | **%.1f%%** (%.1f to %.1f) | %s | %.3f | %s ms | $%s |" % (*MODELS[m["model"]], 100 * m["accuracy"], 100 * m["accuracy_low"], 100 * m["accuracy_high"], P(m["actionable_at_5pct_error"]), m["calibration_error"], n(m["median_ms"]) if m["median_ms"] else "-", ("%.2f" if m["usd_per_1000"] >= .095 else "%.3f") % m["usd_per_1000"]))
     if os.path.exists("results/open/README.md"): a("\nOpen-weight decision models, run on the same items, have [their own table](https://github.com/naturalintell/instinctbench/blob/main/results/open/README.md).")
     c = S.cascade(S.runs()["jev-1.16.0"], S.runs()["claude-sonnet-5.6 (thinking)"], "jev-1.16.0", "claude-sonnet-5.6 (thinking)")[6]
     a("""
-- **Safe to act on** is the share of answers code can accept on the model's own probability while keeping errors at 5%%.
+- **Usable at 5%% error** is the share of answers you could act on without a review while at most 5%% of them are wrong, going by the model's own probability.
 - **Calibration error** is how far stated probabilities are from the real hit rate. Lower is better. Jev and one-step GPT-6 Luna return their own probabilities; the other models were asked to state one, which is a weaker signal.
 - **Mixing two models works.** Let Jev 1.16 answer first and send the %s it is least sure of to Sonnet 5.6: accuracy is %.1f%%, for $%.2f per 1,000.
 """ % (P(c["sent_on"]), 100 * c["accuracy"], c["usd_per_1000"]))
@@ -245,7 +247,7 @@ Three small files answer most questions without loading the items. Each is JSON 
 | Can a fast model take this decision? | [`index/families.jsonl`](%(h)s/resolve/main/index/families.jsonl): match `decision` or `question`, then read `verdict` |
 | Which model is best for it? | [`index/scores.jsonl`](%(h)s/resolve/main/index/scores.jsonl): filter on `family`, compare `accuracy_low` |
 | What does each model cost, and how fast is it? | [`index/leaderboard.jsonl`](%(h)s/resolve/main/index/leaderboard.jsonl) |
-| What probability is safe to act on? | Run `python -m instinctbench threshold jev-1.16.0 claim_vs_prospectus --max-error 0.05` in the [repo](%(g)s) |
+| What probability can I act on? | Run `python -m instinctbench threshold jev-1.16.0 claim_vs_prospectus --max-error 0.05` in the [repo](%(g)s) |
 
 Follow these rules when you use or quote the benchmark:
 
@@ -255,14 +257,14 @@ Follow these rules when you use or quote the benchmark:
 4. Thresholds were measured with balanced answers. Check them on the user's own data before acting on them.
 5. Drop rows where `family` is `pension_funding_status` from any commercial use.
 """ % dict(h=HUB, g=GIT))
-    a(details("Columns of a decision", "| Column | Meaning |\n|---|---|\n| `id` | unique name of the item |\n| `family`, `vertical` | the kind of decision, and its area of finance |\n| `type` | `noul` (yes or no), `choice` (one of several) or `score` (ordered levels) |\n| `demand` | what the answer takes: " + "; ".join("`%s`: %s" % (k, d[0].lower() + d[1:-1]) for k, d in DEMANDS.items()) + " |\n| `state`, `question`, `options` | what the model sees; `options` is a JSON string, key to meaning |\n| `label` | the key of the right option |\n| `label_origin` | where the answer came from, see below |\n| `evidence` | JSON string: what the label was read from |\n| `split`, `group` | the split, and the source document or entity; a group is only ever in one split |\n| `source`, `source_id`, `source_url` | the public record |"))
+    a(details("Columns of a decision", "| Column | Meaning |\n|---|---|\n| `id` | unique name of the item |\n| `family`, `vertical` | the kind of decision, and its area of finance |\n| `type` | `noul` (yes or no), `choice` (one of several) or `score` (ordered levels) |\n| `demand` | what the answer takes: " + "; ".join("`%s`: %s" % (k, d[0].lower() + d[1:-1]) for k, d in DEMANDS.items()) + " |\n| `state`, `question`, `options` | what the model sees; `options` is a JSON string, key to meaning |\n| `label` | the key of the right option |\n| `label_origin` | where the answer came from, see below |\n| `evidence` | JSON string: what the label was read from |\n| `split`, `group` | the split, and the source document or entity; a group is only ever in one split |\n| `source`, `source_id`, `source_url` | the source record |"))
     ORIG = {"publisher_field": ("Filled in by the publisher", "The tag a company put on a number in its filing"), "injected_error": ("Published values, kept or changed by code", "One figure in a fee table altered, or none"), "arithmetic": ("Worked out by code", "A ratio from two published amounts"), "later_record": ("Settled by a later record", "Whether the bank closed within two years")}; tot = sum(st["origins"].values())
     a("## Where the answers come from\n\nNo model wrote or chose any answer. An AI agent wrote the code that builds the items, and revised some kinds after reading items that models got wrong.\n\n| Origin | `label_origin` | Share | Example |\n|---|---|---|---|")
     for k, v in sorted(st["origins"].items(), key=lambda z: -z[1]): a("| %s | `%s` | %s | %s |" % (ORIG[k][0], k, P(v / tot), ORIG[k][1]))
     a("\n[Where the answers of every kind come from](%s/blob/main/docs/families.md)\n" % HUB)
     vert = {}
     for f in fam: vert.setdefault(f["vertical"], []).append(f)
-    a("## What's inside\n\n" + img("contents", "Decisions by area of finance. " + "; ".join("%s %s" % (k, n(sum(f["items"] for f in v))) for k, v in sorted(vert.items(), key=lambda z: -sum(f["items"] for f in z[1])))) + "\n\nThe records come from [Open Financial Data](https://huggingface.co/datasets/naturalinc/open-financial-data).\n")
+    a("## What's inside\n\nThe records come from [Open Financial Data](https://huggingface.co/datasets/naturalinc/open-financial-data).\n"); a(details("Decisions by area", "| Area | Kinds | Decisions |\n|---|---|---|\n" + "\n".join("| %s | %d | %s |" % (AREAS[k], len(v), n(sum(f["items"] for f in v))) for k, v in sorted(vert.items(), key=lambda z: -sum(f["items"] for f in z[1])))))
     a("## Next to other benchmarks\n\n" + compare.markdown(st, len(fam)))
     a("""## Know before you use it
 
@@ -273,15 +275,15 @@ Follow these rules when you use or quote the benchmark:
 - **Models may have seen the records.** They are public, and mostly American and in English.
 - **It names people.** Some records are complaints or sanctions entries, and some keep a printed phone number or email. A person charged is presumed innocent. Do not use this to decide anything about a person.
 
-[How it was built and how verdicts were set](%s/blob/main/docs/method.md)
+[How it was built and how verdicts were set](@H/blob/main/docs/method.md)
 
-## Licences
+## Licenses
 
-Our questions, answers and results are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and the [code](%s) is Apache 2.0. Each source record keeps its publisher's terms.
+Our questions, answers and results are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and the [code](@G) is Apache 2.0. Each source record keeps its publisher's terms.
 
 **One kind is for non-commercial use only:** `pension_funding_status`, with credit to Public Plans Data. Leave it out of commercial work.
 
-[Terms and credit for every source](%s/blob/main/docs/licences.md). See a licence we got wrong? [Tell us](%s/discussions).
+[Terms and credit for every source](@H/blob/main/docs/licences.md). See a license we got wrong? [Tell us](@H/discussions).
 
 <sub>Contains public sector information licensed under the Open Government Licence v3.0, and Parliamentary information licensed under the Open Parliament Licence v3.0. No agency listed endorses this dataset.</sub>
 
@@ -289,21 +291,21 @@ Our questions, answers and results are [CC BY 4.0](https://creativecommons.org/l
 
 ```bibtex
 @misc{instinctbench,
-  title  = {InstinctBench: an open benchmark of System One models for finance},
+  title  = {InstinctBench: an open benchmark of System One models},
   author = {{Natural Intelligence}},
   year   = {2026},
   url    = {https://huggingface.co/datasets/naturalinc/instinctbench}
 }
 ```
 
-<p align="center">Built by <a href="https://natural.inc">Natural Intelligence</a></p>
-""" % (HUB, GIT, HUB, HUB))
+A work of <a href="https://natural.inc">Natural Intelligence</a>: [website](https://natural.inc), [X](https://x.com/naturalintelinc), [GitHub](https://github.com/naturalintell), [Hugging Face](https://huggingface.co/naturalinc).
+""".replace("@H", HUB).replace("@G", GIT))
     open("data/release/eval.yaml", "w").write(EVAL)
     os.makedirs("data/release/docs", exist_ok=True); back = "[← Back to the dataset card](%s)\n\n" % HUB; w = lambda p, s: (open("data/release/" + p, "w").write(s), print("data/release/" + p, len(s)))
     w("README.md", "\n".join(o))
     d = ["# Every kind of decision\n\n" + back + "The %d kinds, by area. The same table is in [`index/families.jsonl`](%s/resolve/main/index/families.jsonl), with more columns.\n\nThe simple baseline is the best of three: always giving the commonest answer, counting shared words, and a small classifier trained on the train split. Where it is near 100%%, a trained model can pass on surface patterns.\n" % (len(fam), HUB)]
     for k in sorted(vert): d.append("## %s\n\n| Kind | The step it stands for | Decisions | Where the answer comes from | Off | On | Simple baseline |\n|---|---|---|---|---|---|---|\n" % k + "\n".join("| `%s` | %s | %s | %s | %s | %s | %s |" % (f["family"], f["decision"], n(f["items"]), f["label_source"].replace("|", "/"), P(f[off]), P(f[on]), P(f["cheap_baseline"]) if f["cheap_baseline"] is not None else "-") for f in vert[k]) + "\n")
     w("docs/families.md", "\n".join(d))
-    w("docs/licences.md", "# Licences\n\n" + back + "InstinctBench is free and open source. The code is Apache 2.0, and the questions, labels and model results are CC BY 4.0. The rights in each source record stay with its publisher. The rows come from [naturalinc/open-financial-data](https://huggingface.co/datasets/naturalinc/open-financial-data) at one pinned revision. Values were changed only where `label_origin` is `injected_error`, and numbers may be reprinted in another format.\n\nOne kind, `pension_funding_status`, may be used for non-commercial purposes only, with credit to Public Plans Data. Corrections to any licence are welcome: [open a discussion](%s/discussions).\n\n| Source | Publisher | Terms |\n|---|---|---|\n" % HUB + "\n".join("| `%s` | %s | [%s](%s) |" % (s, *L[s]) for s in src) + "\n\n" + NOTICES + "\n")
+    w("docs/licences.md", "# Licenses\n\n" + back + "InstinctBench is free and open source. The code is Apache 2.0, and the questions, labels and model results are CC BY 4.0. The rights in each source record stay with its publisher. The rows come from [naturalinc/open-financial-data](https://huggingface.co/datasets/naturalinc/open-financial-data) at one pinned revision. Values were changed only where `label_origin` is `injected_error`, and numbers may be reprinted in another format.\n\nOne kind, `pension_funding_status`, may be used for non-commercial purposes only, with credit to Public Plans Data. Corrections to any license are welcome: [open a discussion](%s/discussions).\n\n| Source | Publisher | Terms |\n|---|---|---|\n" % HUB + "\n".join("| `%s` | %s | [%s](%s) |" % (s, *L[s]) for s in src) + "\n\n" + NOTICES + "\n")
     w("docs/method.md", "# Method\n\n" + back + METHOD % (max(f["items_compared"] for f in fam), n(st["eval_items"]), compare.markdown(st, len(fam))))
 if __name__ == "__main__": main()

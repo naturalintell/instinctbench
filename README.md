@@ -1,55 +1,173 @@
-# InstinctBench
+<h1 align="center">InstinctBench</h1>
 
-**The largest open benchmark of System One models for finance.** 1.4 million decisions of 92 kinds, from filings, rules, markets and courts, each with an answer no model wrote. Free and open source.
+<p align="center">
+  <a href="https://github.com/naturalintell/instinctbench/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/naturalintell/instinctbench?style=flat&label=stars&logo=github&color=2a6fdb"></a>
+  <a href="https://huggingface.co/datasets/naturalinc/instinctbench"><img alt="Hugging Face downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Fnaturalinc%2Finstinctbench&query=%24.downloads&label=Hugging%20Face%20downloads&logo=huggingface&color=ffd21e"></a>
+  <a href="https://github.com/naturalintell/instinctbench/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/naturalintell/instinctbench?label=release&color=e8622c"></a>
+  <a href="pyproject.toml"><img alt="Python 3.10 or newer" src="https://img.shields.io/badge/Python-3.10%2B-0e9aa7?logo=python&logoColor=white"></a>
+  <a href="LICENSE"><img alt="Code: Apache 2.0" src="https://img.shields.io/badge/code-Apache%202.0-2da44e"></a>
+  <a href="#license"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-7a52cc"></a>
+  <a href="https://x.com/naturalintelinc"><img alt="Natural Intelligence on X" src="https://img.shields.io/badge/X-000000?logo=x&logoColor=white"></a>
+</p>
 
-System One models, such as TypeSafe's Jev, are fast, single-step models that return a typed answer with a probability. InstinctBench shows, kind by kind, how often they are right and where reasoning helps a model.
+<h2 align="center">The largest open benchmark of System One models</h2>
 
-Each answer comes from a field the publisher filled in, from arithmetic, from an error put in by code, or from a later record. The [dataset card](https://huggingface.co/datasets/naturalinc/instinctbench) says where the label of every family came from, and carries the leaderboard and the known limits.
+<p align="center">
+  1.4 million decisions of 92 kinds. See which you can trust to a model that answers in one step.<br>
+  Finance comes first.
+</p>
 
-[Leaderboard and explorer](https://natural.inc/instinctbench/) · [Dataset](https://huggingface.co/datasets/naturalinc/instinctbench) · [Next to other benchmarks, and what "largest" counts](https://huggingface.co/datasets/naturalinc/instinctbench#next-to-other-benchmarks)
+<h3 align="center"><a href="https://natural.inc/instinctbench/leaderboard/"><ins>See the leaderboard</ins></a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/naturalinc/instinctbench"><ins>Get the dataset</ins></a></h3>
 
-No finance or legal expert has read the `real_errors` items, which come from published records that do not add up or misstate a rule. Code checked them, and AI systems reviewed part of them.
+<p align="center">
+  A work of <a href="https://natural.inc"><picture><source media="(prefers-color-scheme: dark)" srcset="site/natural-intelligence-light.png"><img alt="" src="site/natural-intelligence.png" height="18" align="top"></picture> <b>Natural Intelligence</b></a>
+</p>
 
-## Use it
+<p align="center">
+  <a href="https://natural.inc/instinctbench/"><img src="data/release/assets/banner.png" alt="One of the decisions: did a US bank with these figures fail within two years? Jev 1.16 says yes, 65%, in 84 ms, and is right." width="720"></a>
+</p>
 
-```bash
-pip install -e .
-python -m instinctbench leaderboard
-python -m instinctbench threshold jev-1.16.0 claim_vs_sec_complaint
-python -m instinctbench card jev-1.16.0
+## Features
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+
+### Where reasoning helps
+
+The same models, with reasoning off and on, on 92 kinds of decision. Arithmetic goes from 75% to 98% right. Sorting, matching and reading barely move.
+
+[All 92 kinds →](https://natural.inc/instinctbench/decisions/)
+
+</td>
+<td width="50%">
+  <a href="https://natural.inc/instinctbench/decisions/"><img src="data/release/assets/reasoning.png" alt="Share right with reasoning off and on. Arithmetic: 75% to 98%. Checking a source: 92% to 99%. Predicting: 61% to 68%. Sorting: 79% to 82%. Matching names: 86% to 88%. Reading a text: 97% to 98%." width="100%"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle">
+
+### A threshold for each decision
+
+Choose a decision, a model and the error you can live with. Get the probability to act on, how much it covers, and how sure that is.
+
+[Try one →](https://natural.inc/instinctbench/decisions/tariff-heading/)
+
+</td>
+<td width="50%">
+  <a href="https://natural.inc/instinctbench/decisions/tariff-heading/"><img src="data/release/assets/threshold.png" alt="For tariff headings with Jev 1.16 and 5% wrong answers allowed: act when the probability is 0.88 or higher. That covers 76% of decisions, with 4.2% wrong." width="100%"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle">
+
+### Fast first, then slow
+
+Let a fast model answer everything, and send on only what it is least sure of. With 30% sent on, Jev 1.16 and Claude Sonnet 5.6 together are 91.8% right. Sonnet alone is 92.7% right, at 2.5 times the price.
+
+[Mix two models →](https://natural.inc/instinctbench/leaderboard/#cascade)
+
+</td>
+<td width="50%">
+  <a href="https://natural.inc/instinctbench/leaderboard/#cascade"><img src="data/release/assets/cascade.png" alt="With 30% of answers sent on to the slow model, 91.8% are right, at $0.94 per 1,000." width="100%"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle">
+
+### Evidence with every answer
+
+Each answer comes from a field the publisher filled in, from arithmetic, from an error put in by code, or from a later record. The item says which, and carries the proof.
+
+[Read the items →](https://natural.inc/instinctbench/decisions/real-nonprofit-return-error/)
+
+</td>
+<td width="50%">
+  <a href="https://natural.inc/instinctbench/decisions/real-nonprofit-return-error/"><img src="data/release/assets/evidence.png" alt="A real nonprofit return whose net assets do not equal assets less liabilities. The right answer says so, and the evidence gives the gap: 5,357." width="100%"></a>
+</td>
+</tr>
+</table>
+
+## Leaderboard
+
+| Model | Right (95% interval) | Response time | Price per 1,000 |
+|---|---|---|---|
+| Claude Sonnet 5.6, thinking | **92.7%** (91.8 to 93.5) | 1,127 ms | $2.35 |
+| GPT-6.2 Sol, high reasoning | **92.3%** (91.4 to 93.1) | 840 ms | $1.26 |
+| GPT-6 Luna, reasoning | **89.5%** (88.5 to 90.5) | 839 ms | $0.10 |
+| Claude Haiku 5.5, thinking | **89.4%** (88.3 to 90.3) | 1,193 ms | $0.16 |
+| Jev 1.16, one step | **85.5%** (84.3 to 86.6) | 71 ms | $0.011 |
+| GPT-6 Luna, one step | **81.0%** (79.7 to 82.2) | 130 ms | $0.032 |
+
+3,663 test items, the same for every model. Jev 1.16 is shown at its introductory price, which doubles on January 1, 2027. [Every model, with calibration →](https://natural.inc/instinctbench/leaderboard/)
+
+## Quick start
+
+Load the data:
+
+```python
+from datasets import load_dataset
+
+items = load_dataset("naturalinc/instinctbench")
 ```
 
-Agents should start with [AGENTS.md](AGENTS.md). To score your own model, export the items, answer them, and ask for a card:
+Or ask the benchmark a question:
+
+```bash
+git clone https://github.com/naturalintell/instinctbench && cd instinctbench && pip install -e .
+python -m instinctbench leaderboard
+python -m instinctbench threshold jev-1.16.0 claim_vs_sec_complaint
+```
+
+### Score your own model
+
+Export the test items, answer them, and get a report card. It runs on your machine.
 
 ```bash
 python -m instinctbench export > items.jsonl
 python -m instinctbench card answers.jsonl --name my-model
 ```
 
+### Use it from a coding agent
+
+[AGENTS.md](AGENTS.md) tells Claude Code, Codex, Cursor and others which command answers which question. Try:
+
+> Which decisions in my workflow can a fast model take, and at what threshold?
+
+## Know before you use it
+
+- **No expert panel has read the items.** Code checked every one. The `real_errors` set holds published records that do not add up or that misstate a rule, and AI systems reviewed part of it.
+- **Classes are balanced.** Check a threshold on your own data before you rely on it.
+- **"Largest" counts released decisions**, training items included, among open benchmarks of System One models. [The others, with their sizes →](https://natural.inc/instinctbench/#compare)
+
 ## Rebuild it
 
-The full data is not in git; only the evaluation set is. `scripts/build_all.sh` fetches the source rows at a pinned revision and rebuilds everything. `scripts/run_leaderboard.sh` and `scripts/run_anthropic_live.sh` run the models.
+Only the evaluation set is in git. `scripts/build_all.sh` fetches the source rows at a pinned revision and rebuilds everything. `scripts/run_leaderboard.sh` and `scripts/run_anthropic_live.sh` run the models. `python -m instinctbench.page` builds the website.
 
 | Path | Holds |
 |---|---|
-| `instinctbench/families/` | one generator per task family |
-| `instinctbench/score.py` | every metric, and the rules for the fast-against-slow verdicts |
+| `instinctbench/families/` | one generator for each kind of decision |
+| `instinctbench/score.py` | every metric, and the rules for the verdicts |
 | `core/` | the source files of the two real-error sets that were collected separately |
-| `results/runs/` | every answer of every leaderboard model |
-| `results/wide/` | the same for more items per family, used for the fast-against-slow comparison |
+| `results/runs/`, `results/wide/` | every answer of every leaderboard model, and more items per kind |
 | `results/cards/` | a report card per model, with its failed items and their evidence |
 | `paper/` | the analysis code behind the paper, and its saved outputs |
+| `site/` | the website's templates and data |
 
 ## Cite it
 
 Use GitHub's "Cite this repository" button, which reads [CITATION.cff](CITATION.cff).
 
-## Licence
+## License
 
 InstinctBench is free and open source.
 
 - **Code:** [Apache 2.0](LICENSE).
 - **Our questions, labels and model results:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use them for anything, with credit.
-- **Source records:** they keep the terms of their publishers, listed in the dataset card. One family, `pension_funding_status`, comes from Public Plans Data and may be used for non-commercial purposes only, with credit. Leave it out of any commercial use.
+- **Source records:** they keep [their publishers' terms](https://huggingface.co/datasets/naturalinc/instinctbench/blob/main/docs/licences.md). One kind, `pension_funding_status`, comes from Public Plans Data and is for non-commercial use only, with credit. Leave it out of any commercial use.
 
-Corrections to any licence are welcome.
+Corrections to any license are welcome.
+
+<p align="center">
+  A work of <a href="https://natural.inc"><b>Natural Intelligence</b></a> &nbsp;·&nbsp; <a href="https://x.com/naturalintelinc">X</a> &nbsp;·&nbsp; <a href="https://github.com/naturalintell">GitHub</a> &nbsp;·&nbsp; <a href="https://huggingface.co/naturalinc">Hugging Face</a>
+</p>

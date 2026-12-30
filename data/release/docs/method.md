@@ -16,13 +16,13 @@ Claude Haiku 5.5 and GPT-6 Luna answered the same items with reasoning off and o
 
 ## Leaderboard
 
-3,663 test items, up to 40 per family, chosen by hash. A failed call counts as wrong. The threshold behind "safe to act on" was chosen on these same items. Response times were measured from one machine and include the network. A model that states the same high probability for every answer has nothing that is safe to act on.
+3,663 test items, up to 40 per family, chosen by hash. A failed call counts as wrong. The threshold behind "usable at 5% error" was chosen on these same items. Response times were measured from one machine and include the network. A model that states the same high probability for every answer has nothing usable.
 
 The verdicts compare two chat models with reasoning off and on. They do not say that a System One model fails where reasoning pays: Jev 1.16 gets 90% or more right in many of those families.
 
 GPT-6 Luna is listed three times. With reasoning on and off it is a chat model that writes its answer and a probability. "One step" is the same model name through OpenAI's Decisions API, which writes no text and returns a probability for every option. It refused 22 of the leaderboard items, and those count as wrong.
 
-Prices are the ones charged on 27 December 2026, or on 28 December for one-step GPT-6 Luna. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on 1 January 2027, which doubles its cost per 1,000 decisions.
+Prices are the ones charged on December 27, 2026, or on December 28 for one-step GPT-6 Luna. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on January 1, 2027, which doubles its cost per 1,000 decisions.
 
 ## The `real_errors` set
 
@@ -42,20 +42,21 @@ A hash of the source document or entity decides the split. Some kinds split by i
 
 | Benchmark | Released size | Covers |
 |---|---|---|
-| **InstinctBench** | 1,385,714 decisions | finance and regulated work, 92 kinds |
-| [Muhakeme](https://huggingface.co/datasets/Sengil/muhakeme-tr-banking-decisions) | 1,126,177 questions | finance: Turkish banking, made for training; 3,642 are test questions |
-| [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | finance: 58,800 cases, each in three languages |
-| [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | financial risk, 31 tasks |
-| [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | finance; scores 27 models |
-| [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 records | general, with images |
-| [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | general, 122 languages |
-| [System1-Arena](https://arxiv.org/abs/2610.21244) | 92,125 questions | general, 105 tasks; also 138 interactive environments and 30 models |
-| [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | general, 16 categories |
-| [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | general, templated tasks |
+| **InstinctBench** | 1,385,714 decisions | Finance and regulated work, 92 kinds |
+| [Muhakeme](https://huggingface.co/datasets/Sengil/muhakeme-tr-banking-decisions) | 1,126,177 questions | Finance: Turkish banking, made for training; 3,642 are test questions |
+| [Social Routing Bench](https://huggingface.co/datasets/sonrayll/social-routing-bench) | 949,206 evaluation instances | General: which subreddit a post belongs to |
+| [OmniDecisionBench](https://arxiv.org/abs/2611.28924) | 192,975 records | General, with images |
+| [EnvLoop Financial Decision Bench](https://huggingface.co/datasets/EnvLoop/financial-decision-bench) | 176,400 rows | Finance: 58,800 cases, each in three languages |
+| [XDecideBench](https://arxiv.org/abs/2611.01370) | 153,875 questions | General, 122 languages |
+| [System1-Arena](https://arxiv.org/abs/2610.21244) | 92,125 questions | General, 105 tasks; also 138 interactive environments and 30 models |
+| [JevFinBench](https://arxiv.org/abs/2612.07148) | 47,264 test questions | Financial risk, 31 tasks |
+| [MMDM](https://arxiv.org/abs/2611.14309) | 5,448 questions | General, 16 categories |
+| [FinDecisionMark](https://h2o.ai/blog/2026/findecisionmark) | 2,605 private questions | Finance; scores 27 models |
+| [TypedBench](https://arxiv.org/abs/2610.11392) | seven generators | General, templated tasks |
 
-“Largest” counts released decisions, among the benchmarks for System One models in finance that we could find on 28 December 2026. Ours has 1,385,714, of which 1,090,251 are for training. The next largest, Muhakeme, has 1,126,177, of which 1,100,127 are for training. Counting test items alone it is still the largest: 155,858, against 47,264 in JevFinBench. JevFinBench also describes a training pool of 4.4 million cases, which is not part of its release.
+This counts released decisions, among the benchmarks for System One models that we could find on December 29, 2026. InstinctBench has 1,385,714, of which 1,090,251 are for training. The next largest, Muhakeme, has 1,126,177, of which 1,100,127 are for training. Counting test items alone, Social Routing Bench and OmniDecisionBench are larger than our 155,858. Bigger collections made only for training are left out.
 
-System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field: public financial and regulatory records, with the origin of every answer stated.
+System1-Arena asks a similar question across general tasks, and covers more models and interactive work. InstinctBench goes deep on one field at a time, starting with finance, and states the origin of every answer.
 
 ## Known limits
 

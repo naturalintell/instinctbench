@@ -1,1 +1,1 @@
-{"version": "0.0.1", "configurations": [{"name": "site", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "4795", "--directory", "site"], "port": 4795}]}
+{"version": "0.0.1", "configurations": [{"name": "site", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "4795", "--directory", "build/site"], "port": 4795}]}

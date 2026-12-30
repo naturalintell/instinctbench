@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: If you use InstinctBench, please cite it.
-title: "InstinctBench: an open benchmark of System One models for finance"
+title: "InstinctBench: an open benchmark of System One models"
 type: dataset
 authors:
   - name: Natural Intelligence

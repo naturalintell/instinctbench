@@ -1,0 +1,63 @@
+<section class="hero"><div class="wrap">
+  <div class="first">
+    <div>
+      <h1>[[claim]]</h1>
+      <p class="lead"><b>[[size]] decisions of [[kinds]] kinds.</b> See which you can trust to a model that answers in one step. Finance comes first.</p>
+      <p class="go"><a class="btn" href="leaderboard/">See the leaderboard</a><a class="btn line" href="[[hub]]"><img src="huggingface.svg" alt="" width="24" height="22">Get the dataset</a></p>
+      [[maker]]
+    </div>
+    [[case]]
+  </div>
+</div></section>
+
+<section class="part wrap" id="leaderboard">
+  <div class="head"><div><h2>Leaderboard</h2><p class="sub">[[board-note]]</p></div>[[filter]]</div>
+  [[board]]
+  <p class="note">Usable at 5% error: how many answers you could act on without a review while at most 5% of them are wrong. [[price-note]]</p>
+  <p class="more"><a href="leaderboard/">Full leaderboard, calibration and report cards</a></p>
+</section>
+
+<section class="part tint" id="reasoning"><div class="wrap">
+  <h2>Where reasoning helps</h2>
+  <p class="sub">[[work-note]]</p>
+  [[work]]
+  <p class="more"><a href="decisions/">See all [[kinds]] kinds of decision</a></p>
+</div></section>
+
+<section class="part wrap split" id="answers">
+  <div>
+    <h2>Where the answers come from</h2>
+    <p class="sub">Every item names its source and carries the evidence. No model wrote, chose or corrected an answer.</p>
+    <p>[[real]]</p>
+    <p>Classes are balanced, so error rates will differ from a stream where one answer is rare. Check a threshold on your own data before relying on it.</p>
+  </div>
+  [[origins]]
+</section>
+
+<section class="part tint" id="compare"><div class="wrap">
+  <h2>Next to other benchmarks</h2>
+  [[compare]]
+</div></section>
+
+<section class="part wrap" id="start">
+  <h2>Get started</h2>
+  <div class="ways">
+    <article><div><h3>Load the data</h3><p>One line with Hugging Face's <code>datasets</code>. Every item has its question, options, answer and evidence.</p></div>[[code-load]]</article>
+    <article><div><h3>Score your own model</h3><p>Export the test items, answer them, and get a report card. It runs on your machine.</p></div>[[code-score]]</article>
+    <article><div><h3>Ask a coding agent</h3><p>The repository carries instructions for Claude Code, Codex, Cursor and others.</p></div>[[code-ask]]</article>
+  </div>
+</section>
+
+<section class="part tint" id="questions"><div class="wrap split">
+  <h2>Questions</h2>
+  <div>[[questions]]</div>
+</div></section>
+
+<section class="part wrap" id="sources">
+  <details class="fold"><summary>Sources and licenses</summary>
+    <p>The rights in each source record stay with its publisher, and no agency listed here endorses this benchmark. Figures were changed only in items built with an injected error, and each of those says what was changed. A person named in a charge or complaint is presumed innocent until proven guilty.</p>
+    <p>One source allows non-commercial use only, and its items say so. Corrections to any license are welcome <a href="[[git]]/issues">on GitHub</a>.</p>
+    <ul>[[sources]]</ul>
+    <p>Contains public sector information licensed under the Open Government Licence v3.0, and Parliamentary information licensed under the Open Parliament Licence v3.0. This product uses the Federal Emergency Management Agency's OpenFEMA API, but is not endorsed by FEMA.</p>
+  </details>
+</section>
