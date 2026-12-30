@@ -1,0 +1,769 @@
+{
+ "support_next_step": {
+  "family": "support_next_step",
+  "candidates": 30751,
+  "conflicts_dropped": 0,
+  "items": 18345,
+  "splits": {
+   "train": 14477,
+   "test": 2053,
+   "validation": 1815
+  },
+  "labels": {
+   "pull-up-account": 1083,
+   "search-faq": 1083,
+   "verify-identity": 1083,
+   "select-faq": 1083,
+   "enter-details": 1083,
+   "validate-purchase": 1083,
+   "record-reason": 1083,
+   "ask-the-oracle": 1083,
+   "update-order": 1025,
+   "log-out-in": 879,
+   "membership": 759,
+   "shipping-status": 744,
+   "try-again": 690,
+   "offer-refund": 657,
+   "promo-code": 534,
+   "notify-team": 480,
+   "update-account": 434,
+   "send-link": 425,
+   "make-purchase": 413,
+   "instructions": 361,
+   "make-password": 317,
+   "search-boots": 261,
+   "search-jacket": 247,
+   "search-shirt": 236,
+   "search-membership": 235,
+   "search-jeans": 234,
+   "search-pricing": 217,
+   "search-timing": 215,
+   "search-policy": 188,
+   "subscription-status": 130
+  },
+  "natural_labels": {
+   "pull-up-account": 5225,
+   "verify-identity": 2673,
+   "search-faq": 1897,
+   "validate-purchase": 1603,
+   "select-faq": 1460,
+   "ask-the-oracle": 1347,
+   "enter-details": 1290,
+   "record-reason": 1209,
+   "update-order": 1025,
+   "log-out-in": 879,
+   "membership": 759,
+   "shipping-status": 744,
+   "try-again": 690,
+   "offer-refund": 657,
+   "promo-code": 534,
+   "notify-team": 480,
+   "update-account": 434,
+   "send-link": 425,
+   "make-purchase": 413,
+   "instructions": 361,
+   "make-password": 317,
+   "search-boots": 261,
+   "search-jacket": 247,
+   "search-shirt": 236,
+   "search-membership": 235,
+   "search-jeans": 234,
+   "search-pricing": 217,
+   "search-timing": 215,
+   "search-policy": 188,
+   "subscription-status": 130
+  }
+ },
+ "support_case_type": {
+  "family": "support_case_type",
+  "candidates": 8808,
+  "conflicts_dropped": 0,
+  "items": 8717,
+  "splits": {
+   "train": 7009,
+   "validation": 869,
+   "test": 839
+  },
+  "labels": {
+   "missing": 375,
+   "recover_username": 336,
+   "reset_2fa": 323,
+   "recover_password": 311,
+   "credit_card": 256,
+   "boots": 254,
+   "search_results": 250,
+   "slow_speed": 245,
+   "jacket": 244,
+   "shopping_cart": 241,
+   "shirt": 232,
+   "jeans": 229,
+   "membership": 223,
+   "timing": 210,
+   "cost": 210,
+   "pricing": 207,
+   "policy": 186,
+   "return_size": 186,
+   "manage_dispute_bill": 178,
+   "return_color": 168,
+   "manage_extension": 160,
+   "manage": 158,
+   "refund_status": 157,
+   "refund_update": 156,
+   "return_stain": 156,
+   "refund_initiate": 151,
+   "status_due_date": 148,
+   "status_due_amount": 146,
+   "bad_price_competitor": 141,
+   "manage_pay_bill": 138,
+   "bad_price_yesterday": 133,
+   "promo_code_invalid": 131,
+   "status_quantity": 130,
+   "status_mystery_fee": 129,
+   "manage_create": 128,
+   "mistimed_billing_never_bought": 125,
+   "status_delivery_time": 124,
+   "out_of_stock_one_item": 118,
+   "status_payment_method": 113,
+   "manage_upgrade": 111,
+   "status_service_removed": 110,
+   "mistimed_billing_already_returned": 109,
+   "manage_downgrade": 108,
+   "promo_code_out_of_date": 108,
+   "status_credit_missing": 107,
+   "status_service_added": 102,
+   "out_of_stock_general": 100,
+   "manage_cancel": 94,
+   "status_shipping_question": 87,
+   "manage_change_name": 50,
+   "manage_change_address": 49,
+   "manage_change_phone": 46,
+   "manage_payment_method": 30
+  },
+  "natural_labels": {
+   "missing": 466,
+   "recover_username": 336,
+   "reset_2fa": 323,
+   "recover_password": 311,
+   "credit_card": 256,
+   "boots": 254,
+   "search_results": 250,
+   "slow_speed": 245,
+   "jacket": 244,
+   "shopping_cart": 241,
+   "shirt": 232,
+   "jeans": 229,
+   "membership": 223,
+   "cost": 210,
+   "timing": 210,
+   "pricing": 207,
+   "return_size": 186,
+   "policy": 186,
+   "manage_dispute_bill": 178,
+   "return_color": 168,
+   "manage_extension": 160,
+   "manage": 158,
+   "refund_status": 157,
+   "return_stain": 156,
+   "refund_update": 156,
+   "refund_initiate": 151,
+   "status_due_date": 148,
+   "status_due_amount": 146,
+   "bad_price_competitor": 141,
+   "manage_pay_bill": 138,
+   "bad_price_yesterday": 133,
+   "promo_code_invalid": 131,
+   "status_quantity": 130,
+   "status_mystery_fee": 129,
+   "manage_create": 128,
+   "mistimed_billing_never_bought": 125,
+   "status_delivery_time": 124,
+   "out_of_stock_one_item": 118,
+   "status_payment_method": 113,
+   "manage_upgrade": 111,
+   "status_service_removed": 110,
+   "mistimed_billing_already_returned": 109,
+   "promo_code_out_of_date": 108,
+   "manage_downgrade": 108,
+   "status_credit_missing": 107,
+   "status_service_added": 102,
+   "out_of_stock_general": 100,
+   "manage_cancel": 94,
+   "status_shipping_question": 87,
+   "manage_change_name": 50,
+   "manage_change_address": 49,
+   "manage_change_phone": 46,
+   "manage_payment_method": 30
+  }
+ },
+ "record_disposal_due": {
+  "family": "record_disposal_due",
+  "candidates": 6898,
+  "conflicts_dropped": 0,
+  "items": 6898,
+  "splits": {
+   "train": 5544,
+   "validation": 686,
+   "test": 668
+  },
+  "labels": {
+   "keep": 3478,
+   "destroy": 2796,
+   "archives": 624
+  },
+  "natural_labels": {
+   "keep": 3478,
+   "destroy": 2796,
+   "archives": 624
+  }
+ },
+ "spreadsheet_formula_result": {
+  "family": "spreadsheet_formula_result",
+  "candidates": 12729,
+  "conflicts_dropped": 0,
+  "items": 12000,
+  "splits": {
+   "train": 9629,
+   "test": 1192,
+   "validation": 1179
+  },
+  "labels": {
+   "B": 2465,
+   "A": 2462,
+   "C": 2449,
+   "D": 2441,
+   "E": 2183
+  },
+  "natural_labels": {
+   "A": 2634,
+   "B": 2619,
+   "C": 2598,
+   "D": 2572,
+   "E": 2306
+  }
+ },
+ "document_kind": {
+  "family": "document_kind",
+  "candidates": 27762,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19050,
+   "test": 2507,
+   "validation": 2443
+  },
+  "labels": {
+   "form": 3330,
+   "news": 1890,
+   "safety": 1828,
+   "parliament": 1667,
+   "policy": 1103,
+   "consultation": 1090,
+   "guidance": 1088,
+   "correspondence": 1060,
+   "treaty": 1056,
+   "corporate": 1053,
+   "statistics": 1041,
+   "research": 1041,
+   "transparency": 1029,
+   "foi": 999,
+   "speech": 932,
+   "decision": 915,
+   "impact": 907,
+   "case_study": 781,
+   "service": 439,
+   "article": 377,
+   "map": 374
+  },
+  "natural_labels": {
+   "news": 0.3371,
+   "speech": 0.047,
+   "parliament": 0.0109,
+   "article": 0.002,
+   "guidance": 0.0878,
+   "form": 0.0168,
+   "policy": 0.0532,
+   "consultation": 0.0221,
+   "impact": 0.0067,
+   "statistics": 0.0815,
+   "research": 0.0628,
+   "corporate": 0.0546,
+   "transparency": 0.0789,
+   "foi": 0.0425,
+   "correspondence": 0.0258,
+   "decision": 0.0458,
+   "safety": 0.0081,
+   "case_study": 0.0071,
+   "treaty": 0.006,
+   "service": 0.0017,
+   "map": 0.0015
+  }
+ },
+ "retention_period": {
+  "family": "retention_period",
+  "candidates": 5023,
+  "conflicts_dropped": 3,
+  "items": 4837,
+  "splits": {
+   "train": 3891,
+   "validation": 468,
+   "test": 478
+  },
+  "labels": {
+   "3": 1389,
+   "1": 1292,
+   "2": 547,
+   "4": 486,
+   "0": 463,
+   "6": 337,
+   "5": 323
+  },
+  "natural_labels": {
+   "3": 1561,
+   "1": 1292,
+   "2": 547,
+   "4": 486,
+   "0": 463,
+   "6": 337,
+   "5": 323
+  }
+ },
+ "real_travel_claim_total": {
+  "family": "real_travel_claim_total",
+  "candidates": 2312,
+  "conflicts_dropped": 0,
+  "items": 1812,
+  "splits": {
+   "train": 1468,
+   "test": 190,
+   "validation": 154
+  },
+  "labels": {
+   "yes": 906,
+   "no": 906
+  },
+  "natural_labels": {
+   "yes": 1406,
+   "no": 906
+  }
+ },
+ "per_diem_total": {
+  "family": "per_diem_total",
+  "candidates": 5422,
+  "conflicts_dropped": 0,
+  "items": 5422,
+  "splits": {
+   "train": 4213,
+   "test": 485,
+   "validation": 724
+  },
+  "labels": {
+   "D": 1134,
+   "E": 1076,
+   "B": 1075,
+   "C": 1069,
+   "A": 1068
+  },
+  "natural_labels": {
+   "D": 1134,
+   "E": 1076,
+   "B": 1075,
+   "C": 1069,
+   "A": 1068
+  }
+ },
+ "meeting_invite_check": {
+  "family": "meeting_invite_check",
+  "candidates": 21303,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "train": 15921,
+   "validation": 2046,
+   "test": 2033
+  },
+  "labels": {
+   "date": 5521,
+   "right": 5477,
+   "start": 5389,
+   "end": 2358,
+   "silent": 1255
+  },
+  "natural_labels": {
+   "date": 5860,
+   "right": 5847,
+   "start": 5788,
+   "end": 2482,
+   "silent": 1320
+  }
+ },
+ "meeting_local_time": {
+  "family": "meeting_local_time",
+  "candidates": 11890,
+  "conflicts_dropped": 0,
+  "items": 9000,
+  "splits": {
+   "train": 7211,
+   "test": 931,
+   "validation": 858
+  },
+  "labels": {
+   "A": 1874,
+   "E": 1815,
+   "D": 1784,
+   "B": 1764,
+   "C": 1763
+  },
+  "natural_labels": {
+   "E": 2463,
+   "A": 2442,
+   "D": 2349,
+   "B": 2331,
+   "C": 2301
+  }
+ },
+ "real_meeting_weekday": {
+  "family": "real_meeting_weekday",
+  "candidates": 1106,
+  "conflicts_dropped": 0,
+  "items": 780,
+  "splits": {
+   "train": 617,
+   "test": 84,
+   "validation": 79
+  },
+  "labels": {
+   "no": 390,
+   "yes": 390
+  },
+  "natural_labels": {
+   "yes": 716,
+   "no": 390
+  }
+ },
+ "translation_matches": {
+  "family": "translation_matches",
+  "candidates": 6986,
+  "conflicts_dropped": 0,
+  "items": 6584,
+  "splits": {
+   "train": 5254,
+   "test": 657,
+   "validation": 673
+  },
+  "labels": {
+   "yes": 3292,
+   "no": 3292
+  },
+  "natural_labels": {
+   "no": 3514,
+   "yes": 3292
+  }
+ },
+ "support_request_queue": {
+  "family": "support_request_queue",
+  "candidates": 48274,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19195,
+   "test": 2397,
+   "validation": 2408
+  },
+  "labels": {
+   "cooking": 658,
+   "webapps": 644,
+   "money": 643,
+   "gaming": 641,
+   "boardgames": 639,
+   "travel": 635,
+   "sharepoint": 631,
+   "mechanics": 626,
+   "workplace": 625,
+   "networkengineering": 625,
+   "diy": 623,
+   "raspberrypi": 622,
+   "music": 619,
+   "fitness": 618,
+   "graphicdesign": 615,
+   "android": 614,
+   "photo": 611,
+   "bicycles": 607,
+   "gardening": 604,
+   "softwarerecs": 600,
+   "apple": 600,
+   "parenting": 600,
+   "ux": 599,
+   "academia": 593,
+   "expatriates": 593,
+   "pm": 587,
+   "writers": 586,
+   "outdoors": 585,
+   "homebrew": 582,
+   "sound": 581,
+   "pets": 581,
+   "wordpress": 580,
+   "interpersonal": 567,
+   "lifehacks": 559,
+   "webmasters": 559,
+   "law": 557,
+   "movies": 510,
+   "crafts": 504,
+   "hardwarerecs": 426,
+   "freelancing": 395,
+   "ebooks": 210,
+   "genealogy": 146
+  },
+  "natural_labels": {
+   "academia": 0.0342,
+   "android": 0.0457,
+   "apple": 0.1008,
+   "bicycles": 0.0163,
+   "boardgames": 0.0108,
+   "cooking": 0.0213,
+   "crafts": 0.0018,
+   "diy": 0.066,
+   "ebooks": 0.0012,
+   "expatriates": 0.0061,
+   "fitness": 0.008,
+   "freelancing": 0.0016,
+   "gaming": 0.0787,
+   "gardening": 0.0139,
+   "genealogy": 0.0029,
+   "graphicdesign": 0.0284,
+   "hardwarerecs": 0.0034,
+   "homebrew": 0.0048,
+   "interpersonal": 0.0031,
+   "law": 0.0227,
+   "lifehacks": 0.0024,
+   "mechanics": 0.0213,
+   "money": 0.0303,
+   "movies": 0.0179,
+   "music": 0.0201,
+   "networkengineering": 0.013,
+   "outdoors": 0.0048,
+   "parenting": 0.0054,
+   "pets": 0.0065,
+   "photo": 0.021,
+   "pm": 0.005,
+   "raspberrypi": 0.0296,
+   "sharepoint": 0.08,
+   "softwarerecs": 0.0178,
+   "sound": 0.0078,
+   "travel": 0.0381,
+   "ux": 0.0255,
+   "webapps": 0.0265,
+   "webmasters": 0.0298,
+   "wordpress": 0.0904,
+   "workplace": 0.025,
+   "writers": 0.0099
+  }
+ },
+ "support_request_moved": {
+  "family": "support_request_moved",
+  "candidates": 12033,
+  "conflicts_dropped": 1,
+  "items": 6121,
+  "splits": {
+   "test": 631,
+   "train": 4853,
+   "validation": 637
+  },
+  "labels": {
+   "expatriates": 350,
+   "diy": 350,
+   "webmasters": 350,
+   "android": 350,
+   "sharepoint": 350,
+   "apple": 350,
+   "webapps": 350,
+   "softwarerecs": 350,
+   "wordpress": 350,
+   "raspberrypi": 340,
+   "graphicdesign": 312,
+   "law": 278,
+   "mechanics": 246,
+   "gardening": 214,
+   "ux": 205,
+   "writers": 183,
+   "workplace": 175,
+   "academia": 128,
+   "travel": 94,
+   "money": 94,
+   "gaming": 91,
+   "networkengineering": 77,
+   "outdoors": 72,
+   "cooking": 70,
+   "pm": 61,
+   "hardwarerecs": 40,
+   "sound": 40,
+   "photo": 35,
+   "music": 35,
+   "freelancing": 30,
+   "bicycles": 23,
+   "boardgames": 21,
+   "pets": 20,
+   "crafts": 16,
+   "fitness": 15,
+   "lifehacks": 12,
+   "movies": 10,
+   "parenting": 9,
+   "interpersonal": 9,
+   "ebooks": 8,
+   "homebrew": 8
+  },
+  "natural_labels": {
+   "android": 1434,
+   "webapps": 1428,
+   "webmasters": 1383,
+   "apple": 1378,
+   "expatriates": 881,
+   "wordpress": 772,
+   "diy": 715,
+   "sharepoint": 569,
+   "softwarerecs": 500,
+   "raspberrypi": 340,
+   "graphicdesign": 312,
+   "law": 278,
+   "mechanics": 246,
+   "gardening": 214,
+   "ux": 205,
+   "writers": 183,
+   "workplace": 175,
+   "academia": 128,
+   "money": 94,
+   "travel": 94,
+   "gaming": 91,
+   "networkengineering": 77,
+   "outdoors": 72,
+   "cooking": 70,
+   "pm": 61,
+   "hardwarerecs": 40,
+   "sound": 40,
+   "music": 35,
+   "photo": 35,
+   "freelancing": 30,
+   "bicycles": 23,
+   "boardgames": 21,
+   "pets": 20,
+   "crafts": 16,
+   "fitness": 15,
+   "lifehacks": 12,
+   "movies": 10,
+   "interpersonal": 9,
+   "parenting": 9,
+   "ebooks": 8,
+   "homebrew": 8
+  }
+ },
+ "support_request_closed": {
+  "family": "support_request_closed",
+  "candidates": 82223,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19172,
+   "validation": 2364,
+   "test": 2464
+  },
+  "labels": {
+   "kept": 12000,
+   "off_topic": 6492,
+   "rework": 3869,
+   "opinion": 1639
+  },
+  "natural_labels": {
+   "kept": 0.9541,
+   "off_topic": 0.0261,
+   "rework": 0.0137,
+   "opinion": 0.0061
+  }
+ },
+ "support_same_question": {
+  "family": "support_same_question",
+  "candidates": 15318,
+  "conflicts_dropped": 0,
+  "items": 15318,
+  "splits": {
+   "validation": 1553,
+   "train": 12036,
+   "test": 1729
+  },
+  "labels": {
+   "E": 3112,
+   "D": 3103,
+   "C": 3051,
+   "B": 3032,
+   "A": 3020
+  },
+  "natural_labels": {
+   "E": 3112,
+   "D": 3103,
+   "C": 3051,
+   "B": 3032,
+   "A": 3020
+  }
+ },
+ "support_reply_match": {
+  "family": "support_reply_match",
+  "candidates": 42749,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19176,
+   "validation": 2389,
+   "test": 2435
+  },
+  "labels": {
+   "C": 4962,
+   "D": 4882,
+   "E": 4797,
+   "A": 4695,
+   "B": 4664
+  },
+  "natural_labels": {
+   "C": 8677,
+   "D": 8658,
+   "E": 8550,
+   "B": 8438,
+   "A": 8426
+  }
+ },
+ "merge_company_records": {
+  "family": "merge_company_records",
+  "candidates": 5051,
+  "conflicts_dropped": 0,
+  "items": 4174,
+  "splits": {
+   "test": 395,
+   "train": 3397,
+   "validation": 382
+  },
+  "labels": {
+   "no": 2087,
+   "yes": 2087
+  },
+  "natural_labels": {
+   "yes": 2951,
+   "no": 2087
+  }
+ },
+ "typed_record_check": {
+  "family": "typed_record_check",
+  "candidates": 9244,
+  "conflicts_dropped": 0,
+  "items": 9134,
+  "splits": {
+   "validation": 885,
+   "test": 952,
+   "train": 7297
+  },
+  "labels": {
+   "yes": 4567,
+   "no": 4567
+  },
+  "natural_labels": {
+   "yes": 4675,
+   "no": 4567
+  }
+ }
+}

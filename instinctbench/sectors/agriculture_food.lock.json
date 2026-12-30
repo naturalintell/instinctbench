@@ -1,0 +1,118 @@
+{
+ "epa-ppis": {
+  "retrieved": "2026-12-30",
+  "rows": 102987,
+  "bytes": 11727473,
+  "sha256": "e10adba7baa1861f8f1976a6808f8dbaecba8e7cdb0189e494852baffb1a1782",
+  "addresses": [
+   "https://www3.epa.gov/pesticides/PPISdata/chemname.zip",
+   "https://www3.epa.gov/pesticides/PPISdata/pestname.zip",
+   "https://www3.epa.gov/pesticides/PPISdata/sitename.zip",
+   "https://www3.epa.gov/pesticides/PPISdata/formname.zip",
+   "https://www3.epa.gov/pesticides/PPISdata/typename.zip"
+  ],
+  "address_count": 10
+ },
+ "fulton-food-violation-comments": {
+  "retrieved": "2026-12-30",
+  "rows": 78786,
+  "bytes": 4231865,
+  "sha256": "f8d5226037895b1e7769ef77bbe238e8f6810d6f529e1c3280952b5479e07f9d",
+  "addresses": [
+   "https://data.fultoncountyga.gov/resource/eyfj-j5ac.csv?%24select=inspection_id%2Citem_number%2Cobservations%2Cdate%2Cpermit_number%2Cpurpose&%24order=%3Aid&%24limit=2000000"
+  ],
+  "address_count": 1
+ },
+ "king-county-food-inspections": {
+  "retrieved": "2026-12-30",
+  "rows": 114194,
+  "bytes": 1040216,
+  "sha256": "6ace4d6492c0a8ae8eda1eb5ab4a3eddaaefcb7a5c45bbede05bae37efe97e2a",
+  "addresses": [
+   "https://data.kingcounty.gov/resource/r878-4sxa.csv?%24select=business_id%2Cinspection_serial_num%2Cinspection_date%2Cclassification%2Cinspection_type%2Cinspection_score%2Cinspection_result%2Cinspection_closed_business%2Cseating_range%2Crisk_category%2Cviolation_type%2Cviolation_description%2Cviolation_points&%24order=%3Aid&%24limit=2000000"
+  ],
+  "address_count": 1
+ },
+ "nyc-restaurant-inspections": {
+  "retrieved": "2026-12-30",
+  "rows": 292112,
+  "bytes": 2581599,
+  "sha256": "d82a73e179c9e931f4455fc82e5512eec0d636d93ece078236dbfc842b03e4e3",
+  "addresses": [
+   "https://data.cityofnewyork.us/resource/43nn-pn8j.csv?%24select=camis%2Cboro%2Ccuisine_description%2Cinspection_date%2Cinspection_type%2Caction%2Cviolation_code%2Cviolation_description%2Ccritical_flag%2Cscore%2Cgrade&%24order=%3Aid&%24limit=2000000&%24where=inspection_date%3E%271950-01-01%27"
+  ],
+  "address_count": 1
+ },
+ "openfda-food-enforcement": {
+  "retrieved": "2026-12-30",
+  "rows": 29717,
+  "bytes": 3090073,
+  "sha256": "e8ea76e173de69fa150c9ed704625edd4e7cc701fd25f1b6dc84f101692d2975",
+  "addresses": [
+   "https://download.open.fda.gov/food/enforcement/food-enforcement-0001-of-0001.json.zip"
+  ],
+  "address_count": 1
+ },
+ "openfda-food-event-products": {
+  "retrieved": "2026-12-30",
+  "rows": 238208,
+  "bytes": 2969571,
+  "sha256": "b7ba8c7a774cd7cb2ce4cf33b600aa163c28c403eecda92895ed61da1654ff1d",
+  "addresses": [
+   "https://download.open.fda.gov/food/event/food-event-0001-of-0001.json.zip"
+  ],
+  "address_count": 1
+ },
+ "rappelconso-food": {
+  "retrieved": "2026-12-30",
+  "rows": 14878,
+  "bytes": 841383,
+  "sha256": "6b1d1ca383951dfecea9b3ef59821e9f670ee4a9b48e429951c9f4d543240ae5",
+  "addresses": [
+   "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-trie/exports/csv?delimiter=%3B&where=categorie_produit%3D%22alimentation%22"
+  ],
+  "address_count": 1
+ },
+ "usda-fgis-export-grain": {
+  "retrieved": "2026-12-30",
+  "rows": 225485,
+  "bytes": 3974032,
+  "sha256": "8728cef4af61733a95e2401d560e1472d48514a61a5d41396e922c58b3366983",
+  "addresses": [
+   "https://fgisonline.ams.usda.gov/exportgrainreport/CY2000.csv",
+   "https://fgisonline.ams.usda.gov/exportgrainreport/CY2001.csv",
+   "https://fgisonline.ams.usda.gov/exportgrainreport/CY2002.csv",
+   "https://fgisonline.ams.usda.gov/exportgrainreport/CY2003.csv",
+   "https://fgisonline.ams.usda.gov/exportgrainreport/CY2004.csv"
+  ],
+  "address_count": 27
+ },
+ "usda-lmr-cattle": {
+  "retrieved": "2026-12-30",
+  "rows": 220502,
+  "bytes": 2493376,
+  "sha256": "6f41b537978371b2e30463cd4c5456e7cbc0a80968244e70f862a1ad9d05b4b2",
+  "addresses": [
+   "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2466/Detail?q=report_date=01/01/2010:12/31/2010",
+   "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2466/Detail?q=report_date=01/01/2011:12/31/2011",
+   "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2466/Detail?q=report_date=01/01/2012:12/31/2012",
+   "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2466/Detail?q=report_date=01/01/2013:12/31/2013",
+   "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2466/Detail?q=report_date=01/01/2014:12/31/2014"
+  ],
+  "address_count": 119
+ },
+ "usda-pesticide-data-program": {
+  "retrieved": "2026-12-30",
+  "rows": 284702,
+  "bytes": 1231043,
+  "sha256": "298b85e8638148b9a2f0372040ac4abb0bfb1a6046db385c3105c295efb9e0e8",
+  "addresses": [
+   "https://www.ams.usda.gov/sites/default/files/media/2014PDPDatabase.zip",
+   "https://www.ams.usda.gov/sites/default/files/media/2015PDPDatabase.ZIP",
+   "https://www.ams.usda.gov/sites/default/files/media/2016PDPDatabase.ZIP",
+   "https://www.ams.usda.gov/sites/default/files/media/2017PDPDatabase.ZIP",
+   "https://www.ams.usda.gov/sites/default/files/media/2018PDPDatabase.zip"
+  ],
+  "address_count": 12
+ }
+}

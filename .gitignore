@@ -11,3 +11,5 @@ results/runs/*.batch.json
 .DS_Store
 paper/tex/
 build/
+data/base/
+data/tmp/

@@ -1,0 +1,108 @@
+{
+ "recall_same_defect_two_countries": {
+  "test_n": 251,
+  "majority": 0.5259,
+  "words": 0.6693
+ },
+ "recall_covers_vehicle": {
+  "test_n": 1375,
+  "majority": 0.5062,
+  "words": 0.5542,
+  "numbers": 0.5287
+ },
+ "mot_worst_defect": {
+  "test_n": 608,
+  "majority": 0.3322,
+  "words": 0.773
+ },
+ "mot_fails_next_year": {
+  "test_n": 1500,
+  "majority": 0.6053,
+  "words": 0.5927
+ },
+ "truck_out_of_service": {
+  "test_n": 1500,
+  "majority": 0.5133,
+  "words": 0.9187
+ },
+ "carrier_maintenance_measure": {
+  "test_n": 566,
+  "majority": 0.2191,
+  "overlap": 0.2138
+ },
+ "driver_hours_limit": {
+  "test_n": 907,
+  "majority": 0.2602,
+  "words": 0.4939,
+  "numbers": 0.538
+ },
+ "rail_accident_cause": {
+  "test_n": 1500,
+  "majority": 0.1107,
+  "words": 0.7153
+ },
+ "aviation_accident_event": {
+  "test_n": 714,
+  "majority": 0.112,
+  "words": 0.5854
+ },
+ "aviation_probable_cause": {
+  "test_n": 666,
+  "majority": 0.2177,
+  "overlap": 0.7808
+ },
+ "shipping_paper_matches_table": {
+  "test_n": 890,
+  "majority": 0.509,
+  "words": 0.5303,
+  "numbers": 0.5191
+ },
+ "dangerous_goods_segregation": {
+  "test_n": 1205,
+  "majority": 0.3477,
+  "words": 0.7386,
+  "numbers": 0.3477
+ },
+ "tariff_ruling_chapter": {
+  "test_n": 451,
+  "majority": 0.0554,
+  "words": 0.7517
+ },
+ "tariff_ruling_code": {
+  "test_n": 596,
+  "majority": 0.193,
+  "overlap": 0.4832
+ },
+ "import_duty_due": {
+  "test_n": 1422,
+  "majority": 0.2159,
+  "overlap": 0.1969
+ },
+ "flight_arrives_late": {
+  "test_n": 1500,
+  "majority": 0.5193,
+  "words": 0.6733
+ },
+ "flight_times_wrong_entry": {
+  "test_n": 1500,
+  "majority": 0.2107,
+  "words": 0.216,
+  "numbers": 0.3087
+ },
+ "alternate_airport_needed": {
+  "test_n": 1500,
+  "majority": 0.5147,
+  "words": 0.638,
+  "numbers": 0.6473
+ },
+ "arrival_weather_turns_low": {
+  "test_n": 1294,
+  "majority": 0.6082,
+  "words": 0.796
+ },
+ "customs_entry_missing_fact": {
+  "test_n": 1123,
+  "majority": 0.2226,
+  "overlap": 0.2947
+ }
+}

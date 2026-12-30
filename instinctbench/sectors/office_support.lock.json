@@ -1,0 +1,133 @@
+{
+ "asapp-abcd-dialogues": {
+  "retrieved": "2026-12-30",
+  "rows": 10043,
+  "bytes": 2890666,
+  "sha256": "cf7fe6da9ed6dbed5631cee36c003006c76e9692ab74ef1250b52433b15d7dcb",
+  "addresses": [
+   "https://raw.githubusercontent.com/asappresearch/abcd/master/data/abcd_v1.1.json.gz",
+   "https://raw.githubusercontent.com/asappresearch/abcd/master/data/guidelines.json"
+  ],
+  "address_count": 2
+ },
+ "canada-dataset-descriptions": {
+  "retrieved": "2026-12-30",
+  "rows": 36393,
+  "bytes": 7832542,
+  "sha256": "36947c49910fdaeea280c6792db41ced411103a823a34a059d1c07c347bf15f9",
+  "addresses": [
+   "https://open.canada.ca/data/api/3/action/package_search?rows=1000&start=0&sort=metadata_created+asc&fq=jurisdiction:federal",
+   "https://open.canada.ca/data/api/3/action/package_search?rows=1000&start=1000&sort=metadata_created+asc&fq=jurisdiction:federal",
+   "https://open.canada.ca/data/api/3/action/package_search?rows=1000&start=2000&sort=metadata_created+asc&fq=jurisdiction:federal",
+   "https://open.canada.ca/data/api/3/action/package_search?rows=1000&start=3000&sort=metadata_created+asc&fq=jurisdiction:federal",
+   "https://open.canada.ca/data/api/3/action/package_search?rows=1000&start=4000&sort=metadata_created+asc&fq=jurisdiction:federal"
+  ],
+  "address_count": 37
+ },
+ "canada-travel-expenses": {
+  "retrieved": "2026-12-30",
+  "rows": 159822,
+  "bytes": 6623787,
+  "sha256": "7de51fad8fe0bbdd0e5bfcbe2e62618aa430703e37cfbe5172c88f48842576bb",
+  "addresses": [
+   "https://open.canada.ca/data/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce/resource/8282db2a-878f-475c-af10-ad56aa8fa72c/download/travelq.csv"
+  ],
+  "address_count": 1
+ },
+ "federal-register-meeting-notices": {
+  "retrieved": "2026-12-30",
+  "rows": 110815,
+  "bytes": 11992883,
+  "sha256": "9b6d2bdd650e5eab89076805bf2feb0a2b48bd0ebb361bdaca07c8572244161f",
+  "addresses": [
+   "https://www.federalregister.gov/api/v1/documents.json?per_page=1000&page=1&conditions[type][]=NOTICE&conditions[term]=meeting&conditions[publication_date][gte]=2003-01-01&conditions[publication_date][lte]=2003-03-31&fields[]=document_number&fields[]=title&fields[]=dates&fields[]=action&fields[]=abstract&fields[]=publication_date&fields[]=html_url&fields[]=agency_names",
+   "https://www.federalregister.gov/api/v1/documents.json?per_page=1000&page=2&conditions[type][]=NOTICE&conditions[term]=meeting&conditions[publication_date][gte]=2003-01-01&conditions[publication_date][lte]=2003-03-31&fields[]=document_number&fields[]=title&fields[]=dates&fields[]=action&fields[]=abstract&fields[]=publication_date&fields[]=html_url&fields[]=agency_names",
+   "https://www.federalregister.gov/api/v1/documents.json?per_page=1000&page=1&conditions[type][]=NOTICE&conditions[term]=meeting&conditions[publication_date][gte]=2003-04-01&conditions[publication_date][lte]=2003-06-30&fields[]=document_number&fields[]=title&fields[]=dates&fields[]=action&fields[]=abstract&fields[]=publication_date&fields[]=html_url&fields[]=agency_names",
+   "https://www.federalregister.gov/api/v1/documents.json?per_page=1000&page=2&conditions[type][]=NOTICE&conditions[term]=meeting&conditions[publication_date][gte]=2003-04-01&conditions[publication_date][lte]=2003-06-30&fields[]=document_number&fields[]=title&fields[]=dates&fields[]=action&fields[]=abstract&fields[]=publication_date&fields[]=html_url&fields[]=agency_names",
+   "https://www.federalregister.gov/api/v1/documents.json?per_page=1000&page=1&conditions[type][]=NOTICE&conditions[term]=meeting&conditions[publication_date][gte]=2003-07-01&conditions[publication_date][lte]=2003-09-30&fields[]=document_number&fields[]=title&fields[]=dates&fields[]=action&fields[]=abstract&fields[]=publication_date&fields[]=html_url&fields[]=agency_names"
+  ],
+  "address_count": 191
+ },
+ "gleif-lei-duplicates": {
+  "retrieved": "2026-12-30",
+  "rows": 16616,
+  "bytes": 939545,
+  "sha256": "03514d24e839d6f7788af1e44760c02f8885fb8d343f716e0a8af9e1f1bd81ba",
+  "addresses": [
+   "https://api.gleif.org/api/v1/lei-records?filter%5Bregistration.status%5D=DUPLICATE&page%5Bsize%5D=200&page%5Bnumber%5D=1",
+   "https://api.gleif.org/api/v1/lei-records?filter%5Bregistration.status%5D=DUPLICATE&page%5Bsize%5D=200&page%5Bnumber%5D=2",
+   "https://api.gleif.org/api/v1/lei-records?filter%5Bregistration.status%5D=DUPLICATE&page%5Bsize%5D=200&page%5Bnumber%5D=3",
+   "https://api.gleif.org/api/v1/lei-records?filter%5Bregistration.status%5D=DUPLICATE&page%5Bsize%5D=200&page%5Bnumber%5D=4",
+   "https://api.gleif.org/api/v1/lei-records?filter%5Bregistration.status%5D=DUPLICATE&page%5Bsize%5D=200&page%5Bnumber%5D=5"
+  ],
+  "address_count": 1655
+ },
+ "gov-uk-publications": {
+  "retrieved": "2026-12-30",
+  "rows": 37086,
+  "bytes": 13796523,
+  "sha256": "dc775e346da5fb08140cbd9ffc4ff9b94ff8a00c8712543d67bd40bb1b12d949",
+  "addresses": [
+   "https://www.gov.uk/api/search.json?fields=title,description,link,public_timestamp,indexable_content&count=250&start=0&order=-public_timestamp&filter_content_store_document_type=press_release",
+   "https://www.gov.uk/api/search.json?fields=title,description,link,public_timestamp,indexable_content&count=250&start=250&order=-public_timestamp&filter_content_store_document_type=press_release",
+   "https://www.gov.uk/api/search.json?fields=title,description,link,public_timestamp,indexable_content&count=250&start=500&order=-public_timestamp&filter_content_store_document_type=press_release",
+   "https://www.gov.uk/api/search.json?fields=title,description,link,public_timestamp,indexable_content&count=250&start=750&order=-public_timestamp&filter_content_store_document_type=press_release",
+   "https://www.gov.uk/api/search.json?fields=title,description,link,public_timestamp,indexable_content&count=250&start=1000&order=-public_timestamp&filter_content_store_document_type=press_release"
+  ],
+  "address_count": 154
+ },
+ "gsa-per-diem-rates": {
+  "retrieved": "2026-12-30",
+  "rows": 4643,
+  "bytes": 29210,
+  "sha256": "6f44f2c4ed1054b35e9b98ccc87e7552105610acceb0249979cae40ed03e8b3c",
+  "addresses": [
+   "https://www.gsa.gov/system/files/FY2021_PerDiemMasterRatesFile.xlsx",
+   "https://www.gsa.gov/system/files/FY2022_PerDiemMasterRatesFile.xlsx",
+   "https://www.gsa.gov/system/files/FY2023_PerDiemMasterRatesFile.xlsx",
+   "https://www.gsa.gov/system/files/FY2024_PerDiemMasterRatesFile_correction.xlsx",
+   "https://www.gsa.gov/system/files/FY2025_PerDiemMasterRatesFile.xlsx"
+  ],
+  "address_count": 7
+ },
+ "stack-exchange-dump-2024-04": {
+  "retrieved": "2026-12-30",
+  "rows": 148130,
+  "bytes": 59168407,
+  "sha256": "cc3ac75704eecd583de0a4b04d8aff98d81a4d478a4c2907c57c84760ac8df27",
+  "addresses": [
+   "https://archive.org/download/stackexchange/webapps.stackexchange.com.7z",
+   "https://archive.org/download/stackexchange/android.stackexchange.com.7z",
+   "https://archive.org/download/stackexchange/apple.stackexchange.com.7z",
+   "https://archive.org/download/stackexchange/sharepoint.stackexchange.com.7z",
+   "https://archive.org/download/stackexchange/workplace.stackexchange.com.7z"
+  ],
+  "address_count": 42
+ },
+ "texas-retention-schedules": {
+  "retrieved": "2026-12-30",
+  "rows": 2878,
+  "bytes": 211026,
+  "sha256": "e1f7ae26a6ab3883356e2a2d7777ac6409c925810f9e09b5ae03bbecbc3ade11",
+  "addresses": [
+   "https://data.texas.gov/resource/qf2n-igjr.json?$limit=5000&$order=:id",
+   "https://data.texas.gov/resource/f6ng-hrgc.json?$limit=5000&$order=:id",
+   "https://data.texas.gov/resource/dfmk-62hi.json?$limit=5000&$order=:id"
+  ],
+  "address_count": 3
+ },
+ "washington-retention-schedules": {
+  "retrieved": "2026-12-30",
+  "rows": 4294,
+  "bytes": 515057,
+  "sha256": "05cc12fdf61ef5754052e3b6cdeb6d54f38ead83b8254a32bb1e7e739cc4b964",
+  "addresses": [
+   "https://www.sos.wa.gov/archives/help-government-agencies/records-retention-schedules",
+   "https://www.sos.wa.gov/sites/default/files/2025-06/agricultural-commodity-commissions-records-retention-schedule.DOCX",
+   "https://www.sos.wa.gov/sites/default/files/2025-06/air-pollution-control-authorities-records-retention-schedule.DOCX",
+   "https://www.sos.wa.gov/sites/default/files/2025-06/animal-services-records-retention-schedule.DOCX",
+   "https://www.sos.wa.gov/sites/default/files/2025-06/board-for-volunteer-firefighters-and-reserve-officers-records-retention-schedule.docx"
+  ],
+  "address_count": 104
+ }
+}

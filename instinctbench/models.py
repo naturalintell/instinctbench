@@ -44,11 +44,17 @@ def spread(o, a, p):
     p = min(max(float(p), 0.0), 1.0); n = len(o)
     return {k: p if k == a else (1 - p) / (n - 1) for k in o}
 
+def levels(pr, o):
+    """Probabilities for the steps of a scale, given as a list or by position ("0", "1", ...), under the names of the options."""
+    if isinstance(pr, dict): pr = [pr[str(i)] for i in range(len(pr))]
+    if len(pr) != len(o): raise Fail("%d answers for %d options" % (len(pr), len(o)))
+    return dict(zip(o, pr))
+
 def decision(it, o):
     """One item as a question for OpenAI's Decisions API."""
     q = {"name": "q", "instructions": it["question"]}
     if it["type"] == "noul": return {**q, "type": "predicate", "instructions": "%s\nTrue: %s\nFalse: %s" % (it["question"], o["yes"], o["no"])}
-    if it["type"] == "score": return {**q, "type": "score", "levels": [{"label": x, "description": o[x]} for x in sorted(o)]}
+    if it["type"] == "score": return {**q, "type": "score", "levels": [{"label": x, "description": o[x]} for x in o]}
     return {**q, "type": "choice", "choices": [{"value": x, "description": v} for x, v in o.items()]}
 
 def call(cl, name, it, k):
@@ -57,7 +63,7 @@ def call(cl, name, it, k):
     if prov in ("typesafe", "local"):
         q = {"type": it["type"], "instructions": it["question"], "criteria": o}
         if it["type"] == "noul": q["criteria"] = {"true": o["yes"], "false": o["no"]}
-        if it["type"] == "score": q["criteria"] = [o[x] for x in sorted(o)]
+        if it["type"] == "score": q["criteria"] = list(o.values())      # the options of a scale are written from one end to the other; their names need not sort that way
         r = cl.post((os.environ.get("INSTINCTBENCH_URL", "http://127.0.0.1:8091") if prov == "local" else "https://api.typesafe.ai") + "/v1/systemone", headers={"Authorization": "Bearer " + k} if k else {}, json={"model": model, "state": it["state"], "questions": {"q": q}})
     elif prov == "anthropic":
         b = {"model": model, "max_tokens": 8000 if cfg["think"] else 200, "messages": [{"role": "user", "content": prompt(it)}], "output_config": {"format": {"type": "json_schema", "schema": schema(o)}}}
@@ -78,11 +84,11 @@ def call(cl, name, it, k):
     d = r.json()
     if prov in ("typesafe", "local"):
         a = d["answers"]["q"]; pr = {"yes": a["noul"], "no": 1 - a["noul"]} if it["type"] == "noul" else a["probabilities"]
-        if isinstance(pr, list): pr = dict(zip(sorted(o), pr))
+        if it["type"] == "score": pr = levels(pr, o)
         if set(pr) != set(o): raise Fail("unexpected answer keys %s" % list(pr)[:6])
         tin, tout, served = d["usage"]["input_tokens"], 0, d.get("model", model)
     elif prov == "openai-decisions":
-        a = d["answers"][0]; ks = sorted(o)
+        a = d["answers"][0]; ks = list(o)
         if a["type"] == "refusal": raise Fail("refused")
         pr = {"yes": a["probability"], "no": 1 - a["probability"]} if a["type"] == "predicate" else {ks[z["value"]] if a["type"] == "score" else z["value"]: z["probability"] for z in a["probabilities"]}
         if set(pr) != set(o): raise Fail("unexpected answer keys %s" % list(pr)[:6])

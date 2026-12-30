@@ -1,0 +1,607 @@
+{
+ "uk_occupation_code": {
+  "family": "uk_occupation_code",
+  "candidates": 30978,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19475,
+   "validation": 2255,
+   "test": 2270
+  },
+  "labels": {
+   "F": 4074,
+   "B": 4044,
+   "C": 3991,
+   "A": 3987,
+   "D": 3960,
+   "E": 3944
+  },
+  "natural_labels": {
+   "B": 5232,
+   "F": 5215,
+   "C": 5154,
+   "A": 5145,
+   "D": 5115,
+   "E": 5077
+  }
+ },
+ "job_training_level": {
+  "family": "job_training_level",
+  "candidates": 7007,
+  "conflicts_dropped": 0,
+  "items": 7007,
+  "splits": {
+   "test": 728,
+   "train": 5553,
+   "validation": 726
+  },
+  "labels": {
+   "2": 2197,
+   "4": 1310,
+   "1": 1268,
+   "3": 941,
+   "0": 672,
+   "5": 619
+  },
+  "natural_labels": {
+   "2": 2197,
+   "4": 1310,
+   "1": 1268,
+   "3": 941,
+   "0": 672,
+   "5": 619
+  }
+ },
+ "task_from_another_job": {
+  "family": "task_from_another_job",
+  "candidates": 7352,
+  "conflicts_dropped": 0,
+  "items": 7352,
+  "splits": {
+   "train": 5808,
+   "test": 800,
+   "validation": 744
+  },
+  "labels": {
+   "F": 1287,
+   "A": 1259,
+   "B": 1237,
+   "D": 1208,
+   "E": 1198,
+   "C": 1163
+  },
+  "natural_labels": {
+   "F": 1287,
+   "A": 1259,
+   "B": 1237,
+   "D": 1208,
+   "E": 1198,
+   "C": 1163
+  }
+ },
+ "apprenticeship_for_duties": {
+  "family": "apprenticeship_for_duties",
+  "candidates": 6804,
+  "conflicts_dropped": 0,
+  "items": 6784,
+  "splits": {
+   "test": 632,
+   "validation": 671,
+   "train": 5481
+  },
+  "labels": {
+   "C": 1170,
+   "B": 1161,
+   "D": 1154,
+   "E": 1138,
+   "A": 1117,
+   "F": 1044
+  },
+  "natural_labels": {
+   "C": 1170,
+   "B": 1161,
+   "D": 1154,
+   "E": 1138,
+   "A": 1117,
+   "F": 1044
+  }
+ },
+ "federal_job_series": {
+  "family": "federal_job_series",
+  "candidates": 43353,
+  "conflicts_dropped": 41,
+  "items": 20000,
+  "splits": {
+   "train": 16015,
+   "test": 2017,
+   "validation": 1968
+  },
+  "labels": {
+   "0201": 1143,
+   "0343": 1143,
+   "2210": 1143,
+   "0610": 1143,
+   "0185": 1122,
+   "0602": 945,
+   "0679": 919,
+   "0501": 809,
+   "1102": 757,
+   "0080": 654,
+   "0620": 638,
+   "0905": 584,
+   "0180": 548,
+   "0346": 479,
+   "0560": 461,
+   "0132": 402,
+   "1702": 386,
+   "0203": 377,
+   "2005": 370,
+   "0510": 365,
+   "0318": 364,
+   "0621": 354,
+   "0802": 344,
+   "0083": 304,
+   "0660": 291,
+   "0644": 267,
+   "0081": 266,
+   "1035": 265,
+   "0675": 254,
+   "0810": 247,
+   "0647": 246,
+   "0018": 235,
+   "1811": 209,
+   "1910": 197,
+   "0661": 195,
+   "2152": 186,
+   "0649": 183,
+   "1825": 175,
+   "2101": 168,
+   "0511": 159,
+   "2010": 151,
+   "0850": 131,
+   "0681": 109,
+   "1170": 108,
+   "0830": 104,
+   "0633": 100
+  },
+  "natural_labels": {
+   "0610": 4316,
+   "0343": 3927,
+   "2210": 3589,
+   "0201": 2056,
+   "0185": 1759,
+   "0602": 1510,
+   "0679": 1476,
+   "0501": 1277,
+   "1102": 1183,
+   "0620": 1007,
+   "0080": 968,
+   "0905": 907,
+   "0180": 862,
+   "0346": 784,
+   "0560": 731,
+   "0132": 627,
+   "1702": 611,
+   "0203": 602,
+   "2005": 594,
+   "0802": 568,
+   "0510": 564,
+   "0318": 559,
+   "0621": 546,
+   "0083": 512,
+   "0660": 457,
+   "0081": 430,
+   "0647": 416,
+   "0644": 396,
+   "1035": 395,
+   "0675": 386,
+   "0810": 381,
+   "0018": 377,
+   "0661": 349,
+   "1811": 333,
+   "2152": 296,
+   "1910": 289,
+   "0649": 283,
+   "2101": 278,
+   "1825": 276,
+   "2010": 264,
+   "0511": 255,
+   "0850": 190,
+   "0681": 186,
+   "0830": 177,
+   "1170": 167,
+   "0633": 159
+  }
+ },
+ "federal_job_grade": {
+  "family": "federal_job_grade",
+  "candidates": 48636,
+  "conflicts_dropped": 11,
+  "items": 20000,
+  "splits": {
+   "train": 16041,
+   "test": 1995,
+   "validation": 1964
+  },
+  "labels": {
+   "3": 7532,
+   "2": 5091,
+   "1": 4214,
+   "4": 3163
+  },
+  "natural_labels": {
+   "3": 17125,
+   "2": 11707,
+   "1": 9601,
+   "4": 7156
+  }
+ },
+ "vacancy_cancelled": {
+  "family": "vacancy_cancelled",
+  "candidates": 66269,
+  "conflicts_dropped": 21,
+  "items": 20000,
+  "splits": {
+   "train": 15841,
+   "test": 2131,
+   "validation": 2028
+  },
+  "labels": {
+   "no": 10200,
+   "yes": 9800
+  },
+  "natural_labels": {
+   "no": 50987,
+   "yes": 14301
+  }
+ },
+ "pay_gap_report_late": {
+  "family": "pay_gap_report_late",
+  "candidates": 48561,
+  "conflicts_dropped": 13,
+  "items": 6052,
+  "splits": {
+   "train": 4846,
+   "validation": 578,
+   "test": 628
+  },
+  "labels": {
+   "no": 3026,
+   "yes": 3026
+  },
+  "natural_labels": {
+   "no": 44647,
+   "yes": 3026
+  }
+ },
+ "real_pay_gap_contradiction": {
+  "family": "real_pay_gap_contradiction",
+  "candidates": 36895,
+  "conflicts_dropped": 0,
+  "items": 1632,
+  "splits": {
+   "validation": 165,
+   "train": 1309,
+   "test": 158
+  },
+  "labels": {
+   "yes": 816,
+   "no": 816
+  },
+  "natural_labels": {
+   "yes": 35659,
+   "no": 816
+  }
+ },
+ "injury_event_code": {
+  "family": "injury_event_code",
+  "candidates": 14139,
+  "conflicts_dropped": 0,
+  "items": 6696,
+  "splits": {
+   "train": 5397,
+   "validation": 655,
+   "test": 644
+  },
+  "labels": {
+   "caught": 548,
+   "struck": 548,
+   "road_vehicle": 548,
+   "slip_ground": 548,
+   "overexertion": 548,
+   "slip_weather": 548,
+   "assault": 509,
+   "fumes": 349,
+   "train_jolt": 322,
+   "insect": 322,
+   "crossing": 295,
+   "debris": 241,
+   "train_collision": 234,
+   "slip_grease": 186,
+   "noise": 141,
+   "heat": 137,
+   "burn": 136,
+   "derailment": 133,
+   "electric": 122,
+   "chemical": 88,
+   "repetitive": 79,
+   "needle": 67,
+   "animal": 47
+  },
+  "natural_labels": {
+   "overexertion": 3010,
+   "struck": 2914,
+   "slip_ground": 1700,
+   "caught": 1400,
+   "slip_weather": 659,
+   "road_vehicle": 638,
+   "assault": 509,
+   "fumes": 349,
+   "insect": 322,
+   "train_jolt": 322,
+   "crossing": 295,
+   "debris": 241,
+   "train_collision": 234,
+   "slip_grease": 186,
+   "noise": 141,
+   "heat": 137,
+   "burn": 136,
+   "derailment": 133,
+   "electric": 122,
+   "chemical": 88,
+   "repetitive": 79,
+   "needle": 67,
+   "animal": 47
+  }
+ },
+ "job_ad_answer_check": {
+  "family": "job_ad_answer_check",
+  "candidates": 15080,
+  "conflicts_dropped": 0,
+  "items": 15080,
+  "splits": {
+   "train": 12017,
+   "test": 1515,
+   "validation": 1548
+  },
+  "labels": {
+   "not_stated": 5094,
+   "wrong": 5040,
+   "right": 4946
+  },
+  "natural_labels": {
+   "right": 0.3333333333333333,
+   "wrong": 0.3333333333333333,
+   "not_stated": 0.3333333333333333
+  }
+ },
+ "job_notice_matches_order": {
+  "family": "job_notice_matches_order",
+  "candidates": 25496,
+  "conflicts_dropped": 0,
+  "items": 14000,
+  "splits": {
+   "train": 11109,
+   "validation": 1473,
+   "test": 1418
+  },
+  "labels": {
+   "none": 4666,
+   "pay": 1899,
+   "workers": 1878,
+   "hours": 1858,
+   "dates": 1857,
+   "experience": 1842
+  },
+  "natural_labels": {
+   "none": 0.5,
+   "pay": 0.1,
+   "hours": 0.1,
+   "dates": 0.1,
+   "workers": 0.1,
+   "experience": 0.1
+  }
+ },
+ "promotion_pay_rate": {
+  "family": "promotion_pay_rate",
+  "candidates": 9993,
+  "conflicts_dropped": 0,
+  "items": 9993,
+  "splits": {
+   "test": 967,
+   "train": 7867,
+   "validation": 1159
+  },
+  "labels": {
+   "A": 2249,
+   "D": 2231,
+   "B": 2161,
+   "C": 2150,
+   "E": 1202
+  },
+  "natural_labels": {
+   "A": 2249,
+   "D": 2231,
+   "B": 2161,
+   "C": 2150,
+   "E": 1202
+  }
+ },
+ "work_guarantee_owed": {
+  "family": "work_guarantee_owed",
+  "candidates": 25416,
+  "conflicts_dropped": 0,
+  "items": 10000,
+  "splits": {
+   "train": 8007,
+   "validation": 1004,
+   "test": 989
+  },
+  "labels": {
+   "C": 1861,
+   "B": 1842,
+   "D": 1824,
+   "A": 1783,
+   "E": 1393,
+   "F": 1297
+  },
+  "natural_labels": {
+   "C": 4701,
+   "A": 4603,
+   "B": 4590,
+   "D": 4575,
+   "E": 3571,
+   "F": 3376
+  }
+ },
+ "pay_falls_below_minimum": {
+  "family": "pay_falls_below_minimum",
+  "candidates": 12829,
+  "conflicts_dropped": 0,
+  "items": 12818,
+  "splits": {
+   "train": 10343,
+   "test": 1220,
+   "validation": 1255
+  },
+  "labels": {
+   "C": 2591,
+   "B": 2587,
+   "A": 2568,
+   "D": 2568,
+   "E": 2504
+  },
+  "natural_labels": {
+   "C": 2591,
+   "B": 2587,
+   "A": 2568,
+   "D": 2568,
+   "E": 2504
+  }
+ },
+ "injured_body_part": {
+  "family": "injured_body_part",
+  "candidates": 12817,
+  "conflicts_dropped": 8,
+  "items": 9338,
+  "splits": {
+   "train": 7503,
+   "validation": 940,
+   "test": 895
+  },
+  "labels": {
+   "knee": 720,
+   "finger": 720,
+   "ankle": 720,
+   "back_lower": 720,
+   "shoulder": 720,
+   "head": 718,
+   "hand": 678,
+   "foot": 644,
+   "eye": 582,
+   "wrist": 453,
+   "face": 413,
+   "leg_lower": 401,
+   "elbow": 347,
+   "arm_lower": 240,
+   "arm_upper": 239,
+   "chest": 237,
+   "neck": 237,
+   "leg_upper": 173,
+   "back_upper": 153,
+   "belly": 128,
+   "hip": 95
+  },
+  "natural_labels": {
+   "knee": 1793,
+   "finger": 1683,
+   "shoulder": 1343,
+   "back_lower": 1141,
+   "ankle": 1070,
+   "head": 718,
+   "hand": 678,
+   "foot": 644,
+   "eye": 582,
+   "wrist": 453,
+   "face": 413,
+   "leg_lower": 401,
+   "elbow": 347,
+   "arm_lower": 240,
+   "arm_upper": 239,
+   "neck": 237,
+   "chest": 237,
+   "leg_upper": 173,
+   "back_upper": 153,
+   "belly": 128,
+   "hip": 95
+  }
+ },
+ "essential_skill": {
+  "family": "essential_skill",
+  "candidates": 23224,
+  "conflicts_dropped": 0,
+  "items": 23224,
+  "splits": {
+   "train": 18627,
+   "validation": 2286,
+   "test": 2311
+  },
+  "labels": {
+   "D": 3969,
+   "C": 3902,
+   "B": 3878,
+   "E": 3870,
+   "A": 3823,
+   "F": 3782
+  },
+  "natural_labels": {
+   "D": 3969,
+   "C": 3902,
+   "B": 3878,
+   "E": 3870,
+   "A": 3823,
+   "F": 3782
+  }
+ },
+ "union_election_tally": {
+  "family": "union_election_tally",
+  "candidates": 21780,
+  "conflicts_dropped": 0,
+  "items": 7854,
+  "splits": {
+   "test": 785,
+   "train": 6305,
+   "validation": 764
+  },
+  "labels": {
+   "union": 3325,
+   "no_union": 3325,
+   "open": 1204
+  },
+  "natural_labels": {
+   "union": 13918,
+   "no_union": 6650,
+   "open": 1204
+  }
+ },
+ "real_ballot_total_wrong": {
+  "family": "real_ballot_total_wrong",
+  "candidates": 18243,
+  "conflicts_dropped": 0,
+  "items": 498,
+  "splits": {
+   "train": 398,
+   "validation": 46,
+   "test": 54
+  },
+  "labels": {
+   "yes": 249,
+   "no": 249
+  },
+  "natural_labels": {
+   "yes": 17960,
+   "no": 249
+  }
+ }
+}

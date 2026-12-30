@@ -1,0 +1,106 @@
+{
+ "irish_planning_refused": {
+  "test_n": 1500,
+  "majority": 0.5007,
+  "words": 0.6167
+ },
+ "irish_planning_appeal": {
+  "test_n": 1196,
+  "majority": 0.5602,
+  "words": 0.6572
+ },
+ "calgary_discretionary_use": {
+  "test_n": 1500,
+  "majority": 0.572,
+  "words": 0.8753
+ },
+ "la_permit_type": {
+  "test_n": 1500,
+  "majority": 0.276,
+  "words": 0.936
+ },
+ "sf_permit_expires": {
+  "test_n": 951,
+  "majority": 0.7666,
+  "words": 0.6972
+ },
+ "la_inspection_result": {
+  "test_n": 1500,
+  "majority": 0.67,
+  "words": 0.6393
+ },
+ "nyc_construction_violation_class": {
+  "test_n": 1500,
+  "majority": 0.394,
+  "words": 0.756
+ },
+ "nyc_housing_violation_class": {
+  "test_n": 1500,
+  "majority": 0.4867,
+  "words": 0.788
+ },
+ "rental_building_audit_tier": {
+  "test_n": 620,
+  "majority": 0.5161,
+  "words": 0.4532,
+  "numbers": 0.9419
+ },
+ "house_sale_price_band": {
+  "test_n": 1500,
+  "majority": 0.2107,
+  "overlap": 0.2107
+ },
+ "energy_report_adds_up": {
+  "test_n": 1500,
+  "majority": 0.5187,
+  "words": 0.512,
+  "numbers": 0.5507
+ },
+ "bridge_falls_to_poor": {
+  "test_n": 1500,
+  "majority": 0.7487,
+  "words": 0.732,
+  "numbers": 0.7613
+ },
+ "dam_hazard_class": {
+  "test_n": 1500,
+  "majority": 0.638,
+  "words": 0.702,
+  "numbers": 0.728
+ },
+ "works_tender_trade": {
+  "test_n": 1500,
+  "majority": 0.1433,
+  "words": 0.7967
+ },
+ "spec_division": {
+  "test_n": 1319,
+  "majority": 0.1205,
+  "words": 0.6505
+ },
+ "spec_dual_units_check": {
+  "test_n": 509,
+  "majority": 0.5363,
+  "words": 0.501
+ },
+ "real_spec_unit_mismatch": {
+  "test_n": 152,
+  "majority": 0.5
+ },
+ "spec_cited_standard_listed": {
+  "test_n": 520,
+  "majority": 0.5038,
+  "words": 0.5365
+ },
+ "standard_for_title": {
+  "test_n": 406,
+  "majority": 0.1872,
+  "overlap": 0.1478
+ },
+ "bridge_summary_checks": {
+  "test_n": 1500,
+  "majority": 0.4793,
+  "words": 0.4727,
+  "numbers": 0.4813
+ }
+}

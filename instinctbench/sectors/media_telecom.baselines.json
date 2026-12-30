@@ -1,0 +1,102 @@
+{
+ "route_origin_validity": {
+  "test_n": 1500,
+  "majority": 0.482,
+  "words": 0.4153,
+  "numbers": 0.4987
+ },
+ "next_hop_for_address": {
+  "test_n": 1500,
+  "majority": 0.1807,
+  "overlap": 0.1593
+ },
+ "phone_number_type": {
+  "test_n": 803,
+  "majority": 0.2416,
+  "words": 0.3973,
+  "numbers": 0.4259
+ },
+ "broadband_funding_outcome": {
+  "test_n": 1500,
+  "majority": 0.658,
+  "words": 0.6147
+ },
+ "funding_request_adds_up": {
+  "test_n": 1500,
+  "majority": 0.552,
+  "words": 0.5187,
+  "numbers": 0.54
+ },
+ "network_equipment_type": {
+  "test_n": 423,
+  "majority": 0.1915,
+  "words": 0.6548,
+  "numbers": 0.5461
+ },
+ "call_time_allowed": {
+  "test_n": 1500,
+  "majority": 0.516,
+  "words": 0.6173,
+  "numbers": 0.5953
+ },
+ "caller_number_reported_again": {
+  "test_n": 1500,
+  "majority": 0.6807,
+  "words": 0.7087,
+  "numbers": 0.7987
+ },
+ "real_impossible_caller_id": {
+  "test_n": 934,
+  "majority": 0.7495
+ },
+ "political_ad_report_on_time": {
+  "test_n": 1500,
+  "majority": 0.6533,
+  "words": 0.676,
+  "numbers": 0.9167
+ },
+ "real_ad_running_total": {
+  "test_n": 547,
+  "majority": 0.7276
+ },
+ "copyright_renewed": {
+  "test_n": 1500,
+  "majority": 0.5167,
+  "words": 0.7993
+ },
+ "museum_object_class": {
+  "test_n": 1500,
+  "majority": 0.1333,
+  "words": 0.864
+ },
+ "news_code_for_definition": {
+  "test_n": 600,
+  "majority": 0.1867,
+  "overlap": 0.175
+ },
+ "news_headline": {
+  "test_n": 1002,
+  "majority": 0.2146,
+  "overlap": 0.6727
+ },
+ "statement_in_news_story": {
+  "test_n": 731,
+  "majority": 0.4227,
+  "words": 0.3707
+ },
+ "story_filed_under_topic": {
+  "test_n": 1500,
+  "majority": 0.508,
+  "words": 0.54
+ },
+ "broadcast_complaint_upheld": {
+  "test_n": 169,
+  "majority": 0.7219,
+  "words": 0.7515
+ },
+ "complaint_raises_standard": {
+  "test_n": 686,
+  "majority": 0.5466,
+  "words": 0.5335
+ }
+}

@@ -1,0 +1,540 @@
+{
+ "denied_claim_overturned": {
+  "family": "denied_claim_overturned",
+  "candidates": 34368,
+  "conflicts_dropped": 198,
+  "items": 24000,
+  "splits": {
+   "train": 19093,
+   "validation": 2469,
+   "test": 2438
+  },
+  "labels": {
+   "yes": 12151,
+   "no": 11849
+  },
+  "natural_labels": {
+   "yes": 15987,
+   "no": 15493
+  }
+ },
+ "denied_claim_treatment_type": {
+  "family": "denied_claim_treatment_type",
+  "candidates": 25592,
+  "conflicts_dropped": 16,
+  "items": 15315,
+  "splits": {
+   "train": 12252,
+   "validation": 1554,
+   "test": 1509
+  },
+  "labels": {
+   "Pharmacy": 3036,
+   "Diag Imag & Screen": 3036,
+   "Mental Health": 3036,
+   "DME": 1795,
+   "Orthopedic Proc": 1262,
+   "Rehab/ Svc - Outpt": 1012,
+   "Reconstr/Plast Proc": 867,
+   "Gen Surg Proc": 785,
+   "Emergency/Urg Care": 486
+  },
+  "natural_labels": {
+   "Pharmacy": 7646,
+   "Diag Imag & Screen": 4231,
+   "Mental Health": 3090,
+   "DME": 1795,
+   "Orthopedic Proc": 1262,
+   "Rehab/ Svc - Outpt": 1012,
+   "Reconstr/Plast Proc": 867,
+   "Gen Surg Proc": 785,
+   "Emergency/Urg Care": 486
+  }
+ },
+ "appeal_reasoning_direction": {
+  "family": "appeal_reasoning_direction",
+  "candidates": 20928,
+  "conflicts_dropped": 11,
+  "items": 20096,
+  "splits": {
+   "train": 16071,
+   "test": 1971,
+   "validation": 2054
+  },
+  "labels": {
+   "yes": 10048,
+   "no": 10048
+  },
+  "natural_labels": {
+   "no": 10799,
+   "yes": 10048
+  }
+ },
+ "medicare_claim_improper": {
+  "family": "medicare_claim_improper",
+  "candidates": 228250,
+  "conflicts_dropped": 10164,
+  "items": 24000,
+  "splits": {
+   "train": 17650,
+   "validation": 2572,
+   "test": 3778
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 11760
+  },
+  "natural_labels": {
+   "no": 33346,
+   "yes": 13179
+  }
+ },
+ "billing_code_description": {
+  "family": "billing_code_description",
+  "candidates": 8052,
+  "conflicts_dropped": 0,
+  "items": 8041,
+  "splits": {
+   "train": 6319,
+   "validation": 1150,
+   "test": 572
+  },
+  "labels": {
+   "B": 1692,
+   "C": 1612,
+   "A": 1609,
+   "D": 1598,
+   "E": 1530
+  },
+  "natural_labels": {
+   "B": 1692,
+   "C": 1612,
+   "A": 1609,
+   "D": 1598,
+   "E": 1530
+  }
+ },
+ "member_cost_share": {
+  "family": "member_cost_share",
+  "candidates": 21012,
+  "conflicts_dropped": 0,
+  "items": 21012,
+  "splits": {
+   "validation": 1955,
+   "train": 16510,
+   "test": 2547
+  },
+  "labels": {
+   "C": 4292,
+   "A": 4273,
+   "D": 4172,
+   "E": 4149,
+   "B": 4126
+  },
+  "natural_labels": {
+   "C": 4292,
+   "A": 4273,
+   "D": 4172,
+   "E": 4149,
+   "B": 4126
+  }
+ },
+ "plan_benefit_statement": {
+  "family": "plan_benefit_statement",
+  "candidates": 18437,
+  "conflicts_dropped": 0,
+  "items": 17558,
+  "splits": {
+   "train": 14226,
+   "test": 1914,
+   "validation": 1418
+  },
+  "labels": {
+   "no": 8779,
+   "yes": 8779
+  },
+  "natural_labels": {
+   "yes": 9649,
+   "no": 8779
+  }
+ },
+ "work_injury_nature": {
+  "family": "work_injury_nature",
+  "candidates": 84365,
+  "conflicts_dropped": 0,
+  "items": 22544,
+  "splits": {
+   "train": 17988,
+   "validation": 2248,
+   "test": 2308
+  },
+  "labels": {
+   "bruise": 3480,
+   "fracture": 3480,
+   "sprain": 3480,
+   "cut": 3480,
+   "burn": 2481,
+   "inflammation": 1671,
+   "hernia": 1542,
+   "eye_dust": 1160,
+   "amputation": 733,
+   "dislocation": 697,
+   "concussion": 340
+  },
+  "natural_labels": {
+   "sprain": 30313,
+   "cut": 26369,
+   "fracture": 14507,
+   "bruise": 4539,
+   "burn": 2481,
+   "inflammation": 1671,
+   "hernia": 1542,
+   "eye_dust": 1160,
+   "amputation": 733,
+   "dislocation": 697,
+   "concussion": 340
+  }
+ },
+ "comp_weekly_benefit": {
+  "family": "comp_weekly_benefit",
+  "candidates": 116380,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19172,
+   "validation": 2432,
+   "test": 2396
+  },
+  "labels": {
+   "B": 4914,
+   "A": 4801,
+   "D": 4775,
+   "E": 4766,
+   "C": 4744
+  },
+  "natural_labels": {
+   "A": 23444,
+   "E": 23305,
+   "B": 23298,
+   "C": 23169,
+   "D": 23164
+  }
+ },
+ "vehicle_movement_before_crash": {
+  "family": "vehicle_movement_before_crash",
+  "candidates": 23635,
+  "conflicts_dropped": 0,
+  "items": 14937,
+  "splits": {
+   "train": 11855,
+   "test": 1590,
+   "validation": 1492
+  },
+  "labels": {
+   "straight": 6051,
+   "left": 3125,
+   "stopped": 2636,
+   "curve": 2017,
+   "lane": 625,
+   "right": 483
+  },
+  "natural_labels": {
+   "straight": 14720,
+   "left": 3125,
+   "stopped": 2636,
+   "curve": 2017,
+   "lane": 625,
+   "right": 483
+  }
+ },
+ "crash_form_check": {
+  "family": "crash_form_check",
+  "candidates": 4630,
+  "conflicts_dropped": 0,
+  "items": 3880,
+  "splits": {
+   "train": 3108,
+   "validation": 395,
+   "test": 377
+  },
+  "labels": {
+   "yes": 1940,
+   "no": 1940
+  },
+  "natural_labels": {
+   "yes": 2688,
+   "no": 1940
+  }
+ },
+ "crash_worst_injury": {
+  "family": "crash_worst_injury",
+  "candidates": 19839,
+  "conflicts_dropped": 0,
+  "items": 11579,
+  "splits": {
+   "train": 9233,
+   "validation": 1133,
+   "test": 1213
+  },
+  "labels": {
+   "1": 3589,
+   "0": 3589,
+   "2": 2393,
+   "3": 2008
+  },
+  "natural_labels": {
+   "0": 0.679,
+   "1": 0.247,
+   "2": 0.046,
+   "3": 0.028
+  }
+ },
+ "household_premium": {
+  "family": "household_premium",
+  "candidates": 16090,
+  "conflicts_dropped": 0,
+  "items": 16090,
+  "splits": {
+   "train": 13734,
+   "validation": 1159,
+   "test": 1197
+  },
+  "labels": {
+   "D": 3291,
+   "C": 3256,
+   "A": 3213,
+   "E": 3192,
+   "B": 3138
+  },
+  "natural_labels": {
+   "D": 3291,
+   "C": 3256,
+   "A": 3213,
+   "E": 3192,
+   "B": 3138
+  }
+ },
+ "flood_building_rating_era": {
+  "family": "flood_building_rating_era",
+  "candidates": 29432,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19207,
+   "test": 2396,
+   "validation": 2397
+  },
+  "labels": {
+   "yes": 12149,
+   "no": 11851
+  },
+  "natural_labels": {
+   "yes": 0.546,
+   "no": 0.454
+  }
+ },
+ "policy_wording_meaning": {
+  "family": "policy_wording_meaning",
+  "candidates": 6214,
+  "conflicts_dropped": 0,
+  "items": 6038,
+  "splits": {
+   "validation": 571,
+   "test": 647,
+   "train": 4820
+  },
+  "labels": {
+   "no": 3019,
+   "yes": 3019
+  },
+  "natural_labels": {
+   "yes": 3188,
+   "no": 3019
+  }
+ },
+ "insurance_complaint_moved_insurer": {
+  "family": "insurance_complaint_moved_insurer",
+  "candidates": 43827,
+  "conflicts_dropped": 286,
+  "items": 24000,
+  "splits": {
+   "train": 19262,
+   "validation": 2335,
+   "test": 2403
+  },
+  "labels": {
+   "no": 12240,
+   "yes": 11760
+  },
+  "natural_labels": {
+   "no": 19575,
+   "yes": 15199
+  }
+ },
+ "premium_rebate_owed": {
+  "family": "premium_rebate_owed",
+  "candidates": 4895,
+  "conflicts_dropped": 0,
+  "items": 4895,
+  "splits": {
+   "train": 3940,
+   "test": 500,
+   "validation": 455
+  },
+  "labels": {
+   "E": 1030,
+   "B": 988,
+   "A": 979,
+   "D": 975,
+   "C": 923
+  },
+  "natural_labels": {
+   "E": 1030,
+   "B": 988,
+   "A": 979,
+   "D": 975,
+   "C": 923
+  }
+ },
+ "flood_claim_paid": {
+  "family": "flood_claim_paid",
+  "candidates": 265458,
+  "conflicts_dropped": 180,
+  "items": 24000,
+  "splits": {
+   "train": 19231,
+   "test": 2317,
+   "validation": 2452
+  },
+  "labels": {
+   "yes": 12240,
+   "no": 11760
+  },
+  "natural_labels": {
+   "yes": 228795,
+   "no": 31061
+  }
+ },
+ "flood_building_payment": {
+  "family": "flood_building_payment",
+  "candidates": 85429,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19199,
+   "test": 2363,
+   "validation": 2438
+  },
+  "labels": {
+   "D": 4872,
+   "B": 4827,
+   "C": 4805,
+   "A": 4749,
+   "E": 4747
+  },
+  "natural_labels": {
+   "C": 17211,
+   "D": 17206,
+   "B": 17097,
+   "A": 16961,
+   "E": 16936
+  }
+ },
+ "flood_claim_dates_conflict": {
+  "family": "flood_claim_dates_conflict",
+  "candidates": 10232,
+  "conflicts_dropped": 0,
+  "items": 3000,
+  "splits": {
+   "train": 2388,
+   "validation": 316,
+   "test": 296
+  },
+  "labels": {
+   "policy": 1500,
+   "built": 853,
+   "none": 571,
+   "opened": 76
+  },
+  "natural_labels": {
+   "none": 0.9736,
+   "built": 0.0035,
+   "policy": 0.0226,
+   "opened": 0.0003
+  }
+ },
+ "plan_cost_lookup": {
+  "family": "plan_cost_lookup",
+  "candidates": 14228,
+  "conflicts_dropped": 0,
+  "items": 14228,
+  "splits": {
+   "train": 11552,
+   "test": 1506,
+   "validation": 1170
+  },
+  "labels": {
+   "D": 2927,
+   "A": 2861,
+   "C": 2832,
+   "B": 2827,
+   "E": 2781
+  },
+  "natural_labels": {
+   "D": 2927,
+   "A": 2861,
+   "C": 2832,
+   "B": 2827,
+   "E": 2781
+  }
+ },
+ "work_injury_cause": {
+  "family": "work_injury_cause",
+  "candidates": 50721,
+  "conflicts_dropped": 0,
+  "items": 19680,
+  "splits": {
+   "train": 15812,
+   "validation": 1927,
+   "test": 1941
+  },
+  "labels": {
+   "caught_between": 1803,
+   "fall_level": 1803,
+   "lifting": 1803,
+   "fly_object": 1803,
+   "against": 1803,
+   "pulling": 1803,
+   "fall_object": 1803,
+   "fall_machine": 1667,
+   "heat": 1429,
+   "substance": 1141,
+   "caught_machine": 784,
+   "fall_ladder": 601,
+   "flash": 502,
+   "fall_stairs": 396,
+   "moving_object": 236,
+   "fall_platform": 184,
+   "current": 119
+  },
+  "natural_labels": {
+   "fall_object": 8404,
+   "against": 7638,
+   "fall_level": 7214,
+   "lifting": 6771,
+   "caught_between": 6457,
+   "pulling": 4195,
+   "fly_object": 2970,
+   "fall_machine": 1667,
+   "heat": 1429,
+   "substance": 1141,
+   "caught_machine": 784,
+   "fall_ladder": 601,
+   "flash": 502,
+   "fall_stairs": 396,
+   "moving_object": 236,
+   "fall_platform": 184,
+   "current": 119
+  }
+ }
+}

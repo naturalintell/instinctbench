@@ -7,7 +7,7 @@ from .run import load, slug
 U = "https://api.anthropic.com/v1/messages/batches"
 def main(cmd, name, wide=None):
     k = key("anthropic"); H = {"x-api-key": k, "anthropic-version": "2026-10-21"}; _, model, _, cfg, pin, pout = M[name]; d = "results/%s/%s" % ("wide" if wide else "runs", slug(name)); path = d + ".jsonl"; st = d + ".batch.json"; items = {x["id"]: x for x in (load(int(wide), True) if wide else load())}
-    done = {r["id"] for r in map(json.loads, open(path)) if "error" not in r} if os.path.exists(path) else set()
+    done = {r["id"] for r in map(json.loads, open(path)) if "error" not in r or "refus" in r["error"]} if os.path.exists(path) else set()
     if cmd == "submit":
         todo = [x for i, x in items.items() if i not in done]; R = []; ids = {}
         for n, x in enumerate(todo):

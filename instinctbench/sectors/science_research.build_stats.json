@@ -1,0 +1,736 @@
+{
+ "preprint_subject": {
+  "family": "preprint_subject",
+  "candidates": 21511,
+  "conflicts_dropped": 0,
+  "items": 17613,
+  "splits": {
+   "train": 14076,
+   "test": 1751,
+   "validation": 1786
+  },
+  "labels": {
+   "cs.LG": 747,
+   "cs.CV": 747,
+   "quant-ph": 747,
+   "cs.RO": 747,
+   "cs.CL": 747,
+   "math.AP": 691,
+   "math.CO": 652,
+   "hep-ph": 549,
+   "cs.CR": 528,
+   "hep-th": 518,
+   "cond-mat.mtrl-sci": 502,
+   "math.OC": 477,
+   "gr-qc": 461,
+   "math.NT": 417,
+   "cond-mat.mes-hall": 382,
+   "math.PR": 378,
+   "astro-ph.GA": 378,
+   "stat.ME": 371,
+   "math.AG": 369,
+   "cs.HC": 338,
+   "eess.SY": 334,
+   "eess.SP": 308,
+   "cond-mat.str-el": 308,
+   "math.NA": 305,
+   "cs.SE": 304,
+   "math.DG": 301,
+   "astro-ph.HE": 298,
+   "cs.IT": 291,
+   "physics.optics": 287,
+   "astro-ph.CO": 278,
+   "math.FA": 269,
+   "physics.flu-dyn": 260,
+   "astro-ph.SR": 258,
+   "math.DS": 249,
+   "cs.DC": 230,
+   "cond-mat.soft": 218,
+   "cs.DS": 211,
+   "cs.NI": 205,
+   "cond-mat.stat-mech": 204,
+   "astro-ph.EP": 188,
+   "cs.IR": 181,
+   "math.ST": 178,
+   "math.GT": 168,
+   "cond-mat.supr-con": 163,
+   "cs.SD": 158,
+   "astro-ph.IM": 148,
+   "math.RT": 148,
+   "math.GR": 140,
+   "nucl-th": 139,
+   "physics.chem-ph": 138
+  },
+  "natural_labels": {
+   "cs.CV": 2408,
+   "cs.LG": 1944,
+   "cs.CL": 1306,
+   "quant-ph": 1071,
+   "cs.RO": 902,
+   "math.AP": 691,
+   "math.CO": 652,
+   "hep-ph": 549,
+   "cs.CR": 528,
+   "hep-th": 518,
+   "cond-mat.mtrl-sci": 502,
+   "math.OC": 477,
+   "gr-qc": 461,
+   "math.NT": 417,
+   "cond-mat.mes-hall": 382,
+   "math.PR": 378,
+   "astro-ph.GA": 378,
+   "stat.ME": 371,
+   "math.AG": 369,
+   "cs.HC": 338,
+   "eess.SY": 334,
+   "eess.SP": 308,
+   "cond-mat.str-el": 308,
+   "math.NA": 305,
+   "cs.SE": 304,
+   "math.DG": 301,
+   "astro-ph.HE": 298,
+   "cs.IT": 291,
+   "physics.optics": 287,
+   "astro-ph.CO": 278,
+   "math.FA": 269,
+   "physics.flu-dyn": 260,
+   "astro-ph.SR": 258,
+   "math.DS": 249,
+   "cs.DC": 230,
+   "cond-mat.soft": 218,
+   "cs.DS": 211,
+   "cs.NI": 205,
+   "cond-mat.stat-mech": 204,
+   "astro-ph.EP": 188,
+   "cs.IR": 181,
+   "math.ST": 178,
+   "math.GT": 168,
+   "cond-mat.supr-con": 163,
+   "cs.SD": 158,
+   "math.RT": 148,
+   "astro-ph.IM": 148,
+   "math.GR": 140,
+   "nucl-th": 139,
+   "physics.chem-ph": 138
+  }
+ },
+ "nih_institute": {
+  "family": "nih_institute",
+  "candidates": 50761,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "test": 2458,
+   "train": 19200,
+   "validation": 2342
+  },
+  "labels": {
+   "NIAID": 2559,
+   "NCI": 2559,
+   "NHLBI": 2559,
+   "NIGMS": 2063,
+   "NIDDK": 2022,
+   "NINDS": 2000,
+   "NIA": 1483,
+   "NIMH": 1451,
+   "NICHD": 1188,
+   "NIDA": 916,
+   "NEI": 789,
+   "NIAMS": 752,
+   "NIBIB": 747,
+   "NIDCD": 458,
+   "NIAAA": 421,
+   "NIEHS": 404,
+   "NIDCR": 368,
+   "NINR": 337,
+   "NIMHD": 302,
+   "NHGRI": 299,
+   "NCCIH": 189,
+   "NLM": 134
+  },
+  "natural_labels": {
+   "NCI": 6613,
+   "NHLBI": 6285,
+   "NIAID": 5090,
+   "NIGMS": 4101,
+   "NIDDK": 4081,
+   "NINDS": 3994,
+   "NIA": 3031,
+   "NIMH": 3012,
+   "NICHD": 2378,
+   "NIDA": 1898,
+   "NEI": 1579,
+   "NIBIB": 1452,
+   "NIAMS": 1450,
+   "NIDCD": 974,
+   "NIAAA": 853,
+   "NIEHS": 829,
+   "NIDCR": 715,
+   "NIMHD": 614,
+   "NINR": 595,
+   "NHGRI": 572,
+   "NCCIH": 346,
+   "NLM": 260
+  }
+ },
+ "nserc_evaluation_group": {
+  "family": "nserc_evaluation_group",
+  "candidates": 29622,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19213,
+   "test": 2427,
+   "validation": 2360
+  },
+  "labels": {
+   "1502": 3329,
+   "1501": 2945,
+   "1507": 2434,
+   "1509": 2153,
+   "1508": 2082,
+   "1510": 1849,
+   "1505": 1645,
+   "1512": 1555,
+   "1506": 1545,
+   "1504": 1545,
+   "1503": 1482,
+   "1511": 1436
+  },
+  "natural_labels": {
+   "1502": 4136,
+   "1501": 3634,
+   "1507": 3017,
+   "1509": 2623,
+   "1508": 2556,
+   "1510": 2290,
+   "1505": 2003,
+   "1506": 1916,
+   "1504": 1913,
+   "1512": 1887,
+   "1503": 1831,
+   "1511": 1805
+  }
+ },
+ "patent_ipc_class": {
+  "family": "patent_ipc_class",
+  "candidates": 51336,
+  "conflicts_dropped": 7,
+  "items": 24000,
+  "splits": {
+   "train": 19252,
+   "test": 2461,
+   "validation": 2287
+  },
+  "labels": {
+   "A61": 969,
+   "H04": 969,
+   "E21": 969,
+   "H01": 969,
+   "C12": 969,
+   "G01": 969,
+   "B65": 969,
+   "A01": 969,
+   "G06": 969,
+   "C07": 969,
+   "F16": 958,
+   "B01": 884,
+   "B60": 874,
+   "A47": 861,
+   "H02": 812,
+   "C08": 808,
+   "E04": 719,
+   "C10": 707,
+   "A23": 641,
+   "B29": 489,
+   "C09": 468,
+   "A63": 452,
+   "B64": 444,
+   "B23": 432,
+   "G02": 365,
+   "F03": 289,
+   "E05": 279,
+   "F01": 279,
+   "F02": 274,
+   "B62": 273,
+   "E06": 259,
+   "E02": 241,
+   "F04": 237,
+   "F21": 236,
+   "C02": 229,
+   "F24": 221,
+   "D21": 218,
+   "B61": 211,
+   "F23": 206,
+   "G10": 202,
+   "C22": 201,
+   "E01": 186,
+   "C11": 185,
+   "B66": 170
+  },
+  "natural_labels": {
+   "A61": 11755,
+   "H04": 4300,
+   "G06": 3450,
+   "G01": 3235,
+   "E21": 2880,
+   "B65": 1867,
+   "A01": 1730,
+   "H01": 1688,
+   "C12": 1500,
+   "C07": 1406,
+   "F16": 1134,
+   "B01": 1057,
+   "A47": 1039,
+   "B60": 1011,
+   "H02": 960,
+   "C08": 952,
+   "E04": 841,
+   "C10": 834,
+   "A23": 746,
+   "B29": 583,
+   "B64": 547,
+   "A63": 537,
+   "C09": 533,
+   "B23": 514,
+   "G02": 431,
+   "F03": 352,
+   "F01": 350,
+   "B62": 330,
+   "F02": 328,
+   "E05": 323,
+   "E06": 301,
+   "E02": 289,
+   "C02": 287,
+   "F04": 285,
+   "F21": 283,
+   "F24": 260,
+   "B61": 250,
+   "D21": 246,
+   "F23": 246,
+   "G10": 242,
+   "C22": 238,
+   "E01": 228,
+   "C11": 227,
+   "B66": 209
+  }
+ },
+ "patent_claim_reference": {
+  "family": "patent_claim_reference",
+  "candidates": 5061,
+  "conflicts_dropped": 0,
+  "items": 4996,
+  "splits": {
+   "train": 3988,
+   "test": 493,
+   "validation": 515
+  },
+  "labels": {
+   "no": 2498,
+   "yes": 2498
+  },
+  "natural_labels": {
+   "yes": 2563,
+   "no": 2498
+  }
+ },
+ "protein_structure_class": {
+  "family": "protein_structure_class",
+  "candidates": 101807,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19151,
+   "test": 2441,
+   "validation": 2408
+  },
+  "labels": {
+   "OXIDOREDUCTASE": 2382,
+   "TRANSFERASE": 2382,
+   "HYDROLASE": 2382,
+   "MEMBRANE PROTEIN": 1764,
+   "IMMUNE SYSTEM": 1750,
+   "VIRAL PROTEIN": 1641,
+   "TRANSPORT PROTEIN": 1327,
+   "SIGNALING PROTEIN": 1303,
+   "TRANSCRIPTION": 1074,
+   "LYASE": 920,
+   "STRUCTURAL PROTEIN": 724,
+   "LIGASE": 693,
+   "METAL BINDING PROTEIN": 605,
+   "CELL ADHESION": 474,
+   "ISOMERASE": 466,
+   "SUGAR BINDING PROTEIN": 441,
+   "ELECTRON TRANSPORT": 382,
+   "CELL CYCLE": 370,
+   "CHAPERONE": 357,
+   "DE NOVO PROTEIN": 339,
+   "LIPID BINDING PROTEIN": 242,
+   "DNA": 237,
+   "TOXIN": 226,
+   "RNA": 217,
+   "RIBOSOME": 204,
+   "MOTOR PROTEIN": 190,
+   "APOPTOSIS": 179,
+   "PHOTOSYNTHESIS": 172,
+   "TRANSLATION": 156,
+   "HORMONE": 131,
+   "ANTIBIOTIC": 83,
+   "BLOOD CLOTTING": 78,
+   "OXYGEN STORAGE/TRANSPORT": 58,
+   "LUMINESCENT PROTEIN": 51
+  },
+  "natural_labels": {
+   "HYDROLASE": 19182,
+   "TRANSFERASE": 11854,
+   "OXIDOREDUCTASE": 11024,
+   "MEMBRANE PROTEIN": 6204,
+   "IMMUNE SYSTEM": 6175,
+   "VIRAL PROTEIN": 5444,
+   "TRANSPORT PROTEIN": 4709,
+   "SIGNALING PROTEIN": 4287,
+   "TRANSCRIPTION": 3722,
+   "LYASE": 3171,
+   "STRUCTURAL PROTEIN": 2474,
+   "LIGASE": 2252,
+   "METAL BINDING PROTEIN": 2077,
+   "ISOMERASE": 1573,
+   "SUGAR BINDING PROTEIN": 1536,
+   "CELL ADHESION": 1518,
+   "ELECTRON TRANSPORT": 1319,
+   "CHAPERONE": 1240,
+   "CELL CYCLE": 1221,
+   "DE NOVO PROTEIN": 1135,
+   "LIPID BINDING PROTEIN": 898,
+   "TOXIN": 810,
+   "DNA": 794,
+   "RNA": 740,
+   "RIBOSOME": 673,
+   "MOTOR PROTEIN": 666,
+   "APOPTOSIS": 624,
+   "PHOTOSYNTHESIS": 616,
+   "TRANSLATION": 543,
+   "HORMONE": 414,
+   "ANTIBIOTIC": 322,
+   "BLOOD CLOTTING": 295,
+   "OXYGEN STORAGE/TRANSPORT": 201,
+   "LUMINESCENT PROTEIN": 181
+  }
+ },
+ "organisation_name_match": {
+  "family": "organisation_name_match",
+  "candidates": 30208,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19289,
+   "test": 2360,
+   "validation": 2351
+  },
+  "labels": {
+   "C": 4040,
+   "E": 4023,
+   "D": 4011,
+   "B": 4011,
+   "F": 3969,
+   "A": 3946
+  },
+  "natural_labels": {
+   "C": 5110,
+   "D": 5072,
+   "B": 5063,
+   "E": 5017,
+   "F": 4989,
+   "A": 4948
+  }
+ },
+ "referee_verdict": {
+  "family": "referee_verdict",
+  "candidates": 16276,
+  "conflicts_dropped": 0,
+  "items": 16275,
+  "splits": {
+   "train": 13128,
+   "test": 1553,
+   "validation": 1594
+  },
+  "labels": {
+   "approve": 8450,
+   "approve-with-reservations": 7065,
+   "reject": 760
+  },
+  "natural_labels": {
+   "approve": 8450,
+   "approve-with-reservations": 7065,
+   "reject": 760
+  }
+ },
+ "real_specimen_coordinate_error": {
+  "family": "real_specimen_coordinate_error",
+  "candidates": 2580,
+  "conflicts_dropped": 0,
+  "items": 2022,
+  "splits": {
+   "train": 1620,
+   "validation": 174,
+   "test": 228
+  },
+  "labels": {
+   "latitude_sign": 559,
+   "fits": 559,
+   "longitude_sign": 559,
+   "swapped": 345
+  },
+  "natural_labels": {
+   "fits": 0.99678,
+   "longitude_sign": 0.00212,
+   "latitude_sign": 0.001,
+   "swapped": 0.0001
+  }
+ },
+ "retraction_reason": {
+  "family": "retraction_reason",
+  "candidates": 1892,
+  "conflicts_dropped": 0,
+  "items": 1560,
+  "splits": {
+   "validation": 146,
+   "train": 1266,
+   "test": 148
+  },
+  "labels": {
+   "image": 720,
+   "peer_review": 304,
+   "error": 210,
+   "ethics": 127,
+   "authorship": 90,
+   "plagiarism": 58,
+   "duplicate": 51
+  },
+  "natural_labels": {
+   "image": 894,
+   "peer_review": 304,
+   "error": 210,
+   "ethics": 127,
+   "authorship": 90,
+   "plagiarism": 58,
+   "duplicate": 51
+  }
+ },
+ "study_type": {
+  "family": "study_type",
+  "candidates": 33246,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19096,
+   "test": 2496,
+   "validation": 2408
+  },
+  "labels": {
+   "review": 4595,
+   "case": 4505,
+   "rct": 4377,
+   "validation": 3493,
+   "observational": 3211,
+   "meta": 2286,
+   "protocol": 1431,
+   "guideline": 102
+  },
+  "natural_labels": {
+   "case": 6327,
+   "review": 6292,
+   "rct": 6047,
+   "validation": 4830,
+   "observational": 4445,
+   "meta": 3165,
+   "protocol": 1999,
+   "guideline": 139
+  }
+ },
+ "main_mesh_heading": {
+  "family": "main_mesh_heading",
+  "candidates": 14051,
+  "conflicts_dropped": 0,
+  "items": 14051,
+  "splits": {
+   "train": 11216,
+   "test": 1419,
+   "validation": 1416
+  },
+  "labels": {
+   "A": 2428,
+   "C": 2409,
+   "B": 2397,
+   "D": 2372,
+   "E": 2350,
+   "F": 2095
+  },
+  "natural_labels": {
+   "A": 2428,
+   "C": 2409,
+   "B": 2397,
+   "D": 2372,
+   "E": 2350,
+   "F": 2095
+  }
+ },
+ "conclusion_agrees": {
+  "family": "conclusion_agrees",
+  "candidates": 4897,
+  "conflicts_dropped": 0,
+  "items": 4812,
+  "splits": {
+   "train": 3824,
+   "test": 509,
+   "validation": 479
+  },
+  "labels": {
+   "no": 2406,
+   "yes": 2406
+  },
+  "natural_labels": {
+   "no": 2491,
+   "yes": 2406
+  }
+ },
+ "paper_later_retracted": {
+  "family": "paper_later_retracted",
+  "candidates": 17456,
+  "conflicts_dropped": 0,
+  "items": 17456,
+  "splits": {
+   "train": 13900,
+   "test": 1796,
+   "validation": 1760
+  },
+  "labels": {
+   "no": 8728,
+   "yes": 8728
+  },
+  "natural_labels": {
+   "yes": 0.0028,
+   "no": 0.9972
+  }
+ },
+ "percent_total_missing": {
+  "family": "percent_total_missing",
+  "candidates": 1573,
+  "conflicts_dropped": 0,
+  "items": 1562,
+  "splits": {
+   "train": 1269,
+   "test": 147,
+   "validation": 146
+  },
+  "labels": {
+   "no": 597,
+   "yes": 597,
+   "unknown": 368
+  },
+  "natural_labels": {
+   "no": 604,
+   "yes": 597,
+   "unknown": 368
+  }
+ },
+ "real_percent_error": {
+  "family": "real_percent_error",
+  "candidates": 236,
+  "conflicts_dropped": 0,
+  "items": 236,
+  "splits": {
+   "train": 187,
+   "validation": 19,
+   "test": 30
+  },
+  "labels": {
+   "no": 118,
+   "yes": 118
+  },
+  "natural_labels": {
+   "no": 118,
+   "yes": 118
+  }
+ },
+ "p_value_for_statistic": {
+  "family": "p_value_for_statistic",
+  "candidates": 39586,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "validation": 2305,
+   "train": 19046,
+   "test": 2649
+  },
+  "labels": {
+   "B": 6118,
+   "A": 6004,
+   "D": 5983,
+   "C": 5895
+  },
+  "natural_labels": {
+   "A": 10015,
+   "B": 10005,
+   "D": 9857,
+   "C": 9709
+  }
+ },
+ "real_p_value_too_small": {
+  "family": "real_p_value_too_small",
+  "candidates": 844,
+  "conflicts_dropped": 0,
+  "items": 834,
+  "splits": {
+   "test": 86,
+   "train": 659,
+   "validation": 89
+  },
+  "labels": {
+   "no": 417,
+   "yes": 417
+  },
+  "natural_labels": {
+   "yes": 0.0082,
+   "no": 0.9918
+  }
+ },
+ "correction_by_publisher": {
+  "family": "correction_by_publisher",
+  "candidates": 10166,
+  "conflicts_dropped": 10,
+  "items": 4250,
+  "splits": {
+   "train": 3398,
+   "test": 419,
+   "validation": 433
+  },
+  "labels": {
+   "no": 2125,
+   "yes": 2125
+  },
+  "natural_labels": {
+   "no": 7911,
+   "yes": 2125
+  }
+ },
+ "real_corrected_wording": {
+  "family": "real_corrected_wording",
+  "candidates": 2588,
+  "conflicts_dropped": 0,
+  "items": 2580,
+  "splits": {
+   "validation": 238,
+   "test": 257,
+   "train": 2085
+  },
+  "labels": {
+   "A": 1290,
+   "B": 1290
+  },
+  "natural_labels": {
+   "A": 1290,
+   "B": 1290
+  }
+ }
+}

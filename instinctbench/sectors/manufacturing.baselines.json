@@ -1,0 +1,104 @@
+{
+ "unsafe_product_risk": {
+  "test_n": 735,
+  "majority": 0.2272,
+  "words": 0.9633
+ },
+ "uk_product_risk_level": {
+  "test_n": 337,
+  "majority": 0.6469,
+  "words": 0.6884
+ },
+ "recall_refund_or_fix": {
+  "test_n": 454,
+  "majority": 0.5396,
+  "words": 0.87
+ },
+ "recall_unit_check": {
+  "test_n": 1500,
+  "majority": 0.34,
+  "words": 0.4133
+ },
+ "real_barcode_error": {
+  "test_n": 1112,
+  "majority": 0.5
+ },
+ "fridge_energy_limit_check": {
+  "test_n": 722,
+  "majority": 0.5139,
+  "words": 0.3934,
+  "numbers": 0.5485
+ },
+ "hazard_label_check": {
+  "test_n": 342,
+  "majority": 0.5322,
+  "words": 0.5994,
+  "numbers": 0.5497
+ },
+ "mixture_skin_hazard": {
+  "test_n": 1313,
+  "majority": 0.3008,
+  "words": 0.607,
+  "numbers": 0.4425
+ },
+ "control_chart_signal": {
+  "test_n": 912,
+  "majority": 0.2971,
+  "words": 0.307,
+  "numbers": 0.4715
+ },
+ "engine_audit_decision": {
+  "test_n": 619,
+  "majority": 0.399,
+  "words": 0.4588,
+  "numbers": 0.5105
+ },
+ "industry_of_product": {
+  "test_n": 883,
+  "majority": 0.1812,
+  "words": 0.8573
+ },
+ "industry_code_match": {
+  "test_n": 883,
+  "majority": 0.2333,
+  "overlap": 0.3805
+ },
+ "factory_output_next_month": {
+  "test_n": 1500,
+  "majority": 0.5033,
+  "words": 0.5673,
+  "numbers": 0.642
+ },
+ "capacity_use_check": {
+  "test_n": 570,
+  "majority": 0.5035,
+  "words": 0.5211,
+  "numbers": 0.5877
+ },
+ "aircraft_defect_system": {
+  "test_n": 1500,
+  "majority": 0.0867,
+  "words": 0.874
+ },
+ "aircraft_defect_comes_back": {
+  "test_n": 334,
+  "majority": 0.5898,
+  "words": 0.6138
+ },
+ "unsafe_product_category": {
+  "test_n": 1418,
+  "majority": 0.1601,
+  "words": 0.9485
+ },
+ "product_recalled_from_buyers": {
+  "test_n": 1232,
+  "majority": 0.5041,
+  "words": 0.7995
+ },
+ "brand_reported_again": {
+  "test_n": 543,
+  "majority": 0.6759,
+  "words": 0.6832,
+  "numbers": 0.7643
+ }
+}

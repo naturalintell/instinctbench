@@ -1,0 +1,110 @@
+{
+ "diagnosis_code_lookup": {
+  "test_n": 1500,
+  "majority": 0.208,
+  "overlap": 0.4027
+ },
+ "diagnosis_severity_level": {
+  "test_n": 1500,
+  "majority": 0.652,
+  "words": 0.7307
+ },
+ "diagnosis_payment_category": {
+  "test_n": 1193,
+  "majority": 0.1341,
+  "words": 0.7125
+ },
+ "principal_diagnosis_edit": {
+  "test_n": 580,
+  "majority": 0.4103,
+  "words": 0.9103
+ },
+ "diagnosis_age_conflict": {
+  "test_n": 477,
+  "majority": 0.6981,
+  "words": 0.8973
+ },
+ "diagnosis_codes_together": {
+  "test_n": 959,
+  "majority": 0.4567,
+  "words": 0.4119
+ },
+ "procedure_code_from_table": {
+  "test_n": 1500,
+  "majority": 0.224,
+  "overlap": 0.2207
+ },
+ "outbreak_over_two_weeks": {
+  "test_n": 544,
+  "majority": 0.6029,
+  "words": 0.6618,
+  "numbers": 0.6875
+ },
+ "transfer_stay_payment": {
+  "test_n": 530,
+  "majority": 0.217,
+  "overlap": 0.2075
+ },
+ "readmission_measures_counted": {
+  "test_n": 1500,
+  "majority": 0.2253,
+  "words": 0.3273,
+  "numbers": 0.848
+ },
+ "readmission_penalty_next_year": {
+  "test_n": 1127,
+  "majority": 0.465,
+  "words": 0.4827,
+  "numbers": 0.567
+ },
+ "real_hospital_report_error": {
+  "test_n": 1110,
+  "majority": 0.418
+ },
+ "citation_class": {
+  "test_n": 231,
+  "majority": 0.7186,
+  "words": 0.7749
+ },
+ "citation_statement_check": {
+  "test_n": 623,
+  "majority": 0.5233,
+  "words": 0.5602
+ },
+ "citation_reduced_on_appeal": {
+  "test_n": 442,
+  "majority": 0.5724,
+  "words": 0.5226,
+  "numbers": 0.6516
+ },
+ "care_grade_next_inspection": {
+  "test_n": 1392,
+  "majority": 0.5611,
+  "words": 0.5438,
+  "numbers": 0.5876
+ },
+ "nursing_hours_standard": {
+  "test_n": 1500,
+  "majority": 0.476,
+  "words": 0.578,
+  "numbers": 0.8687
+ },
+ "ambulance_call_outcome": {
+  "test_n": 1500,
+  "majority": 0.2933,
+  "words": 0.2853,
+  "numbers": 0.3053
+ },
+ "hospital_discharge_destination": {
+  "test_n": 1500,
+  "majority": 0.212,
+  "words": 0.318,
+  "numbers": 0.3293
+ },
+ "outbreak_cause": {
+  "test_n": 461,
+  "majority": 0.1085,
+  "words": 0.6226,
+  "numbers": 0.2842
+ }
+}

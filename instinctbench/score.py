@@ -56,6 +56,27 @@ def threshold(rs, max_error, upper=False):
         if (wilson(w, i)[1] if upper else w / i) <= max_error: best = {"threshold": r["conf"], "coverage": i / len(a), "error": w / i, "error_high": wilson(w, i)[1], "accepted": i, "of": len(a)}
     return best
 
+def tested(fit, test, max_error, delta=.05):
+    """Choose the threshold on one set of answers and test it on another, so that the reported error was not used for the choice.
+    fit: candidates, most cautious last. The lowest one whose 95% upper bound on the fit set is within max_error is tried first; with no such
+    threshold there, the lowest whose observed error is. The verdict comes only from `test`: "holds" when the upper bound (exact, one-sided,
+    1 - delta) is within max_error, "breaks" when the lower bound is above it, otherwise "not shown", with the answers still needed."""
+    t = threshold(fit, max_error, upper=True) or threshold(fit, max_error)
+    if not t: return {"threshold": None, "verdict": "no safe threshold", "fit_items": len(fit), "test_items": len(test)}
+    a = [r for r in test if r["conf"] >= t["threshold"]]; w = sum(not r["ok"] for r in a); n = len(a); hi = upper_bound(w, n, delta); lo = 1 - upper_bound(n - w, n, delta) if n else 0.0
+    return {"threshold": t["threshold"], "fit_items": len(fit), "test_items": len(test), "accepted": n, "coverage": n / len(test) if test else 0.0, "wrong": w, "error": w / n if n else None, "error_high": hi, "verdict": "holds" if hi <= max_error else "breaks" if lo > max_error else "not shown"}
+
+def upper_bound(k, n, delta=.05):
+    """Exact (Clopper-Pearson) one-sided upper bound for a share, by bisection on the binomial tail."""
+    if not n or k >= n: return 1.0
+    def tail(p): return sum(math.exp(math.lgamma(n + 1) - math.lgamma(i + 1) - math.lgamma(n - i + 1) + i * math.log(p) + (n - i) * math.log1p(-p)) for i in range(k + 1))
+    lo, hi = k / n, 1.0
+    for _ in range(60):
+        m = (lo + hi) / 2
+        if 0 < m < 1 and tail(m) > delta: lo = m
+        else: hi = m
+    return hi
+
 def summary(rs, model=None):
     good = [r for r in rs if "probs" in r]; n = len(rs); k = sum(r["ok"] for r in rs); lat = [r["ms"] for r in good if "ms" in r]
     s = {"n": n, "failed": n - len(good), "accuracy": k / n if n else None, "ci": wilson(k, n), "brier": brier(good), "ece": ece(good), "auroc": auroc(good), "p50_ms": pct(lat, .5), "p95_ms": pct(lat, .95), "timed": len(lat)}
@@ -74,6 +95,13 @@ def cascade(F, L, f, s, points=21):
 def by_family(rs):
     d = defaultdict(list)
     for r in rs: d[r["family"]].append(r)
+    return d
+
+def by_sector(rs):
+    from .core import FAMILIES
+    from .sources import sector_of
+    d = defaultdict(list)
+    for r in rs: d[sector_of(FAMILIES[r["family"]].vertical)].append(r)
     return d
 
 PAIRS = [("claude-haiku-5.5 (no thinking)", "claude-haiku-5.5 (thinking)"), ("gpt-6-luna (no reasoning)", "gpt-6-luna (reasoning)")]

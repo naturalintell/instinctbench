@@ -1,0 +1,102 @@
+{
+ "device_risk_class": {
+  "test_n": 580,
+  "majority": 0.6448,
+  "words": 0.6276
+ },
+ "device_review_panel": {
+  "test_n": 536,
+  "majority": 0.1287,
+  "words": 0.6231
+ },
+ "device_type_for_clearance": {
+  "test_n": 1500,
+  "majority": 0.1873,
+  "overlap": 0.4773
+ },
+ "device_cleared_within_90_days": {
+  "test_n": 1500,
+  "majority": 0.5313,
+  "words": 0.6573
+ },
+ "cleared_device_later_recalled": {
+  "test_n": 982,
+  "majority": 0.5031,
+  "words": 0.6477
+ },
+ "device_recall_cause": {
+  "test_n": 608,
+  "majority": 0.3158,
+  "words": 0.8076
+ },
+ "recall_record_answer": {
+  "test_n": 1216,
+  "majority": 0.2237,
+  "overlap": 0.2903
+ },
+ "device_incident_outcome": {
+  "test_n": 1500,
+  "majority": 0.5727,
+  "words": 0.8773
+ },
+ "device_problem_code": {
+  "test_n": 1500,
+  "majority": 0.21,
+  "overlap": 0.3433
+ },
+ "incident_report_on_time": {
+  "test_n": 624,
+  "majority": 0.508,
+  "words": 0.7869,
+  "numbers": 0.8253
+ },
+ "real_recall_device_identifier": {
+  "test_n": 94,
+  "majority": 0.5
+ },
+ "new_drug_application_type": {
+  "test_n": 284,
+  "majority": 0.3592,
+  "words": 0.669
+ },
+ "drug_protection_in_force": {
+  "test_n": 447,
+  "majority": 0.2438,
+  "overlap": 0.2438
+ },
+ "paediatric_study_waived": {
+  "test_n": 194,
+  "majority": 0.6031,
+  "words": 0.7784
+ },
+ "orphan_designation_dropped": {
+  "test_n": 244,
+  "majority": 0.5943,
+  "words": 0.5861
+ },
+ "drug_label_section": {
+  "test_n": 1500,
+  "majority": 0.086,
+  "words": 0.9167
+ },
+ "claim_vs_medicines_alert": {
+  "test_n": 417,
+  "majority": 0.5564,
+  "words": 0.47
+ },
+ "pack_total_active_ingredient": {
+  "test_n": 1458,
+  "majority": 0.2202,
+  "overlap": 0.1804
+ },
+ "standard_drug_name_match": {
+  "test_n": 1365,
+  "majority": 0.1853,
+  "overlap": 0.419
+ },
+ "canada_drug_schedule": {
+  "test_n": 545,
+  "majority": 0.4294,
+  "words": 0.8312
+ }
+}

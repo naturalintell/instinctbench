@@ -1,0 +1,144 @@
+{
+ "ema-orphan-designations": {
+  "retrieved": "2026-12-30",
+  "rows": 3371,
+  "bytes": 136860,
+  "sha256": "8a21c5574d3bf4745bf6dbf746aff807eec9f03c5ec8d642040ac160114c2244",
+  "addresses": [
+   "https://www.ema.europa.eu/en/documents/report/medicines-output-orphan_designations-json-report_en.json"
+  ],
+  "address_count": 1
+ },
+ "ema-paediatric-plans": {
+  "retrieved": "2026-12-30",
+  "rows": 3457,
+  "bytes": 182836,
+  "sha256": "1c8c4e7c5786694e78e9027f7bb049f29643322efc270f2a9ea9eb96e8dcb857",
+  "addresses": [
+   "https://www.ema.europa.eu/en/documents/report/medicines-output-paediatric_investigation_plans-output-json-report_en.json"
+  ],
+  "address_count": 1
+ },
+ "fda-510k": {
+  "retrieved": "2026-12-30",
+  "rows": 177032,
+  "bytes": 6564359,
+  "sha256": "f7d1de46ec85e8318cef42f776bf1f4133271f0e819643f77e2fb4ae2f832d4f",
+  "addresses": [
+   "https://download.open.fda.gov/device/510k/device-510k-0001-of-0001.json.zip"
+  ],
+  "address_count": 1
+ },
+ "fda-device-classification": {
+  "retrieved": "2026-12-30",
+  "rows": 7108,
+  "bytes": 311869,
+  "sha256": "4a6c004c0e369e06dd1f7ff28153e6d2bd969d5a7438254a761855d80d4cc351",
+  "addresses": [
+   "https://download.open.fda.gov/device/classification/device-classification-0001-of-0001.json.zip"
+  ],
+  "address_count": 1
+ },
+ "fda-device-incident-reports": {
+  "retrieved": "2026-12-30",
+  "rows": 211358,
+  "bytes": 27930089,
+  "sha256": "4fcc15ccc7f873ce11c5c6ba89763daae1921c6499176d103712019c97eaa72d",
+  "addresses": [
+   "https://api.fda.gov/download.json",
+   "https://download.open.fda.gov/device/event/2016q2/device-event-0002-of-0003.json.zip",
+   "https://download.open.fda.gov/device/event/2019q2/device-event-0002-of-0003.json.zip",
+   "https://download.open.fda.gov/device/event/2022q3/device-event-0004-of-0007.json.zip",
+   "https://download.open.fda.gov/device/event/2025q2/device-event-0003-of-0007.json.zip"
+  ],
+  "address_count": 8
+ },
+ "fda-device-recalls": {
+  "retrieved": "2026-12-30",
+  "rows": 60094,
+  "bytes": 26459056,
+  "sha256": "e4d90e2996fffab166995d662bddb8752d521292e1c7833cc0fe3166a49d7f98",
+  "addresses": [
+   "https://download.open.fda.gov/device/recall/device-recall-0001-of-0001.json.zip"
+  ],
+  "address_count": 1
+ },
+ "fda-drug-approvals": {
+  "retrieved": "2026-12-30",
+  "rows": 29550,
+  "bytes": 1040995,
+  "sha256": "3dfbc551e2bc3dd0fc43c9a975bc05d733efadeacdb1d4574f56e23d6088402f",
+  "addresses": [
+   "https://download.open.fda.gov/drug/drugsfda/drug-drugsfda-0001-of-0001.json.zip"
+  ],
+  "address_count": 1
+ },
+ "fda-drug-labels": {
+  "retrieved": "2026-12-30",
+  "rows": 48459,
+  "bytes": 19817856,
+  "sha256": "7f53edae413079c2f56ad1521edb5bfcc70b3aa649acc5506572ccb26e84830e",
+  "addresses": [
+   "https://download.open.fda.gov/drug/label/drug-label-0002-of-0014.json.zip",
+   "https://download.open.fda.gov/drug/label/drug-label-0006-of-0014.json.zip",
+   "https://download.open.fda.gov/drug/label/drug-label-0010-of-0014.json.zip",
+   "https://download.open.fda.gov/drug/label/drug-label-0013-of-0014.json.zip"
+  ],
+  "address_count": 4
+ },
+ "fda-ndc-directory": {
+  "retrieved": "2026-12-30",
+  "rows": 139128,
+  "bytes": 10524626,
+  "sha256": "ed81b5b6dc427e5cc1872e1f514192f62cd89add0b740b3df32b6550ab50d7c2",
+  "addresses": [
+   "https://download.open.fda.gov/drug/ndc/drug-ndc-0001-of-0001.json.zip"
+  ],
+  "address_count": 1
+ },
+ "fda-orange-book": {
+  "retrieved": "2026-12-30",
+  "rows": 2940,
+  "bytes": 155737,
+  "sha256": "71dad0e30ab422b10fcf04f6a7422131b15b794f00ab0ac42bb22884a28dd5e6",
+  "addresses": [
+   "https://download.open.fda.gov/drug/orangebook/drug-orangebook-0001-of-0001.json.zip"
+  ],
+  "address_count": 1
+ },
+ "health-canada-drug-products": {
+  "retrieved": "2026-12-30",
+  "rows": 13428,
+  "bytes": 428639,
+  "sha256": "2e6c74e4c340e007c7cf77603cf93be424e9ac63d50e461273be8382a830700e",
+  "addresses": [
+   "https://open.canada.ca/data/dataset/bf55e42a-63cb-4556-bfd8-44f26e5a36fe/resource/b05ae610-0366-478f-993f-b4afbdaadbc6/download/allfiles.zip"
+  ],
+  "address_count": 1
+ },
+ "mhra-safety-alerts": {
+  "retrieved": "2026-12-30",
+  "rows": 1729,
+  "bytes": 1606151,
+  "sha256": "27cd01e83b224765b9b0a0e0c5ffbcbca7be292e8eb7a1fc3983d482d793ebc0",
+  "addresses": [
+   "https://www.gov.uk/api/search.json?filter_format=medical_safety_alert&count=500&start=0&order=public_timestamp&fields=title,alert_type",
+   "https://www.gov.uk/api/content/drug-device-alerts/intra-oral-dental-x-ray-units-irix-70-irix-708-oramatic-558-or-novelix-6510-wall-mount-bracket-may-fail",
+   "https://www.gov.uk/api/content/drug-device-alerts/medical-device-alert-synchromed-implantable-drug-pump-consider-changing-diamorphine-for-another-medicine",
+   "https://www.gov.uk/api/content/drug-device-alerts/medical-device-alert-electrosurgical-diathermy-accessories-ensure-procedures-are-in-place-to-check-all-electrosurgical-accessories-regularly",
+   "https://www.gov.uk/api/content/drug-device-alerts/medical-device-alert-trilucent-soya-bean-oil-filled-breast-implants-update-on-actions-from-previous-risks"
+  ],
+  "address_count": 1734
+ },
+ "nlm-rxnorm-prescribable": {
+  "retrieved": "2026-12-30",
+  "rows": 20265,
+  "bytes": 285412,
+  "sha256": "cfee0509c905736a57f10be2c7b66f8b37cd3c5f70434e844d9b5559acda0e10",
+  "addresses": [
+   "https://rxnav.nlm.nih.gov/REST/Prescribe/allconcepts.json?tty=SCD",
+   "https://rxnav.nlm.nih.gov/REST/Prescribe/allconcepts.json?tty=SBD"
+  ],
+  "address_count": 2
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "care-inspectorate-services": {
+  "retrieved": "2026-12-30",
+  "rows": 37504,
+  "bytes": 414986,
+  "sha256": "a6c64c51e37b72f1bdeac27776bc0a29726f4774b4be2d1356a5cb6a9e896411",
+  "addresses": [
+   "https://ci-web-media-production-bucket.s3.eu-west-2.amazonaws.com/assets/resources/datastore/180331datastoreexternal.csv",
+   "https://ci-web-media-production-bucket.s3.eu-west-2.amazonaws.com/assets/resources/datastore/190331datastoreexternal.csv",
+   "https://ci-web-media-production-bucket.s3.eu-west-2.amazonaws.com/assets/resources/datastore/200331datastoreexternal.csv",
+   "https://ci-web-media-production-bucket.s3.eu-west-2.amazonaws.com/assets/resources/datastore/210322datastoreexternal.csv",
+   "https://ci-web-media-production-bucket.s3.eu-west-2.amazonaws.com/assets/resources/datastore/220331datastoreexternal.csv"
+  ],
+  "address_count": 10
+ },
+ "cdc-outbreaks": {
+  "retrieved": "2026-12-30",
+  "rows": 66713,
+  "bytes": 1227536,
+  "sha256": "d2d8bd498ce4440f03fb06b9c5e5d1481a072dbb35c868f024358ce4fc0520b6",
+  "addresses": [
+   "https://data.cdc.gov/resource/5xkq-dg7x.json?$select=:*,*&$order=:id&$limit=50000&$offset=0",
+   "https://data.cdc.gov/resource/5xkq-dg7x.json?$select=:*,*&$order=:id&$limit=50000&$offset=50000"
+  ],
+  "address_count": 2
+ },
+ "cdph-citation-narratives": {
+  "retrieved": "2026-12-30",
+  "rows": 2459,
+  "bytes": 4743557,
+  "sha256": "9c2f9dd0582010505d39e2d15440bf1310b490107f06f60c30eabcb8aaf208f5",
+  "addresses": [
+   "https://data.chhs.ca.gov/dataset/1e1e2904-1bfb-448c-97e1-cf3e228c9159/resource/cf865dab-bbf6-4cd7-b6bf-952669ace9fb/download/ltccitationnarratives19982017.csv"
+  ],
+  "address_count": 1
+ },
+ "cdph-enforcement-actions": {
+  "retrieved": "2026-12-30",
+  "rows": 20550,
+  "bytes": 490371,
+  "sha256": "62efb19bfad1e08429eeb13efc1b5ce4631c4eff153f1cbc19c72d33e9ed4812",
+  "addresses": [
+   "https://data.chhs.ca.gov/dataset/1e1e2904-1bfb-448c-97e1-cf3e228c9159/resource/7c885969-3349-427f-8696-fba4374cd7f8/download/sea_final_20240730.xlsx"
+  ],
+  "address_count": 1
+ },
+ "cms-hospital-cost-reports": {
+  "retrieved": "2026-12-30",
+  "rows": 48866,
+  "bytes": 7516130,
+  "sha256": "11dfa5438ea5ac0b675e9609cbb6dd4019d64f33391ec4511a3ca4af916d4d6b",
+  "addresses": [
+   "https://data.cms.gov/sites/default/files/2026-09/e708feb7-2645-4e94-8e97-7780f93d41a0/CostReport_2017_Final.csv",
+   "https://data.cms.gov/sites/default/files/2026-09/e26efb20-0229-4b2a-861f-0552d9260bab/CostReport_2018_Final.csv",
+   "https://data.cms.gov/sites/default/files/2026-09/93e2ef4e-7e38-41b8-b858-6434061194fb/CostReport_2019_Final.csv",
+   "https://data.cms.gov/sites/default/files/2026-09/3751e76b-c99e-48d0-b1e5-0706d9eeaf4d/CostReport_2020_Final.csv",
+   "https://data.cms.gov/sites/default/files/2026-10/8b21076c-309e-4eff-a3fe-bd11dff527ca/CostReport_2021_Final.csv"
+  ],
+  "address_count": 8
+ },
+ "cms-icd-10-cm-codes": {
+  "retrieved": "2026-12-30",
+  "rows": 98403,
+  "bytes": 1388332,
+  "sha256": "814d206715cb97ad7e7580061a89b7daf099ddb720042ca3f1ed43db9d3b3e18",
+  "addresses": [
+   "https://www.cms.gov/files/zip/2027-conversion-table.zip",
+   "https://www.cms.gov/files/zip/2027-code-descriptions-tabular-order.zip"
+  ],
+  "address_count": 2
+ },
+ "cms-icd-10-cm-index": {
+  "retrieved": "2026-12-30",
+  "rows": 63260,
+  "bytes": 765309,
+  "sha256": "9b23b6c039065190e845749a8c580932c68a6d04cf9e4fa80975f0055d6dcfce",
+  "addresses": [
+   "https://www.cms.gov/files/zip/2027-code-tables-tabular-index.zip"
+  ],
+  "address_count": 1
+ },
+ "cms-icd-10-cm-notes": {
+  "retrieved": "2026-12-30",
+  "rows": 23913,
+  "bytes": 431729,
+  "sha256": "3e472714db075b8da68d60d4c9875e7c79cd4bcfeb388c682e76ca8682fbdbe9",
+  "addresses": [
+   "https://www.cms.gov/files/zip/2027-code-tables-tabular-index.zip"
+  ],
+  "address_count": 1
+ },
+ "cms-icd-10-pcs": {
+  "retrieved": "2026-12-30",
+  "rows": 80174,
+  "bytes": 685937,
+  "sha256": "ea120f6fe4f6fe6ef75655f270d95f2dd981849e038458f8e17f020d50dc67c0",
+  "addresses": [
+   "https://www.cms.gov/files/zip/2027-icd-10-pcs-code-tables-index.zip",
+   "https://www.cms.gov/files/zip/2027-icd-10-pcs-order-file-long-abbreviated-titles.zip"
+  ],
+  "address_count": 2
+ },
+ "cms-medicare-code-edits": {
+  "retrieved": "2026-12-30",
+  "rows": 6731,
+  "bytes": 67303,
+  "sha256": "2f075d9c07396f813c209fdebffb654d1faa31a047a73947258c567bbbc9973e",
+  "addresses": [
+   "https://www.cms.gov/files/zip/fy2027-fr-definition-mce-v44.zip"
+  ],
+  "address_count": 1
+ },
+ "cms-ms-drg-diagnoses": {
+  "retrieved": "2026-12-30",
+  "rows": 66355,
+  "bytes": 115470,
+  "sha256": "be0cb6ffddf9cd420d1bf20c1e06cb103664527289a7e51cddf0c4f2241eaa5a",
+  "addresses": [
+   "https://www.cms.gov/files/zip/fy2027-fr-icd10-ms-drg-definitions-manual-files-v44.zip"
+  ],
+  "address_count": 1
+ },
+ "cms-ms-drg-weights": {
+  "retrieved": "2026-12-30",
+  "rows": 2313,
+  "bytes": 67260,
+  "sha256": "48dc8db26678ade8a37924df05a4d719322f690dd76f2ed99735cc1fadf8a39f",
+  "addresses": [
+   "https://www.cms.gov/files/zip/fy-2025-ipps-final-rule-table-5.zip",
+   "https://www.cms.gov/files/zip/fy2026-ipps-fr-table-5.zip",
+   "https://www.cms.gov/files/zip/fy2027-ipps-fr-table-5.zip"
+  ],
+  "address_count": 3
+ },
+ "cms-nursing-home-staffing": {
+  "retrieved": "2026-12-30",
+  "rows": 57922,
+  "bytes": 813311,
+  "sha256": "a37319b57fce3c2afe8c068fd15dc188fd5c2ae7cb9bd4a92610a306c242ccca",
+  "addresses": [
+   "https://data.cms.gov/data-api/v1/dataset/6e5d5e28-66fd-41bc-a36c-db54dcbffd3e/data?size=5000&offset=0&filter[WorkDate]=20260114",
+   "https://data.cms.gov/data-api/v1/dataset/6e5d5e28-66fd-41bc-a36c-db54dcbffd3e/data?size=5000&offset=5000&filter[WorkDate]=20260114",
+   "https://data.cms.gov/data-api/v1/dataset/6e5d5e28-66fd-41bc-a36c-db54dcbffd3e/data?size=5000&offset=10000&filter[WorkDate]=20260114",
+   "https://data.cms.gov/data-api/v1/dataset/6e5d5e28-66fd-41bc-a36c-db54dcbffd3e/data?size=5000&offset=0&filter[WorkDate]=20260221",
+   "https://data.cms.gov/data-api/v1/dataset/6e5d5e28-66fd-41bc-a36c-db54dcbffd3e/data?size=5000&offset=5000&filter[WorkDate]=20260221"
+  ],
+  "address_count": 12
+ },
+ "cms-readmission-penalties": {
+  "retrieved": "2026-12-30",
+  "rows": 24175,
+  "bytes": 2412214,
+  "sha256": "4bc6e318a541d59b2864a9ec59bd1e8b8e8951dd5f87414e2fff62c92fa84266",
+  "addresses": [
+   "https://www.cms.gov/files/zip/fy-2020-ipps-final-rule-hospital-readmissions-reduction-program-supplemental-data-file.zip",
+   "https://www.cms.gov/files/zip/fy-2021-ipps-final-rule-hospital-readmissions-reduction-program-supplemental-data-file.zip",
+   "https://www.cms.gov/files/zip/fy-2022-ipps-final-rule-hospital-readmissions-reduction-program-supplemental-data-file.zip",
+   "https://www.cms.gov/files/zip/fy-2023-ipps-final-rule-hospital-readmissions-reduction-program-supplemental-data-file.zip",
+   "https://www.cms.gov/files/zip/fy-2024-ipps-final-rule-hospital-readmissions-reduction-program-supplemental-data-file.zip"
+  ],
+  "address_count": 8
+ },
+ "fdny-ambulance-calls": {
+  "retrieved": "2026-12-30",
+  "rows": 128845,
+  "bytes": 2825918,
+  "sha256": "ac380ad4210c05076ac47913b4338047281a459a909592ee953834cb5ab47a2b",
+  "addresses": [
+   "https://data.cityofnewyork.us/api/views/76xm-jjuj/files/1f3c87df-ffa3-4bda-a63c-45aeac003a26?download=true",
+   "https://data.cityofnewyork.us/resource/76xm-jjuj.json?$select=incident_id,incident_datetime,initial_call_type,initial_severity_level_code,final_call_type,final_severity_level_code,dispatch_response_seconds_qy,first_on_scene_datetime,first_to_hosp_datetime,incident_close_datetime,held_indicator,incident_disposition_code,borough,special_event_indicator,standby_indicator,transfer_indicator,reopen_indicator&$where=incident_datetime%3E='2022-01-03'%20and%20incident_datetime%3C'2022-01-04'&$order=incident_id&$limit=12000",
+   "https://data.cityofnewyork.us/resource/76xm-jjuj.json?$select=incident_id,incident_datetime,initial_call_type,initial_severity_level_code,final_call_type,final_severity_level_code,dispatch_response_seconds_qy,first_on_scene_datetime,first_to_hosp_datetime,incident_close_datetime,held_indicator,incident_disposition_code,borough,special_event_indicator,standby_indicator,transfer_indicator,reopen_indicator&$where=incident_datetime%3E='2022-03-04'%20and%20incident_datetime%3C'2022-03-05'&$order=incident_id&$limit=12000",
+   "https://data.cityofnewyork.us/resource/76xm-jjuj.json?$select=incident_id,incident_datetime,initial_call_type,initial_severity_level_code,final_call_type,final_severity_level_code,dispatch_response_seconds_qy,first_on_scene_datetime,first_to_hosp_datetime,incident_close_datetime,held_indicator,incident_disposition_code,borough,special_event_indicator,standby_indicator,transfer_indicator,reopen_indicator&$where=incident_datetime%3E='2022-05-05'%20and%20incident_datetime%3C'2022-05-06'&$order=incident_id&$limit=12000",
+   "https://data.cityofnewyork.us/resource/76xm-jjuj.json?$select=incident_id,incident_datetime,initial_call_type,initial_severity_level_code,final_call_type,final_severity_level_code,dispatch_response_seconds_qy,first_on_scene_datetime,first_to_hosp_datetime,incident_close_datetime,held_indicator,incident_disposition_code,borough,special_event_indicator,standby_indicator,transfer_indicator,reopen_indicator&$where=incident_datetime%3E='2022-07-06'%20and%20incident_datetime%3C'2022-07-07'&$order=incident_id&$limit=12000"
+  ],
+  "address_count": 30
+ },
+ "nysdoh-hospital-discharges": {
+  "retrieved": "2026-12-30",
+  "rows": 61046,
+  "bytes": 1288532,
+  "sha256": "5d49885a297cf0b1d6ee941ba5f59d5de79b0ea43071a2652923aa84ea5a5d40",
+  "addresses": [
+   "https://health.data.ny.gov/resource/sf4k-39ay.json?$select=:*,permanent_facility_id,health_service_area,age_group,gender,length_of_stay,type_of_admission,patient_disposition,discharge_year,ccsr_diagnosis_code,ccsr_diagnosis_description,ccsr_procedure_code,ccsr_procedure_description,payment_typology_1,emergency_department_indicator,total_charges&$order=:id&$limit=1500&$offset=0",
+   "https://health.data.ny.gov/resource/sf4k-39ay.json?$select=:*,permanent_facility_id,health_service_area,age_group,gender,length_of_stay,type_of_admission,patient_disposition,discharge_year,ccsr_diagnosis_code,ccsr_diagnosis_description,ccsr_procedure_code,ccsr_procedure_description,payment_typology_1,emergency_department_indicator,total_charges&$order=:id&$limit=1500&$offset=45000",
+   "https://health.data.ny.gov/resource/sf4k-39ay.json?$select=:*,permanent_facility_id,health_service_area,age_group,gender,length_of_stay,type_of_admission,patient_disposition,discharge_year,ccsr_diagnosis_code,ccsr_diagnosis_description,ccsr_procedure_code,ccsr_procedure_description,payment_typology_1,emergency_department_indicator,total_charges&$order=:id&$limit=1500&$offset=90000",
+   "https://health.data.ny.gov/resource/sf4k-39ay.json?$select=:*,permanent_facility_id,health_service_area,age_group,gender,length_of_stay,type_of_admission,patient_disposition,discharge_year,ccsr_diagnosis_code,ccsr_diagnosis_description,ccsr_procedure_code,ccsr_procedure_description,payment_typology_1,emergency_department_indicator,total_charges&$order=:id&$limit=1500&$offset=135000",
+   "https://health.data.ny.gov/resource/sf4k-39ay.json?$select=:*,permanent_facility_id,health_service_area,age_group,gender,length_of_stay,type_of_admission,patient_disposition,discharge_year,ccsr_diagnosis_code,ccsr_diagnosis_description,ccsr_procedure_code,ccsr_procedure_description,payment_typology_1,emergency_department_indicator,total_charges&$order=:id&$limit=1500&$offset=180000"
+  ],
+  "address_count": 48
+ },
+ "toronto-institution-outbreaks": {
+  "retrieved": "2026-12-30",
+  "rows": 7230,
+  "bytes": 74306,
+  "sha256": "2b3f89e8bb42045427e69997457fb6fbd86c50ceb9cdd4a323cb80b77141659a",
+  "addresses": [
+   "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/package_show?id=outbreaks-in-toronto-healthcare-institutions",
+   "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/80ce0bd7-adb2-4568-b9d7-712f6ba38e4e/resource/04e2a0e8-364e-4853-be7c-108771616800/download/ob_report_2016.csv",
+   "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/80ce0bd7-adb2-4568-b9d7-712f6ba38e4e/resource/651987a6-0d9b-460c-bdb1-ae84bf4f382f/download/ob_report_2017.csv",
+   "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/80ce0bd7-adb2-4568-b9d7-712f6ba38e4e/resource/aefb2244-b9f1-417a-b4a9-dd197d89c5b2/download/ob_report_2018.csv",
+   "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/80ce0bd7-adb2-4568-b9d7-712f6ba38e4e/resource/e810c8ab-3bea-469f-97ae-c8d238938b21/download/ob_report_2019.csv"
+  ],
+  "address_count": 12
+ }
+}

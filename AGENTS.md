@@ -1,10 +1,11 @@
 # InstinctBench: instructions for agents
 
-A benchmark that shows which finance and regulated-work decisions a fast model can take. Run everything from the repo root. Every read command takes `--json`.
+A benchmark that shows which decisions in professional work a fast model can take, sector by sector. Run everything from the repo root. Every read command takes `--json`, and most take `--sector`.
 
 | The user wants | Run |
 |---|---|
-| to know what is measured | `python -m instinctbench families` |
+| to know which sectors are covered | `python -m instinctbench sectors` |
+| to know what is measured | `python -m instinctbench families`, or `--sector <sector>` for one |
 | a threshold for one decision | `python -m instinctbench threshold <model> <family> --max-error 0.05` |
 | to split a workflow between fast and slow models | `python -m instinctbench route`, then `python -m instinctbench cascade <fast> <slow>` |
 | a report card for a model on the leaderboard | `python -m instinctbench card <model>` |
@@ -20,7 +21,7 @@ An answers file has one line per item: `{"id": "...", "probs": {"<option key>": 
 - Give the interval, not only the score. One family has about 40 leaderboard items, so 95% can mean anything from 83% to 99%.
 - Thresholds were measured on class-balanced items. Tell the user to check the threshold on their own data.
 - Only say reasoning helps on a family when `leaderboard` lists it under "reasoning pays".
-- Map the user's decision to a family by its `stands_for` field. If none fits, say so.
+- Map the user's decision to a family by its `stands_for` field. If none fits, say so. Do not carry a result over from another sector.
 
 ## Rules for changing the benchmark
 

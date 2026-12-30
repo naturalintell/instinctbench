@@ -1,6 +1,6 @@
 # Open models
 
-Open-weight decision models on the same 3,663 evaluation items as the main leaderboard. We ran each one ourselves with llama.cpp 1.2.0 at full BF16 precision, in one pass without reasoning. An item a model could not answer counts as wrong.
+Open-weight decision models on the 3,663 finance items of version 0.2.0. The items of the other sectors have not been run on them, and names in 107 of these items were replaced by letters since. We ran each one ourselves with llama.cpp 1.2.0 at full BF16 precision, in one pass without reasoning. An item a model could not answer counts as wrong.
 
 | Model | Accuracy | 95% interval | Calibration error | Failed items | Every answer |
 |---|---|---|---|---|---|

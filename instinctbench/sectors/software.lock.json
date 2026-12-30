@@ -1,0 +1,331 @@
+{
+ "aws-api-models": {
+  "retrieved": "2026-12-30",
+  "rows": 27680,
+  "bytes": 1728710,
+  "sha256": "270d7207aa01693e8232e5efcebcda4f792186b92840e32cf202f0c6dab0e255",
+  "addresses": [
+   "https://github.com/boto/botocore/tree/38c6ba6ff57c7bb5340aa28f447935f33f45f3d5"
+  ],
+  "address_count": 1
+ },
+ "code-owner-files": {
+  "retrieved": "2026-12-30",
+  "rows": 15,
+  "bytes": 992563,
+  "sha256": "6ddf2012c71e27d84872897cd8b4432ce6569bc9726746c54bc351c376e36899",
+  "addresses": [
+   "https://raw.githubusercontent.com/DataDog/datadog-agent/HEAD/LICENSE",
+   "https://raw.githubusercontent.com/DataDog/datadog-agent/HEAD/.github/CODEOWNERS",
+   "https://github.com/DataDog/datadog-agent/tree/8a58a7f41d7e6a51daf9333acf4ab61dd1e11bcc",
+   "https://raw.githubusercontent.com/DataDog/integrations-core/HEAD/LICENSE",
+   "https://raw.githubusercontent.com/DataDog/integrations-core/HEAD/.github/CODEOWNERS"
+  ],
+  "address_count": 155
+ },
+ "endoflife-date": {
+  "retrieved": "2026-12-30",
+  "rows": 9635,
+  "bytes": 118433,
+  "sha256": "f1e964627905176ef596a53e153a772d37edb4fcb820c89dec632a1998f9cb18",
+  "addresses": [
+   "https://endoflife.date/api/v1/products/full"
+  ],
+  "address_count": 1
+ },
+ "git-diffs-apache": {
+  "retrieved": "2026-12-30",
+  "rows": 38648,
+  "bytes": 12176040,
+  "sha256": "ee8bc4523333a943ee76ec5cfda5e8238a259d0c98fbe351514be18d4793850f",
+  "addresses": [
+   "https://github.com/apache/kafka/tree/0e90ffa843da328784de9512dd6ac715ad175dc9",
+   "https://github.com/apache/airflow/tree/054fa5f2f67653b970f2075ec3b40e7a8fc104bd",
+   "https://github.com/apache/flink/tree/0f55b3e30e93233a652fb2b15d83d48368904465",
+   "https://github.com/apache/spark/tree/446ad5e2925ab94642be9fd650e4ba61ccc4bd86",
+   "https://github.com/home-assistant/core/tree/946bcd8d026fdd981d89ef097fd0aa81cdacf92c"
+  ],
+  "address_count": 8
+ },
+ "git-diffs-bsd": {
+  "retrieved": "2026-12-30",
+  "rows": 46819,
+  "bytes": 15583272,
+  "sha256": "8903c4c4943820e56ddab0d9c04206ccbea755433f5bc1e25388b4ce3f014572",
+  "addresses": [
+   "https://github.com/django/django/tree/f0c5318930dc1e3ec43fbba909c98e943210189c",
+   "https://github.com/pandas-dev/pandas/tree/b2b9967b42f2b5e536639ba1a1a51d900c2ce518",
+   "https://github.com/scikit-learn/scikit-learn/tree/0d48a8b4613a6e2f2230e0cdd6e0fb8d6e7fbe7f",
+   "https://github.com/golang/go/tree/b51e97ec82b330e7e006e7bb08d73aac56bcda35",
+   "https://github.com/celery/celery/tree/a81ddb86eb84ee395cc776ee18caa4b226ffcfc5"
+  ],
+  "address_count": 7
+ },
+ "git-diffs-mit": {
+  "retrieved": "2026-12-30",
+  "rows": 39530,
+  "bytes": 11995539,
+  "sha256": "0b8d3ab1083f46d612aa4ddfbbc58270dfb3ef767fb5c5e854f128d3770f1e1f",
+  "addresses": [
+   "https://github.com/angular/angular/tree/92d5fab9525312a47e3a3da0eaa24a7dfe37eec2",
+   "https://github.com/rails/rails/tree/d0b049e3135e607a48c359957869917320914601",
+   "https://github.com/laravel/framework/tree/9b9675c0172db37e0f5471649f5933d39cac9e15",
+   "https://github.com/vitejs/vite/tree/744c1c3c6a98234674b51a081467c4c17e16337f",
+   "https://github.com/vuejs/core/tree/c1031d139e39c0fded91ce4a8bb71c7d2b07c5ae"
+  ],
+  "address_count": 9
+ },
+ "git-diffs-tests": {
+  "retrieved": "2026-12-30",
+  "rows": 3922,
+  "bytes": 1494160,
+  "sha256": "bc453a96fedd2f3f9d32a2939956f88b4d3b7d8770c038ef0bb77d93fe26cd0c",
+  "addresses": [
+   "https://github.com/apache/pulsar/tree/51132c215f653d95664057794585a3a20a5eeca0",
+   "https://github.com/apache/cassandra/tree/afbf83d68d22b5106082adc076b26606aa33b58d",
+   "https://github.com/apache/ozone/tree/0d7d6fb8ddd4e136b90f6465cc56500d428f1f0f",
+   "https://github.com/kubernetes/kubernetes/tree/9480e9938fca1537028d590d2e266f0b73108c19",
+   "https://github.com/ray-project/ray/tree/81b15752d806b82afeb994e14b750aff350af7e8"
+  ],
+  "address_count": 6
+ },
+ "git-history-apache": {
+  "retrieved": "2026-12-30",
+  "rows": 42811,
+  "bytes": 9191553,
+  "sha256": "2d65273efc0117148d2214ffe874f6e795e054d1af4eb65a4c8a5f541b35906f",
+  "addresses": [
+   "https://github.com/llvm/llvm-project/tree/ae3841a2a99de5615aba2526f8ac49e6bcbb568d",
+   "https://github.com/openvswitch/ovs/tree/64638dac3fc5d122e01a1236fb8a2d959b9e82e4",
+   "https://github.com/ovn-org/ovn/tree/8b3bd01cf805dadfe8d343abc9eb6614d8dd0bf8",
+   "https://github.com/zephyrproject-rtos/zephyr/tree/07b01d988b3305130c107e677edb4671d2c52e7a",
+   "https://github.com/tensorflow/tensorflow/tree/10fabfa12ce5bdd2069a05f3453d59684c7930ef"
+  ],
+  "address_count": 5
+ },
+ "git-history-bsd": {
+  "retrieved": "2026-12-30",
+  "rows": 96806,
+  "bytes": 19109806,
+  "sha256": "97f91084d7ee1ce3f06cf4ac4ebe0a1029fa58704e39694b6552dc571bb88ea9",
+  "addresses": [
+   "https://github.com/pytorch/pytorch/tree/9889ba8329d18e47eda7caf9b01b4ae46c174ccc",
+   "https://github.com/golang/go/tree/b51e97ec82b330e7e006e7bb08d73aac56bcda35",
+   "https://github.com/flutter/flutter/tree/ce3a8f02b1a8ab9c7ab2612ca7d5159069638274",
+   "https://github.com/DPDK/dpdk/tree/8aac6306706263a42b6ca3dc5489d008556e6b40",
+   "https://github.com/freebsd/freebsd-src/tree/2246bef3da673d2eb0b840282e69f9c9ac08b0d1"
+  ],
+  "address_count": 5
+ },
+ "git-history-mit": {
+  "retrieved": "2026-12-30",
+  "rows": 88047,
+  "bytes": 15147450,
+  "sha256": "329fc14bebe41c671fd4f107ba559fb90d86f399a5f48b3f1a66be59713164f0",
+  "addresses": [
+   "https://github.com/angular/angular/tree/92d5fab9525312a47e3a3da0eaa24a7dfe37eec2",
+   "https://github.com/microsoft/vscode/tree/19d8695c7850ce9de247e151530a3effdb22649f",
+   "https://gitlab.freedesktop.org/mesa/mesa/tree/466b755bf3dfa5470c7de5b6abd4579567d7ff31"
+  ],
+  "address_count": 3
+ },
+ "github-issues-apache": {
+  "retrieved": "2026-12-30",
+  "rows": 19459,
+  "bytes": 7942093,
+  "sha256": "80d32ff484674f2f30ed1cce71bee5355bdcf64265a2a185907a3e144370209c",
+  "addresses": [
+   "https://api.github.com/search/issues?q=repo%3Akubernetes%2Fkubernetes+is%3Aissue+is%3Aclosed+created%3A2026-10-01..2026-10-31+&per_page=100&page=1&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Akubernetes%2Fkubernetes+is%3Aissue+is%3Aclosed+created%3A2026-09-01..2026-09-30+&per_page=100&page=1&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Akubernetes%2Fkubernetes+is%3Aissue+is%3Aclosed+created%3A2026-08-01..2026-08-31+&per_page=100&page=1&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Akubernetes%2Fkubernetes+is%3Aissue+is%3Aclosed+created%3A2026-07-01..2026-07-31+&per_page=100&page=1&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Akubernetes%2Fkubernetes+is%3Aissue+is%3Aclosed+created%3A2026-07-01..2026-07-31+&per_page=100&page=2&sort=created&order=asc"
+  ],
+  "address_count": 227
+ },
+ "github-issues-bsd": {
+  "retrieved": "2026-12-30",
+  "rows": 27487,
+  "bytes": 9730964,
+  "sha256": "64bb9c3d61b9504eb3d432eab5076f6701767ed187765cbd014a42588837dda6",
+  "addresses": [
+   "https://api.github.com/search/issues?q=repo%3Aflutter%2Fflutter+is%3Aissue+is%3Aclosed+created%3A2026-10-01..2026-10-31+&per_page=100&page=1&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Aflutter%2Fflutter+is%3Aissue+is%3Aclosed+created%3A2026-10-01..2026-10-31+&per_page=100&page=2&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Aflutter%2Fflutter+is%3Aissue+is%3Aclosed+created%3A2026-10-01..2026-10-31+&per_page=100&page=3&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Aflutter%2Fflutter+is%3Aissue+is%3Aclosed+created%3A2026-10-01..2026-10-31+&per_page=100&page=4&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Aflutter%2Fflutter+is%3Aissue+is%3Aclosed+created%3A2026-10-01..2026-10-31+&per_page=100&page=5&sort=created&order=asc"
+  ],
+  "address_count": 287
+ },
+ "github-issues-mit": {
+  "retrieved": "2026-12-30",
+  "rows": 16838,
+  "bytes": 4648287,
+  "sha256": "4d1ce488a857268afd3811e217573fdf654d5ee3b37580405de148aff11f87ce",
+  "addresses": [
+   "https://api.github.com/search/issues?q=repo%3Amicrosoft%2Fvscode+is%3Aissue+is%3Aclosed+created%3A2026-10-01..2026-10-31+&per_page=100&page=1&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Amicrosoft%2Fvscode+is%3Aissue+is%3Aclosed+created%3A2026-10-01..2026-10-31+&per_page=100&page=2&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Amicrosoft%2Fvscode+is%3Aissue+is%3Aclosed+created%3A2026-10-01..2026-10-31+&per_page=100&page=3&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Amicrosoft%2Fvscode+is%3Aissue+is%3Aclosed+created%3A2026-10-01..2026-10-31+&per_page=100&page=4&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Amicrosoft%2Fvscode+is%3Aissue+is%3Aclosed+created%3A2026-10-01..2026-10-31+&per_page=100&page=5&sort=created&order=asc"
+  ],
+  "address_count": 182
+ },
+ "github-pull-requests": {
+  "retrieved": "2026-12-30",
+  "rows": 12000,
+  "bytes": 2402423,
+  "sha256": "f88eb3bd2fb28e5b497ade17ca6844eacd4822b5b0eb2d220dcbdcde5e806c0d",
+  "addresses": [
+   "https://api.github.com/search/issues?q=repo%3Amicrosoft%2Fvscode+is%3Apr+is%3Aclosed+is%3Amerged+draft%3Afalse+created%3A2026-10-01..2026-10-31&per_page=100&page=1&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Amicrosoft%2Fvscode+is%3Apr+is%3Aclosed+is%3Aunmerged+draft%3Afalse+created%3A2026-10-01..2026-10-31&per_page=100&page=1&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Amicrosoft%2Fvscode+is%3Apr+is%3Aclosed+is%3Amerged+draft%3Afalse+created%3A2026-07-01..2026-07-31&per_page=100&page=1&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Amicrosoft%2Fvscode+is%3Apr+is%3Aclosed+is%3Aunmerged+draft%3Afalse+created%3A2026-07-01..2026-07-31&per_page=100&page=1&sort=created&order=asc",
+   "https://api.github.com/search/issues?q=repo%3Amicrosoft%2Fvscode+is%3Apr+is%3Aclosed+is%3Amerged+draft%3Afalse+created%3A2026-04-01..2026-04-30&per_page=100&page=1&sort=created&order=asc"
+  ],
+  "address_count": 144
+ },
+ "gitlab-migrations": {
+  "retrieved": "2026-12-30",
+  "rows": 12382,
+  "bytes": 1329062,
+  "sha256": "1714bd50cc873c0dfea3d2f732405a2c9b6e38c909d7e3f9d2a53adaf10402e0",
+  "addresses": [
+   "https://github.com/gitlabhq/gitlabhq/tree/d7b9a6176ab4e279465ba3ee09922cde2b74de47",
+   "https://github.com/gitlabhq/gitlabhq/tree/c481e1bd1b8aefcdc640be356befd5d40f1ca348",
+   "https://github.com/gitlabhq/gitlabhq/tree/d29650c9a044f32f3a835416b2c90734897b416e",
+   "https://github.com/gitlabhq/gitlabhq/tree/917d3f7ad12438a8ec7177d32114073ec479998a",
+   "https://github.com/gitlabhq/gitlabhq/tree/8a186dedfc1da12270ea77f2673b59fa08f770c1"
+  ],
+  "address_count": 8
+ },
+ "iana-port-registry": {
+  "retrieved": "2026-12-30",
+  "rows": 11461,
+  "bytes": 132611,
+  "sha256": "e708af0e5d25865929b37084c8750026914ff6ea7044796681db2ed472e2dcda",
+  "addresses": [
+   "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.csv"
+  ],
+  "address_count": 1
+ },
+ "iana-time-zone-database": {
+  "retrieved": "2026-12-30",
+  "rows": 312,
+  "bytes": 6030,
+  "sha256": "e66ce83f5ab3710424fae58e43658d4fc050fdc862034788cbb33598df155ddd",
+  "addresses": [
+   "https://data.iana.org/time-zones/tzdb/zone1970.tab"
+  ],
+  "address_count": 1
+ },
+ "instinctbench-programs": {
+  "retrieved": "2026-12-30",
+  "rows": 50327,
+  "bytes": 2600395,
+  "sha256": "3327a54f640cc1f868a4218a73302cf5d081c66109f97b8e784d327d4181c6fd",
+  "addresses": [],
+  "address_count": 0
+ },
+ "java-log-statements": {
+  "retrieved": "2026-12-30",
+  "rows": 28599,
+  "bytes": 4964646,
+  "sha256": "6fea40ee7c022af47127120795e716a998b0729ead832e681fb8d100351827da",
+  "addresses": [
+   "https://github.com/apache/hadoop/tree/5c3734805005033d59c20d309b3ad7fc27bdbeeb",
+   "https://github.com/apache/hbase/tree/bb83c56250596a77998bcc3ac2d731eb3f852526",
+   "https://github.com/apache/kafka/tree/0e90ffa843da328784de9512dd6ac715ad175dc9",
+   "https://github.com/apache/flink/tree/0f55b3e30e93233a652fb2b15d83d48368904465",
+   "https://github.com/apache/cassandra/tree/afbf83d68d22b5106082adc076b26606aa33b58d"
+  ],
+  "address_count": 15
+ },
+ "osadl-licence-checklists": {
+  "retrieved": "2026-12-30",
+  "rows": 14400,
+  "bytes": 100128,
+  "sha256": "3be243915de0cc171427ad1af66191123f9bd954009b5f52d390dd7ad5508e4d",
+  "addresses": [
+   "https://www.osadl.org/fileadmin/checklists/matrixseqexpl.json"
+  ],
+  "address_count": 1
+ },
+ "project-changelogs": {
+  "retrieved": "2026-12-30",
+  "rows": 21699,
+  "bytes": 3410994,
+  "sha256": "f350ecb2f84893046c51c2c2a9743bc82b45625173e4b188320f7fd7dedc2bba",
+  "addresses": [
+   "https://raw.githubusercontent.com/rollup/rollup/HEAD/LICENSE",
+   "https://raw.githubusercontent.com/rollup/rollup/HEAD/LICENSE.md",
+   "https://raw.githubusercontent.com/rollup/rollup/HEAD/CHANGELOG.md",
+   "https://raw.githubusercontent.com/vitejs/vite/HEAD/LICENSE",
+   "https://raw.githubusercontent.com/vitejs/vite/HEAD/packages/vite/CHANGELOG.md"
+  ],
+  "address_count": 452,
+  "recipe": "6ef6b8c6b2af"
+ },
+ "python-functions-apache": {
+  "retrieved": "2026-12-30",
+  "rows": 33216,
+  "bytes": 5719244,
+  "sha256": "6fa5d031c55497088b85717f6188c7d1eabcc4948814c3eb9b4e6daad907f397",
+  "addresses": [
+   "https://github.com/apache/airflow/tree/054fa5f2f67653b970f2075ec3b40e7a8fc104bd",
+   "https://github.com/huggingface/transformers/tree/2ef84774c2721f3ba81e95a2340ee567becf8454",
+   "https://github.com/jax-ml/jax/tree/2ba6b5ce118d0fa12f748a0bc38628878ae08e3d",
+   "https://github.com/home-assistant/core/tree/4ec5310cc67beaf3365452628edbf525e30ca259",
+   "https://github.com/openstack/nova/tree/f965b100c43f86fb9a92da68223ce60fce532bcb"
+  ],
+  "address_count": 15
+ },
+ "python-functions-bsd": {
+  "retrieved": "2026-12-30",
+  "rows": 24187,
+  "bytes": 3669908,
+  "sha256": "c72bcdfac585222e5091a5b43d5d6abfc384713e4ba925283a5301978db5e8ee",
+  "addresses": [
+   "https://github.com/django/django/tree/f0c5318930dc1e3ec43fbba909c98e943210189c",
+   "https://github.com/pandas-dev/pandas/tree/b2b9967b42f2b5e536639ba1a1a51d900c2ce518",
+   "https://github.com/scikit-learn/scikit-learn/tree/0d48a8b4613a6e2f2230e0cdd6e0fb8d6e7fbe7f",
+   "https://github.com/numpy/numpy/tree/552d2031d46fa30dd916a15c0e575bd8e675c53f",
+   "https://github.com/scipy/scipy/tree/f0f982afa1acf5b77334ca63a2808adae334c2d6"
+  ],
+  "address_count": 13
+ },
+ "python-functions-mit": {
+  "retrieved": "2026-12-30",
+  "rows": 19253,
+  "bytes": 2659241,
+  "sha256": "56ac50f9916b2bb278765a0a42aec8c2b7be3307d178f800ff8cb6ce54e137e5",
+  "addresses": [
+   "https://github.com/sqlalchemy/sqlalchemy/tree/874ceacca36be4e50de0aa85d17ea7d4c5d24b53",
+   "https://github.com/twisted/twisted/tree/2b3b29e1b9498a49caeb0e22089eaa85f4225fa6",
+   "https://github.com/pypa/pip/tree/a7ab6dae11d126342e0ec2e4e51837636d70d719",
+   "https://github.com/pypa/setuptools/tree/049ae8e3083514378aedb352a2017fbc306bd126",
+   "https://github.com/pydantic/pydantic/tree/46d5cfee040fbf054d1cf761dc834b7c70bcdfbb"
+  ],
+  "address_count": 13
+ },
+ "scancode-licence-rules": {
+  "retrieved": "2026-12-30",
+  "rows": 39245,
+  "bytes": 3473200,
+  "sha256": "04a95917505fbf298c425870290d98c74d18147c3bec47f049a37bb9fbdb7222",
+  "addresses": [
+   "https://github.com/aboutcode-org/scancode-toolkit/tree/aba57c86d585b79edaee9fb3a3ec0e64c9930c95"
+  ],
+  "address_count": 1
+ },
+ "tldr-pages": {
+  "retrieved": "2026-12-30",
+  "rows": 34082,
+  "bytes": 1196698,
+  "sha256": "7b756700093e0a795e2fe790b2d92355d37f479a85d5e602954826a20fe1c39d",
+  "addresses": [
+   "https://github.com/tldr-pages/tldr/archive/refs/heads/main.zip"
+  ],
+  "address_count": 1
+ }
+}

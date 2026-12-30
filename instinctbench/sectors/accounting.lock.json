@@ -1,0 +1,191 @@
+{
+ "baton-rouge-checkbook": {
+  "retrieved": "2026-12-30",
+  "rows": 574690,
+  "bytes": 14725941,
+  "sha256": "1923bdd74b01290dc4431a6487e5e52181247c4435c355bad13656de6a0fa902",
+  "addresses": [
+   "https://data.brla.gov/resource/7qhq-wwsg.csv?%24select=jrnl_entry_year%2Cjrnl_entry_per%2Cfund%2Cdepartment%2Cfunction%2Cdivision%2Ccheck_number%2Ccheck_date%2Cinvoice_number%2Cline_number%2Cinvoice_date%2Cline_item_amount%2Cline_item_desc%2Csource_doc_desc%2Cobject%2Cobject_desc%2Cvendor_name%2Cpayment_type&%24where=jrnl_entry_year%3E%3D%272020%27+and+object_desc%21%3D%27JUROR+COMPENSATION%27+and+line_item_desc+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=0",
+   "https://data.brla.gov/resource/7qhq-wwsg.csv?%24select=jrnl_entry_year%2Cjrnl_entry_per%2Cfund%2Cdepartment%2Cfunction%2Cdivision%2Ccheck_number%2Ccheck_date%2Cinvoice_number%2Cline_number%2Cinvoice_date%2Cline_item_amount%2Cline_item_desc%2Csource_doc_desc%2Cobject%2Cobject_desc%2Cvendor_name%2Cpayment_type&%24where=jrnl_entry_year%3E%3D%272020%27+and+object_desc%21%3D%27JUROR+COMPENSATION%27+and+line_item_desc+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=50000",
+   "https://data.brla.gov/resource/7qhq-wwsg.csv?%24select=jrnl_entry_year%2Cjrnl_entry_per%2Cfund%2Cdepartment%2Cfunction%2Cdivision%2Ccheck_number%2Ccheck_date%2Cinvoice_number%2Cline_number%2Cinvoice_date%2Cline_item_amount%2Cline_item_desc%2Csource_doc_desc%2Cobject%2Cobject_desc%2Cvendor_name%2Cpayment_type&%24where=jrnl_entry_year%3E%3D%272020%27+and+object_desc%21%3D%27JUROR+COMPENSATION%27+and+line_item_desc+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=100000",
+   "https://data.brla.gov/resource/7qhq-wwsg.csv?%24select=jrnl_entry_year%2Cjrnl_entry_per%2Cfund%2Cdepartment%2Cfunction%2Cdivision%2Ccheck_number%2Ccheck_date%2Cinvoice_number%2Cline_number%2Cinvoice_date%2Cline_item_amount%2Cline_item_desc%2Csource_doc_desc%2Cobject%2Cobject_desc%2Cvendor_name%2Cpayment_type&%24where=jrnl_entry_year%3E%3D%272020%27+and+object_desc%21%3D%27JUROR+COMPENSATION%27+and+line_item_desc+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=150000",
+   "https://data.brla.gov/resource/7qhq-wwsg.csv?%24select=jrnl_entry_year%2Cjrnl_entry_per%2Cfund%2Cdepartment%2Cfunction%2Cdivision%2Ccheck_number%2Ccheck_date%2Cinvoice_number%2Cline_number%2Cinvoice_date%2Cline_item_amount%2Cline_item_desc%2Csource_doc_desc%2Cobject%2Cobject_desc%2Cvendor_name%2Cpayment_type&%24where=jrnl_entry_year%3E%3D%272020%27+and+object_desc%21%3D%27JUROR+COMPENSATION%27+and+line_item_desc+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=200000"
+  ],
+  "address_count": 12,
+  "recipe": "5fdcb0fd9491"
+ },
+ "baton-rouge-employee-pay": {
+  "retrieved": "2026-12-30",
+  "rows": 37498,
+  "bytes": 1035890,
+  "sha256": "8de68bbcf70081bb8dec52054a0ac967ce85b7d7f01030df46458eded858bc09",
+  "addresses": [
+   "https://data.brla.gov/resource/g9vh-zeiw.csv?%24select=year%2Cdepartment_name%2Cpay_location_desc%2Cjob_code%2Cjob_title%2Cemployment_status%2Cbase_pay%2Cgross_pay%2Ctot_ot_hours%2Ctot_ot%2Csevpay%2Cshift_diff_pay%2Cpay_adjustments%2Ccar_allowance%2Cmeal_allowance%2Cstate_supplemental_jp%2Ceducation_pay%2Ctrans_comp_pay%2Cspecial_assign%2Cengineer_license%2Cpolice_suit_allowance%2Cworkers_comp%2Cemplee_reimburst%2Cstate_2_pct%2Cprison_assgn%2Chaz_pay%2Cemployee_refund%2Clongevity%2Ccommdr_pay%2Cfield_train_pay%2Caviat_pay%2Cuniqueid&%24where=gross_pay%3E0&%24order=%3Aid&%24limit=50000&%24offset=0",
+   "https://data.brla.gov/resource/g9vh-zeiw.csv?%24select=year%2Cdepartment_name%2Cpay_location_desc%2Cjob_code%2Cjob_title%2Cemployment_status%2Cbase_pay%2Cgross_pay%2Ctot_ot_hours%2Ctot_ot%2Csevpay%2Cshift_diff_pay%2Cpay_adjustments%2Ccar_allowance%2Cmeal_allowance%2Cstate_supplemental_jp%2Ceducation_pay%2Ctrans_comp_pay%2Cspecial_assign%2Cengineer_license%2Cpolice_suit_allowance%2Cworkers_comp%2Cemplee_reimburst%2Cstate_2_pct%2Cprison_assgn%2Chaz_pay%2Cemployee_refund%2Clongevity%2Ccommdr_pay%2Cfield_train_pay%2Caviat_pay%2Cuniqueid&%24where=gross_pay%3E0&%24order=%3Aid&%24limit=50000&%24offset=50000"
+  ],
+  "address_count": 2,
+  "recipe": "5129f68aa315"
+ },
+ "baton-rouge-purchase-orders": {
+  "retrieved": "2026-12-30",
+  "rows": 34360,
+  "bytes": 1817156,
+  "sha256": "3228ecc5f73347eadcf483a14026563f092173d039a37ca57c151bb5be8631ce",
+  "addresses": [
+   "https://data.brla.gov/resource/54bn-2sqf.csv?%24select=po_num%2Cpo_in_date%2Ctotal_amt%2Cdept_desc%2Cpo_type_desc%2Cvend_name_1%2Cdt_seq%2Cdt_stock_desc%2Cdt_qty_ord%2Cdt_um_desc%2Cdt_unit_cost%2Cdt_tot_cost&%24where=dt_unit_cost%3E0&%24order=%3Aid&%24limit=50000&%24offset=0",
+   "https://data.brla.gov/resource/54bn-2sqf.csv?%24select=po_num%2Cpo_in_date%2Ctotal_amt%2Cdept_desc%2Cpo_type_desc%2Cvend_name_1%2Cdt_seq%2Cdt_stock_desc%2Cdt_qty_ord%2Cdt_um_desc%2Cdt_unit_cost%2Cdt_tot_cost&%24where=dt_unit_cost%3E0&%24order=%3Aid&%24limit=50000&%24offset=50000"
+  ],
+  "address_count": 2
+ },
+ "census-1990-names": {
+  "retrieved": "2026-12-30",
+  "rows": 94293,
+  "bytes": 560335,
+  "sha256": "a5bc9a06cb5cbf972c20baeb3a47daafed5d52f1053631a2a0db4a72d70a82cc",
+  "addresses": [
+   "https://www2.census.gov/topics/genealogy/1990surnames/dist.female.first",
+   "https://www2.census.gov/topics/genealogy/1990surnames/dist.male.first",
+   "https://www2.census.gov/topics/genealogy/1990surnames/dist.all.last"
+  ],
+  "address_count": 3,
+  "recipe": "fe4c8fea1406"
+ },
+ "delaware-card-transactions": {
+  "retrieved": "2026-12-30",
+  "rows": 848645,
+  "bytes": 8316107,
+  "sha256": "24bbca31a046976d191e8aa22052a29647bdc08117170bd381e55661c7bb7ca8",
+  "addresses": [
+   "https://data.delaware.gov/resource/nurt-5rqw.csv?%24select=fiscal_year%2Cdept_name%2Cdiv_name%2Cmerchant%2Ccat_descr%2Ctrans_dt%2Cmerchandise_amt&%24where=fiscal_year%3D%272023%27&%24order=%3Aid&%24limit=50000&%24offset=0",
+   "https://data.delaware.gov/resource/nurt-5rqw.csv?%24select=fiscal_year%2Cdept_name%2Cdiv_name%2Cmerchant%2Ccat_descr%2Ctrans_dt%2Cmerchandise_amt&%24where=fiscal_year%3D%272023%27&%24order=%3Aid&%24limit=50000&%24offset=50000",
+   "https://data.delaware.gov/resource/nurt-5rqw.csv?%24select=fiscal_year%2Cdept_name%2Cdiv_name%2Cmerchant%2Ccat_descr%2Ctrans_dt%2Cmerchandise_amt&%24where=fiscal_year%3D%272023%27&%24order=%3Aid&%24limit=50000&%24offset=100000",
+   "https://data.delaware.gov/resource/nurt-5rqw.csv?%24select=fiscal_year%2Cdept_name%2Cdiv_name%2Cmerchant%2Ccat_descr%2Ctrans_dt%2Cmerchandise_amt&%24where=fiscal_year%3D%272023%27&%24order=%3Aid&%24limit=50000&%24offset=150000",
+   "https://data.delaware.gov/resource/nurt-5rqw.csv?%24select=fiscal_year%2Cdept_name%2Cdiv_name%2Cmerchant%2Ccat_descr%2Ctrans_dt%2Cmerchandise_amt&%24where=fiscal_year%3D%272023%27&%24order=%3Aid&%24limit=50000&%24offset=200000"
+  ],
+  "address_count": 23,
+  "recipe": "d48de4346af9"
+ },
+ "fac-audit-findings": {
+  "retrieved": "2026-12-30",
+  "rows": 149596,
+  "bytes": 80511725,
+  "sha256": "b6cfd32f5396627878a2d5e9fdfe0d4e640cf73f08ac7b0a317adb5355a4421a",
+  "addresses": [
+   "https://app.fac.gov/dissemination/public-data/gsa/full/findings.csv",
+   "https://app.fac.gov/dissemination/public-data/gsa/full/findings_text.csv",
+   "https://app.fac.gov/dissemination/public-data/gsa/full/corrective_action_plans.csv"
+  ],
+  "address_count": 3,
+  "recipe": "1a426c6bd7a8"
+ },
+ "fac-federal-awards": {
+  "retrieved": "2026-12-30",
+  "rows": 824112,
+  "bytes": 10016706,
+  "sha256": "9f41ea39140ac6191e5a046b8d49d26603e300c9140aed3a43e8277cccee9a57",
+  "addresses": [
+   "https://app.fac.gov/dissemination/public-data/gsa/full/federal_awards.csv"
+  ],
+  "address_count": 1,
+  "recipe": "42bf81626017"
+ },
+ "fac-single-audits": {
+  "retrieved": "2026-12-30",
+  "rows": 417839,
+  "bytes": 18219120,
+  "sha256": "0d403e40409de9d5180b415e47c6a72cab666dc5c9d74ec3e9c6c6803774538f",
+  "addresses": [
+   "https://app.fac.gov/dissemination/public-data/gsa/full/general.csv"
+  ],
+  "address_count": 1
+ },
+ "hmrc-internal-manuals": {
+  "retrieved": "2026-12-30",
+  "rows": 23720,
+  "bytes": 11791454,
+  "sha256": "5300aa27a61f1afc9bc39fa529379102a3160a5a83ca5ab06d399c3422c9364f",
+  "addresses": [
+   "https://www.gov.uk/api/search.json?filter_format=hmrc_manual_section&filter_manual=%2Fhmrc-internal-manuals%2Fvat-input-tax&count=1000&start=0&fields=title%2Cindexable_content%2Clink%2Cpublic_timestamp&order=public_timestamp",
+   "https://www.gov.uk/api/search.json?filter_format=hmrc_manual_section&filter_manual=%2Fhmrc-internal-manuals%2Fvat-supply-and-consideration&count=1000&start=0&fields=title%2Cindexable_content%2Clink%2Cpublic_timestamp&order=public_timestamp",
+   "https://www.gov.uk/api/search.json?filter_format=hmrc_manual_section&filter_manual=%2Fhmrc-internal-manuals%2Fvat-registration-manual&count=1000&start=0&fields=title%2Cindexable_content%2Clink%2Cpublic_timestamp&order=public_timestamp",
+   "https://www.gov.uk/api/search.json?filter_format=hmrc_manual_section&filter_manual=%2Fhmrc-internal-manuals%2Fvat-land-and-property&count=1000&start=0&fields=title%2Cindexable_content%2Clink%2Cpublic_timestamp&order=public_timestamp",
+   "https://www.gov.uk/api/search.json?filter_format=hmrc_manual_section&filter_manual=%2Fhmrc-internal-manuals%2Fvat-construction&count=1000&start=0&fields=title%2Cindexable_content%2Clink%2Cpublic_timestamp&order=public_timestamp"
+  ],
+  "address_count": 50,
+  "recipe": "90ed16db1318"
+ },
+ "irs-exempt-organizations": {
+  "retrieved": "2026-12-30",
+  "rows": 113899,
+  "bytes": 3001570,
+  "sha256": "aec9e3b0a872cc104a1b342368e461e853512ded460e0e130ca45f44a96ec5ff",
+  "addresses": [
+   "https://www.irs.gov/pub/irs-soi/eo2.csv"
+  ],
+  "address_count": 1
+ },
+ "irs-written-determinations": {
+  "retrieved": "2026-12-30",
+  "rows": 3200,
+  "bytes": 4322944,
+  "sha256": "e40306e6877605849ac58afb0e95536b908662eaa32f5715cc3e2aa82956d418",
+  "addresses": [
+   "https://www.irs.gov/written-determinations?items_per_page=200&page=0",
+   "https://www.irs.gov/written-determinations?items_per_page=200&page=1",
+   "https://www.irs.gov/written-determinations?items_per_page=200&page=2",
+   "https://www.irs.gov/written-determinations?items_per_page=200&page=3",
+   "https://www.irs.gov/written-determinations?items_per_page=200&page=4"
+  ],
+  "address_count": 4594
+ },
+ "kansas-city-vendor-payments": {
+  "retrieved": "2026-12-30",
+  "rows": 344113,
+  "bytes": 3793698,
+  "sha256": "511c216bafd2316d0d2f6112d7ca195ea136e49658916d8125972e9f4d187a51",
+  "addresses": [
+   "https://data.kcmo.org/resource/4mdg-usvj.csv?%24select=vendor_name%2Cpayment_no%2Cpayment_date%2Cpayment_amount%2Cpayment_method%2Cvoucher%2Csum_amount%2Cfund_descr%2Cdeptid_descr%2Caccount_descr&%24where=payment_no+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=0",
+   "https://data.kcmo.org/resource/4mdg-usvj.csv?%24select=vendor_name%2Cpayment_no%2Cpayment_date%2Cpayment_amount%2Cpayment_method%2Cvoucher%2Csum_amount%2Cfund_descr%2Cdeptid_descr%2Caccount_descr&%24where=payment_no+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=50000",
+   "https://data.kcmo.org/resource/4mdg-usvj.csv?%24select=vendor_name%2Cpayment_no%2Cpayment_date%2Cpayment_amount%2Cpayment_method%2Cvoucher%2Csum_amount%2Cfund_descr%2Cdeptid_descr%2Caccount_descr&%24where=payment_no+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=100000",
+   "https://data.kcmo.org/resource/4mdg-usvj.csv?%24select=vendor_name%2Cpayment_no%2Cpayment_date%2Cpayment_amount%2Cpayment_method%2Cvoucher%2Csum_amount%2Cfund_descr%2Cdeptid_descr%2Caccount_descr&%24where=payment_no+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=150000",
+   "https://data.kcmo.org/resource/u8bc-eqh2.csv?%24select=vendor_name%2Cpayment_no%2Cpayment_date%2Cpayment_amount%2Cpayment_method%2Cvoucher%2Csum_amount%2Cfund_descr%2Cdeptid_descr%2Caccount_descr&%24where=payment_no+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=0"
+  ],
+  "address_count": 11,
+  "recipe": "b1253142d624"
+ },
+ "la-checkbook-invoice-lines": {
+  "retrieved": "2026-12-30",
+  "rows": 756085,
+  "bytes": 21230994,
+  "sha256": "671fc0b78831f7a5b421d7a457cd413c155ce2a63d24982260b9f50ee4837bf1",
+  "addresses": [
+   "https://controllerdata.lacity.org/resource/pggv-e4fn.csv?%24select=fiscal_year%2Cdepartment_name%2Cvendor_name%2Ctransaction_date%2Cdollar_amount%2Cfund_name%2Caccount_name%2Ctransaction_id%2Cexpenditure_type%2Cpayment_status%2Cinv_num%2Cinv_date%2Cinvoice_due_date%2Cinv_line%2Cinv_dist_line%2Cpo_num%2Cpo_date%2Cpo_line_number%2Cdescription%2Cdetailed_item_description%2Cunit_price%2Cquantity%2Csales_tax_percent%2Csales_tax%2Cdiscount%2Citem_code%2Citem_code_name&%24where=transaction_date%3E%3D%272025-07-01%27+and+quantity+is+not+null+and+unit_price+is+not+null+and+detailed_item_description+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=0",
+   "https://controllerdata.lacity.org/resource/pggv-e4fn.csv?%24select=fiscal_year%2Cdepartment_name%2Cvendor_name%2Ctransaction_date%2Cdollar_amount%2Cfund_name%2Caccount_name%2Ctransaction_id%2Cexpenditure_type%2Cpayment_status%2Cinv_num%2Cinv_date%2Cinvoice_due_date%2Cinv_line%2Cinv_dist_line%2Cpo_num%2Cpo_date%2Cpo_line_number%2Cdescription%2Cdetailed_item_description%2Cunit_price%2Cquantity%2Csales_tax_percent%2Csales_tax%2Cdiscount%2Citem_code%2Citem_code_name&%24where=transaction_date%3E%3D%272025-07-01%27+and+quantity+is+not+null+and+unit_price+is+not+null+and+detailed_item_description+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=50000",
+   "https://controllerdata.lacity.org/resource/pggv-e4fn.csv?%24select=fiscal_year%2Cdepartment_name%2Cvendor_name%2Ctransaction_date%2Cdollar_amount%2Cfund_name%2Caccount_name%2Ctransaction_id%2Cexpenditure_type%2Cpayment_status%2Cinv_num%2Cinv_date%2Cinvoice_due_date%2Cinv_line%2Cinv_dist_line%2Cpo_num%2Cpo_date%2Cpo_line_number%2Cdescription%2Cdetailed_item_description%2Cunit_price%2Cquantity%2Csales_tax_percent%2Csales_tax%2Cdiscount%2Citem_code%2Citem_code_name&%24where=transaction_date%3E%3D%272025-07-01%27+and+quantity+is+not+null+and+unit_price+is+not+null+and+detailed_item_description+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=100000",
+   "https://controllerdata.lacity.org/resource/pggv-e4fn.csv?%24select=fiscal_year%2Cdepartment_name%2Cvendor_name%2Ctransaction_date%2Cdollar_amount%2Cfund_name%2Caccount_name%2Ctransaction_id%2Cexpenditure_type%2Cpayment_status%2Cinv_num%2Cinv_date%2Cinvoice_due_date%2Cinv_line%2Cinv_dist_line%2Cpo_num%2Cpo_date%2Cpo_line_number%2Cdescription%2Cdetailed_item_description%2Cunit_price%2Cquantity%2Csales_tax_percent%2Csales_tax%2Cdiscount%2Citem_code%2Citem_code_name&%24where=transaction_date%3E%3D%272025-07-01%27+and+quantity+is+not+null+and+unit_price+is+not+null+and+detailed_item_description+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=150000",
+   "https://controllerdata.lacity.org/resource/pggv-e4fn.csv?%24select=fiscal_year%2Cdepartment_name%2Cvendor_name%2Ctransaction_date%2Cdollar_amount%2Cfund_name%2Caccount_name%2Ctransaction_id%2Cexpenditure_type%2Cpayment_status%2Cinv_num%2Cinv_date%2Cinvoice_due_date%2Cinv_line%2Cinv_dist_line%2Cpo_num%2Cpo_date%2Cpo_line_number%2Cdescription%2Cdetailed_item_description%2Cunit_price%2Cquantity%2Csales_tax_percent%2Csales_tax%2Cdiscount%2Citem_code%2Citem_code_name&%24where=transaction_date%3E%3D%272025-07-01%27+and+quantity+is+not+null+and+unit_price+is+not+null+and+detailed_item_description+is+not+null&%24order=%3Aid&%24limit=50000&%24offset=200000"
+  ],
+  "address_count": 17,
+  "recipe": "2eab1d657090"
+ },
+ "tax-calculator-parameters": {
+  "retrieved": "2026-12-30",
+  "rows": 27,
+  "bytes": 5328,
+  "sha256": "c47330564e7b66951b38ff62dcdae13a0893821b8c8ad6da810c1a9cf6ff3f52",
+  "addresses": [
+   "https://raw.githubusercontent.com/PSLmodels/Tax-Calculator/master/taxcalc/policy_current_law.json"
+  ],
+  "address_count": 1
+ },
+ "treasury-ussgl-transactions": {
+  "retrieved": "2026-12-30",
+  "rows": 874,
+  "bytes": 96180,
+  "sha256": "ab20aa3b583485ee76eeb7b86dd1e6c47a2039183071b1081bc99f962180e823",
+  "addresses": [
+   "https://tfx.treasury.gov/system/files/2026-12/p1sec3-transactions-2027.pdf"
+  ],
+  "address_count": 1
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "payment_account_code": {
+  "test_n": 1500,
+  "majority": 0.2107,
+  "overlap": 0.4033
+ },
+ "capital_or_operating": {
+  "test_n": 589,
+  "majority": 0.6842,
+  "words": 0.8727
+ },
+ "journal_entry_account": {
+  "test_n": 384,
+  "majority": 0.224,
+  "overlap": 0.5755
+ },
+ "po_invoice_mismatch": {
+  "test_n": 1360,
+  "majority": 0.2029,
+  "words": 0.2721
+ },
+ "duplicate_payment": {
+  "test_n": 1500,
+  "majority": 0.5253,
+  "words": 0.5413
+ },
+ "split_purchase": {
+  "test_n": 813,
+  "majority": 0.5535,
+  "words": 0.551,
+  "numbers": 0.6089
+ },
+ "card_merchant_category": {
+  "test_n": 1500,
+  "majority": 0.066,
+  "words": 0.356
+ },
+ "payment_application": {
+  "test_n": 1429,
+  "majority": 0.2113,
+  "overlap": 0.2029
+ },
+ "invoice_line_check": {
+  "test_n": 1500,
+  "majority": 0.5107,
+  "words": 0.5467,
+  "numbers": 0.522
+ },
+ "invoice_paid_late": {
+  "test_n": 1189,
+  "majority": 0.513,
+  "words": 0.6981
+ },
+ "audit_finding_part": {
+  "test_n": 1500,
+  "majority": 0.2247,
+  "words": 0.8527
+ },
+ "audit_finding_recommendation": {
+  "test_n": 1500,
+  "majority": 0.2593,
+  "overlap": 0.7987
+ },
+ "audit_finding_repeats": {
+  "test_n": 1500,
+  "majority": 0.508,
+  "words": 0.5747
+ },
+ "type_a_program_count": {
+  "test_n": 1231,
+  "majority": 0.3258,
+  "words": 0.4094,
+  "numbers": 0.814
+ },
+ "real_type_a_threshold": {
+  "test_n": 5000,
+  "majority": 0.5
+ },
+ "real_low_risk_claim": {
+  "test_n": 5000,
+  "majority": 0.5014
+ },
+ "exempt_return_form": {
+  "test_n": 1500,
+  "majority": 0.512,
+  "words": 0.8,
+  "numbers": 0.8907
+ },
+ "uk_tax_topic": {
+  "test_n": 1446,
+  "majority": 0.1376,
+  "words": 0.8721
+ },
+ "income_tax_on_wages": {
+  "test_n": 706,
+  "majority": 0.228,
+  "overlap": 0.2181
+ },
+ "depreciation_deduction": {
+  "test_n": 695,
+  "majority": 0.2187,
+  "overlap": 0.1942
+ },
+ "ruling_subject": {
+  "test_n": 259,
+  "majority": 0.2625,
+  "overlap": 0.5946
+ },
+ "federal_withholding": {
+  "test_n": 605,
+  "majority": 0.2331,
+  "overlap": 0.2331
+ },
+ "payroll_tax_check": {
+  "test_n": 1266,
+  "majority": 0.5016,
+  "words": 0.5253,
+  "numbers": 0.6106
+ },
+ "questioned_cost_amount": {
+  "test_n": 128,
+  "majority": 0.3438,
+  "overlap": 0.2031
+ }
+}

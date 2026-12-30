@@ -1,0 +1,107 @@
+{
+ "civil_case_ending": {
+  "test_n": 1500,
+  "majority": 0.4113,
+  "words": 0.504,
+  "numbers": 0.4853
+ },
+ "civil_judgment_winner": {
+  "test_n": 1500,
+  "majority": 0.51,
+  "words": 0.78,
+  "numbers": 0.71
+ },
+ "civil_case_duration": {
+  "test_n": 1500,
+  "majority": 0.244,
+  "words": 0.3,
+  "numbers": 0.2967
+ },
+ "appeal_deadline": {
+  "test_n": 1362,
+  "majority": 0.1814,
+  "overlap": 0.1307
+ },
+ "guideline_range": {
+  "test_n": 1500,
+  "majority": 0.214,
+  "overlap": 0.204
+ },
+ "sentence_vs_guideline_range": {
+  "test_n": 1500,
+  "majority": 0.3727,
+  "words": 0.4047,
+  "numbers": 0.458
+ },
+ "trademark_class": {
+  "test_n": 1500,
+  "majority": 0.0893,
+  "words": 0.872
+ },
+ "trademark_disclaimer": {
+  "test_n": 704,
+  "majority": 0.2656,
+  "overlap": 0.2812
+ },
+ "trademark_maintenance_window": {
+  "test_n": 1393,
+  "majority": 0.178,
+  "words": 0.4444,
+  "numbers": 0.7696
+ },
+ "patent_claim_parent": {
+  "test_n": 1407,
+  "majority": 0.2217,
+  "overlap": 0.2217
+ },
+ "contract_clause_heading": {
+  "test_n": 464,
+  "majority": 0.1832,
+  "overlap": 0.6509
+ },
+ "contract_silent_change": {
+  "test_n": 404,
+  "majority": 0.5272,
+  "words": 0.6064
+ },
+ "employment_claim_type": {
+  "test_n": 389,
+  "majority": 0.2159,
+  "overlap": 0.2288
+ },
+ "eu_corrigendum_reading": {
+  "test_n": 1837,
+  "majority": 0.5035
+ },
+ "opinion_role": {
+  "test_n": 604,
+  "majority": 0.4636,
+  "words": 0.6772
+ },
+ "cited_authority": {
+  "test_n": 342,
+  "majority": 0.2573,
+  "overlap": 0.2251
+ },
+ "case_citation_check": {
+  "test_n": 259,
+  "majority": 0.5212,
+  "words": 0.5483,
+  "numbers": 0.583
+ },
+ "veterans_appeal_granted": {
+  "test_n": 255,
+  "majority": 0.502,
+  "words": 0.7529
+ },
+ "immigration_petition_type": {
+  "test_n": 235,
+  "majority": 0.2511,
+  "overlap": 0.3106
+ },
+ "claim_presented_date": {
+  "test_n": 173,
+  "majority": 0.2832,
+  "overlap": 0.2486
+ }
+}

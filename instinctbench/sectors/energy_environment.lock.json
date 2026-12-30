@@ -1,0 +1,161 @@
+{
+ "eia-generators": {
+  "retrieved": "2026-12-30",
+  "rows": 508358,
+  "bytes": 3033153,
+  "sha256": "3907536bd9bd4effdde2972358a2544ff8820ed0fe5b9f450b0a002baf1e5d07",
+  "addresses": [
+   "https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/out_eia__yearly_generators.parquet"
+  ],
+  "address_count": 1
+ },
+ "epa-daily-air-monitors": {
+  "retrieved": "2026-12-30",
+  "rows": 1797437,
+  "bytes": 12177879,
+  "sha256": "d758b37dde751f90787a08a3e3d1aa86827f187c72e64d72add4f8453cd10248",
+  "addresses": [
+   "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2024.zip",
+   "https://aqs.epa.gov/aqsweb/airdata/daily_81102_2024.zip",
+   "https://aqs.epa.gov/aqsweb/airdata/daily_44201_2024.zip",
+   "https://aqs.epa.gov/aqsweb/airdata/daily_42101_2024.zip",
+   "https://aqs.epa.gov/aqsweb/airdata/daily_42401_2024.zip"
+  ],
+  "address_count": 18
+ },
+ "epa-daily-county-aqi": {
+  "retrieved": "2026-12-30",
+  "rows": 1381503,
+  "bytes": 1810746,
+  "sha256": "0762ad45b00495ae3924139c2680374ec39d80bd7627ce19177f88c20aadae3e",
+  "addresses": [
+   "https://aqs.epa.gov/aqsweb/airdata/daily_aqi_by_county_2022.zip",
+   "https://aqs.epa.gov/aqsweb/airdata/daily_aqi_by_county_2023.zip",
+   "https://aqs.epa.gov/aqsweb/airdata/daily_aqi_by_county_2024.zip",
+   "https://aqs.epa.gov/aqsweb/airdata/daily_aqi_by_county_2025.zip",
+   "https://aqs.epa.gov/aqsweb/airdata/daily_aqi_by_county_2026.zip"
+  ],
+  "address_count": 5
+ },
+ "epa-discharge-monitoring": {
+  "retrieved": "2026-12-30",
+  "rows": 1937566,
+  "bytes": 16786603,
+  "sha256": "9b1e4b992cc959d81ce3d86a42ad67fd6953069e66595f229b15deceabaf6ab7",
+  "addresses": [
+   "https://echo.epa.gov/files/echodownloads/ref_tables/REF_STATISTICAL_BASE.csv",
+   "https://echo.epa.gov/files/echodownloads/npdes_dmrs_fy2026.zip"
+  ],
+  "address_count": 2
+ },
+ "epa-greenhouse-facilities": {
+  "retrieved": "2026-12-30",
+  "rows": 8737,
+  "bytes": 646375,
+  "sha256": "6c524ded91607ba1823e14be61e2278389b61541865f920ba6efe0043f0b1207",
+  "addresses": [
+   "https://www.epa.gov/system/files/other-files/2024-10/2023_data_summary_spreadsheets.zip"
+  ],
+  "address_count": 1
+ },
+ "epa-sdwis": {
+  "retrieved": "2026-12-30",
+  "rows": 451974,
+  "bytes": 8497431,
+  "sha256": "0f4542ac6a5f6488981729d6fb8e87a417b230804a2cf4882cde2012b9c1b47f",
+  "addresses": [
+   "https://echo.epa.gov/files/echodownloads/SDWA_latest_downloads.zip"
+  ],
+  "address_count": 1
+ },
+ "msha-assessed-penalties": {
+  "retrieved": "2026-12-30",
+  "rows": 158087,
+  "bytes": 1215036,
+  "sha256": "17c62cfe7c52ca7000d281fb2d680257694b18f0c7aed21dc3f0d1cc69c9ddbb",
+  "addresses": [
+   "https://arlweb.msha.gov/OpenGovernmentData/DataSets/AssessedViolations.zip"
+  ],
+  "address_count": 1
+ },
+ "msha-contested-penalties": {
+  "retrieved": "2026-12-30",
+  "rows": 446721,
+  "bytes": 12536337,
+  "sha256": "54d8027b539c8d8d96821a6368bde9b1a5e48da6a9d5f038af1b10cd5f1cbb97",
+  "addresses": [
+   "https://arlweb.msha.gov/OpenGovernmentData/DataSets/ContestedViolations.zip"
+  ],
+  "address_count": 1
+ },
+ "ny-spill-incidents": {
+  "retrieved": "2026-12-30",
+  "rows": 241262,
+  "bytes": 3105038,
+  "sha256": "422485f21dbf83cfe2221a1f1129fbaffae0c1fcc44a2a5a7ecbaa4f7c6e6985",
+  "addresses": [
+   "https://data.ny.gov/resource/u44d-k5fk.json?%24select=spill_number%2Ccounty%2Cspill_date%2Creceived_date%2Ccontributing_factor%2Csource%2Cclose_date%2Cmaterial_name%2Cmaterial_family%2Cquantity%2Cunits%2Crecovered&%24order=%3Aid&%24limit=50000&%24offset=0&%24where=received_date+%3E%3D+%272008-01-01T00%3A00%3A00%27",
+   "https://data.ny.gov/resource/u44d-k5fk.json?%24select=spill_number%2Ccounty%2Cspill_date%2Creceived_date%2Ccontributing_factor%2Csource%2Cclose_date%2Cmaterial_name%2Cmaterial_family%2Cquantity%2Cunits%2Crecovered&%24order=%3Aid&%24limit=50000&%24offset=50000&%24where=received_date+%3E%3D+%272008-01-01T00%3A00%3A00%27",
+   "https://data.ny.gov/resource/u44d-k5fk.json?%24select=spill_number%2Ccounty%2Cspill_date%2Creceived_date%2Ccontributing_factor%2Csource%2Cclose_date%2Cmaterial_name%2Cmaterial_family%2Cquantity%2Cunits%2Crecovered&%24order=%3Aid&%24limit=50000&%24offset=100000&%24where=received_date+%3E%3D+%272008-01-01T00%3A00%3A00%27",
+   "https://data.ny.gov/resource/u44d-k5fk.json?%24select=spill_number%2Ccounty%2Cspill_date%2Creceived_date%2Ccontributing_factor%2Csource%2Cclose_date%2Cmaterial_name%2Cmaterial_family%2Cquantity%2Cunits%2Crecovered&%24order=%3Aid&%24limit=50000&%24offset=150000&%24where=received_date+%3E%3D+%272008-01-01T00%3A00%3A00%27",
+   "https://data.ny.gov/resource/u44d-k5fk.json?%24select=spill_number%2Ccounty%2Cspill_date%2Creceived_date%2Ccontributing_factor%2Csource%2Cclose_date%2Cmaterial_name%2Cmaterial_family%2Cquantity%2Cunits%2Crecovered&%24order=%3Aid&%24limit=50000&%24offset=200000&%24where=received_date+%3E%3D+%272008-01-01T00%3A00%3A00%27"
+  ],
+  "address_count": 5
+ },
+ "openei-utility-rates": {
+  "retrieved": "2026-12-30",
+  "rows": 57359,
+  "bytes": 2240167,
+  "sha256": "6d3c042d38cb9992718fc71bc9d11de168722874e047d320bb1d621e3f5019e8",
+  "addresses": [
+   "https://apps.openei.org/USURDB/download/usurdb.json.gz"
+  ],
+  "address_count": 1
+ },
+ "tx-environment-complaints": {
+  "retrieved": "2026-12-30",
+  "rows": 245980,
+  "bytes": 15309122,
+  "sha256": "ea09d4b2fa485efa8cd730c9a95d8b777d51a99557b4ac8f077c3163a095bd6b",
+  "addresses": [
+   "https://data.texas.gov/resource/tdzs-qqjn.json?%24select=incid_track_num%2Cincid_rcvd_dt%2Cpgm_name%2Clvl_num%2Cdesc_txt%2Cincid_desc%2Cnotice_type%2Cinvest_status%2Cinvest_status_dt%2Cnaics_cd&%24order=%3Aid&%24limit=50000&%24offset=0",
+   "https://data.texas.gov/resource/tdzs-qqjn.json?%24select=incid_track_num%2Cincid_rcvd_dt%2Cpgm_name%2Clvl_num%2Cdesc_txt%2Cincid_desc%2Cnotice_type%2Cinvest_status%2Cinvest_status_dt%2Cnaics_cd&%24order=%3Aid&%24limit=50000&%24offset=50000",
+   "https://data.texas.gov/resource/tdzs-qqjn.json?%24select=incid_track_num%2Cincid_rcvd_dt%2Cpgm_name%2Clvl_num%2Cdesc_txt%2Cincid_desc%2Cnotice_type%2Cinvest_status%2Cinvest_status_dt%2Cnaics_cd&%24order=%3Aid&%24limit=50000&%24offset=100000",
+   "https://data.texas.gov/resource/tdzs-qqjn.json?%24select=incid_track_num%2Cincid_rcvd_dt%2Cpgm_name%2Clvl_num%2Cdesc_txt%2Cincid_desc%2Cnotice_type%2Cinvest_status%2Cinvest_status_dt%2Cnaics_cd&%24order=%3Aid&%24limit=50000&%24offset=150000",
+   "https://data.texas.gov/resource/tdzs-qqjn.json?%24select=incid_track_num%2Cincid_rcvd_dt%2Cpgm_name%2Clvl_num%2Cdesc_txt%2Cincid_desc%2Cnotice_type%2Cinvest_status%2Cinvest_status_dt%2Cnaics_cd&%24order=%3Aid&%24limit=50000&%24offset=200000"
+  ],
+  "address_count": 5
+ },
+ "tx-environment-violations": {
+  "retrieved": "2026-12-30",
+  "rows": 134885,
+  "bytes": 4953884,
+  "sha256": "640fb5f947044214015a0052f04cdec7787892d52d5aee43bf949e7b0dd3e9e3",
+  "addresses": [
+   "https://data.texas.gov/resource/gyd4-wuys.json?%24select=viol_tracking_nbr%2Cnotice_of_violation_id%2Callegation_txt%2Cclass_cd%2Ccat_cd%2Ccurr_viol_status%2Cviol_status_dt%2Cinvstn_typ%2Cinvestigation_approved_date%2Crepeat_ind%2Ctceq_region&%24order=%3Aid&%24limit=50000&%24offset=0",
+   "https://data.texas.gov/resource/gyd4-wuys.json?%24select=viol_tracking_nbr%2Cnotice_of_violation_id%2Callegation_txt%2Cclass_cd%2Ccat_cd%2Ccurr_viol_status%2Cviol_status_dt%2Cinvstn_typ%2Cinvestigation_approved_date%2Crepeat_ind%2Ctceq_region&%24order=%3Aid&%24limit=50000&%24offset=50000",
+   "https://data.texas.gov/resource/gyd4-wuys.json?%24select=viol_tracking_nbr%2Cnotice_of_violation_id%2Callegation_txt%2Cclass_cd%2Ccat_cd%2Ccurr_viol_status%2Cviol_status_dt%2Cinvstn_typ%2Cinvestigation_approved_date%2Crepeat_ind%2Ctceq_region&%24order=%3Aid&%24limit=50000&%24offset=100000"
+  ],
+  "address_count": 3
+ },
+ "uk-flood-warnings": {
+  "retrieved": "2026-12-30",
+  "rows": 85982,
+  "bytes": 815374,
+  "sha256": "c1183e5c13518c33a57ea8410a1a260c687081b008dd3dab112f88523e1761a5",
+  "addresses": [
+   "https://environment.data.gov.uk/api/file/download?fileDataSetId=766cb094-b392-4bd6-a02e-f60e143f3213&fileName=Historic_Flood_Warnings.zip"
+  ],
+  "address_count": 1
+ },
+ "uk-renewable-planning": {
+  "retrieved": "2026-12-30",
+  "rows": 14968,
+  "bytes": 503624,
+  "sha256": "0cd9994f65b70ff579e28056b621caea6fa02f9fba835a716deedd972cf85299",
+  "addresses": [
+   "https://assets.publishing.service.gov.uk/media/6af42ff0a4004bdbe54e54a5/REPD_Publication_Q3_2026.csv"
+  ],
+  "address_count": 1
+ }
+}

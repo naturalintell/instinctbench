@@ -1,0 +1,97 @@
+{
+ "uk_occupation_code": {
+  "test_n": 1500,
+  "majority": 0.176,
+  "overlap": 0.3207
+ },
+ "job_training_level": {
+  "test_n": 728,
+  "majority": 0.3489,
+  "words": 0.5673
+ },
+ "task_from_another_job": {
+  "test_n": 800,
+  "majority": 0.1875,
+  "overlap": 0.0925
+ },
+ "apprenticeship_for_duties": {
+  "test_n": 632,
+  "majority": 0.1867,
+  "overlap": 0.3513
+ },
+ "federal_job_series": {
+  "test_n": 1500,
+  "majority": 0.062,
+  "words": 0.844
+ },
+ "federal_job_grade": {
+  "test_n": 1500,
+  "majority": 0.39,
+  "words": 0.716
+ },
+ "vacancy_cancelled": {
+  "test_n": 1500,
+  "majority": 0.5167,
+  "words": 0.61
+ },
+ "pay_gap_report_late": {
+  "test_n": 628,
+  "majority": 0.5127,
+  "words": 0.578,
+  "numbers": 0.5844
+ },
+ "injury_event_code": {
+  "test_n": 644,
+  "majority": 0.0963,
+  "words": 0.778
+ },
+ "job_ad_answer_check": {
+  "test_n": 1500,
+  "majority": 0.3427,
+  "words": 0.4133
+ },
+ "work_guarantee_owed": {
+  "test_n": 989,
+  "majority": 0.1901,
+  "overlap": 0.1648
+ },
+ "pay_falls_below_minimum": {
+  "test_n": 1220,
+  "majority": 0.223,
+  "overlap": 0.3262
+ },
+ "job_notice_matches_order": {
+  "test_n": 1418,
+  "majority": 0.3392,
+  "words": 0.3879
+ },
+ "promotion_pay_rate": {
+  "test_n": 967,
+  "majority": 0.2265,
+  "overlap": 0.2089
+ },
+ "real_pay_gap_contradiction": {
+  "test_n": 1632,
+  "majority": 0.5
+ },
+ "injured_body_part": {
+  "test_n": 895,
+  "majority": 0.0816,
+  "words": 0.8492
+ },
+ "essential_skill": {
+  "test_n": 1500,
+  "majority": 0.1767,
+  "overlap": 0.3553
+ },
+ "union_election_tally": {
+  "test_n": 785,
+  "majority": 0.4446,
+  "words": 0.5924,
+  "numbers": 0.935
+ },
+ "real_ballot_total_wrong": {
+  "test_n": 498,
+  "majority": 0.5
+ }
+}

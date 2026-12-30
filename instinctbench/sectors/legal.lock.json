@@ -1,0 +1,179 @@
+{
+ "cold-cases-federal-appeals": {
+  "retrieved": "2026-12-30",
+  "rows": 21019,
+  "bytes": 48216623,
+  "sha256": "d0ed39205f741d7de7882a0f885304ddd8a57f954e895357cd24cf4364091be2",
+  "addresses": [
+   "https://www2.census.gov/topics/genealogy/1990surnames/dist.female.first",
+   "https://www2.census.gov/topics/genealogy/1990surnames/dist.male.first",
+   "https://huggingface.co/api/datasets/harvard-lil/cold-cases/tree/main",
+   "https://huggingface.co/datasets/harvard-lil/cold-cases/resolve/main/part-00000-bd7b5d85-e1bd-440b-8817-95ec234884f3-c000.gz.parquet",
+   "https://huggingface.co/datasets/harvard-lil/cold-cases/resolve/main/part-00002-bd7b5d85-e1bd-440b-8817-95ec234884f3-c000.gz.parquet"
+  ],
+  "address_count": 17
+ },
+ "cuad-contracts": {
+  "retrieved": "2026-12-30",
+  "rows": 510,
+  "bytes": 6779492,
+  "sha256": "3326159fc3bb4c5ec438882664c9aeb513ec9d16d61bc79ecb8b7fae33e0a76a",
+  "addresses": [
+   "https://www2.census.gov/topics/genealogy/1990surnames/dist.female.first",
+   "https://www2.census.gov/topics/genealogy/1990surnames/dist.male.first",
+   "https://huggingface.co/datasets/theatticusproject/cuad/resolve/main/CUAD_v1/CUAD_v1.json"
+  ],
+  "address_count": 3
+ },
+ "eu-corrigenda": {
+  "retrieved": "2026-12-30",
+  "rows": 1547,
+  "bytes": 647791,
+  "sha256": "63d7148f7b0f00b1e67d77a8326a936fb20d6447735a0eec94cadd87d4c2f02e",
+  "addresses": [
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+PREFIX+skos%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E+SELECT+DISTINCT+%3Fc+%3Fd+%3Fm+WHERE+%7B+%3Fw+cdm%3Aresource_legal_corrects_resource_legal+%3Fo+%3B+cdm%3Aresource_legal_id_celex+%3Fc+%3B+cdm%3Awork_date_document+%3Fd+.+FILTER%28%3Fd+%3E%3D+%222010-01-01%22%5E%5Exsd%3Adate+%26%26+%3Fd+%3C+%222010-04-01%22%5E%5Exsd%3Adate%29+%3Fe+cdm%3Aexpression_belongs_to_work+%3Fw+%3B+cdm%3Aexpression_uses_language+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E+.+%3Fm+cdm%3Amanifestation_manifests_expression+%3Fe+%3B+cdm%3Amanifestation_type+%3Ft+.+FILTER%28str%28%3Ft%29%3D%22xhtml%22%29+%7D&format=application%2Fsparql-results%2Bjson",
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+PREFIX+skos%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E+SELECT+DISTINCT+%3Fc+%3Fd+%3Fm+WHERE+%7B+%3Fw+cdm%3Aresource_legal_corrects_resource_legal+%3Fo+%3B+cdm%3Aresource_legal_id_celex+%3Fc+%3B+cdm%3Awork_date_document+%3Fd+.+FILTER%28%3Fd+%3E%3D+%222010-04-01%22%5E%5Exsd%3Adate+%26%26+%3Fd+%3C+%222010-07-01%22%5E%5Exsd%3Adate%29+%3Fe+cdm%3Aexpression_belongs_to_work+%3Fw+%3B+cdm%3Aexpression_uses_language+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E+.+%3Fm+cdm%3Amanifestation_manifests_expression+%3Fe+%3B+cdm%3Amanifestation_type+%3Ft+.+FILTER%28str%28%3Ft%29%3D%22xhtml%22%29+%7D&format=application%2Fsparql-results%2Bjson",
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+PREFIX+skos%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E+SELECT+DISTINCT+%3Fc+%3Fd+%3Fm+WHERE+%7B+%3Fw+cdm%3Aresource_legal_corrects_resource_legal+%3Fo+%3B+cdm%3Aresource_legal_id_celex+%3Fc+%3B+cdm%3Awork_date_document+%3Fd+.+FILTER%28%3Fd+%3E%3D+%222010-07-01%22%5E%5Exsd%3Adate+%26%26+%3Fd+%3C+%222010-10-01%22%5E%5Exsd%3Adate%29+%3Fe+cdm%3Aexpression_belongs_to_work+%3Fw+%3B+cdm%3Aexpression_uses_language+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E+.+%3Fm+cdm%3Amanifestation_manifests_expression+%3Fe+%3B+cdm%3Amanifestation_type+%3Ft+.+FILTER%28str%28%3Ft%29%3D%22xhtml%22%29+%7D&format=application%2Fsparql-results%2Bjson",
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+PREFIX+skos%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E+SELECT+DISTINCT+%3Fc+%3Fd+%3Fm+WHERE+%7B+%3Fw+cdm%3Aresource_legal_corrects_resource_legal+%3Fo+%3B+cdm%3Aresource_legal_id_celex+%3Fc+%3B+cdm%3Awork_date_document+%3Fd+.+FILTER%28%3Fd+%3E%3D+%222010-10-01%22%5E%5Exsd%3Adate+%26%26+%3Fd+%3C+%222011-01-01%22%5E%5Exsd%3Adate%29+%3Fe+cdm%3Aexpression_belongs_to_work+%3Fw+%3B+cdm%3Aexpression_uses_language+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E+.+%3Fm+cdm%3Amanifestation_manifests_expression+%3Fe+%3B+cdm%3Amanifestation_type+%3Ft+.+FILTER%28str%28%3Ft%29%3D%22xhtml%22%29+%7D&format=application%2Fsparql-results%2Bjson",
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+PREFIX+xsd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E+PREFIX+skos%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E+SELECT+DISTINCT+%3Fc+%3Fd+%3Fm+WHERE+%7B+%3Fw+cdm%3Aresource_legal_corrects_resource_legal+%3Fo+%3B+cdm%3Aresource_legal_id_celex+%3Fc+%3B+cdm%3Awork_date_document+%3Fd+.+FILTER%28%3Fd+%3E%3D+%222011-01-01%22%5E%5Exsd%3Adate+%26%26+%3Fd+%3C+%222011-04-01%22%5E%5Exsd%3Adate%29+%3Fe+cdm%3Aexpression_belongs_to_work+%3Fw+%3B+cdm%3Aexpression_uses_language+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E+.+%3Fm+cdm%3Amanifestation_manifests_expression+%3Fe+%3B+cdm%3Amanifestation_type+%3Ft+.+FILTER%28str%28%3Ft%29%3D%22xhtml%22%29+%7D&format=application%2Fsparql-results%2Bjson"
+  ],
+  "address_count": 1968
+ },
+ "fjc-integrated-database-civil": {
+  "retrieved": "2026-12-30",
+  "rows": 385315,
+  "bytes": 5718035,
+  "sha256": "3d5b5defad7355ca0ca666e88c99d8ba94d54a591fca4372894618085b89ffd2",
+  "addresses": [
+   "https://com-courtlistener-storage.s3-us-west-2.amazonaws.com/bulk-data/fjc-integrated-database-2026-09-30.csv.bz2"
+  ],
+  "address_count": 1
+ },
+ "google-patents-us-grants": {
+  "retrieved": "2026-12-30",
+  "rows": 27881,
+  "bytes": 33185998,
+  "sha256": "5ed470492f0d9ad828a6f0a0d844ffac1de542720b11249acb6e13b6b13b599e",
+  "addresses": [
+   "https://huggingface.co/datasets/labofsahil/patents-publications-dataset/resolve/main/patents-publications-000000000002.parquet",
+   "https://huggingface.co/datasets/labofsahil/patents-publications-dataset/resolve/main/patents-publications-000000000021.parquet",
+   "https://huggingface.co/datasets/labofsahil/patents-publications-dataset/resolve/main/patents-publications-000000000040.parquet"
+  ],
+  "address_count": 3
+ },
+ "uk-employment-tribunal-decisions": {
+  "retrieved": "2026-12-30",
+  "rows": 8626,
+  "bytes": 36598191,
+  "sha256": "8100b9aea4069ee6577276f76222c4d8c33dc4eeb6eab16baa0aa55fac3ab71f",
+  "addresses": [
+   "https://www2.census.gov/topics/genealogy/1990surnames/dist.female.first",
+   "https://www2.census.gov/topics/genealogy/1990surnames/dist.male.first",
+   "https://www.gov.uk/api/search.json?filter_format=employment_tribunal_decision&order=public_timestamp&count=100&fields=title,link,indexable_content,tribunal_decision_decision_date,tribunal_decision_categories&start=300",
+   "https://www.gov.uk/api/search.json?filter_format=employment_tribunal_decision&order=public_timestamp&count=100&fields=title,link,indexable_content,tribunal_decision_decision_date,tribunal_decision_categories&start=0",
+   "https://www.gov.uk/api/search.json?filter_format=employment_tribunal_decision&order=public_timestamp&count=100&fields=title,link,indexable_content,tribunal_decision_decision_date,tribunal_decision_categories&start=600"
+  ],
+  "address_count": 456
+ },
+ "uscis-administrative-appeals-office-decisions": {
+  "retrieved": "2026-12-30",
+  "rows": 2787,
+  "bytes": 5296893,
+  "sha256": "27bfdd906f8dbc9647dee379b24af76d755d6b3349eb77d0ec375dac2246817e",
+  "addresses": [
+   "https://www.uscis.gov/administrative-appeals/aao-decisions/aao-non-precedent-decisions?page=0&items_per_page=100",
+   "https://www.uscis.gov/administrative-appeals/aao-decisions/aao-non-precedent-decisions?page=2&items_per_page=100",
+   "https://www.uscis.gov/administrative-appeals/aao-decisions/aao-non-precedent-decisions?page=4&items_per_page=100",
+   "https://www.uscis.gov/administrative-appeals/aao-decisions/aao-non-precedent-decisions?page=6&items_per_page=100",
+   "https://www.uscis.gov/administrative-appeals/aao-decisions/aao-non-precedent-decisions?page=8&items_per_page=100"
+  ],
+  "address_count": 2999
+ },
+ "uspto-trademark-case-files": {
+  "retrieved": "2026-12-30",
+  "rows": 186940,
+  "bytes": 17070875,
+  "sha256": "137a87ffd4ef9fff72864f64f5e107275560835b156c7fe2f73ce34943b53cb1",
+  "addresses": [
+   "https://huggingface.co/datasets/illeatmyhat/uspto-trademarks/resolve/main/data/case_file/data_0.parquet",
+   "https://huggingface.co/datasets/illeatmyhat/uspto-trademarks/resolve/main/data/case_file/data_1.parquet",
+   "https://huggingface.co/datasets/illeatmyhat/uspto-trademarks/resolve/main/data/case_file/data_2.parquet",
+   "https://huggingface.co/datasets/illeatmyhat/uspto-trademarks/resolve/main/data/statement/data_0.parquet",
+   "https://huggingface.co/datasets/illeatmyhat/uspto-trademarks/resolve/main/data/statement/data_1.parquet"
+  ],
+  "address_count": 9
+ },
+ "uspto-trademark-case-files-2022-2026": {
+  "retrieved": "2026-12-30",
+  "rows": 137147,
+  "bytes": 14277520,
+  "sha256": "d7ecb63ea180883ecf7d821d74e6e3b9bb119b6e1c44d604fe7b320af0f4c49e",
+  "addresses": [
+   "https://huggingface.co/datasets/illeatmyhat/uspto-trademarks/resolve/main/data/case_file/data_0.parquet",
+   "https://huggingface.co/datasets/illeatmyhat/uspto-trademarks/resolve/main/data/case_file/data_1.parquet",
+   "https://huggingface.co/datasets/illeatmyhat/uspto-trademarks/resolve/main/data/case_file/data_2.parquet",
+   "https://huggingface.co/datasets/illeatmyhat/uspto-trademarks/resolve/main/data/statement/data_0.parquet",
+   "https://huggingface.co/datasets/illeatmyhat/uspto-trademarks/resolve/main/data/statement/data_1.parquet"
+  ],
+  "address_count": 9,
+  "recipe": "096ec9f06a6c"
+ },
+ "ussc-individual-offender-datafiles": {
+  "retrieved": "2026-12-30",
+  "rows": 99127,
+  "bytes": 2487903,
+  "sha256": "2e1f78cb7118db6c8b678bfd91d318538e163fbad8a714f4c7e1035b86cebd97",
+  "addresses": [
+   "https://www.ussc.gov/sites/default/files/zip/opafy25nid_csv.zip",
+   "https://www.ussc.gov/sites/default/files/zip/opafy24nid_csv.zip",
+   "https://www.ussc.gov/sites/default/files/zip/opafy23nid_csv.zip",
+   "https://www.ussc.gov/sites/default/files/zip/opafy22nid_csv.zip",
+   "https://www.ussc.gov/sites/default/files/zip/opafy21nid_csv.zip"
+  ],
+  "address_count": 5
+ },
+ "va-board-of-veterans-appeals-decisions": {
+  "retrieved": "2026-12-30",
+  "rows": 5010,
+  "bytes": 10065206,
+  "sha256": "1ce585d3c10bd2a7df5dd7ae464e3e94de91a6f5649594e4c36a76a8a49d3a14",
+  "addresses": [
+   "https://www.va.gov/vetapp25/Files1/A25000002.txt",
+   "https://www.va.gov/vetapp25/Files1/25000002.txt",
+   "https://www.va.gov/vetapp24/Files1/A24000031.txt",
+   "https://www.va.gov/vetapp25/Files1/A25000037.txt",
+   "https://www.va.gov/vetapp24/Files1/A24000066.txt"
+  ],
+  "address_count": 5414
+ },
+ "va-board-of-veterans-appeals-decisions-2026": {
+  "retrieved": "2026-12-30",
+  "rows": 1743,
+  "bytes": 3665402,
+  "sha256": "f89318e46197394ab6635ab4827a910545f71cfd4f64b205478a497a216e8f04",
+  "addresses": [
+   "https://www.va.gov/vetapp26/Files1/26000010.txt",
+   "https://www.va.gov/vetapp26/Files1/A26000016.txt",
+   "https://www.va.gov/vetapp26/Files1/26000035.txt",
+   "https://www.va.gov/vetapp26/Files1/A26000041.txt",
+   "https://www.va.gov/vetapp26/Files1/26000060.txt"
+  ],
+  "address_count": 1850,
+  "recipe": "49c5c8646c96"
+ },
+ "va-board-of-veterans-appeals-decisions-2026-later": {
+  "retrieved": "2026-12-30",
+  "rows": 713,
+  "bytes": 1556435,
+  "sha256": "73ad0320157266f6d4ad282a0366d3e99f22acc2725ddda1b618e1ed3be045a6",
+  "addresses": [
+   "https://www.va.gov/vetapp26/Files6/A26060016.txt",
+   "https://www.va.gov/vetapp26/Files7/A26076016.txt",
+   "https://www.va.gov/vetapp26/Files9/A26092016.txt",
+   "https://www.va.gov/vetapp26/Files8/A26076016.txt",
+   "https://www.va.gov/vetapp26/Files10/A26092016.txt"
+  ],
+  "address_count": 858,
+  "recipe": "1fc0da00867a"
+ }
+}

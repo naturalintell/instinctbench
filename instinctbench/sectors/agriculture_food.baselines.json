@@ -1,0 +1,99 @@
+{
+ "food_recall_severity": {
+  "test_n": 1406,
+  "majority": 0.4829,
+  "words": 0.6942
+ },
+ "recalled_lot_match": {
+  "test_n": 218,
+  "majority": 0.5183,
+  "words": 0.5413,
+  "numbers": 0.4679
+ },
+ "food_product_industry_code": {
+  "test_n": 1500,
+  "majority": 0.0667,
+  "words": 0.7373
+ },
+ "kitchen_inspection_item": {
+  "test_n": 1500,
+  "majority": 0.0913,
+  "words": 0.8927
+ },
+ "kitchen_score_check": {
+  "test_n": 506,
+  "majority": 0.5217,
+  "words": 0.5198,
+  "numbers": 0.6344
+ },
+ "kitchen_next_inspection": {
+  "test_n": 1500,
+  "majority": 0.678,
+  "words": 0.7253
+ },
+ "kitchen_closed_by_inspector": {
+  "test_n": 613,
+  "majority": 0.7814,
+  "words": 0.9135
+ },
+ "kitchen_reinspection_grade": {
+  "test_n": 1180,
+  "majority": 0.6568,
+  "words": 0.6212
+ },
+ "pesticide_signal_word": {
+  "test_n": 1500,
+  "majority": 0.5253,
+  "words": 0.6893
+ },
+ "pesticide_restricted_use": {
+  "test_n": 344,
+  "majority": 0.7994,
+  "words": 0.8576
+ },
+ "pesticide_product_type": {
+  "test_n": 850,
+  "majority": 0.18,
+  "words": 0.7012
+ },
+ "residue_presumptive_violation": {
+  "test_n": 1258,
+  "majority": 0.7409,
+  "words": 0.8442,
+  "numbers": 0.7655
+ },
+ "organic_residue_limit": {
+  "test_n": 1500,
+  "majority": 0.508,
+  "words": 0.7613,
+  "numbers": 0.8867
+ },
+ "grain_lot_grade": {
+  "test_n": 1500,
+  "majority": 0.5067,
+  "words": 0.6847,
+  "numbers": 0.6867
+ },
+ "grain_contract_spec": {
+  "test_n": 1500,
+  "majority": 0.342,
+  "words": 0.3427,
+  "numbers": 0.3967
+ },
+ "cattle_average_price_check": {
+  "test_n": 1199,
+  "majority": 0.5213,
+  "words": 0.4862,
+  "numbers": 0.4962
+ },
+ "france_recall_category": {
+  "test_n": 634,
+  "majority": 0.164,
+  "words": 0.8549
+ },
+ "recall_reached_state": {
+  "test_n": 351,
+  "majority": 0.5157,
+  "words": 0.6553
+ }
+}

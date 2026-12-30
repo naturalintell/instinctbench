@@ -1,0 +1,539 @@
+{
+ "unsafe_product_risk": {
+  "family": "unsafe_product_risk",
+  "candidates": 15905,
+  "conflicts_dropped": 0,
+  "items": 6765,
+  "splits": {
+   "train": 5383,
+   "test": 735,
+   "validation": 647
+  },
+  "labels": {
+   "chemical": 1248,
+   "choking": 1248,
+   "electric_shock": 1248,
+   "injuries": 1232,
+   "environment": 741,
+   "strangulation": 264,
+   "fire": 240,
+   "microbes": 156,
+   "burns": 135,
+   "sight": 115,
+   "drowning": 84,
+   "hearing": 54
+  },
+  "natural_labels": {
+   "chemical": 6467,
+   "choking": 1844,
+   "electric_shock": 1627,
+   "injuries": 1232,
+   "environment": 741,
+   "strangulation": 264,
+   "fire": 240,
+   "microbes": 156,
+   "burns": 135,
+   "sight": 115,
+   "drowning": 84,
+   "hearing": 54
+  }
+ },
+ "uk_product_risk_level": {
+  "family": "uk_product_risk_level",
+  "candidates": 3291,
+  "conflicts_dropped": 0,
+  "items": 3291,
+  "splits": {
+   "train": 2594,
+   "test": 337,
+   "validation": 360
+  },
+  "labels": {
+   "2": 2081,
+   "1": 916,
+   "0": 294
+  },
+  "natural_labels": {
+   "2": 2081,
+   "1": 916,
+   "0": 294
+  }
+ },
+ "recall_unit_check": {
+  "family": "recall_unit_check",
+  "candidates": 16176,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "train": 12789,
+   "test": 1617,
+   "validation": 1594
+  },
+  "labels": {
+   "conflicts": 5390,
+   "agrees": 5327,
+   "not_stated": 5283
+  },
+  "natural_labels": {
+   "conflicts": 5441,
+   "agrees": 5394,
+   "not_stated": 5340
+  }
+ },
+ "real_barcode_error": {
+  "family": "real_barcode_error",
+  "candidates": 1202,
+  "conflicts_dropped": 0,
+  "items": 1112,
+  "splits": {
+   "train": 881,
+   "test": 120,
+   "validation": 111
+  },
+  "labels": {
+   "no": 556,
+   "yes": 556
+  },
+  "natural_labels": {
+   "no": 600,
+   "yes": 556
+  }
+ },
+ "fridge_energy_limit_check": {
+  "family": "fridge_energy_limit_check",
+  "candidates": 5495,
+  "conflicts_dropped": 0,
+  "items": 5348,
+  "splits": {
+   "train": 4162,
+   "test": 722,
+   "validation": 464
+  },
+  "labels": {
+   "no": 2674,
+   "yes": 2674
+  },
+  "natural_labels": {
+   "yes": 2759,
+   "no": 2674
+  }
+ },
+ "hazard_label_check": {
+  "family": "hazard_label_check",
+  "candidates": 3551,
+  "conflicts_dropped": 0,
+  "items": 3536,
+  "splits": {
+   "train": 2836,
+   "test": 342,
+   "validation": 358
+  },
+  "labels": {
+   "no": 1768,
+   "yes": 1768
+  },
+  "natural_labels": {
+   "yes": 1783,
+   "no": 1768
+  }
+ },
+ "mixture_skin_hazard": {
+  "family": "mixture_skin_hazard",
+  "candidates": 13088,
+  "conflicts_dropped": 0,
+  "items": 12000,
+  "splits": {
+   "train": 9418,
+   "validation": 1269,
+   "test": 1313
+  },
+  "labels": {
+   "cannot_tell": 3612,
+   "irritant": 3593,
+   "corrosive": 2927,
+   "neither": 1868
+  },
+  "natural_labels": {
+   "cannot_tell": 3938,
+   "irritant": 3888,
+   "corrosive": 3215,
+   "neither": 2047
+  }
+ },
+ "control_chart_signal": {
+  "family": "control_chart_signal",
+  "candidates": 27063,
+  "conflicts_dropped": 0,
+  "items": 10647,
+  "splits": {
+   "train": 8217,
+   "validation": 1518,
+   "test": 912
+  },
+  "labels": {
+   "none": 2979,
+   "eight_one_side": 2979,
+   "one_beyond_3": 2979,
+   "four_of_five_beyond_1": 993,
+   "two_of_three_beyond_2": 717
+  },
+  "natural_labels": {
+   "none": 19003,
+   "one_beyond_3": 3297,
+   "eight_one_side": 2991,
+   "four_of_five_beyond_1": 993,
+   "two_of_three_beyond_2": 717
+  }
+ },
+ "engine_audit_decision": {
+  "family": "engine_audit_decision",
+  "candidates": 7852,
+  "conflicts_dropped": 0,
+  "items": 6000,
+  "splits": {
+   "train": 4795,
+   "validation": 586,
+   "test": 619
+  },
+  "labels": {
+   "continue": 2457,
+   "pass": 1962,
+   "fail": 1581
+  },
+  "natural_labels": {
+   "continue": 3190,
+   "pass": 2587,
+   "fail": 2075
+  }
+ },
+ "industry_of_product": {
+  "family": "industry_of_product",
+  "candidates": 8877,
+  "conflicts_dropped": 0,
+  "items": 8877,
+  "splits": {
+   "train": 7127,
+   "test": 883,
+   "validation": 867
+  },
+  "labels": {
+   "n325": 1130,
+   "n333": 1067,
+   "n332": 948,
+   "n334": 848,
+   "n315": 729,
+   "n331": 511,
+   "n335": 489,
+   "n321": 405,
+   "n327": 382,
+   "n336": 369,
+   "n339": 350,
+   "n316": 268,
+   "n313": 247,
+   "n337": 243,
+   "n326": 229,
+   "n323": 227,
+   "n322": 218,
+   "n314": 115,
+   "n324": 102
+  },
+  "natural_labels": {
+   "n325": 1130,
+   "n333": 1067,
+   "n332": 948,
+   "n334": 848,
+   "n315": 729,
+   "n331": 511,
+   "n335": 489,
+   "n321": 405,
+   "n327": 382,
+   "n336": 369,
+   "n339": 350,
+   "n316": 268,
+   "n313": 247,
+   "n337": 243,
+   "n326": 229,
+   "n323": 227,
+   "n322": 218,
+   "n314": 115,
+   "n324": 102
+  }
+ },
+ "industry_code_match": {
+  "family": "industry_code_match",
+  "candidates": 8877,
+  "conflicts_dropped": 0,
+  "items": 8877,
+  "splits": {
+   "train": 7127,
+   "validation": 867,
+   "test": 883
+  },
+  "labels": {
+   "E": 1826,
+   "A": 1813,
+   "B": 1767,
+   "D": 1754,
+   "C": 1717
+  },
+  "natural_labels": {
+   "E": 1826,
+   "A": 1813,
+   "B": 1767,
+   "D": 1754,
+   "C": 1717
+  }
+ },
+ "factory_output_next_month": {
+  "family": "factory_output_next_month",
+  "candidates": 30432,
+  "conflicts_dropped": 0,
+  "items": 20000,
+  "splits": {
+   "train": 16176,
+   "test": 1778,
+   "validation": 2046
+  },
+  "labels": {
+   "yes": 10200,
+   "no": 9800
+  },
+  "natural_labels": {
+   "yes": 16108,
+   "no": 14324
+  }
+ },
+ "capacity_use_check": {
+  "family": "capacity_use_check",
+  "candidates": 4787,
+  "conflicts_dropped": 0,
+  "items": 4760,
+  "splits": {
+   "test": 570,
+   "train": 3712,
+   "validation": 478
+  },
+  "labels": {
+   "no": 2380,
+   "yes": 2380
+  },
+  "natural_labels": {
+   "no": 2407,
+   "yes": 2380
+  }
+ },
+ "recall_refund_or_fix": {
+  "family": "recall_refund_or_fix",
+  "candidates": 4577,
+  "conflicts_dropped": 0,
+  "items": 4576,
+  "splits": {
+   "train": 3666,
+   "test": 454,
+   "validation": 456
+  },
+  "labels": {
+   "no": 2465,
+   "yes": 2111
+  },
+  "natural_labels": {
+   "no": 2465,
+   "yes": 2111
+  }
+ },
+ "aircraft_defect_system": {
+  "family": "aircraft_defect_system",
+  "candidates": 48963,
+  "conflicts_dropped": 15,
+  "items": 17006,
+  "splits": {
+   "train": 13627,
+   "test": 1608,
+   "validation": 1771
+  },
+  "labels": {
+   "s33": 1344,
+   "s55": 1344,
+   "s53": 1344,
+   "s57": 1344,
+   "s52": 1344,
+   "s25": 1344,
+   "s21": 1344,
+   "s32": 1062,
+   "s27": 773,
+   "s54": 685,
+   "s72": 636,
+   "s28": 504,
+   "s26": 403,
+   "s49": 379,
+   "s29": 366,
+   "s78": 320,
+   "s34": 306,
+   "s56": 304,
+   "s35": 283,
+   "s24": 253,
+   "s73": 215,
+   "s31": 168,
+   "s75": 150,
+   "s30": 141,
+   "s36": 125,
+   "s22": 112,
+   "s38": 102,
+   "s23": 95,
+   "s77": 92,
+   "s85": 64,
+   "s80": 46,
+   "s61": 14
+  },
+  "natural_labels": {
+   "s53": 18514,
+   "s33": 6525,
+   "s52": 4409,
+   "s25": 3787,
+   "s57": 3732,
+   "s21": 1606,
+   "s55": 1493,
+   "s32": 1062,
+   "s27": 773,
+   "s54": 685,
+   "s72": 636,
+   "s28": 504,
+   "s26": 403,
+   "s49": 379,
+   "s29": 366,
+   "s78": 320,
+   "s34": 306,
+   "s56": 304,
+   "s35": 283,
+   "s24": 253,
+   "s73": 215,
+   "s31": 168,
+   "s75": 150,
+   "s30": 141,
+   "s36": 125,
+   "s22": 112,
+   "s38": 102,
+   "s23": 95,
+   "s77": 92,
+   "s85": 64,
+   "s80": 46,
+   "s61": 14
+  }
+ },
+ "aircraft_defect_comes_back": {
+  "family": "aircraft_defect_comes_back",
+  "candidates": 10099,
+  "conflicts_dropped": 0,
+  "items": 3475,
+  "splits": {
+   "train": 2804,
+   "test": 334,
+   "validation": 337
+  },
+  "labels": {
+   "no": 2085,
+   "yes": 1390
+  },
+  "natural_labels": {
+   "no": 8707,
+   "yes": 1390
+  }
+ },
+ "unsafe_product_category": {
+  "family": "unsafe_product_category",
+  "candidates": 18857,
+  "conflicts_dropped": 0,
+  "items": 13513,
+  "splits": {
+   "test": 1418,
+   "train": 10737,
+   "validation": 1358
+  },
+  "labels": {
+   "toys": 1974,
+   "cosmetics": 1974,
+   "electrical": 1974,
+   "clothing": 1422,
+   "vehicles": 1167,
+   "jewellery": 924,
+   "chemical": 746,
+   "childcare": 625,
+   "light_chains": 543,
+   "protective": 532,
+   "machinery": 325,
+   "hobby": 304,
+   "pyrotechnic": 182,
+   "lighting": 175,
+   "decorative": 141,
+   "furniture": 130,
+   "kitchen": 97,
+   "laser_pointers": 85,
+   "lighters": 72,
+   "construction": 48,
+   "hand_tools": 37,
+   "gas": 36
+  },
+  "natural_labels": {
+   "toys": 4870,
+   "electrical": 2122,
+   "cosmetics": 2050,
+   "clothing": 1422,
+   "vehicles": 1167,
+   "jewellery": 924,
+   "chemical": 746,
+   "childcare": 625,
+   "light_chains": 543,
+   "protective": 532,
+   "machinery": 325,
+   "hobby": 304,
+   "pyrotechnic": 182,
+   "lighting": 175,
+   "decorative": 141,
+   "furniture": 130,
+   "kitchen": 97,
+   "laser_pointers": 85,
+   "lighters": 72,
+   "construction": 48,
+   "hand_tools": 37,
+   "gas": 36
+  }
+ },
+ "product_recalled_from_buyers": {
+  "family": "product_recalled_from_buyers",
+  "candidates": 20315,
+  "conflicts_dropped": 12,
+  "items": 11234,
+  "splits": {
+   "train": 8876,
+   "test": 1232,
+   "validation": 1126
+  },
+  "labels": {
+   "no": 5617,
+   "yes": 5617
+  },
+  "natural_labels": {
+   "no": 12695,
+   "yes": 5617
+  }
+ },
+ "brand_reported_again": {
+  "family": "brand_reported_again",
+  "candidates": 9924,
+  "conflicts_dropped": 0,
+  "items": 5395,
+  "splits": {
+   "train": 4334,
+   "test": 543,
+   "validation": 518
+  },
+  "labels": {
+   "no": 3237,
+   "yes": 2158
+  },
+  "natural_labels": {
+   "no": 7766,
+   "yes": 2158
+  }
+ }
+}

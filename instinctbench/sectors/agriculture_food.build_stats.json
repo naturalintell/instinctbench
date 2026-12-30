@@ -1,0 +1,532 @@
+{
+ "food_recall_severity": {
+  "family": "food_recall_severity",
+  "candidates": 13768,
+  "conflicts_dropped": 0,
+  "items": 13743,
+  "splits": {
+   "train": 10914,
+   "validation": 1423,
+   "test": 1406
+  },
+  "labels": {
+   "Class II": 7112,
+   "Class I": 5566,
+   "Class III": 1065
+  },
+  "natural_labels": {
+   "Class II": 7112,
+   "Class I": 5566,
+   "Class III": 1065
+  }
+ },
+ "food_product_industry_code": {
+  "family": "food_product_industry_code",
+  "candidates": 80107,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "train": 19369,
+   "validation": 2181,
+   "test": 2450
+  },
+  "labels": {
+   "vitamins_minerals_proteins_and_unconvent": 1308,
+   "soft_drinks_and_water": 1308,
+   "cosmetics": 1308,
+   "bakery_products_dough_mixes_and_icings": 1308,
+   "fruit_and_fruit_products": 1308,
+   "fish_and_seafood": 1308,
+   "nuts_and_edible_seeds": 1308,
+   "vegetables_and_vegetable_products": 1308,
+   "multiple_food_dinners_gravies_sauces_and": 1308,
+   "milk_butter_and_dried_milk_products": 1198,
+   "snack_foods": 1114,
+   "dietary_foods_and_meal_replacements": 1113,
+   "cereal_preparations_and_breakfast_foods": 916,
+   "candy_without_chocolate_and_chewing_gum": 885,
+   "baby_food_other_than_infant_formula": 849,
+   "ice_cream_and_related_products": 798,
+   "chocolate_and_cocoa_products": 752,
+   "coffee_and_tea": 701,
+   "prepared_salads": 514,
+   "infant_formula": 468,
+   "cheese_and_cheese_products": 426,
+   "whole_grains_milled_grain_products_and_s": 316,
+   "dressings_and_condiments": 295,
+   "eggs_and_egg_products": 287,
+   "soups": 286,
+   "spices_flavors_and_salts": 268,
+   "filled_milk_and_imitation_milk_products": 208,
+   "meat_meat_products_and_poultry": 170,
+   "pasta_and_noodles": 168,
+   "nutritive_sweeteners_such_as_sugar_honey": 167,
+   "beverage_bases_concentrates_and_nectars": 124,
+   "vegetable_oils": 115,
+   "vegetable_protein_products": 90
+  },
+  "natural_labels": {
+   "vitamins_minerals_proteins_and_unconvent": 36613,
+   "cosmetics": 8436,
+   "bakery_products_dough_mixes_and_icings": 3136,
+   "vegetables_and_vegetable_products": 3098,
+   "fruit_and_fruit_products": 2613,
+   "soft_drinks_and_water": 2363,
+   "nuts_and_edible_seeds": 2084,
+   "multiple_food_dinners_gravies_sauces_and": 2037,
+   "fish_and_seafood": 1979,
+   "milk_butter_and_dried_milk_products": 1677,
+   "dietary_foods_and_meal_replacements": 1600,
+   "snack_foods": 1515,
+   "cereal_preparations_and_breakfast_foods": 1302,
+   "candy_without_chocolate_and_chewing_gum": 1213,
+   "baby_food_other_than_infant_formula": 1165,
+   "ice_cream_and_related_products": 1120,
+   "chocolate_and_cocoa_products": 1097,
+   "coffee_and_tea": 999,
+   "prepared_salads": 721,
+   "infant_formula": 653,
+   "cheese_and_cheese_products": 586,
+   "whole_grains_milled_grain_products_and_s": 436,
+   "dressings_and_condiments": 429,
+   "eggs_and_egg_products": 410,
+   "soups": 404,
+   "spices_flavors_and_salts": 374,
+   "filled_milk_and_imitation_milk_products": 308,
+   "meat_meat_products_and_poultry": 246,
+   "pasta_and_noodles": 243,
+   "nutritive_sweeteners_such_as_sugar_honey": 222,
+   "beverage_bases_concentrates_and_nectars": 173,
+   "vegetable_oils": 161,
+   "vegetable_protein_products": 126
+  }
+ },
+ "kitchen_inspection_item": {
+  "family": "kitchen_inspection_item",
+  "candidates": 69898,
+  "conflicts_dropped": 43,
+  "items": 24000,
+  "splits": {
+   "train": 19449,
+   "validation": 2324,
+   "test": 2227
+  },
+  "labels": {
+   "4-2B": 2124,
+   "15A": 1986,
+   "15C": 1960,
+   "17C": 1590,
+   "6-1A": 1356,
+   "2-2D": 1118,
+   "17D": 1065,
+   "6-2": 1012,
+   "12A": 946,
+   "10D": 722,
+   "18": 648,
+   "14C": 628,
+   "15B": 623,
+   "11A": 564,
+   "14A": 555,
+   "14B": 550,
+   "12B": 537,
+   "4-2A": 527,
+   "13A": 525,
+   "11D": 503,
+   "4-1A": 463,
+   "8-2B": 432,
+   "2-2B": 388,
+   "6-1B": 364,
+   "16B": 341,
+   "1-2B": 306,
+   "16A": 265,
+   "11C": 255,
+   "2-1B": 223,
+   "3-1C": 192,
+   "12C": 189,
+   "17A": 160,
+   "2-2E": 144,
+   "17B": 136,
+   "1-2A": 125,
+   "2-2A": 115,
+   "6-1C": 107,
+   "2-1C": 78,
+   "6-1D": 70,
+   "14D": 69,
+   "5-2": 39
+  },
+  "natural_labels": {
+   "4-2B": 5806,
+   "15A": 5412,
+   "15C": 5127,
+   "17C": 4110,
+   "6-1A": 3494,
+   "2-2D": 2853,
+   "17D": 2778,
+   "6-2": 2578,
+   "12A": 2539,
+   "10D": 1827,
+   "18": 1687,
+   "14C": 1640,
+   "15B": 1608,
+   "11A": 1538,
+   "14B": 1501,
+   "13A": 1476,
+   "12B": 1467,
+   "14A": 1459,
+   "4-2A": 1432,
+   "11D": 1277,
+   "8-2B": 1196,
+   "4-1A": 1182,
+   "2-2B": 1054,
+   "16B": 956,
+   "6-1B": 920,
+   "1-2B": 731,
+   "11C": 712,
+   "16A": 708,
+   "2-1B": 564,
+   "12C": 546,
+   "3-1C": 480,
+   "17A": 416,
+   "1-2A": 365,
+   "17B": 352,
+   "2-2E": 348,
+   "2-2A": 313,
+   "6-1C": 295,
+   "2-1C": 208,
+   "6-1D": 205,
+   "14D": 189,
+   "5-2": 123
+  }
+ },
+ "kitchen_score_check": {
+  "family": "kitchen_score_check",
+  "candidates": 4709,
+  "conflicts_dropped": 0,
+  "items": 4708,
+  "splits": {
+   "test": 506,
+   "train": 3759,
+   "validation": 443
+  },
+  "labels": {
+   "yes": 2354,
+   "no": 2354
+  },
+  "natural_labels": {
+   "yes": 2354,
+   "no": 2354
+  }
+ },
+ "kitchen_next_inspection": {
+  "family": "kitchen_next_inspection",
+  "candidates": 28030,
+  "conflicts_dropped": 35,
+  "items": 16188,
+  "splits": {
+   "train": 11875,
+   "test": 2857,
+   "validation": 1456
+  },
+  "labels": {
+   "no": 9358,
+   "yes": 6830
+  },
+  "natural_labels": {
+   "no": 9358,
+   "yes": 6830
+  }
+ },
+ "kitchen_closed_by_inspector": {
+  "family": "kitchen_closed_by_inspector",
+  "candidates": 79424,
+  "conflicts_dropped": 0,
+  "items": 5360,
+  "splits": {
+   "validation": 532,
+   "train": 4215,
+   "test": 613
+  },
+  "labels": {
+   "no": 4020,
+   "yes": 1340
+  },
+  "natural_labels": {
+   "no": 64530,
+   "yes": 1340
+  }
+ },
+ "kitchen_reinspection_grade": {
+  "family": "kitchen_reinspection_grade",
+  "candidates": 11730,
+  "conflicts_dropped": 0,
+  "items": 11587,
+  "splits": {
+   "train": 9257,
+   "test": 1180,
+   "validation": 1150
+  },
+  "labels": {
+   "yes": 7894,
+   "no": 3693
+  },
+  "natural_labels": {
+   "yes": 7894,
+   "no": 3693
+  }
+ },
+ "recalled_lot_match": {
+  "family": "recalled_lot_match",
+  "candidates": 2089,
+  "conflicts_dropped": 0,
+  "items": 2089,
+  "splits": {
+   "validation": 229,
+   "train": 1642,
+   "test": 218
+  },
+  "labels": {
+   "yes": 1072,
+   "no": 1017
+  },
+  "natural_labels": {
+   "yes": 1072,
+   "no": 1017
+  }
+ },
+ "pesticide_signal_word": {
+  "family": "pesticide_signal_word",
+  "candidates": 74275,
+  "conflicts_dropped": 505,
+  "items": 20000,
+  "splits": {
+   "train": 16542,
+   "validation": 1595,
+   "test": 1863
+  },
+  "labels": {
+   "caution": 11696,
+   "danger": 5077,
+   "warning": 3227
+  },
+  "natural_labels": {
+   "caution": 37283,
+   "danger": 15920,
+   "warning": 10231
+  }
+ },
+ "pesticide_restricted_use": {
+  "family": "pesticide_restricted_use",
+  "candidates": 16581,
+  "conflicts_dropped": 6,
+  "items": 3652,
+  "splits": {
+   "train": 3011,
+   "validation": 297,
+   "test": 344
+  },
+  "labels": {
+   "no": 2739,
+   "yes": 913
+  },
+  "natural_labels": {
+   "no": 15212,
+   "yes": 913
+  }
+ },
+ "pesticide_product_type": {
+  "family": "pesticide_product_type",
+  "candidates": 54855,
+  "conflicts_dropped": 331,
+  "items": 8713,
+  "splits": {
+   "validation": 811,
+   "train": 7052,
+   "test": 850
+  },
+  "labels": {
+   "insecticide": 1461,
+   "disinfectant": 1461,
+   "herbicide": 1461,
+   "fungicide": 1461,
+   "growth_regulator": 723,
+   "repellent": 578,
+   "antifouling": 518,
+   "algaecide": 487,
+   "attractant": 227,
+   "rodenticide": 211,
+   "molluscicide": 81,
+   "fumigant": 44
+  },
+  "natural_labels": {
+   "insecticide": 11473,
+   "herbicide": 6407,
+   "fungicide": 3533,
+   "disinfectant": 3492,
+   "growth_regulator": 723,
+   "repellent": 578,
+   "antifouling": 518,
+   "algaecide": 487,
+   "attractant": 227,
+   "rodenticide": 211,
+   "molluscicide": 81,
+   "fumigant": 44
+  }
+ },
+ "residue_presumptive_violation": {
+  "family": "residue_presumptive_violation",
+  "candidates": 19050,
+  "conflicts_dropped": 0,
+  "items": 13172,
+  "splits": {
+   "train": 10628,
+   "test": 1258,
+   "validation": 1286
+  },
+  "labels": {
+   "no": 9879,
+   "yes": 3293
+  },
+  "natural_labels": {
+   "no": 15369,
+   "yes": 3293
+  }
+ },
+ "organic_residue_limit": {
+  "family": "organic_residue_limit",
+  "candidates": 39736,
+  "conflicts_dropped": 0,
+  "items": 24000,
+  "splits": {
+   "validation": 2383,
+   "train": 19228,
+   "test": 2389
+  },
+  "labels": {
+   "yes": 12240,
+   "no": 11760
+  },
+  "natural_labels": {
+   "yes": 21267,
+   "no": 18352
+  }
+ },
+ "grain_lot_grade": {
+  "family": "grain_lot_grade",
+  "candidates": 130400,
+  "conflicts_dropped": 0,
+  "items": 16000,
+  "splits": {
+   "validation": 1602,
+   "test": 1573,
+   "train": 12825
+  },
+  "labels": {
+   "2": 8000,
+   "1": 6632,
+   "3": 1260,
+   "4": 108
+  },
+  "natural_labels": {
+   "2": 61734,
+   "1": 44919,
+   "3": 8743,
+   "4": 669
+  }
+ },
+ "grain_contract_spec": {
+  "family": "grain_contract_spec",
+  "candidates": 28518,
+  "conflicts_dropped": 0,
+  "items": 15000,
+  "splits": {
+   "train": 11926,
+   "test": 1534,
+   "validation": 1540
+  },
+  "labels": {
+   "yes": 5064,
+   "not_stated": 4994,
+   "no": 4942
+  },
+  "natural_labels": {
+   "yes": 9506,
+   "no": 9506,
+   "not_stated": 9506
+  }
+ },
+ "cattle_average_price_check": {
+  "family": "cattle_average_price_check",
+  "candidates": 12446,
+  "conflicts_dropped": 0,
+  "items": 12446,
+  "splits": {
+   "train": 9936,
+   "validation": 1311,
+   "test": 1199
+  },
+  "labels": {
+   "yes": 6531,
+   "no": 5915
+  },
+  "natural_labels": {
+   "yes": 6531,
+   "no": 5915
+  }
+ },
+ "france_recall_category": {
+  "family": "france_recall_category",
+  "candidates": 9159,
+  "conflicts_dropped": 3,
+  "items": 6234,
+  "splits": {
+   "test": 634,
+   "train": 4991,
+   "validation": 609
+  },
+  "labels": {
+   "lait_et_produits_laitiers": 1089,
+   "viandes": 1089,
+   "plats_prepares_et_snacks": 780,
+   "produits_de_la_peche_et_d_aquaculture": 768,
+   "cereales_et_produits_de_boulangerie": 655,
+   "aliments_dietetiques_et_nutrition": 473,
+   "produits_sucres": 455,
+   "fruits_et_legumes": 363,
+   "herbes_et_epices": 222,
+   "soupes_sauces_et_condiments": 199,
+   "noix_et_graines": 141
+  },
+  "natural_labels": {
+   "viandes": 2159,
+   "lait_et_produits_laitiers": 2086,
+   "plats_prepares_et_snacks": 780,
+   "produits_de_la_peche_et_d_aquaculture": 768,
+   "cereales_et_produits_de_boulangerie": 655,
+   "aliments_dietetiques_et_nutrition": 473,
+   "produits_sucres": 455,
+   "fruits_et_legumes": 363,
+   "herbes_et_epices": 222,
+   "soupes_sauces_et_condiments": 199,
+   "noix_et_graines": 141
+  }
+ },
+ "recall_reached_state": {
+  "family": "recall_reached_state",
+  "candidates": 3826,
+  "conflicts_dropped": 0,
+  "items": 3826,
+  "splits": {
+   "train": 3085,
+   "validation": 390,
+   "test": 351
+  },
+  "labels": {
+   "yes": 1924,
+   "no": 1902
+  },
+  "natural_labels": {
+   "yes": 1924,
+   "no": 1902
+  }
+ }
+}

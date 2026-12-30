@@ -12,7 +12,7 @@ from . import families  # noqa: F401
 from .core import FAMILIES, split_of, h
 
 OUT = "data/items"
-SCHEMA = pa.schema([(k, pa.string()) for k in ("id", "family", "vertical", "type", "demand", "label_origin", "state", "question", "options", "label", "split", "group", "source", "source_id", "source_url", "evidence")])
+SCHEMA = pa.schema([(k, pa.string()) for k in ("id", "family", "vertical", "type", "demand", "label_origin", "state", "question", "options", "label", "split", "group", "source", "source_id", "source_url", "evidence", "doc", "date")])
 RANK = {"train": 0, "validation": 1, "test": 2}
 
 def build(name):
@@ -41,23 +41,31 @@ def build(name):
     items = items[:f.cap]; R = defaultdict(list)
     for k, c, o in items:
         q = {"id": "%s-%012x" % (name, k & 0xffffffffffff), "family": name, "vertical": f.vertical, "type": f.type, "demand": f.demand, "label_origin": f.origin, "state": c.state, "question": f.question, "options": json.dumps(o, ensure_ascii=False), "label": c.label,
-             "split": split_of(c.group), "group": "%015x" % h("g", c.group), "source": ",".join(f.tables), "source_id": str(c.source_id), "source_url": c.url or "", "evidence": json.dumps(c.evidence, ensure_ascii=False, default=str)}
+             "split": split_of(c.group), "group": "%015x" % h("g", c.group), "source": ",".join(f.tables), "source_id": str(c.source_id), "source_url": c.url or "", "evidence": json.dumps(c.evidence, ensure_ascii=False, default=str), "doc": c.doc, "date": str(c.date or "")[:10]}
         for a in SCHEMA.names: R[a].append(q[a])
     os.makedirs(OUT, exist_ok=True); pq.write_table(pa.table(dict(R), schema=SCHEMA) if R else SCHEMA.empty_table(), "%s/%s.parquet" % (OUT, name), compression="zstd")
-    return {"family": name, "candidates": n, "conflicts_dropped": len(conflict), "items": len(items), "splits": dict(Counter(R["split"])), "labels": dict(Counter(R["label"]).most_common()), "natural_labels": dict(natural.most_common()), "seconds": round(time.time() - t0, 1)}
+    return {"family": name, "candidates": n, "conflicts_dropped": len(conflict), "items": len(items), "splits": dict(Counter(R["split"])), "labels": dict(Counter(R["label"]).most_common()), "natural_labels": f.natural or dict(natural.most_common()), "seconds": round(time.time() - t0, 1)}
 
 def run(n):
     try: return build(n)
     except Exception: return {"family": n, "error": traceback.format_exc()[-700:]}
 
+def pick(names):
+    """Family names, sector ids or area ids -> family names. A sector id wins over an area of the same name."""
+    from .sources import SECTORS, sector_of
+    out = [k for k, f in FAMILIES.items() if not names or k in names or any(sector_of(f.vertical) == n if n in SECTORS else f.vertical == n for n in names)]
+    if not out: sys.exit("no family, sector or area called %s" % " ".join(names))
+    return out
+
 def main(names):
-    st = "data/build_stats.json"; S = json.load(open(st)) if os.path.exists(st) else {}
-    with ProcessPoolExecutor(8) as ex:
+    from .sources import facts, save_facts
+    names = pick(names); S = facts("build_stats"); new = {}
+    with ProcessPoolExecutor(int(os.environ.get("INSTINCTBENCH_WORKERS", 4))) as ex:
         for r in ex.map(run, names):
-            S[r["family"]] = r
+            S[r["family"]] = new[r["family"]] = r
             if "error" in r: print("ERR", r["family"], r["error"][-420:], flush=True)
             else: print("%-34s %6d of %7d  test %5d  %5.0fs  %s" % (r["family"], r["items"], r["candidates"], r["splits"].get("test", 0), r["seconds"], str(r["labels"])[:110]), flush=True)
-    json.dump(S, open(st, "w"), indent=1); ok = [v for k, v in S.items() if "items" in v and k in FAMILIES]
+    save_facts("build_stats", {k: {a: b for a, b in v.items() if a != "seconds"} for k, v in new.items() if "error" not in v}); ok = [v for k, v in S.items() if "items" in v and k in FAMILIES]
     print(len(ok), "families", sum(v["items"] for v in ok), "items", len({FAMILIES[v["family"]].vertical for v in ok if v["items"]}), "verticals")
 
-if __name__ == "__main__": main(sys.argv[1:] or list(FAMILIES))
+if __name__ == "__main__": main(sys.argv[1:])

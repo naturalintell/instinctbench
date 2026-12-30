@@ -4,7 +4,7 @@ import duckdb
 from .core import FAMILIES, DEMANDS
 from .models import M
 from .run import slug
-from .score import summary, by_family, bins, threshold, wilson
+from .score import summary, by_family, by_sector, bins, threshold, wilson
 
 from .core import test_files
 def items(ids):
@@ -30,7 +30,7 @@ def build(model, answers):
         if x: D[k] = summary(x, model)
     wrong = sorted((r for r in rs if not r["ok"]), key=lambda r: -r["conf"]); I = items([r["id"] for r in wrong])
     failed = [{"id": r["id"], "family": r["family"], "answer": r.get("answer"), "probability": r["conf"], "right_answer": r["label"], "error": r.get("error"), "content": I[r["id"]]["state"], "question": I[r["id"]]["question"], "options": json.loads(I[r["id"]]["options"]), "label_origin": I[r["id"]]["label_origin"], "evidence": json.loads(I[r["id"]]["evidence"]), "source_url": I[r["id"]]["source_url"]} for r in wrong if r["id"] in I]
-    return {"model": model, "mode": M[model][2] if model in M else None, "overall": summary(rs, model), "calibration": bins([r for r in rs if "probs" in r]), "error_by_coverage": curve([r for r in rs if "probs" in r]), "by_demand": D, "families": F}, failed
+    return {"model": model, "mode": M[model][2] if model in M else None, "overall": summary(rs, model), "calibration": bins([r for r in rs if "probs" in r]), "error_by_coverage": curve([r for r in rs if "probs" in r]), "by_sector": {k: summary(v, model) for k, v in by_sector(rs).items()}, "by_demand": D, "families": F}, failed
 
 P = lambda x: "-" if x is None else "%.1f%%" % (100 * x)
 def write(model, answers, out="results/cards"):

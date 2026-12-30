@@ -1,0 +1,98 @@
+{
+ "support_next_step": {
+  "test_n": 1500,
+  "majority": 0.07,
+  "words": 0.8007
+ },
+ "support_case_type": {
+  "test_n": 839,
+  "majority": 0.0548,
+  "words": 0.9642
+ },
+ "document_kind": {
+  "test_n": 1500,
+  "majority": 0.1213,
+  "words": 0.9
+ },
+ "retention_period": {
+  "test_n": 478,
+  "majority": 0.2762,
+  "words": 0.4916
+ },
+ "record_disposal_due": {
+  "test_n": 668,
+  "majority": 0.5269,
+  "words": 0.6302,
+  "numbers": 0.6751
+ },
+ "translation_matches": {
+  "test_n": 657,
+  "majority": 0.5205,
+  "words": 0.5221
+ },
+ "spreadsheet_formula_result": {
+  "test_n": 1192,
+  "majority": 0.224,
+  "overlap": 0.2097
+ },
+ "meeting_invite_check": {
+  "test_n": 1500,
+  "majority": 0.2807,
+  "words": 0.3647,
+  "numbers": 0.3747
+ },
+ "meeting_local_time": {
+  "test_n": 931,
+  "majority": 0.218,
+  "overlap": 0.2234
+ },
+ "real_meeting_weekday": {
+  "test_n": 780,
+  "majority": 0.5
+ },
+ "real_travel_claim_total": {
+  "test_n": 1812,
+  "majority": 0.5
+ },
+ "per_diem_total": {
+  "test_n": 485,
+  "majority": 0.2124,
+  "overlap": 0.1794
+ },
+ "support_request_queue": {
+  "test_n": 1500,
+  "majority": 0.036,
+  "words": 0.7813
+ },
+ "support_request_moved": {
+  "test_n": 631,
+  "majority": 0.0745,
+  "words": 0.8463
+ },
+ "support_request_closed": {
+  "test_n": 1500,
+  "majority": 0.5247,
+  "words": 0.5567
+ },
+ "support_same_question": {
+  "test_n": 1500,
+  "majority": 0.214,
+  "overlap": 0.2627
+ },
+ "support_reply_match": {
+  "test_n": 1500,
+  "majority": 0.2133,
+  "overlap": 0.3013
+ },
+ "merge_company_records": {
+  "test_n": 395,
+  "majority": 0.5468,
+  "words": 0.6608
+ },
+ "typed_record_check": {
+  "test_n": 952,
+  "majority": 0.5158,
+  "words": 0.5315,
+  "numbers": 0.4737
+ }
+}

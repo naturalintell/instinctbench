@@ -1,0 +1,98 @@
+{
+ "citizen_request_type": {
+  "test_n": 1500,
+  "majority": 0.1367,
+  "words": 0.7573
+ },
+ "petition_accepted": {
+  "test_n": 513,
+  "majority": 0.3041,
+  "words": 0.7193
+ },
+ "petition_support": {
+  "test_n": 1490,
+  "majority": 0.4,
+  "words": 0.4389
+ },
+ "question_department": {
+  "test_n": 1500,
+  "majority": 0.1047,
+  "words": 0.7027
+ },
+ "access_request_institution": {
+  "test_n": 1500,
+  "majority": 0.0973,
+  "words": 0.5947
+ },
+ "access_request_outcome": {
+  "test_n": 1500,
+  "majority": 0.498,
+  "words": 0.4893
+ },
+ "rule_significance": {
+  "test_n": 1240,
+  "majority": 0.3758,
+  "words": 0.6315
+ },
+ "rule_code_title": {
+  "test_n": 1500,
+  "majority": 0.0453,
+  "words": 0.9233
+ },
+ "rule_dropped": {
+  "test_n": 1251,
+  "majority": 0.761,
+  "words": 0.7538
+ },
+ "rule_on_schedule": {
+  "test_n": 1500,
+  "majority": 0.4733,
+  "words": 0.536
+ },
+ "federal_purchase_category": {
+  "test_n": 1500,
+  "majority": 0.09,
+  "words": 0.626
+ },
+ "notice_open_to_whom": {
+  "test_n": 193,
+  "majority": 0.2953,
+  "words": 0.8238
+ },
+ "contract_entry_matches_notice": {
+  "test_n": 320,
+  "majority": 0.5281,
+  "words": 0.5125,
+  "numbers": 0.4969
+ },
+ "contract_term_date_or_unstated": {
+  "test_n": 338,
+  "majority": 0.1864,
+  "overlap": 0.145
+ },
+ "snap_benefit_amount": {
+  "test_n": 1500,
+  "majority": 0.214,
+  "overlap": 0.214
+ },
+ "snap_budget_correct": {
+  "test_n": 1500,
+  "majority": 0.5147,
+  "words": 0.5867,
+  "numbers": 0.6073
+ },
+ "real_benefit_payment_error": {
+  "test_n": 6000,
+  "majority": 0.631
+ },
+ "occupation_for_job_description": {
+  "test_n": 1500,
+  "majority": 0.1333,
+  "overlap": 0.2673
+ },
+ "industry_for_job_description": {
+  "test_n": 1500,
+  "majority": 0.086,
+  "words": 0.742
+ }
+}
