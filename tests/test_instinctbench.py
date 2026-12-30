@@ -67,9 +67,12 @@ class Models(unittest.TestCase):
         with httpx.Client(transport=httpx.MockTransport(answer)) as cl:
             for m in ("jev-1.16.0", "gpt-6-luna (one step)"): self.assertEqual(call(cl, m, it, "k")["probs"], {"less": .1, "same": .2, "more": .7})
         self.assertEqual(seen, [["Less", "The same", "More"]] * 2)
+import glob
+FULL = unittest.skipUnless(glob.glob("data/release/items/test/*.parquet"), "needs the full data in data/release")
 class Release(unittest.TestCase):
     def test_stats(self):
         s = json.load(open("data/release_stats.json")); self.assertGreater(s["items"], 1_000_000); self.assertFalse(any(s["checks"].values()))
+    @FULL
     def test_sources_have_licences(self):
         import duckdb
         from instinctbench.sources import licences
@@ -78,6 +81,7 @@ class Release(unittest.TestCase):
         from instinctbench.models import prompt
         from instinctbench.run import load
         for x in random.Random(0).sample(load(), 200): p = prompt(x); self.assertNotIn("label_origin", p); self.assertNotIn(x["evidence"], p) if len(x["evidence"]) > 12 else None
+    @FULL
     def test_injected_errors_change_the_value(self):
         import duckdb
         for f, e in duckdb.execute("select family,evidence from 'data/release/items/test/*.parquet' where family like 'claim_vs%' and label='no'").fetchall(): e = json.loads(e); self.assertNotEqual(e["published"], e["shown"], f)
