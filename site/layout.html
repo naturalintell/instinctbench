@@ -6,10 +6,10 @@
 <title>[[title]]</title>
 <meta name="description" content="[[description]]">
 <link rel="canonical" href="[[url]]">
-<meta name="theme-color" content="#07382b">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="[[root]]favicon.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="[[root]]natural-intelligence.png">
-<link rel="preload" href="[[root]]fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="[[root]]fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="[[root]]style.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="InstinctBench">
@@ -26,10 +26,11 @@
 </head>
 <body class="[[class]]">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap">
+<header class="bar"><div class="wrap">
   <a class="name" href="[[home]]">InstinctBench</a>
-  <nav aria-label="Main"><a href="[[root]]leaderboard/"[[on-leaderboard]]>Leaderboard</a><a href="[[root]]decisions/"[[on-decisions]]>Decisions</a><a href="[[home]]#start">Get started</a></nav>
-  <div class="acts"><a class="hf" href="[[hub]]" aria-label="InstinctBench on Hugging Face"><img src="[[root]]huggingface.svg" alt="" width="26" height="24"></a><a class="star" href="[[git]]">[[icon-github]]<span>Star<i> on GitHub</i></span></a></div>
+  <nav aria-label="Main"><a href="[[root]]leaderboard/"[[on-leaderboard]]>Leaderboard</a><a href="[[home]]#sectors"[[on-sectors]]>Sectors</a><a href="[[root]]decisions/"[[on-decisions]]>Decisions</a></nav>
+  <div class="acts"><a class="icon" href="[[hub]]" aria-label="InstinctBench on Hugging Face"><img src="[[root]]huggingface.svg" alt="" width="22" height="20"></a><a class="icon" href="[[git]]" aria-label="Star InstinctBench on GitHub">[[icon-github]]<span>Star</span></a><a class="btn" href="[[home]]#start">Get started</a></div>
+  <details class="menu"><summary aria-label="Menu"><i></i></summary><div><a href="[[root]]leaderboard/">Leaderboard</a><a href="[[home]]#sectors">Sectors</a><a href="[[root]]decisions/">Decisions</a><a href="[[home]]#start">Get started</a><a href="[[git]]">Star on GitHub</a><a href="[[hub]]">Hugging Face</a></div></details>
 </div></header>
 <main id="main">
 [[main]]

@@ -9,7 +9,7 @@
   python -m instinctbench route [--max-error E]                     per family: the cheapest model that is good enough
   python -m instinctbench cascade <fast> <slow>                     fast model first, unsure answers to the slow one: accuracy and cost
   python -m instinctbench compare <old> <new>                       which families got better or worse between two models
-  python -m instinctbench leaderboard                               all models, plus the fast-against-slow gap per family
+  python -m instinctbench leaderboard                               the System One models ranked, then those that reason first, and the gap per family
 
 --sector limits families, export, card, route, compare, cascade and leaderboard to one sector. Every command takes --json. An answers file has one line per item: {"id": "...", "probs": {"option": probability, ...}, "ms": optional}.
 """
@@ -94,12 +94,13 @@ def main():
     L = {m: {"mode": M[m][2], **S.summary(list(r.values()), m), "sectors": {k: {"n": len(v), "accuracy": sum(z["ok"] for z in v) / len(v), "ci": S.wilson(sum(z["ok"] for z in v), len(v))} for k, v in S.by_sector(list(r.values())).items()}, "family_mean": (lambda B: sum(sum(v["ok"] for v in x) / len(x) for x in B.values()) / len(B))(S.by_family(list(r.values())))} for m, r in R.items()}
     try: G = S.gaps(R)
     except (KeyError, IndexError): G = {}
+    order = sorted(L.items(), key=lambda z: (z[1]["mode"] != "fast", -z[1]["accuracy"])); L = dict(order)     # System One models first
     if a.json: return out({"models": L, "gaps": G})
     print("%-34s %-5s %6s %9s %7s %7s %8s %8s %9s %6s" % ("model", "mode", "right", "fam.mean", "ECE", "Brier", "cover5%", "p50 ms", "$/1,000", "n"))
-    for m, s in sorted(L.items(), key=lambda z: -z[1]["accuracy"]): print("%-34s %-5s %s   %s %7.3f %7.3f   %s %8s %9.3f %6d" % (m, s["mode"], P(s["accuracy"]), P(s["family_mean"]), s["ece"], s["brier"], P(s["cover_5"]), round(s["p50_ms"]) if s["p50_ms"] else "-", s["usd_per_1000"], s["n"]))
+    for m, s in order: print("%-34s %-5s %s   %s %7.3f %7.3f   %s %8s %9.3f %6d" % (m, s["mode"], P(s["accuracy"]), P(s["family_mean"]), s["ece"], s["brier"], P(s["cover_5"]), round(s["p50_ms"]) if s["p50_ms"] else "-", s["usd_per_1000"], s["n"]))
     if len({k for s in L.values() for k in s["sectors"]}) > 1:
         ks = [k for k in ("finance", *SECTORS) if any(k in s["sectors"] for s in L.values())]; print("\nright, by sector" + "".join("%16s" % k[:15] for k in ks))
-        for m, s in sorted(L.items(), key=lambda z: -z[1]["accuracy"]): print("%-16s" % m[:15] + "".join("%16s" % (P(s["sectors"][k]["accuracy"]).strip() if k in s["sectors"] else "-") for k in ks))
+        for m, s in order: print("%-16s" % m[:15] + "".join("%16s" % (P(s["sectors"][k]["accuracy"]).strip() if k in s["sectors"] else "-") for k in ks))
     for v in ("fast is enough", "reasoning pays", "reasoning hurts", "hard for both", "no clear gap"):
         x = sorted((f for f in G if G[f]["verdict"] == v), key=lambda f: -G[f]["gap"]); print("\n%s (%d): %s" % (v, len(x), ", ".join("%s %+.0f" % (f, 100 * G[f]["gap"]) for f in x)))
 if __name__ == "__main__": main()

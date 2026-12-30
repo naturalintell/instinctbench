@@ -1,59 +1,75 @@
-<section class="hero"><div class="wrap">
-  <div class="first">
-    <div>
-      <h1>[[claim]]</h1>
-      <p class="lead"><b>[[size]] decisions of [[kinds]] kinds.</b> See which you can trust to a model that answers in one step. [[scope]]</p>
-      <p class="go"><a class="btn" href="leaderboard/">See the leaderboard</a><a class="btn line" href="[[hub]]"><img src="huggingface.svg" alt="" width="24" height="22">Get the dataset</a></p>
-      [[maker]]
-    </div>
-    [[case]]
+<section class="hero wrap">
+  [[maker-dark]]
+  <h1>[[claim]]</h1>
+  <div class="open">
+    <p class="lead">System One models answer in one step, without reasoning first. <b>[[winner]]</b></p>
+    <p class="go"><a class="btn" href="#start">Score your model</a><a class="btn line" href="[[hub]]"><img src="huggingface.svg" alt="" width="22" height="20">Get the dataset</a></p>
   </div>
-</div></section>
-
-<section class="part wrap" id="leaderboard">
-  <div class="head"><div><h2>Leaderboard</h2><p class="sub">[[board-note]]</p></div>[[filter]]</div>
-  [[board]]
-  <p class="note">Usable at 5% error: how many answers you could act on without a review while at most 5% of them are wrong. [[price-note]]</p>
-  <p class="more"><a href="leaderboard/">Full leaderboard, calibration and report cards</a></p>
+  <div id="leaderboard">
+    <div class="cap"><h2>System One ranking</h2><p>[[tested]]</p></div>
+    [[board]]
+  </div>
+  <p class="note">Usable at 5% error: how many answers you could act on without a review while at most 5% of them are wrong. At 0%, no cutoff on the model's own probability gets there. [[price-note]]</p>
+  <p class="more"><a href="leaderboard/">Full leaderboard, with intervals and calibration</a></p>
 </section>
 
-[[sectors]]
-
-<section class="part tint" id="reasoning"><div class="wrap">
-  <h2>Where reasoning helps</h2>
-  <p class="sub">[[work-note]]</p>
-  [[work]]
-  <p class="more"><a href="decisions/">See all [[kinds]] kinds of decision</a></p>
+<section class="part tint" id="sectors"><div class="wrap">
+  <h2>[[sector-title]]</h2>
+  <p class="sub">[[sector-note]]</p>
+  [[matrix]]
 </div></section>
 
-<section class="part wrap split" id="answers">
+<section class="part wrap" id="reasoning">
+  <h2>Instinct is enough for reading. Arithmetic takes reasoning.</h2>
+  <p class="sub">[[work-note]]</p>
+  <p class="keys"><span class="one">Reasoning off</span><span class="two">Reasoning on</span></p>
+  <div class="work">[[work]]</div>
+  <p class="note">Average share right for each kind of work. The lines run from 50% to 100%.</p>
+  <p class="more"><a href="decisions/">All [[kinds]] kinds of decision, each with its own verdict</a></p>
+</section>
+
+<section class="part tint" id="uses"><div class="wrap">
+  <h2>Use it to decide</h2>
+  [[uses]]
+</div></section>
+
+<section class="part wrap split" id="example">
   <div>
-    <h2>Where the answers come from</h2>
-    <p class="sub">Every item names its source and carries the evidence. No model wrote, chose or corrected an answer.</p>
+    <h2>What the models are asked</h2>
+    <p class="sub">A real record, a question and fixed options. The model gives each option a probability, so code can act on the sure answers and send on the rest.</p>
+    <p>[[size]] decisions like this one, from [[documents]] source documents. Test and training items never share a document.</p>
+  </div>
+  [[case]]
+</section>
+
+<section class="part tint" id="answers"><div class="wrap split">
+  <div>
+    <h2>Every answer comes from the record</h2>
+    <p class="sub">No model wrote, chose or corrected an answer. Every item names its source and carries the evidence.</p>
     <p>[[real]]</p>
     <p>Classes are balanced, so error rates will differ from a stream where one answer is rare. Check a threshold on your own data before relying on it.</p>
   </div>
   [[origins]]
-</section>
+</div></section>
 
-<section class="part tint" id="compare"><div class="wrap">
+<section class="part wrap" id="compare">
   <h2>Next to other benchmarks</h2>
   [[compare]]
-</div></section>
-
-<section class="part wrap" id="start">
-  <h2>Get started</h2>
-  <div class="ways">
-    <article><div><h3>Load the data</h3><p>One line with Hugging Face's <code>datasets</code>. Every item has its question, options, answer and evidence.</p></div>[[code-load]]</article>
-    <article><div><h3>Score your own model</h3><p>Export the test items, answer them, and get a report card. It runs on your machine.</p></div>[[code-score]]</article>
-    <article><div><h3>Ask a coding agent</h3><p>The repository carries instructions for Claude Code, Codex, Cursor and others.</p></div>[[code-ask]]</article>
-  </div>
 </section>
 
-<section class="part tint" id="questions"><div class="wrap split">
+<section class="part tint" id="start"><div class="wrap">
+  <h2>Get started</h2>
+  <div class="ways">
+    <article><div><h3>Score your own model</h3><p>Export the test items, answer them, and get a report card. It runs on your machine.</p></div>[[code-score]]</article>
+    <article><div><h3>Load the data</h3><p>One line with Hugging Face's <code>datasets</code>. Every item has its question, options, answer and evidence.</p></div>[[code-load]]</article>
+    <article><div><h3>Ask a coding agent</h3><p>The repository carries instructions for Claude Code, Codex, Cursor and others.</p></div>[[code-ask]]</article>
+  </div>
+</div></section>
+
+<section class="part wrap split" id="questions">
   <h2>Questions</h2>
   <div>[[questions]]</div>
-</div></section>
+</section>
 
 <section class="part wrap" id="sources">
   <details class="fold"><summary>Sources and licenses</summary>

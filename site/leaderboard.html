@@ -1,8 +1,20 @@
 <section class="part wrap page">
-  <div class="head"><div><h1>Decision model leaderboard</h1><p class="sub">[[board-note]]</p></div>[[filter]]</div>
-  [[board]]
-  <p class="note">Choose a model for its report card. The interval says how far off a score can be with this many items. Usable at 5% error: how many answers you could act on without a review while at most 5% of them are wrong. Calibration error: how far the stated probabilities are from the truth, where 0 is perfect. [[price-note]]</p>
-  [[sectors]]
+  <h1>System One leaderboard</h1>
+  <p class="sub">[[winner]] [[board-note]]</p>
+  <div class="gap" id="system-one">
+    <div class="cap"><h2>System One models</h2><p>[[tested]]</p></div>
+    [[board]]
+    <p class="note">[[kinds-of-model]] Choose a model for its report card. The line through each point is the 95% interval, and the dashed line is the best model that reasons first.</p>
+  </div>
+  <div class="gap" id="reasoning-models">
+    <div class="cap"><h2>Models that reason first, for reference</h2><p>The same test items</p></div>
+    [[reasoning-board]]
+    <p class="note">Usable at 5% error: how many answers you could act on without a review while at most 5% of them are wrong. At 0%, no cutoff on the model's own probability gets there. Calibration error: how far the stated probabilities are from the truth, where 0 is perfect. [[price-note]]</p>
+  </div>
+  <div class="gap" id="by-sector">
+    <div class="cap"><h2>In each sector</h2><p>[[sectors-size]]</p></div>
+    [[matrix]]
+  </div>
 </section>
 
 <section class="part tint" id="calibration"><div class="wrap split chart">
@@ -12,15 +24,15 @@
 </div></section>
 
 <section class="part wrap split chart" id="cascade">
-  <div><h2>Fast first, then slow</h2><p class="sub">Every answer starts with the fast model. The ones it is least sure of go on to the slow one.</p>
-  <div class="row"><label>Fast model <select id="cas-fast"></select></label><label>Slow model <select id="cas-slow"></select></label></div>
-  <label class="slide"><span id="cas-label">30% sent on to the slow model</span><input id="cas-share" type="range" min="0" max="100" value="30"></label>
+  <div><h2>System One first, then reasoning</h2><p class="sub">Every answer starts with the System One model. The ones it is least sure of go on to a model that reasons.</p>
+  <div class="row"><label>System One model <select id="cas-fast"></select></label><label>Reasoning model <select id="cas-slow"></select></label></div>
+  <label class="slide"><span id="cas-label">30% sent on to the reasoning model</span><input id="cas-share" type="range" min="0" max="100" value="30"></label>
   <p class="big" id="cas-out" aria-live="polite"></p><p id="cas-note"></p></div>
-  <svg id="cas" role="img" aria-label="Accuracy against the share of answers sent to the slow model"></svg>
+  <svg id="cas" role="img" aria-label="Accuracy against the share of answers sent to the reasoning model"></svg>
 </section>
 
 <section class="part tint" id="open"><div class="wrap">
-  <h2>Open-weight decision models</h2>
-  <p class="sub">Run by us on the 3,663 finance items of version 0.2.0, on a laptop at full precision, so response times are left out. The other sectors have not been run on them.</p>
+  <h2>Open-weight System One models, on finance</h2>
+  <p class="sub">[[open-note]]</p>
   [[open]]
 </div></section>

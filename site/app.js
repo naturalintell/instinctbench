@@ -8,20 +8,22 @@ const wilsonHigh = (w, n) => { const z = 1.96, p = w / n, d = 1 + z * z / n; ret
 if (document.body.classList.contains('home')) { const old = { '#gap': 'decisions/', '#threshold': 'decisions/', '#items': 'decisions/', '#models': 'leaderboard/', '#calibration': 'leaderboard/#calibration', '#labels': '#answers', '#use': '#start' }[location.hash]; if (old) location.replace(old[0] === '#' ? old : root + old); }
 $$('[data-copy]').forEach((b) => (b.onclick = async () => { await navigator.clipboard.writeText(b.previousElementSibling.textContent); b.textContent = 'Copied'; setTimeout(() => (b.textContent = 'Copy'), 1600); }));
 
-// ---- the first screen: four real decisions
+// ---- four real decisions
 if ($('another')) {
   const C = JSON.parse($('cases').textContent), box = $('case'); let at = 0; $('another').hidden = false;
   $('another').onclick = () => {
-    const c = C[(at = (at + 1) % C.length)]; box.querySelector('.what').textContent = c.what; box.querySelector('h2').textContent = c.ask;
+    const c = C[(at = (at + 1) % C.length)]; box.querySelector('.what').textContent = c.what; box.querySelector('h3').textContent = c.ask;
     box.querySelector('.facts').innerHTML = c.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
     box.querySelector('.ask').innerHTML = c.options.map(([o, p], i) => `<li class="${i ? '' : 'top1'}"><span>${esc(o)}</span><i style="--v:${p}%"></i><span>${p}%</span></li>`).join('');
-    const e = box.querySelector('.end p'), b = e.querySelector('b'); e.firstChild.textContent = e.firstChild.textContent.replace(/in \d+ ms/, `in ${c.ms} ms`); b.className = c.ok ? '' : 'no'; b.textContent = `${c.ok ? 'Right' : 'Wrong'}. ${c.end}`;
+    const e = box.querySelector('.end p'), b = e.querySelector('b'); e.firstChild.textContent = e.firstChild.textContent.replace(/in \d+ ms/, `in ${c.ms} ms`); b.textContent = `${c.ok ? 'Right' : 'Wrong'}. ${c.end}`;
   };
 }
-// ---- leaderboard: which models, and sorting
-$$('[data-filter] button').forEach((b) => (b.onclick = () => { $$('[data-filter] button').forEach((x) => x.setAttribute('aria-pressed', x === b)); $$('.board tbody tr').forEach((r) => (r.hidden = !!b.dataset.mode && !r.classList.contains(b.dataset.mode))); }));
+// ---- the phone menu closes when an entry is chosen or the page is touched
+const menu = $('.menu'); if (menu) addEventListener('click', (e) => { if (menu.open && !e.target.closest('.menu summary')) menu.open = false; });
+
+// ---- leaderboard: sorting
 $$('[data-sort]').forEach((b) => (b.onclick = () => {
-  const k = b.dataset.sort, up = !['accuracy', 'cover'].includes(k), body = b.closest('table').tBodies[0]; $$('th').forEach((t) => t.removeAttribute('aria-sort')); b.parentElement.setAttribute('aria-sort', up ? 'ascending' : 'descending');
+  const k = b.dataset.sort, up = !['accuracy', 'cover'].includes(k), table = b.closest('table'), body = table.tBodies[0]; $$('th', table).forEach((t) => t.removeAttribute('aria-sort')); b.parentElement.setAttribute('aria-sort', up ? 'ascending' : 'descending');
   [...body.rows].sort((p, q) => (p.dataset[k] - q.dataset[k]) * (up ? 1 : -1)).forEach((r) => body.append(r));
 }));
 // ---- the list of decisions
@@ -36,7 +38,7 @@ if ($('item')) get(`data/kinds/${location.pathname.match(/decisions\/([^/]+)/)[1
   const best = (a, e, up) => { a = [...a].sort((p, q) => q[0] - p[0]); let w = 0, r = null; a.forEach((p, i) => { w += !p[1]; if (i + 1 < a.length && a[i + 1][0] === p[0]) return; const n = i + 1; if ((up ? wilsonHigh(w, n) : w / n) <= e) r = { t: p[0], share: n / a.length, err: w / n, hi: wilsonHigh(w, n) }; }); return r; };
   const thr = () => {
     const s = $('thr-model').value, e = +$('thr-error').value, a = D.wide[s] || D.items.filter((x) => x.answers[s]).map((x) => [x.answers[s][1], right(x, s)]), r = best(a, e), c = best(a, e, true), acc = a.reduce((t, y) => t + +y[1], 0) / a.length;
-    $('thr-out').textContent = r ? `Act when the probability is ${r.t.toFixed(2)} or higher. That covers ${pct(r.share)} of decisions, with ${pct(r.err, 1)} wrong.` : `No threshold keeps wrong answers within ${pct(e)}. Send this decision to a slower model or a person.`;
+    $('thr-out').textContent = r ? `Act when the probability is ${r.t.toFixed(2)} or higher. That covers ${pct(r.share)} of decisions, with ${pct(r.err, 1)} wrong.` : `No threshold keeps wrong answers within ${pct(e)}. Send this decision to a reasoning model or a person.`;
     $('thr-note').textContent = `Right on ${pct(acc)} of ${a.length} items when it answers all of them, at ${usd(M[s][3])} per 1,000. ${r ? `With this few items the true error could be as high as ${pct(r.hi, 1)}. ` : ''}${c ? `To be 95% certain of staying within ${pct(e)}, act at ${c.t.toFixed(2)} or higher, which covers ${pct(c.share)}.` : `There are too few items to be 95% certain of staying within ${pct(e)}.`} Check it on your own data.`;
   };
   if (D.models.length) { $('thr-model').onchange = $('thr-error').onchange = thr; thr(); }
@@ -50,22 +52,22 @@ if ($('item')) get(`data/kinds/${location.pathname.match(/decisions\/([^/]+)/)[1
   if ($('item-show')) $('item-show').onchange = () => { const w = $('item-show').value; view = D.items.filter((x) => (w === 'all' ? true : !Object.keys(x.answers).length ? false : w === 'split' ? half(x, 'fast') < 0.5 && half(x, 'slow') > 0.5 : !right(x, w))); at = 0; draw(); };
   $('next').onclick = () => { at = (at + 1) % view.length; draw(); }; $('prev').onclick = () => { at = (at - 1 + view.length) % view.length; draw(); };
 }).catch(() => { if ($('thr-out')) $('thr-out').textContent = 'The answers could not be loaded.'; });
-// ---- calibration and "fast first, then slow"
+// ---- calibration, and one step first, then reasoning
 if ($('cal')) get('data/models.json').then((D) => {
   const M = Object.fromEntries(D.models.map((m) => [m.slug, m])), opt = (f) => D.models.filter(f).map((m) => `<option value="${m.slug}">${esc(m.name)}</option>`).join('');
   $('cal-model').innerHTML = opt(() => true); $('cas-fast').innerHTML = opt((m) => m.mode === 'fast'); $('cas-slow').innerHTML = opt((m) => m.mode === 'slow'); $('cal-model').value = $('cas-fast').value;
   const cal = () => {
     const m = M[$('cal-model').value], x = (v) => 48 + v * 600, y = (v) => 400 - v * 380, n = m.calibration.reduce((a, z) => a + z.n, 0), said = m.calibration.reduce((a, z) => a + z.n * z.conf, 0) / n;
     $('cal-out').textContent = `Says ${pct(said)} on average, and is right ${pct(m.accuracy)}. Calibration error ${m.ece.toFixed(3)}.`; $('cal').setAttribute('viewBox', '0 -20 664 476');
-    $('cal').innerHTML = [0, 0.25, 0.5, 0.75, 1].map((v) => `<line class="grid" x1="48" x2="648" y1="${y(v)}" y2="${y(v)}"/><text x="39" y="${y(v) + 5}" text-anchor="end">${pct(v)}</text><text x="${x(v)}" y="424" text-anchor="${v === 1 ? 'end' : 'middle'}">${pct(v)}</text>`).join('') + `<line class="axis" x1="48" y1="400" x2="648" y2="20"/><text x="648" y="450" text-anchor="end">Probability the model gave</text><text x="0" y="-4">Share right</text>` + m.calibration.map((b) => `<circle class="dot ${m.mode === 'fast' ? 'f' : 's'}" cx="${x(b.conf)}" cy="${y(b.acc)}" r="${5 + 13 * Math.sqrt(b.n / m.n)}"><title>${b.n.toLocaleString('en-US')} answers: said ${pct(b.conf)}, right ${pct(b.acc)}</title></circle>`).join('');
+    $('cal').innerHTML = [0, 0.25, 0.5, 0.75, 1].map((v) => `<line class="grid-line" x1="48" x2="648" y1="${y(v)}" y2="${y(v)}"/><text x="39" y="${y(v) + 5}" text-anchor="end">${pct(v)}</text><text x="${x(v)}" y="424" text-anchor="${v === 1 ? 'end' : 'middle'}">${pct(v)}</text>`).join('') + `<line class="axis" x1="48" y1="400" x2="648" y2="20"/><text x="648" y="450" text-anchor="end">Probability the model gave</text><text x="0" y="-4">Share right</text>` + m.calibration.map((b) => `<circle class="dot ${m.mode === 'fast' ? 'f' : 's'}" cx="${x(b.conf)}" cy="${y(b.acc)}" r="${5 + 13 * Math.sqrt(b.n / m.n)}"><title>${b.n.toLocaleString('en-US')} answers: said ${pct(b.conf)}, right ${pct(b.acc)}</title></circle>`).join('');
   };
   const cas = () => {
     const f = M[$('cas-fast').value], s = M[$('cas-slow').value], n = f.conf.length, o = f.conf.map((c, i) => i).sort((a, b) => f.conf[a] - f.conf[b] || a - b), pts = []; let ok = 0, cost = 0; for (let i = 0; i < n; i++) { ok += +f.ok[i]; cost += f.nano[i]; }
     pts.push([ok / n, cost / n / 1e6]); o.forEach((i) => { ok += +s.ok[i] - +f.ok[i]; cost += s.nano[i]; pts.push([ok / n, cost / n / 1e6]); });
     const q = +$('cas-share').value, k = Math.round((n * q) / 100), p = pts[k], alone = s.nano.reduce((a, b) => a + b, 0) / n / 1e6, lo = Math.floor(pts[0][0] * 20) / 20, x = (i) => 48 + (i / n) * 600, y = (v) => 340 - ((v - lo) / (1 - lo)) * 320, tk = []; for (let v = lo; v < 1.001; v += 0.05) tk.push(v);
-    $('cas-label').textContent = `${q}% sent on to the slow model`; $('cas-out').textContent = `${pct(p[0], 1)} right, at ${usd(p[1])} per 1,000`;
+    $('cas-label').textContent = `${q}% sent on to the reasoning model`; $('cas-out').textContent = `${pct(p[0], 1)} right, at ${usd(p[1])} per 1,000`;
     $('cas-note').textContent = `${s.name} alone: ${pct(pts[n][0], 1)} at ${usd(alone)}. ${f.name} alone: ${pct(pts[0][0], 1)} at ${usd(pts[0][1])}.` + (k && k < n ? ` This sends on every answer below ${f.conf[o[k]].toFixed(2)}.` : ''); $('cas').setAttribute('viewBox', '0 0 664 380');
-    $('cas').innerHTML = tk.map((v) => `<line class="grid" x1="48" x2="648" y1="${y(v)}" y2="${y(v)}"/><text x="39" y="${y(v) + 5}" text-anchor="end">${pct(v)}</text>`).join('') + [0, 50, 100].map((v) => `<text x="${x((v * n) / 100)}" y="364" text-anchor="${v === 100 ? 'end' : 'middle'}">${v}% sent on</text>`).join('') + `<polyline class="path" points="${pts.filter((_, i) => i % 25 === 0 || i === n).map((z, i, a) => `${x(i === a.length - 1 ? n : i * 25).toFixed(1)},${y(z[0]).toFixed(1)}`).join(' ')}"/><line class="axis" x1="${x(k)}" x2="${x(k)}" y1="20" y2="340"/><circle class="dot f" cx="${x(k)}" cy="${y(p[0])}" r="8"/>`;
+    $('cas').innerHTML = tk.map((v) => `<line class="grid-line" x1="48" x2="648" y1="${y(v)}" y2="${y(v)}"/><text x="39" y="${y(v) + 5}" text-anchor="end">${pct(v)}</text>`).join('') + [0, 50, 100].map((v) => `<text x="${x((v * n) / 100)}" y="364" text-anchor="${v === 100 ? 'end' : 'middle'}">${v}% sent on</text>`).join('') + `<polyline class="path" points="${pts.filter((_, i) => i % 25 === 0 || i === n).map((z, i, a) => `${x(i === a.length - 1 ? n : i * 25).toFixed(1)},${y(z[0]).toFixed(1)}`).join(' ')}"/><line class="axis" x1="${x(k)}" x2="${x(k)}" y1="20" y2="340"/><circle class="dot f" cx="${x(k)}" cy="${y(p[0])}" r="8"/>`;
   };
   $('cal-model').onchange = cal; $('cas-fast').onchange = $('cas-slow').onchange = $('cas-share').oninput = cas; cal(); cas();
 }).catch(() => { $('cal-out').textContent = 'The results could not be loaded.'; });
