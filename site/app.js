@@ -1,7 +1,7 @@
 // The pages work without this file. It adds sorting, filters, the tools and the charts that answer to a choice.
 {
 const $ = (i) => document.getElementById(i), $$ = (q, e = document) => [...e.querySelectorAll(q)], esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
-const root = new URL('.', document.currentScript.src).href, pct = (x, d = 0) => (100 * x).toFixed(d) + '%', usd = (x) => '$' + (x < 0.1 ? x.toFixed(3) : x.toFixed(2)), get = (p) => fetch(root + p).then((r) => { if (!r.ok) throw Error(p); return r.json(); });
+const root = new URL('.', document.currentScript.src).href, pct = (x, d = 0) => (100 * x).toFixed(d) + '%', usd = (x) => '$' + (x < 0.1 ? x.toFixed(3) : x.toFixed(2)), none = (x) => x === '', get = (p) => fetch(root + p).then((r) => { if (!r.ok) throw Error(p); return r.json(); });
 const nice = (s) => s.replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase());
 const wilsonHigh = (w, n) => { const z = 1.96, p = w / n, d = 1 + z * z / n; return Math.min(1, (p + z * z / (2 * n) + z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))) / d); };
 // links to the parts of the old one-page site
@@ -24,7 +24,7 @@ const menu = $('.menu'); if (menu) addEventListener('click', (e) => { if (menu.o
 // ---- leaderboard: sorting
 $$('[data-sort]').forEach((b) => (b.onclick = () => {
   const k = b.dataset.sort, up = !['accuracy', 'cover'].includes(k), table = b.closest('table'), body = table.tBodies[0]; $$('th', table).forEach((t) => t.removeAttribute('aria-sort')); b.parentElement.setAttribute('aria-sort', up ? 'ascending' : 'descending');
-  [...body.rows].sort((p, q) => (p.dataset[k] - q.dataset[k]) * (up ? 1 : -1)).forEach((r) => body.append(r));
+  [...body.rows].sort((p, q) => none(p.dataset[k]) - none(q.dataset[k]) || (p.dataset[k] - q.dataset[k]) * (up ? 1 : -1)).forEach((r) => body.append(r));
 }));
 // ---- the list of decisions
 if ($('list')) {
@@ -39,7 +39,7 @@ if ($('item')) get(`data/kinds/${location.pathname.match(/decisions\/([^/]+)/)[1
   const thr = () => {
     const s = $('thr-model').value, e = +$('thr-error').value, a = D.wide[s] || D.items.filter((x) => x.answers[s]).map((x) => [x.answers[s][1], right(x, s)]), r = best(a, e), c = best(a, e, true), acc = a.reduce((t, y) => t + +y[1], 0) / a.length;
     $('thr-out').textContent = r ? `Act when the probability is ${r.t.toFixed(2)} or higher. That covers ${pct(r.share)} of decisions, with ${pct(r.err, 1)} wrong.` : `No threshold keeps wrong answers within ${pct(e)}. Send this decision to a reasoning model or a person.`;
-    $('thr-note').textContent = `Right on ${pct(acc)} of ${a.length} items when it answers all of them, at ${usd(M[s][3])} per 1,000. ${r ? `With this few items the true error could be as high as ${pct(r.hi, 1)}. ` : ''}${c ? `To be 95% certain of staying within ${pct(e)}, act at ${c.t.toFixed(2)} or higher, which covers ${pct(c.share)}.` : `There are too few items to be 95% certain of staying within ${pct(e)}.`} Check it on your own data.`;
+    $('thr-note').textContent = `Right on ${pct(acc)} of ${a.length} items when it answers all of them${M[s][3] == null ? '' : `, at ${usd(M[s][3])} per 1,000`}. ${r ? `With this few items the true error could be as high as ${pct(r.hi, 1)}. ` : ''}${c ? `To be 95% certain of staying within ${pct(e)}, act at ${c.t.toFixed(2)} or higher, which covers ${pct(c.share)}.` : `There are too few items to be 95% certain of staying within ${pct(e)}.`} Check it on your own data.`;
   };
   if (D.models.length) { $('thr-model').onchange = $('thr-error').onchange = thr; thr(); }
   $('item-show')?.insertAdjacentHTML('beforeend', D.models.map((m) => `<option value="${m[0]}">Wrong: ${esc(m[1])}</option>`).join(''));
@@ -55,7 +55,7 @@ if ($('item')) get(`data/kinds/${location.pathname.match(/decisions\/([^/]+)/)[1
 // ---- calibration, and one step first, then reasoning
 if ($('cal')) get('data/models.json').then((D) => {
   const M = Object.fromEntries(D.models.map((m) => [m.slug, m])), opt = (f) => D.models.filter(f).map((m) => `<option value="${m.slug}">${esc(m.name)}</option>`).join('');
-  $('cal-model').innerHTML = opt(() => true); $('cas-fast').innerHTML = opt((m) => m.mode === 'fast'); $('cas-slow').innerHTML = opt((m) => m.mode === 'slow'); $('cal-model').value = $('cas-fast').value;
+  $('cal-model').innerHTML = opt(() => true); $('cas-fast').innerHTML = opt((m) => m.mode === 'fast' && m.nano.some(Boolean)); $('cas-slow').innerHTML = opt((m) => m.mode === 'slow'); $('cal-model').value = $('cas-fast').value;
   const cal = () => {
     const m = M[$('cal-model').value], x = (v) => 48 + v * 600, y = (v) => 400 - v * 380, n = m.calibration.reduce((a, z) => a + z.n, 0), said = m.calibration.reduce((a, z) => a + z.n * z.conf, 0) / n;
     $('cal-out').textContent = `Says ${pct(said)} on average, and is right ${pct(m.accuracy)}. Calibration error ${m.ece.toFixed(3)}.`; $('cal').setAttribute('viewBox', '0 -20 664 476');

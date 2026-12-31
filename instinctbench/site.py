@@ -4,7 +4,7 @@ import duckdb
 from . import families  # noqa: F401
 from .card import write
 from .core import FAMILIES
-from .models import M
+from .models import ALL
 from .run import load, slug
 from .sources import SECTORS, area_name, licences, sector_of
 from . import score as S
@@ -15,8 +15,8 @@ def main():
     done = set.intersection(*map(set, R.values())); X = [x for x in I if x["id"] in done]; R = {m: {i: v for i, v in r.items() if i in done} for m, r in R.items()}     # a new kind is shown without scores until every model has answered it
     L = licences(); src = {}; [src.setdefault(x["family"], set()).update(s for s in re.split(r"[,;+ ]+", x["source"]) if s) for x in I]; nc = {x["family"] for x in I if any("Non-commercial" in L[s][1] for s in x["source"].split(","))}; models = []
     for m, r in R.items():
-        s = S.summary(list(r.values()), m); _, c = write(m, r); pin, pout = M[m][4:]
-        models.append({"name": m, "slug": slug(m), "mode": M[m][2], **{k: s[k] for k in ("n", "accuracy", "ci", "ece", "brier", "cover_5", "p50_ms", "p95_ms", "timed", "usd_per_1000")}, "calibration": c["calibration"],
+        s = S.summary(list(r.values()), m); _, c = write(m, r); pin, pout = ALL[m][4:]
+        models.append({"name": m, "slug": slug(m), "mode": ALL[m][2], **{k: s[k] for k in ("n", "accuracy", "ci", "ece", "brier", "cover_5", "p50_ms", "p95_ms", "timed", "usd_per_1000")}, "calibration": c["calibration"],
                        "conf": [round(r[x["id"]]["conf"], 3) for x in X], "ok": "".join(str(int(r[x["id"]]["ok"])) for x in X), "nano": [round((r[x["id"]].get("tin", 0) * pin + r[x["id"]].get("tout", 0) * pout) * 1000) for x in X]})
     wide = {}
     for i, r in W.items():

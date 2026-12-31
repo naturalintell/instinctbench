@@ -17,7 +17,7 @@ import argparse, json, os, sys
 from . import families  # noqa: F401
 from .core import FAMILIES, ORIGINS
 from .sources import SECTORS, area_name, sector_of
-from .models import M
+from .models import ALL, M, OPEN
 from .run import load, slug
 from . import score as S
 
@@ -78,26 +78,29 @@ def main():
         print("%s -> %s on %d shared items: %+.1f points" % (m, n, len(I), 100 * sum(y[i]["ok"] - x[i]["ok"] for i in I) / len(I))); return [print("  %-34s %+6.1f points  fixed %2d broken %2d  p=%.3f%s" % (t["family"], 100 * t["change"], t["fixed"], t["broken"], t["p"], "  REGRESSION" if t["change"] < 0 and t["p"] < .05 else "")) for t in T if t["change"]]
     if a.cmd == "cascade":
         (x, m, _), (y, n, _) = get(a.args[0]), get(a.args[1]); T = S.cascade(only(x), only(y), m, n)
-        if a.json: return out({"fast": m, "slow": n, "points": T})
+        free = [z for z in (m, n) if z in OPEN]; note = "%s has open weights and no price, so what it costs you to run is not counted." % " and ".join(free) if free else None
+        if a.json: return out({"fast": m, "slow": n, "points": T, "note": note})
+        if note: print(note)
         print("%s first, answers below the probability go to %s:" % (m, n)); return [print("  below %.2f  %3.0f%% sent on  accuracy %s  $%.3f per 1,000" % (t["below"], 100 * t["sent_on"], P(t["accuracy"]), t["usd_per_1000"])) for t in T]
     if a.cmd == "route":
         T = []
         for f in filter(inside, FAMILIES):
             c = []; full = max(sum(v["family"] == f for v in r.values()) for r in R.values())
             for m, r in R.items():
+                if m in OPEN: continue      # it has no price to compare
                 x = [v for v in r.values() if v["family"] == f]
                 if len(x) >= .9 * full > 0: s = S.summary(x, m); c.append((s["usd_per_1000"], m, s["accuracy"], s["ci"][0], s["p50_ms"]))
             ok = sorted(z for z in c if 1 - z[2] <= a.max_error); b = ok[0] if ok else max(c, key=lambda z: z[2]) if c else None
-            if b: T.append({"family": f, "enough": bool(ok), "model": b[1], "mode": M[b[1]][2], "accuracy": b[2], "accuracy_low": b[3], "usd_per_1000": b[0], "p50_ms": b[4]})
+            if b: T.append({"family": f, "enough": bool(ok), "model": b[1], "mode": ALL[b[1]][2], "accuracy": b[2], "accuracy_low": b[3], "usd_per_1000": b[0], "p50_ms": b[4]})
         if a.json: return out(T)
         print("Cheapest model whose error on the evaluation items is within %s (about 40 items a family, so read the lower bound):" % P(a.max_error).strip()); return [print("  %-34s %s %-32s %s (at least %s)  $%.3f per 1,000" % (t["family"], "ok  " if t["enough"] else "NONE", t["model"], P(t["accuracy"]), P(t["accuracy_low"]), t["usd_per_1000"])) for t in sorted(T, key=lambda t: (not t["enough"], t["mode"] != "fast", t["family"]))]
-    L = {m: {"mode": M[m][2], **S.summary(list(r.values()), m), "sectors": {k: {"n": len(v), "accuracy": sum(z["ok"] for z in v) / len(v), "ci": S.wilson(sum(z["ok"] for z in v), len(v))} for k, v in S.by_sector(list(r.values())).items()}, "family_mean": (lambda B: sum(sum(v["ok"] for v in x) / len(x) for x in B.values()) / len(B))(S.by_family(list(r.values())))} for m, r in R.items()}
+    L = {m: {"mode": ALL[m][2], **S.summary(list(r.values()), m), "sectors": {k: {"n": len(v), "accuracy": sum(z["ok"] for z in v) / len(v), "ci": S.wilson(sum(z["ok"] for z in v), len(v))} for k, v in S.by_sector(list(r.values())).items()}, "family_mean": (lambda B: sum(sum(v["ok"] for v in x) / len(x) for x in B.values()) / len(B))(S.by_family(list(r.values())))} for m, r in R.items()}
     try: G = S.gaps(R)
     except (KeyError, IndexError): G = {}
     order = sorted(L.items(), key=lambda z: (z[1]["mode"] != "fast", -z[1]["accuracy"])); L = dict(order)     # System One models first
     if a.json: return out({"models": L, "gaps": G})
     print("%-34s %-5s %6s %9s %7s %7s %8s %8s %9s %6s" % ("model", "mode", "right", "fam.mean", "ECE", "Brier", "cover5%", "p50 ms", "$/1,000", "n"))
-    for m, s in order: print("%-34s %-5s %s   %s %7.3f %7.3f   %s %8s %9.3f %6d" % (m, s["mode"], P(s["accuracy"]), P(s["family_mean"]), s["ece"], s["brier"], P(s["cover_5"]), round(s["p50_ms"]) if s["p50_ms"] else "-", s["usd_per_1000"], s["n"]))
+    for m, s in order: print("%-34s %-5s %s   %s %7.3f %7.3f   %s %8s %9s %6d" % (m, s["mode"], P(s["accuracy"]), P(s["family_mean"]), s["ece"], s["brier"], P(s["cover_5"]), round(s["p50_ms"]) if s["p50_ms"] else "-", "-" if s["usd_per_1000"] is None else "%.3f" % s["usd_per_1000"], s["n"]))
     if len({k for s in L.values() for k in s["sectors"]}) > 1:
         ks = [k for k in ("finance", *SECTORS) if any(k in s["sectors"] for s in L.values())]; print("\nright, by sector" + "".join("%16s" % k[:15] for k in ks))
         for m, s in order: print("%-16s" % m[:15] + "".join("%16s" % (P(s["sectors"][k]["accuracy"]).strip() if k in s["sectors"] else "-") for k in ks))

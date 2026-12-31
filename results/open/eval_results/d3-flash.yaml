@@ -1,18 +1,18 @@
 - dataset:
     id: naturalinc/instinctbench
     task_id: accuracy
-  value: 0.8064
-  date: "2026-12-27"
+  value: 0.7203
+  date: "2026-12-31"
   source:
-    url: https://github.com/naturalintell/instinctbench/blob/a48c4c94793d0a04eba17b9028ceffa60a081ed5/results/open/d3-flash.jsonl
+    url: https://github.com/naturalintell/instinctbench/blob/main/results/open/d3-flash.jsonl
     name: "InstinctBench: every answer"
-  notes: "BF16 GGUF in llama.cpp, one pass, no reasoning. 3,663 items, 0 failed and counted as wrong."
+  notes: "BF16 GGUF in llama.cpp, one pass, no reasoning. 19,783 items, 0 failed and counted as wrong."
 - dataset:
     id: naturalinc/instinctbench
     task_id: calibration_error
-  value: 0.0312
-  date: "2026-12-27"
+  value: 0.0585
+  date: "2026-12-31"
   source:
-    url: https://github.com/naturalintell/instinctbench/blob/a48c4c94793d0a04eba17b9028ceffa60a081ed5/results/open/d3-flash.jsonl
+    url: https://github.com/naturalintell/instinctbench/blob/main/results/open/d3-flash.jsonl
     name: "InstinctBench: every answer"
-  notes: "BF16 GGUF in llama.cpp, one pass, no reasoning. 3,663 items, 0 failed and counted as wrong."
+  notes: "BF16 GGUF in llama.cpp, one pass, no reasoning. 19,783 items, 0 failed and counted as wrong."

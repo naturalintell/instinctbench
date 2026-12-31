@@ -2,7 +2,7 @@
 import html, json, os
 import duckdb
 from .core import FAMILIES, DEMANDS
-from .models import M
+from .models import ALL
 from .run import slug
 from .score import summary, by_family, by_sector, bins, threshold, wilson
 
@@ -30,13 +30,13 @@ def build(model, answers):
         if x: D[k] = summary(x, model)
     wrong = sorted((r for r in rs if not r["ok"]), key=lambda r: -r["conf"]); I = items([r["id"] for r in wrong])
     failed = [{"id": r["id"], "family": r["family"], "answer": r.get("answer"), "probability": r["conf"], "right_answer": r["label"], "error": r.get("error"), "content": I[r["id"]]["state"], "question": I[r["id"]]["question"], "options": json.loads(I[r["id"]]["options"]), "label_origin": I[r["id"]]["label_origin"], "evidence": json.loads(I[r["id"]]["evidence"]), "source_url": I[r["id"]]["source_url"]} for r in wrong if r["id"] in I]
-    return {"model": model, "mode": M[model][2] if model in M else None, "overall": summary(rs, model), "calibration": bins([r for r in rs if "probs" in r]), "error_by_coverage": curve([r for r in rs if "probs" in r]), "by_sector": {k: summary(v, model) for k, v in by_sector(rs).items()}, "by_demand": D, "families": F}, failed
+    return {"model": model, "mode": ALL[model][2] if model in ALL else None, "overall": summary(rs, model), "calibration": bins([r for r in rs if "probs" in r]), "error_by_coverage": curve([r for r in rs if "probs" in r]), "by_sector": {k: summary(v, model) for k, v in by_sector(rs).items()}, "by_demand": D, "families": F}, failed
 
 P = lambda x: "-" if x is None else "%.1f%%" % (100 * x)
 def write(model, answers, out="results/cards"):
     c, failed = build(model, answers); d = os.path.join(out, slug(model)); os.makedirs(d, exist_ok=True); o = c["overall"]
     json.dump(c, open(d + "/card.json", "w"), indent=1); open(d + "/failed.jsonl", "w").write("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in failed))
-    rows = sorted(c["families"].items(), key=lambda z: z[1]["accuracy"]); cost = "$%.3f" % o["usd_per_1000"] if "usd_per_1000" in o else "not known"
+    rows = sorted(c["families"].items(), key=lambda z: z[1]["accuracy"]); cost = "$%.3f" % o["usd_per_1000"] if o.get("usd_per_1000") is not None else "not known"
     T = lambda t: "%s of answers can be acted on at probability %.2f or more" % (P(t["coverage"]), t["threshold"]) if t else "no threshold reaches it"
     md = ["# Report card: %s" % model, "", "%d test items, %d task families. Accuracy **%s** (95%% interval %s to %s). A call that failed counts as wrong (%d)." % (o["n"], len(rows), P(o["accuracy"]), P(o["ci"][0]), P(o["ci"][1]), o["failed"]), "",
           "| Measure | Value |", "|---|---|", "| Cost per 1,000 decisions | %s |" % cost, "| Response time, median / 95th percentile | %s / %s ms |" % (round(o["p50_ms"]) if o["p50_ms"] else "-", round(o["p95_ms"]) if o["p95_ms"] else "-"), "| Calibration error (0 is best) | %.3f |" % o["ece"], "| Brier score (0 is best) | %.3f |" % o["brier"], "| Share of decisions code can take at 5%% error | %s |" % P(o["cover_5"]), "",
@@ -54,4 +54,4 @@ def page(c, failed):
     return """<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width"><title>%s report card</title><style>:root{color-scheme:light dark}body{font:15px/1.5 system-ui;max-width:860px;margin:32px auto;padding:0 16px}h1{font-size:26px}.s{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}.s span{display:block;font-size:13px;opacity:.7}.s strong{font-size:22px;font-weight:600}svg{width:%dpx;max-width:100%%}svg line,svg polyline{stroke:currentColor;fill:none}circle{fill:light-dark(#3a2bff,#8f87ff);opacity:.8}polyline{stroke:light-dark(#3a2bff,#8f87ff)!important;stroke-width:2}text{font-size:11px;fill:currentColor}table{border-collapse:collapse;width:100%%}td,th{padding:4px 8px;border-bottom:1px solid #8883;text-align:left}.n{text-align:right;font-variant-numeric:tabular-nums}td i{display:block;height:8px;background:light-dark(#3a2bff,#8f87ff);border-radius:0 4px 4px 0}td:nth-child(4){width:160px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#8881;padding:8px}figure{display:inline-block;margin:16px 24px 0 0}</style><h1>%s</h1><p>%d test items in %d task families. Accuracy %s (95%% interval %s to %s).</p><div class=s>%s</div>
 <figure><figcaption>Calibration: stated probability (across) against share right (up)</figcaption><svg viewBox="0 0 300 280"><line x1=30 y1=260 x2=280 y2=10 stroke-dasharray=4 opacity=.5 /><line x1=30 y1=260 x2=280 y2=260 /><line x1=30 y1=260 x2=30 y2=10 />%s<text x=26 y=274>0</text><text x=268 y=274>100%%</text><text x=0 y=16>100%%</text></svg></figure>
 <figure><figcaption>Error rate (up) against share of answers acted on (across)</figcaption><svg viewBox="0 0 300 280"><line x1=30 y1=260 x2=280 y2=260 /><line x1=30 y1=260 x2=30 y2=10 /><polyline points="%s"/><text x=26 y=274>0</text><text x=268 y=274>100%%</text><text x=0 y=24>%s</text></svg></figure>
-<h2>Task families, weakest first</h2><table><tr><th>Family<th>Needs<th class=n>Accuracy<th><th class=n>Actionable at 5%% error</tr>%s</table><h2>Most confident wrong answers</h2>%s""" % (e(c["model"]), W, e(c["model"]), o["n"], len(c["families"]), P(o["accuracy"]), P(o["ci"][0]), P(o["ci"][1]), st("Cost per 1,000", "$%.3f" % o["usd_per_1000"] if "usd_per_1000" in o else "-") + st("Median response", "%d ms" % o["p50_ms"] if o["p50_ms"] else "-") + st("Calibration error", "%.3f" % o["ece"]) + st("Actionable at 5% error", P(o["cover_5"])), cal, cov, P(mx), tr, fl)
+<h2>Task families, weakest first</h2><table><tr><th>Family<th>Needs<th class=n>Accuracy<th><th class=n>Actionable at 5%% error</tr>%s</table><h2>Most confident wrong answers</h2>%s""" % (e(c["model"]), W, e(c["model"]), o["n"], len(c["families"]), P(o["accuracy"]), P(o["ci"][0]), P(o["ci"][1]), st("Cost per 1,000", "$%.3f" % o["usd_per_1000"] if o.get("usd_per_1000") is not None else "-") + st("Median response", "%d ms" % o["p50_ms"] if o["p50_ms"] else "-") + st("Calibration error", "%.3f" % o["ece"]) + st("Actionable at 5% error", P(o["cover_5"])), cal, cov, P(mx), tr, fl)
