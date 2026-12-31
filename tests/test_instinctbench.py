@@ -105,8 +105,10 @@ class Pages(unittest.TestCase):
         import re
         from instinctbench.names import model
         board = {model(m["model"]): m for m in map(json.loads, open("data/release/index/leaderboard.jsonl"))}
-        rows = re.findall(r"^\| (.+?) \| \*\*([\d.]+)%\*\* \(([\d.]+) to ([\d.]+)\) \| ([\d,]+) ms \| \$([\d.]+) \|$", open("README.md").read(), re.M); self.assertGreater(len(rows), 4)
+        rows = re.findall(r"^\| (.+?) \| \*\*([\d.]+)%\*\* \(([\d.]+) to ([\d.]+)\) \| (-|[\d,]+)(?: ms)? \| (?:-|\$([\d.]+)) \|$", open("README.md").read(), re.M); self.assertEqual(sorted(r[0] for r in rows), sorted(board))      # every model, once
         for name, a, lo, hi, ms, usd in rows:
-            m = board[name]; self.assertEqual([a, lo, hi, ms], ["%.1f" % (100 * m["accuracy"]), "%.1f" % (100 * m["accuracy_low"]), "%.1f" % (100 * m["accuracy_high"]), format(m["median_ms"], ",")], name); self.assertAlmostEqual(float(usd), m["usd_per_1000"], delta=.0051 if float(usd) >= .1 else .00051)
+            m = board[name]; self.assertEqual([a, lo, hi, ms], ["%.1f" % (100 * m["accuracy"]), "%.1f" % (100 * m["accuracy_low"]), "%.1f" % (100 * m["accuracy_high"]), format(m["median_ms"], ",") if m["median_ms"] else "-"], name)
+            if m["usd_per_1000"] is None: self.assertEqual(usd, "")
+            else: self.assertAlmostEqual(float(usd), m["usd_per_1000"], delta=.0051 if float(usd) >= .1 else .00051)
 
 if __name__ == "__main__": unittest.main()

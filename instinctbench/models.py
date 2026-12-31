@@ -11,7 +11,7 @@ M = {
     "gemini-3.5-flash-lite (minimal)": ("google", "gemini-3.5-flash-lite", "fast", {"level": "minimal"}, .3, 2.5), "grok-4.3 (no reasoning)": ("xai", "grok-4.3", "fast", {"effort": "none"}, 1.25, 2.5),
     "gpt-6.2-sol (reasoning, medium)": ("openai", "gpt-6.2-sol", "slow", {"effort": "medium"}, 2, 10), "gpt-6.2-sol (reasoning, high)": ("openai", "gpt-6.2-sol", "slow", {"effort": "high"}, 2, 10), "claude-sonnet-5.6 (thinking)": ("anthropic", "claude-sonnet-5-6", "slow", {"think": True, "effort": "medium"}, 2, 10),
 }
-# Open weights, run on our own machine with llama.cpp, which serves the same /v1/systemone interface as TypeSafe. No price, and response times are not comparable.
+# Open weights, run on our own machine with llama.cpp, which serves the same /v1/systemone interface as TypeSafe. No price, and response times are not comparable, so score.summary() gives neither.
 # id: (provider, file, mode, settings, price in, price out). "repo" is the model as its authors publish it; "gguf" is the conversion that was run.
 OPEN = {n: ("local", g, "fast", {"repo": r, "gguf": g}, 0, 0) for n, r, g in (
     ("laya", "convaiinnovations/laya", "ggml-org/Laya-GGUF:BF16"), ("kev-4b", "jaredpalmer/kev-4b", "ggml-org/Kev-4B-GGUF:BF16"),

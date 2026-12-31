@@ -22,7 +22,7 @@ The verdicts compare two chat models with reasoning off and on. They do not say 
 
 GPT-6 Luna is listed three times. With reasoning on and off it is a chat model that writes its answer and a probability. "One step" is the same model name through OpenAI's Decisions API, which writes no text and returns a probability for every option. It refused 120 of the leaderboard items, and those count as wrong.
 
-The models were run from December 27 to December 30, 2026, at the prices charged then. Most Claude answers came from the batch API, and the table shows the ordinary price. Response times of the Claude models come from a random sample of several hundred items that were asked live. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on January 1, 2027, which doubles its cost per 1,000 decisions.
+The models were run from December 27 to December 31, 2026, at the prices charged then. Most Claude answers came from the batch API, and the table shows the ordinary price. Response times of the Claude models come from a random sample of several hundred items that were asked live. The Jev 1.16 price is an introductory $0.021 per million input tokens. It becomes $0.042 on January 1, 2027, which doubles its cost per 1,000 decisions.
 
 ## The `real_errors` set
 

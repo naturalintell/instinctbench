@@ -8,7 +8,7 @@
 
 <p align="center">
   System One models answer in one step, without reasoning first.<br>
-  <b>Jev 1.16 is the best of them: 78.2% right, and first in all 20 sectors.</b>
+  <b>Jev 1.16 is the best of them: 78.2% right, and first in 17 of 20 sectors.</b>
 </p>
 
 <h3 align="center"><a href="https://natural.inc/instinctbench/leaderboard/"><ins>See the leaderboard</ins></a> &nbsp;·&nbsp; <a href="https://huggingface.co/datasets/naturalinc/instinctbench"><ins>Get the dataset</ins></a> &nbsp;·&nbsp; <a href="#score-your-own-model"><ins>Score your model</ins></a></h3>
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://natural.inc/instinctbench/leaderboard/"><img src="data/release/assets/banner.png" alt="System One ranking. 1: Jev 1.16, one step, 78.2% right. 2: GPT-6 Luna, no reasoning, 73.5% right. 3: Jev 1.14, one step, 72.6% right. 4: Gemini 3.5 Flash-Lite, minimal thinking, 72.5% right. 5: Jev 1.13, one step, 71.8% right. 6: GPT-6 Luna, one step, 71.3% right. 7: Claude Haiku 5.5, no thinking, 70.1% right. 8: Grok 4.3, no reasoning, 66.9% right." width="880"></a>
+  <a href="https://natural.inc/instinctbench/leaderboard/"><img src="data/release/assets/banner.png" alt="System One ranking. 1: Jev 1.16, one step, 78.2% right. 2: Nemotron 3.5 Decision 8B, open weights, 75.1% right. 3: GPT-6 Luna, no reasoning, 73.5% right. 4: Jev 1.14, one step, 72.6% right. 5: Gemini 3.5 Flash-Lite, minimal thinking, 72.5% right. 6: d3-flash, open weights, 72.0% right. 7: Jev 1.13, one step, 71.8% right. 8: GPT-6 Luna, one step, 71.3% right. 9: Claude Haiku 5.5, no thinking, 70.1% right. 10: Grok 4.3, no reasoning, 66.9% right. 11: Kev 4B, open weights, 63.7% right. 12: Laya, open weights, 43.4% right." width="880"></a>
 </p>
 
 19,783 test items, 495 kinds of decision and 20 sectors, from finance, law and healthcare to software, construction and logistics. Every model answers the same items. Jev 1.16 is shown at its introductory price, which doubles on January 1, 2027. [Intervals, calibration and every sector →](https://natural.inc/instinctbench/leaderboard/)
@@ -33,13 +33,17 @@
 | Model | Right (95% interval) | Response time | Price per 1,000 |
 |---|---|---|---|
 | Jev 1.16, one step | **78.2%** (77.6 to 78.8) | 73 ms | $0.012 |
+| Nemotron 3.5 Decision 8B, open weights | **75.1%** (74.5 to 75.7) | - | - |
 | GPT-6 Luna, no reasoning | **73.5%** (72.9 to 74.1) | 573 ms | $0.044 |
 | Jev 1.14, one step | **72.6%** (72.0 to 73.2) | 71 ms | $0.024 |
 | Gemini 3.5 Flash-Lite, minimal thinking | **72.5%** (71.8 to 73.1) | 524 ms | $0.14 |
+| d3-flash, open weights | **72.0%** (71.4 to 72.6) | - | - |
 | Jev 1.13, one step | **71.8%** (71.2 to 72.5) | 65 ms | $0.024 |
 | GPT-6 Luna, one step | **71.3%** (70.7 to 71.9) | 127 ms | $0.035 |
 | Claude Haiku 5.5, no thinking | **70.1%** (69.5 to 70.8) | 592 ms | $0.080 |
 | Grok 4.3, no reasoning | **66.9%** (66.2 to 67.5) | 545 ms | $0.70 |
+| Kev 4B, open weights | **63.7%** (63.0 to 64.4) | - | - |
+| Laya, open weights | **43.4%** (42.7 to 44.1) | - | - |
 
 </details>
 
@@ -56,12 +60,12 @@
 
 </details>
 
-## Jev 1.16 leads in all 20 sectors
+## Jev 1.16 leads in 17 of 20 sectors
 
-It does best in finance (86% right) and worst in healthcare (68%). Its lead over the next model is beyond chance in 11 of them.
+It does best in finance (86% right) and worst in healthcare (68%). Its lead over the next model is beyond chance in 9 of them. In the other 3, Nemotron 3.5 Decision 8B is ahead, by 0.9 points or less, which is within chance.
 
 <p align="center">
-  <a href="https://natural.inc/instinctbench/#sectors"><img src="data/release/assets/sectors.png" alt="Share right for each System One model in each of 20 sectors. Jev 1.16 is best in every one: finance 86%, cybersecurity 82%, customer service & office support 82%, insurance 82%, media, advertising & telecom 81%, science & research 80%, manufacturing & product safety 80%, software engineering 79%, medicines & medical devices 78%, transport, customs & logistics 78%, accounting, audit & tax 78%, hiring, workplace & labor 77%, agriculture, food & restaurants 76%, retail, wholesale & e-commerce 75%, education 72%, construction, engineering & real estate 71%, government & public services 71%, legal services & courts 70%, energy, utilities, mining & environment 70%, healthcare 68%." width="880"></a>
+  <a href="https://natural.inc/instinctbench/#sectors"><img src="data/release/assets/sectors.png" alt="Share right for each System One model in each of 20 sectors. Jev 1.16 leads in 17 of 20 sectors. Its share in each: finance 86%, cybersecurity 82%, customer service & office support 82%, insurance 82%, media, advertising & telecom 81%, science & research 80%, manufacturing & product safety 80%, software engineering 79%, medicines & medical devices 78%, transport, customs & logistics 78%, accounting, audit & tax 78%, hiring, workplace & labor 77%, agriculture, food & restaurants 76%, retail, wholesale & e-commerce 75%, education 72%, construction, engineering & real estate 71%, government & public services 71%, legal services & courts 70%, energy, utilities, mining & environment 70%, healthcare 68%. Nemotron 3.5 Decision 8B is ahead in retail, wholesale & e-commerce, with 75.0% to 74.9%. Nemotron 3.5 Decision 8B is ahead in healthcare, with 68.5% to 68.1%. Nemotron 3.5 Decision 8B is ahead in medicines & medical devices, with 79.1% to 78.2%." width="880"></a>
 </p>
 
 ## What it tells you

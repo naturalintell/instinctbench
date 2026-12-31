@@ -1,7 +1,7 @@
 """Metrics. Every number on the leaderboard and in a report card comes from here."""
 import json, math, os, random
 from collections import defaultdict
-from .models import M
+from .models import ALL, M, OPEN
 from .run import slug
 
 def wilson(k, n, z=1.96):
@@ -81,12 +81,13 @@ def summary(rs, model=None):
     good = [r for r in rs if "probs" in r]; n = len(rs); k = sum(r["ok"] for r in rs); lat = [r["ms"] for r in good if "ms" in r]
     s = {"n": n, "failed": n - len(good), "accuracy": k / n if n else None, "ci": wilson(k, n), "brier": brier(good), "ece": ece(good), "auroc": auroc(good), "p50_ms": pct(lat, .5), "p95_ms": pct(lat, .95), "timed": len(lat)}
     if model in M: pin, pout = M[model][4:]; s["usd_per_1000"] = 1000 * sum(r.get("tin", 0) * pin + r.get("tout", 0) * pout for r in good) / 1e6 / max(1, len(good)); s["tokens_out"] = sum(r.get("tout", 0) for r in good) / max(1, len(good))
+    if model in OPEN: s.update(usd_per_1000=None, p50_ms=None, p95_ms=None, timed=0)
     for e in (.01, .05, .1): t = threshold(rs, e); s["cover_%d" % round(e * 100)] = t["coverage"] if t else 0.0
     return s
 
 def cascade(F, L, f, s, points=21):
     """Ask the fast model first; send the answers it is least sure of to the slow model. Accuracy and cost for each share sent on."""
-    pf, ps = M[f][4:], M[s][4:]; c = lambda r, p: (r.get("tin", 0) * p[0] + r.get("tout", 0) * p[1]) / 1e6; I = sorted(set(F) & set(L), key=lambda i: (F[i]["conf"], i)); n = len(I); base = sum(c(F[i], pf) for i in I); out = []
+    pf, ps = ALL[f][4:], ALL[s][4:]; c = lambda r, p: (r.get("tin", 0) * p[0] + r.get("tout", 0) * p[1]) / 1e6; I = sorted(set(F) & set(L), key=lambda i: (F[i]["conf"], i)); n = len(I); base = sum(c(F[i], pf) for i in I); out = []
     for k in range(points):
         m = round(n * k / (points - 1)); up = I[:m]
         out.append({"sent_on": m / n, "below": F[I[m]]["conf"] if m < n else 1.0, "accuracy": (sum(L[i]["ok"] for i in up) + sum(F[i]["ok"] for i in I[m:])) / n, "usd_per_1000": 1000 * ((base if m < n else 0) + sum(c(L[i], ps) for i in up)) / n})
@@ -134,10 +135,12 @@ def current(wide=False):
     q = test_files() if wide else "'data/release/eval/test.parquet'"
     return {i for (i,) in duckdb.execute("select id from " + q).fetchall()}
 
-def runs(d="results/runs"):
-    """Every model's answers to the current evaluation set; answers to items that are no longer in it are ignored."""
+def runs(d="results/runs", o="results/open"):
+    """Every model's answers to the current evaluation set; answers to items that are no longer in it are ignored. An open-weight model joins when it has answered every item."""
     ids = current(); out = {}
-    for m in M:
-        p = "%s/%s.jsonl" % (d, slug(m))
-        if os.path.exists(p): out[m] = {i: r for i, r in read(p).items() if i in ids}
+    for m in ALL:
+        p = "%s/%s.jsonl" % (o if m in OPEN else d, slug(m))
+        if os.path.exists(p):
+            r = {i: r for i, r in read(p).items() if i in ids}
+            if m in M or len(r) == len(ids): out[m] = r
     return out
